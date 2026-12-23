@@ -1,0 +1,38 @@
+{
+ "1dx": {
+  "predicted_at_45deg": 0.18072602899683218,
+  "limit": 0.08,
+  "b_max_deg": 23.877007064925305,
+  "chance_random_direction": 0.26530007849917003,
+  "along_needed_as": 48.3442127566526,
+  "total_needed_as": 52.86892193964704,
+  "gradient_along": 0.40827371946204777
+ },
+ "spiral": {
+  "predicted_at_45deg": 0.2856917591128582,
+  "limit": 0.13,
+  "b_max_deg": 24.467238091856604,
+  "chance_random_direction": 0.2718582010206289,
+  "along_needed_as": 61.75337254670243,
+  "total_needed_as": 67.84606857358663,
+  "gradient_along": 0.6278444709615338
+ },
+ "6194": {
+  "predicted_at_45deg": 0.062224782027623916,
+  "limit": 0.19,
+  "b_max_deg": 71.86643793308946,
+  "chance_random_direction": 0.7985159770343273,
+  "along_needed_as": 6.713726481927844,
+  "total_needed_as": 21.571372772128786,
+  "gradient_along": 0.02037854472834373
+ },
+ "4861": {
+  "predicted_at_45deg": 0.09490227807719166,
+  "limit": 0.19,
+  "b_max_deg": 63.458528635802196,
+  "chance_random_direction": 0.7050947626200244,
+  "along_needed_as": 4.345525364587196,
+  "total_needed_as": 9.72489540788335,
+  "gradient_along": 0.047402328338108486
+ }
+}

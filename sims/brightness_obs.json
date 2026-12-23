@@ -1,0 +1,4 @@
+{"1dx": {"amp": 21.4, "period": 744, "mod": 0.039, "mod_max": 0.08, "note": "ridge A 3.9+-1.7 %, ridge B 6.0 %; other tone curves 3.5-4.4 %; limit = about 2 sigma"},
+ "spiral": {"amp": 28.1, "period": 618, "mod": 0.076, "mod_max": 0.13, "note": "ridge A 7.6+-1.7 %, ridge B 5.5 %; harsher tone curve 13 %"},
+ "6194": {"amp": 20.5, "period": 2070, "mod": 0.064, "mod_max": 0.19, "note": "6.4+-4.2 %, no constraint"},
+ "4861": {"amp": 8.7, "period": 576, "mod": 0.104, "mod_max": 0.19, "note": "10+-4 %, no constraint"}}

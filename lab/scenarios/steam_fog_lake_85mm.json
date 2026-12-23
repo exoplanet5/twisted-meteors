@@ -1,0 +1,13 @@
+{
+ "ground": {
+  "H": 250,
+  "U10": 5.0,
+  "z0": 0.0005,
+  "T": 262
+ },
+ "free_seeing": 1.0,
+ "title": "85 mm lens, falling meteor 9 deg up, camera beside a warm lake in freezing air (random turbulence)",
+ "meteor": {
+  "elev_deg": 9.0
+ }
+}

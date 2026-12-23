@@ -1,0 +1,44 @@
+{
+ "real": {
+  "wiggle_rms_as": 17.622984139722213,
+  "regularity": 0.7509464099835765,
+  "period_arcmin": 12.471230681167714,
+  "streak_fwhm_as": 49.8096849181762,
+  "star_h_px": 2.053328353470459,
+  "star_v_px": 2.0099364999133913,
+  "rows_used": 0.8375
+ },
+ "calm": {
+  "zenith_seeing": 2.0,
+  "los_seeing": 6.023574230893313,
+  "wiggle_rms_as": 3.1015462494412995,
+  "regularity": 0.06246667397972641,
+  "period_arcmin": 53.89480719794345,
+  "streak_fwhm_as": 49.7854766052759,
+  "star_h_px": 1.5383989414660817,
+  "star_v_px": 1.8380995649501002,
+  "rows_used": 0.93125
+ },
+ "badair": {
+  "zenith_seeing": 37.877349628247465,
+  "los_seeing": 114.07851357762397,
+  "wiggle_rms_as": 18.166895907062873,
+  "regularity": 0.20160636824561165,
+  "period_arcmin": 38.785946617008065,
+  "streak_fwhm_as": 114.60260289667931,
+  "star_h_px": 3.2137169709038456,
+  "star_v_px": 3.0685221926791435,
+  "rows_used": 0.6229166666666667
+ },
+ "shake": {
+  "zenith_seeing": 2.0,
+  "los_seeing": 6.023574230893313,
+  "wiggle_rms_as": 14.673371182083331,
+  "regularity": 0.92854789791485,
+  "period_arcmin": 12.41271758436945,
+  "streak_fwhm_as": 49.73251678545225,
+  "star_h_px": 1.6881097916214867,
+  "star_v_px": 1.8114198501495464,
+  "rows_used": 0.9416666666666667
+ }
+}

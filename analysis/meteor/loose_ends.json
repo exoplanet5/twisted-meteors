@@ -1,0 +1,3251 @@
+{
+ "_about": {
+  "task": "R1b, loose ends between the first measurement reports",
+  "script": "analysis/meteor/loose_ends.py",
+  "errors": "1 sigma unless stated; angles in the picture frame, pixels 0-based"
+ },
+ "answers": {
+  "a": "50 s is right: the camera clock was fast by 49.7 +- 0.1 s (true mid-exposure 20:40:02.11 UTC). The terrain value of 60 +- 12 s agrees within 0.9 sigma but is less precise. At the terrain-matched site the two satellites pass 0.04 and 0.05 km from their predicted tracks (first assumed site: 1.15 and 0.69 km). The satellites alone put the camera 0.7 +- 2.1 km north and 0.1 +- 1.1 km east of the terrain site.",
+  "b": "The spiral picture was taken 33.3 +- 0.2 s before the 1dx frame. The 2.3 min of M1 is a zero-point error: its refraction clock gives -2.0 min instead of 0 for the 1dx frame itself.",
+  "c": "A drifting afterglow (H4) is excluded as the cause of the wave in 1dx, spiral and 6194. Correlation of width^2 with offset^2: 1dx -0.09 +- 0.08, spiral -0.22 +- 0.05, 6194 -0.10 +- 0.09; simulated trains (fade 0.3, 1, 3 s; 70 to 100 % of the light in the train; 1 to 5 s of exposure left) give 1dx +0.44 to +0.61, spiral +0.45 to +0.82, 6194 +0.64 to +0.86, at least 6.5 (1dx), 6.8 (spiral), 7.9 (6194) sigma away. Drift can supply at most 53 % (1dx), 29 % (spiral), 71 % (6194) of the offsets (2 sigma). The one-sided wing of 1dx is constant along the wave and is present in the stars around it: lens, not meteor light. spiral has a weak tail on the INNER side of the wave, the opposite of a drift: 22 to 25 % of its light (+-4 %) comes 10 to 60 ms late and lands where the picture has moved by then.",
+  "d": "Yes, if the 1dx meteor came later than about 2.4 s after the start of its 6.4 s exposure and the spiral meteor earlier than about 4.9 s. 1dx: streak 1.24 +- 0.09 px, stars 0.0, 0.63, 1.19, 1.5 px at 0, 1/3, 2/3 and the end of the exposure; spiral: streak 1.66 +- 0.08 px, stars 1.7, 2.03, 1.7, 0.0 px at 0, 1/3, 2/3 and the end of the exposure (model error 0.2 px). The moment of the meteors within the exposures is not known."
+ },
+ "a_site_and_clock": {
+  "source": "satellites_in_1dx.json (satellites_in_1dx_match.py)",
+  "true_mid_exposure_utc": "2013-12-13T20:40:02.11",
+  "true_mid_exposure_err_s": 0.06,
+  "camera_clock_fast_s": 49.7,
+  "camera_clock_fast_err_s": 0.1,
+  "camera_clock_fast_err_s_if_site_is_free": 0.28,
+  "exposure_s": {
+   "value": 6.4,
+   "sigma": 0.09,
+   "nominal": 6.0,
+   "note": "6.35 s is the exact third-stop value behind a nominal 6 s"
+  },
+  "tracks_at_terrain_site": {
+   "mid_exposure_minus_exif_start_s": -46.53,
+   "sigma_s": 0.06,
+   "chi2": 1.5,
+   "degrees_of_freedom": 6,
+   "cross_track_km": [
+    -0.04,
+    0.05
+   ]
+  },
+  "tracks_at_first_assumption": {
+   "mid_exposure_minus_exif_start_s": -46.86,
+   "sigma_s": 0.06,
+   "chi2": 20.7,
+   "degrees_of_freedom": 6,
+   "cross_track_km": [
+    -1.15,
+    -0.69
+   ]
+  },
+  "site_from_satellites_alone": {
+   "mid_exposure_minus_exif_start_s": -46.44,
+   "sigma_s": 0.28,
+   "north_of_terrain_site_km": 0.7,
+   "north_sigma_km": 2.1,
+   "east_of_terrain_site_km": 0.1,
+   "east_sigma_km": 1.1,
+   "correlation": 0.35,
+   "lat_deg": 40.7,
+   "lon_deg": 117.18,
+   "error_ellipse_km": [
+    1.0,
+    2.1
+   ],
+   "long_axis_azimuth_deg": 15.0,
+   "chi2": 1.4,
+   "chi2_distance_terrain_site_2dof": 0.11,
+   "chi2_distance_first_assumption_2dof": 27.6,
+   "if_tle_errors_are_scaled": {
+    "0.5": {
+     "clock_sigma_s": 0.17,
+     "north_east_sigma_km": [
+      1.3,
+      1.0
+     ],
+     "first_assumption_chi2": 40.2
+    },
+    "2.0": {
+     "clock_sigma_s": 0.51,
+     "north_east_sigma_km": [
+      3.8,
+      1.5
+     ],
+     "first_assumption_chi2": 14.6
+    }
+   }
+  },
+  "identification": {
+   "source": "Space-Track.org gp_history, element sets of 2013-12-13/14 (file not kept in the project)",
+   "objects_searched": 10674,
+   "window_s": [
+    -420,
+    420
+   ],
+   "per_trail": {
+    "COSMOS 676": {
+     "objects_within_1p2_deg": 23,
+     "candidates": [
+      {
+       "norad": 7433,
+       "name": "COSMOS 676",
+       "mid_minus_exif_start_s": -46.6,
+       "cross_track_deg": -0.002,
+       "direction_diff_deg": 0.05,
+       "exposure_needed_s": 6.33
+      },
+      {
+       "norad": 12203,
+       "name": "DELTA 1 DEB",
+       "mid_minus_exif_start_s": 255.2,
+       "cross_track_deg": -0.319,
+       "direction_diff_deg": 1.96,
+       "exposure_needed_s": 5.8
+      }
+     ]
+    },
+    "SL-14 R/B": {
+     "objects_within_1p2_deg": 22,
+     "candidates": [
+      {
+       "norad": 16194,
+       "name": "SL-14 R/B",
+       "mid_minus_exif_start_s": -46.5,
+       "cross_track_deg": 0.0,
+       "direction_diff_deg": 0.12,
+       "exposure_needed_s": 6.48
+      },
+      {
+       "norad": 27559,
+       "name": "ALSAT 1",
+       "mid_minus_exif_start_s": -245.2,
+       "cross_track_deg": 0.505,
+       "direction_diff_deg": 5.84,
+       "exposure_needed_s": 4.16
+      },
+      {
+       "norad": 31364,
+       "name": "FENGYUN 1C DEB",
+       "mid_minus_exif_start_s": 344.0,
+       "cross_track_deg": 0.546,
+       "direction_diff_deg": 5.29,
+       "exposure_needed_s": 4.95
+      }
+     ]
+    }
+   },
+   "pairs_with_equal_clock_within_2s": [
+    [
+     "COSMOS 676",
+     "SL-14 R/B"
+    ]
+   ]
+  },
+  "terrain_clock": {
+   "fast_s": 60.0,
+   "sigma_s": 12.0,
+   "minus_satellite_clock_s": 10.3,
+   "in_sigma": 0.9
+  },
+  "terrain_match_repeated_for_fixed_clocks": {
+   "columns": [
+    "clock_s",
+    "rms_deg",
+    "lat_deg",
+    "lon_deg"
+   ],
+   "rows": [
+    [
+     -90,
+     0.071,
+     40.6942,
+     117.17917
+    ],
+    [
+     -75,
+     0.068,
+     40.6942,
+     117.17904
+    ],
+    [
+     -60,
+     0.075,
+     40.6942,
+     117.1793
+    ],
+    [
+     -49.5,
+     0.085,
+     40.6942,
+     117.17878
+    ],
+    [
+     -39,
+     0.092,
+     40.6943,
+     117.17917
+    ],
+    [
+     -30,
+     0.096,
+     40.6943,
+     117.17917
+    ]
+   ],
+   "note": "with the satellite clock the best position moves by less than 30 m; the terrain alone prefers a clock near -75 s, but the remaining misfit (0.085 against 0.068 deg rms, about 0.04 deg offset) corresponds to 1 to 2 m of ridge height at 2 km"
+  },
+  "effect_on_time_axis": {
+   "1dx": {
+    "timeaxis_values": {
+     "utc_mid": "2013-12-13T20:39:51.64",
+     "alt_true_mid_deg": 9.026,
+     "omega_mid_arcsec_s": 15196.0,
+     "range_mid_km": 453.2,
+     "duration_s": 0.6802,
+     "radiant_miss_deg": 0.042
+    },
+    "corrected": {
+     "utc_mid": "2013-12-13T20:40:02.11",
+     "alt_true_mid_deg": 9.059,
+     "omega_mid_arcsec_s": 15231.0,
+     "range_mid_km": 452.2,
+     "duration_s": 0.6787,
+     "radiant_miss_deg": 0.042
+    },
+    "change": {
+     "alt_deg": 0.033,
+     "omega_percent": 0.23,
+     "range_percent": -0.22
+    }
+   },
+   "spiral": {
+    "timeaxis_values": {
+     "utc_mid": "2013-12-13T20:39:21.24",
+     "alt_true_mid_deg": 6.555,
+     "omega_mid_arcsec_s": 12276.0,
+     "range_mid_km": 552.0,
+     "duration_s": 0.7072,
+     "radiant_miss_deg": 0.157
+    },
+    "corrected": {
+     "utc_mid": "2013-12-13T20:39:28.81",
+     "alt_true_mid_deg": 6.578,
+     "omega_mid_arcsec_s": 12298.0,
+     "range_mid_km": 551.0,
+     "duration_s": 0.706,
+     "radiant_miss_deg": 0.155
+    },
+    "change": {
+     "alt_deg": 0.023,
+     "omega_percent": 0.18,
+     "range_percent": -0.18
+    }
+   }
+  }
+ },
+ "b_time_between_frames": {
+  "value_s": -33.3,
+  "sigma_s": 0.2,
+  "sigma_basis": "0.03 s statistical; mean star residual of 0.17 px and a camera turn of about 3 arcsec between the exposures allow 0.2 s",
+  "spiral_mid_exposure_utc": "2013-12-13T20:39:28.8",
+  "crop_position_from_sensor_noise": {
+   "x0": 41,
+   "y0": 1357,
+   "correlation": 0.0166,
+   "peak_sigma": 13.5,
+   "next_peak_sigma": 3.7,
+   "offsets_searched": 12342,
+   "quadrants_of_the_crop": [
+    {
+     "x0": 41,
+     "y0": 1357,
+     "peak_sigma": 6.9
+    },
+    {
+     "x0": 41,
+     "y0": 1357,
+     "peak_sigma": 6.1
+    },
+    {
+     "x0": 41,
+     "y0": 1357,
+     "peak_sigma": 8.1
+    },
+    {
+     "x0": 41,
+     "y0": 1357,
+     "peak_sigma": 6.8
+    }
+   ]
+  },
+  "crop_position_confirms_the_value_used": true,
+  "common_stars": {
+   "stars": 234,
+   "spiral_minus_1dx_s": -33.28,
+   "statistical_s": 0.02,
+   "scatter_per_axis_px": [
+    0.25,
+    0.29
+   ],
+   "mean_residual_px": [
+    0.11,
+    0.12
+   ],
+   "stars_matched_at_the_best_shift": 80,
+   "of": 80,
+   "best_elsewhere_within_200_s": 2,
+   "camera_turn_perpendicular_to_the_diurnal_rotation": {
+    "arcsec": [
+     2.8,
+     -1.7
+    ],
+    "sigma_arcsec": [
+     0.9,
+     8.8
+    ],
+    "spiral_minus_1dx_s": -33.31,
+    "sigma_s": 0.13
+   },
+   "with_free_crop_offset": {
+    "spiral_minus_1dx_s": -32.4,
+    "sigma_s": 3.3,
+    "x0": 41.4,
+    "y0": 1356.3,
+    "sigma_px": [
+     1.8,
+     2.2
+    ]
+   }
+  },
+  "M1_check": {
+   "stars": 59,
+   "M1_quoted_minutes": -2.3,
+   "spiral_as_M1": {
+    "minutes": -2.35,
+    "sigma": 0.18,
+    "crop_offset_px": [
+     34.0,
+     1295.0
+    ]
+   },
+   "same_stars_in_1dx_should_be_zero": {
+    "minutes": -2.0,
+    "sigma": 0.14,
+    "offset_px_should_be_zero": [
+     -10.0,
+     -25.0
+    ]
+   },
+   "difference_spiral_minus_1dx": {
+    "minutes": -0.35,
+    "sigma": 0.23
+   },
+   "with_known_crop_offset": {
+    "spiral": {
+     "minutes": -2.25,
+     "sigma": 0.17
+    },
+    "same_stars_in_1dx": {
+     "minutes": -1.87,
+     "sigma": 0.16
+    },
+    "difference": {
+     "minutes": -0.38,
+     "sigma": 0.23
+    }
+   },
+   "known_offset_and_corrected_clock_and_site": {
+    "spiral": {
+     "minutes": -1.21,
+     "sigma": 0.17
+    },
+    "same_stars_in_1dx": {
+     "minutes": -0.83,
+     "sigma": 0.16
+    }
+   }
+  },
+  "why_the_reports_differ": {
+   "M1": "-2.3 min is not a difference between two pictures: it is an absolute time from differential refraction, compared with the camera clock of 1dx. The same yardstick gives -2.0 min for the same stars in the 1dx frame itself. The camera clock (0.83 min fast) and the site (0.24 min) explain about 1.1 min of it, the assumed air and lens constants the rest. The difference of the two readings agrees with the direct value.",
+   "M3": "-32.8 +- 3.2 s, correct; the error came from the free crop offset (41.1, 1356.6)",
+   "M4": "-30.4 +- 4 s; its crop offset (42.45, 1355.0) is off by 2.5 px, of which the part along the star motion shifts the time by +2.9 s: this gives -30.4 s"
+  }
+ },
+ "c_width_measured": {
+  "what": "extra variance of the cross-section per 1 px step, relative to the mean profile, against the squared offset of the smooth ridge; slope in px^2 per px^2, k3 in px^3; [value, 1 sigma from a bootstrap over half waves]. Removed first: slow run along the streak, brightness, widening of a slanted line.",
+  "streaks": {
+   "1dx": {
+    "channel": "R",
+    "variants": {
+     "lin R": {
+      "slope": [
+       -0.035,
+       0.041
+      ],
+      "corr": [
+       -0.087,
+       0.08
+      ],
+      "k3_outward": [
+       0.03,
+       0.027
+      ]
+     },
+     "lin G": {
+      "slope": [
+       -0.007,
+       0.024
+      ],
+      "corr": [
+       -0.031,
+       0.052
+      ],
+      "k3_outward": [
+       -0.048,
+       0.029
+      ]
+     },
+     "gamma R": {
+      "slope": [
+       -0.047,
+       0.041
+      ],
+      "corr": [
+       -0.111,
+       0.075
+      ],
+      "k3_outward": [
+       0.025,
+       0.024
+      ]
+     },
+     "gamma G": {
+      "slope": [
+       0.003,
+       0.015
+      ],
+      "corr": [
+       -0.006,
+       0.052
+      ],
+      "k3_outward": [
+       -0.037,
+       0.028
+      ]
+     },
+     "shoulder R": {
+      "slope": [
+       -0.018,
+       0.026
+      ],
+      "corr": [
+       -0.066,
+       0.075
+      ],
+      "k3_outward": [
+       0.014,
+       0.02
+      ]
+     },
+     "shoulder G": {
+      "slope": [
+       -0.01,
+       0.016
+      ],
+      "corr": [
+       -0.044,
+       0.046
+      ],
+      "k3_outward": [
+       -0.021,
+       0.013
+      ]
+     }
+    },
+    "steps": 323,
+    "half_waves": 21,
+    "rms_offset_px": 0.898,
+    "typical_error_of_one_step_px2": 0.252,
+    "slope": [
+     -0.035,
+     0.041
+    ],
+    "linear": [
+     -0.012,
+     0.038
+    ],
+    "corr": [
+     -0.087,
+     0.08
+    ],
+    "k3_slope": [
+     0.027,
+     0.019
+    ],
+    "k3_outward": [
+     0.03,
+     0.027
+    ],
+    "slope_range_over_tone_curves_and_channels": [
+     -0.047,
+     0.003
+    ],
+    "corr_range_over_tone_curves_and_channels": [
+     -0.111,
+     -0.006
+    ],
+    "k3_outward_range_over_tone_curves_and_channels": [
+     -0.048,
+     0.03
+    ],
+    "ridge_tables": {
+     "A": {
+      "slope": [
+       -0.036,
+       0.027
+      ],
+      "corr": [
+       -0.089,
+       0.057
+      ]
+     },
+     "B": {
+      "slope": [
+       0.018,
+       0.012
+      ],
+      "corr": [
+       0.118,
+       0.088
+      ]
+     }
+    }
+   },
+   "spiral": {
+    "channel": "R",
+    "variants": {
+     "lin R": {
+      "slope": [
+       -0.037,
+       0.015
+      ],
+      "corr": [
+       -0.221,
+       0.054
+      ],
+      "k3_outward": [
+       -0.125,
+       0.021
+      ]
+     },
+     "lin G": {
+      "slope": [
+       -0.047,
+       0.01
+      ],
+      "corr": [
+       -0.281,
+       0.035
+      ],
+      "k3_outward": [
+       -0.136,
+       0.021
+      ]
+     },
+     "lin B": {
+      "slope": [
+       -0.06,
+       0.013
+      ],
+      "corr": [
+       -0.287,
+       0.04
+      ],
+      "k3_outward": [
+       -0.101,
+       0.018
+      ]
+     },
+     "gamma R": {
+      "slope": [
+       -0.033,
+       0.014
+      ],
+      "corr": [
+       -0.136,
+       0.062
+      ],
+      "k3_outward": [
+       -0.035,
+       0.014
+      ]
+     },
+     "gamma G": {
+      "slope": [
+       -0.047,
+       0.011
+      ],
+      "corr": [
+       -0.204,
+       0.059
+      ],
+      "k3_outward": [
+       -0.061,
+       0.015
+      ]
+     },
+     "gamma B": {
+      "slope": [
+       -0.05,
+       0.014
+      ],
+      "corr": [
+       -0.181,
+       0.064
+      ],
+      "k3_outward": [
+       -0.047,
+       0.013
+      ]
+     },
+     "shoulder R": {
+      "slope": [
+       -0.027,
+       0.011
+      ],
+      "corr": [
+       -0.19,
+       0.056
+      ],
+      "k3_outward": [
+       -0.074,
+       0.013
+      ]
+     },
+     "shoulder G": {
+      "slope": [
+       -0.024,
+       0.007
+      ],
+      "corr": [
+       -0.179,
+       0.051
+      ],
+      "k3_outward": [
+       -0.133,
+       0.025
+      ]
+     },
+     "shoulder B": {
+      "slope": [
+       -0.031,
+       0.01
+      ],
+      "corr": [
+       -0.196,
+       0.055
+      ],
+      "k3_outward": [
+       -0.183,
+       0.031
+      ]
+     }
+    },
+    "steps": 381,
+    "half_waves": 25,
+    "rms_offset_px": 1.245,
+    "typical_error_of_one_step_px2": 0.191,
+    "slope": [
+     -0.037,
+     0.015
+    ],
+    "linear": [
+     0.033,
+     0.023
+    ],
+    "corr": [
+     -0.221,
+     0.054
+    ],
+    "k3_slope": [
+     -0.081,
+     0.014
+    ],
+    "k3_outward": [
+     -0.125,
+     0.021
+    ],
+    "slope_range_over_tone_curves_and_channels": [
+     -0.06,
+     -0.024
+    ],
+    "corr_range_over_tone_curves_and_channels": [
+     -0.287,
+     -0.136
+    ],
+    "k3_outward_range_over_tone_curves_and_channels": [
+     -0.183,
+     -0.035
+    ],
+    "ridge_tables": {
+     "A": {
+      "slope": [
+       -0.077,
+       0.015
+      ],
+      "corr": [
+       -0.397,
+       0.041
+      ]
+     },
+     "B": {
+      "slope": [
+       -0.012,
+       0.005
+      ],
+      "corr": [
+       -0.166,
+       0.09
+      ]
+     }
+    }
+   },
+   "6194": {
+    "channel": "L",
+    "variants": {
+     "lin L": {
+      "slope": [
+       -0.028,
+       0.088
+      ],
+      "corr": [
+       -0.101,
+       0.092
+      ],
+      "k3_outward": [
+       -0.004,
+       0.005
+      ]
+     },
+     "gamma L": {
+      "slope": [
+       0.009,
+       0.107
+      ],
+      "corr": [
+       -0.075,
+       0.091
+      ],
+      "k3_outward": [
+       -0.003,
+       0.005
+      ]
+     },
+     "shoulder L": {
+      "slope": [
+       -0.025,
+       0.08
+      ],
+      "corr": [
+       -0.098,
+       0.092
+      ],
+      "k3_outward": [
+       -0.004,
+       0.004
+      ]
+     }
+    },
+    "steps": 225,
+    "half_waves": 15,
+    "rms_offset_px": 0.304,
+    "typical_error_of_one_step_px2": 0.035,
+    "slope": [
+     -0.028,
+     0.088
+    ],
+    "linear": [
+     -0.033,
+     0.042
+    ],
+    "corr": [
+     -0.101,
+     0.092
+    ],
+    "k3_slope": [
+     -0.008,
+     0.012
+    ],
+    "k3_outward": [
+     -0.004,
+     0.005
+    ],
+    "slope_range_over_tone_curves_and_channels": [
+     -0.028,
+     0.009
+    ],
+    "corr_range_over_tone_curves_and_channels": [
+     -0.101,
+     -0.075
+    ],
+    "k3_outward_range_over_tone_curves_and_channels": [
+     -0.004,
+     -0.003
+    ],
+    "ridge_tables": {
+     "A": {
+      "slope": [
+       0.058,
+       0.113
+      ],
+      "corr": [
+       0.049,
+       0.138
+      ]
+     },
+     "B": {
+      "slope": [
+       0.048,
+       0.036
+      ],
+      "corr": [
+       0.189,
+       0.148
+      ]
+     }
+    }
+   }
+  },
+  "tone_curves": "lin = sRGB inverse; gamma = picture values as they are; shoulder = sRGB inverse with an undone highlight roll-off"
+ },
+ "c_drift_predicted": {
+  "model": "H4: the meteor flies straight; a fraction 1-f of the light is emitted at once on the straight path, the fraction f as an afterglow exp(-t/fade) that a wind carries sideways at constant speed until the shutter closes. The wind along the path is chosen so that the fitted ridge has the observed offsets. The simulated streaks are blurred with the mean cross-section, put on blank sky of the same picture and measured with the same code. [median, scatter of single realisations]. moving_point: all light follows the wave (H1, H2, H3); with a wake of 3 ms in a moving picture the streak gets slightly NARROWER at the extremes, the sign seen in spiral.",
+  "limits": "without noise and for small offsets the slope is 1 for a pure train that fades before the shutter closes, 1/3 for steady light, (2-f)/f with prompt light; the profile fit lowers these values",
+  "streaks": {
+   "spiral": {
+    "channel": "R",
+    "data": {
+     "slope": [
+      -0.037,
+      0.015
+     ],
+     "linear": [
+      0.033,
+      0.023
+     ],
+     "corr": [
+      -0.221,
+      0.054
+     ],
+     "k3_slope": [
+      -0.081,
+      0.014
+     ],
+     "k3_outward": [
+      -0.125,
+      0.021
+     ]
+    },
+    "data_rms_offset_px": 1.24,
+    "realisations_per_case": 8,
+    "moving_point": {
+     "slope": [
+      0.008,
+      0.005
+     ],
+     "linear": [
+      -0.002,
+      0.006
+     ],
+     "corr": [
+      0.059,
+      0.028
+     ],
+     "k3_slope": [
+      -0.003,
+      0.005
+     ],
+     "k3_outward": [
+      -0.005,
+      0.012
+     ],
+     "rms_offset_px": 1.21
+    },
+    "moving_point_all_light_3_ms_late_on_average": {
+     "slope": [
+      -0.016,
+      0.007
+     ],
+     "linear": [
+      0.012,
+      0.009
+     ],
+     "corr": [
+      -0.088,
+      0.039
+     ],
+     "k3_slope": [
+      -0.018,
+      0.011
+     ],
+     "k3_outward": [
+      -0.022,
+      0.017
+     ],
+     "rms_offset_px": 1.16
+    },
+    "drifting_train": [
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 0.3,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.382,
+       0.021
+      ],
+      "linear": [
+       0.015,
+       0.026
+      ],
+      "corr": [
+       0.619,
+       0.038
+      ],
+      "k3_slope": [
+       0.043,
+       0.018
+      ],
+      "k3_outward": [
+       0.056,
+       0.021
+      ],
+      "rms_offset_px": 1.21,
+      "largest_offset_that_can_be_reached_px": 2.2,
+      "sigma_above_data": {
+       "slope": 18.1,
+       "corr": 14.9,
+       "k3_outward": 7.7
+      },
+      "wind_needed_rms_m_s": 465.0,
+      "shear_needed_rms_m_s_per_km": 1926.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.378,
+       0.049
+      ],
+      "linear": [
+       0.03,
+       0.027
+      ],
+      "corr": [
+       0.634,
+       0.044
+      ],
+      "k3_slope": [
+       0.047,
+       0.026
+      ],
+      "k3_outward": [
+       0.051,
+       0.03
+      ],
+      "rms_offset_px": 1.21,
+      "largest_offset_that_can_be_reached_px": 2.21,
+      "sigma_above_data": {
+       "slope": 7.7,
+       "corr": 14.9,
+       "k3_outward": 5.3
+      },
+      "wind_needed_rms_m_s": 137.0,
+      "shear_needed_rms_m_s_per_km": 568.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.357,
+       0.043
+      ],
+      "linear": [
+       -0.011,
+       0.034
+      ],
+      "corr": [
+       0.763,
+       0.038
+      ],
+      "k3_slope": [
+       0.064,
+       0.037
+      ],
+      "k3_outward": [
+       0.045,
+       0.037
+      ],
+      "rms_offset_px": 1.21,
+      "largest_offset_that_can_be_reached_px": 2.48,
+      "sigma_above_data": {
+       "slope": 8.4,
+       "corr": 17.4,
+       "k3_outward": 4.2
+      },
+      "wind_needed_rms_m_s": 48.0,
+      "shear_needed_rms_m_s_per_km": 200.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 1.0,
+      "slope": [
+       0.344,
+       0.036
+      ],
+      "linear": [
+       0.004,
+       0.01
+      ],
+      "corr": [
+       0.624,
+       0.02
+      ],
+      "k3_slope": [
+       0.026,
+       0.016
+      ],
+      "k3_outward": [
+       0.024,
+       0.019
+      ],
+      "rms_offset_px": 1.02,
+      "largest_offset_that_can_be_reached_px": 1.4,
+      "sigma_above_data": {
+       "slope": 9.6,
+       "corr": 15.5,
+       "k3_outward": 6.5
+      },
+      "wind_needed_rms_m_s": 101.0,
+      "shear_needed_rms_m_s_per_km": 419.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 1.0,
+      "slope": [
+       0.398,
+       0.023
+      ],
+      "linear": [
+       0.016,
+       0.009
+      ],
+      "corr": [
+       0.81,
+       0.025
+      ],
+      "k3_slope": [
+       0.031,
+       0.015
+      ],
+      "k3_outward": [
+       0.036,
+       0.023
+      ],
+      "rms_offset_px": 1.21,
+      "largest_offset_that_can_be_reached_px": 2.48,
+      "sigma_above_data": {
+       "slope": 17.2,
+       "corr": 18.8,
+       "k3_outward": 6.5
+      },
+      "wind_needed_rms_m_s": 145.0,
+      "shear_needed_rms_m_s_per_km": 601.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 5.0,
+      "slope": [
+       0.44,
+       0.051
+      ],
+      "linear": [
+       0.032,
+       0.013
+      ],
+      "corr": [
+       0.749,
+       0.049
+      ],
+      "k3_slope": [
+       0.061,
+       0.055
+      ],
+      "k3_outward": [
+       0.071,
+       0.071
+      ],
+      "rms_offset_px": 1.21,
+      "largest_offset_that_can_be_reached_px": 2.24,
+      "sigma_above_data": {
+       "slope": 8.5,
+       "corr": 16.7,
+       "k3_outward": 2.5
+      },
+      "wind_needed_rms_m_s": 45.0,
+      "shear_needed_rms_m_s_per_km": 184.0
+     },
+     {
+      "train_fraction": 0.9,
+      "fade_time_s": 0.3,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.603,
+       0.05
+      ],
+      "linear": [
+       -0.003,
+       0.047
+      ],
+      "corr": [
+       0.631,
+       0.036
+      ],
+      "k3_slope": [
+       0.111,
+       0.095
+      ],
+      "k3_outward": [
+       0.099,
+       0.104
+      ],
+      "rms_offset_px": 1.08,
+      "largest_offset_that_can_be_reached_px": 1.42,
+      "sigma_above_data": {
+       "slope": 11.7,
+       "corr": 15.2,
+       "k3_outward": 2.0
+      },
+      "wind_needed_rms_m_s": 520.0,
+      "shear_needed_rms_m_s_per_km": 2155.0
+     },
+     {
+      "train_fraction": 0.9,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.577,
+       0.08
+      ],
+      "linear": [
+       0.021,
+       0.037
+      ],
+      "corr": [
+       0.664,
+       0.035
+      ],
+      "k3_slope": [
+       0.067,
+       0.042
+      ],
+      "k3_outward": [
+       0.075,
+       0.029
+      ],
+      "rms_offset_px": 1.05,
+      "largest_offset_that_can_be_reached_px": 1.45,
+      "sigma_above_data": {
+       "slope": 7.0,
+       "corr": 15.8,
+       "k3_outward": 6.3
+      },
+      "wind_needed_rms_m_s": 153.0,
+      "shear_needed_rms_m_s_per_km": 636.0
+     },
+     {
+      "train_fraction": 0.9,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.533,
+       0.05
+      ],
+      "linear": [
+       0.01,
+       0.027
+      ],
+      "corr": [
+       0.821,
+       0.033
+      ],
+      "k3_slope": [
+       0.037,
+       0.037
+      ],
+      "k3_outward": [
+       0.042,
+       0.034
+      ],
+      "rms_offset_px": 1.16,
+      "largest_offset_that_can_be_reached_px": 1.95,
+      "sigma_above_data": {
+       "slope": 10.5,
+       "corr": 18.7,
+       "k3_outward": 4.5
+      },
+      "wind_needed_rms_m_s": 56.0,
+      "shear_needed_rms_m_s_per_km": 232.0
+     },
+     {
+      "train_fraction": 0.7,
+      "fade_time_s": 0.3,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.657,
+       0.283
+      ],
+      "linear": [
+       0.115,
+       0.041
+      ],
+      "corr": [
+       0.452,
+       0.091
+      ],
+      "k3_slope": [
+       0.019,
+       0.021
+      ],
+      "k3_outward": [
+       0.021,
+       0.015
+      ],
+      "rms_offset_px": 0.72,
+      "largest_offset_that_can_be_reached_px": 0.76,
+      "sigma_above_data": {
+       "slope": 2.2,
+       "corr": 6.8,
+       "k3_outward": 6.5
+      },
+      "wind_needed_rms_m_s": 344.0,
+      "shear_needed_rms_m_s_per_km": 1426.0
+     },
+     {
+      "train_fraction": 0.7,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.944,
+       0.138
+      ],
+      "linear": [
+       0.095,
+       0.04
+      ],
+      "corr": [
+       0.554,
+       0.032
+      ],
+      "k3_slope": [
+       0.028,
+       0.058
+      ],
+      "k3_outward": [
+       0.025,
+       0.045
+      ],
+      "rms_offset_px": 0.71,
+      "largest_offset_that_can_be_reached_px": 0.8,
+      "sigma_above_data": {
+       "slope": 6.5,
+       "corr": 13.9,
+       "k3_outward": 3.0
+      },
+      "wind_needed_rms_m_s": 102.0,
+      "shear_needed_rms_m_s_per_km": 424.0
+     },
+     {
+      "train_fraction": 0.7,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       1.122,
+       0.122
+      ],
+      "linear": [
+       0.042,
+       0.039
+      ],
+      "corr": [
+       0.775,
+       0.043
+      ],
+      "k3_slope": [
+       0.111,
+       0.039
+      ],
+      "k3_outward": [
+       0.089,
+       0.026
+      ],
+      "rms_offset_px": 0.89,
+      "largest_offset_that_can_be_reached_px": 1.1,
+      "sigma_above_data": {
+       "slope": 8.7,
+       "corr": 17.4,
+       "k3_outward": 7.5
+      },
+      "wind_needed_rms_m_s": 63.0,
+      "shear_needed_rms_m_s_per_km": 262.0
+     }
+    ],
+    "smallest_sigma_above_data": {
+     "slope": 2.2,
+     "corr": 6.8
+    },
+    "lowest_single_realisation_of_any_train": {
+     "slope": 0.21,
+     "corr": 0.39,
+     "out_of": 96
+    },
+    "at_most_this_fraction_of_the_offset_can_be_drift_2sigma": 0.29,
+    "km_per_px": 0.0452,
+    "height_difference_per_wave_km": 1.52
+   },
+   "6194": {
+    "channel": "L",
+    "data": {
+     "slope": [
+      -0.028,
+      0.088
+     ],
+     "linear": [
+      -0.033,
+      0.042
+     ],
+     "corr": [
+      -0.101,
+      0.092
+     ],
+     "k3_slope": [
+      -0.008,
+      0.012
+     ],
+     "k3_outward": [
+      -0.004,
+      0.005
+     ]
+    },
+    "data_rms_offset_px": 0.3,
+    "realisations_per_case": 24,
+    "moving_point": {
+     "slope": [
+      0.008,
+      0.019
+     ],
+     "linear": [
+      0.002,
+      0.007
+     ],
+     "corr": [
+      0.027,
+      0.048
+     ],
+     "k3_slope": [
+      -0.001,
+      0.004
+     ],
+     "k3_outward": [
+      -0.001,
+      0.002
+     ],
+     "rms_offset_px": 0.3
+    },
+    "moving_point_all_light_3_ms_late_on_average": {
+     "slope": [
+      -0.051,
+      0.029
+     ],
+     "linear": [
+      0.003,
+      0.012
+     ],
+     "corr": [
+      -0.114,
+      0.061
+     ],
+     "k3_slope": [
+      -0.003,
+      0.004
+     ],
+     "k3_outward": [
+      -0.001,
+      0.002
+     ],
+     "rms_offset_px": 0.28
+    },
+    "drifting_train": [
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 0.3,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.675,
+       0.083
+      ],
+      "linear": [
+       -0.021,
+       0.022
+      ],
+      "corr": [
+       0.734,
+       0.052
+      ],
+      "k3_slope": [
+       0.075,
+       0.014
+      ],
+      "k3_outward": [
+       0.026,
+       0.004
+      ],
+      "rms_offset_px": 0.31,
+      "largest_offset_that_can_be_reached_px": 1.29,
+      "sigma_above_data": {
+       "slope": 7.8,
+       "corr": 9.0,
+       "k3_outward": 6.4
+      },
+      "wind_needed_rms_m_s": 46.0,
+      "shear_needed_rms_m_s_per_km": 140.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.669,
+       0.076
+      ],
+      "linear": [
+       -0.012,
+       0.015
+      ],
+      "corr": [
+       0.81,
+       0.039
+      ],
+      "k3_slope": [
+       0.055,
+       0.01
+      ],
+      "k3_outward": [
+       0.018,
+       0.004
+      ],
+      "rms_offset_px": 0.31,
+      "largest_offset_that_can_be_reached_px": 1.3,
+      "sigma_above_data": {
+       "slope": 7.8,
+       "corr": 9.8,
+       "k3_outward": 4.7
+      },
+      "wind_needed_rms_m_s": 14.0,
+      "shear_needed_rms_m_s_per_km": 44.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.457,
+       0.038
+      ],
+      "linear": [
+       -0.002,
+       0.013
+      ],
+      "corr": [
+       0.795,
+       0.052
+      ],
+      "k3_slope": [
+       0.018,
+       0.007
+      ],
+      "k3_outward": [
+       0.005,
+       0.003
+      ],
+      "rms_offset_px": 0.3,
+      "largest_offset_that_can_be_reached_px": 1.34,
+      "sigma_above_data": {
+       "slope": 5.5,
+       "corr": 9.6,
+       "k3_outward": 1.8
+      },
+      "wind_needed_rms_m_s": 9.0,
+      "shear_needed_rms_m_s_per_km": 28.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 1.0,
+      "slope": [
+       0.351,
+       0.029
+      ],
+      "linear": [
+       -0.005,
+       0.01
+      ],
+      "corr": [
+       0.667,
+       0.05
+      ],
+      "k3_slope": [
+       0.001,
+       0.006
+      ],
+      "k3_outward": [
+       0.001,
+       0.002
+      ],
+      "rms_offset_px": 0.3,
+      "largest_offset_that_can_be_reached_px": 0.54,
+      "sigma_above_data": {
+       "slope": 4.3,
+       "corr": 8.3,
+       "k3_outward": 0.9
+      },
+      "wind_needed_rms_m_s": 23.0,
+      "shear_needed_rms_m_s_per_km": 70.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 1.0,
+      "slope": [
+       0.445,
+       0.036
+      ],
+      "linear": [
+       -0.0,
+       0.009
+      ],
+      "corr": [
+       0.783,
+       0.047
+      ],
+      "k3_slope": [
+       0.015,
+       0.006
+      ],
+      "k3_outward": [
+       0.005,
+       0.002
+      ],
+      "rms_offset_px": 0.3,
+      "largest_offset_that_can_be_reached_px": 1.34,
+      "sigma_above_data": {
+       "slope": 5.4,
+       "corr": 9.5,
+       "k3_outward": 1.8
+      },
+      "wind_needed_rms_m_s": 27.0,
+      "shear_needed_rms_m_s_per_km": 83.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 5.0,
+      "slope": [
+       0.562,
+       0.038
+      ],
+      "linear": [
+       -0.004,
+       0.012
+      ],
+      "corr": [
+       0.827,
+       0.036
+      ],
+      "k3_slope": [
+       0.03,
+       0.005
+      ],
+      "k3_outward": [
+       0.01,
+       0.002
+      ],
+      "rms_offset_px": 0.3,
+      "largest_offset_that_can_be_reached_px": 1.41,
+      "sigma_above_data": {
+       "slope": 6.7,
+       "corr": 10.0,
+       "k3_outward": 2.9
+      },
+      "wind_needed_rms_m_s": 6.0,
+      "shear_needed_rms_m_s_per_km": 19.0
+     },
+     {
+      "train_fraction": 0.9,
+      "fade_time_s": 0.3,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.783,
+       0.108
+      ],
+      "linear": [
+       -0.032,
+       0.014
+      ],
+      "corr": [
+       0.727,
+       0.054
+      ],
+      "k3_slope": [
+       0.085,
+       0.013
+      ],
+      "k3_outward": [
+       0.03,
+       0.006
+      ],
+      "rms_offset_px": 0.32,
+      "largest_offset_that_can_be_reached_px": 0.95,
+      "sigma_above_data": {
+       "slope": 7.3,
+       "corr": 8.9,
+       "k3_outward": 5.6
+      },
+      "wind_needed_rms_m_s": 54.0,
+      "shear_needed_rms_m_s_per_km": 165.0
+     },
+     {
+      "train_fraction": 0.9,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.848,
+       0.109
+      ],
+      "linear": [
+       -0.01,
+       0.019
+      ],
+      "corr": [
+       0.795,
+       0.051
+      ],
+      "k3_slope": [
+       0.079,
+       0.016
+      ],
+      "k3_outward": [
+       0.027,
+       0.005
+      ],
+      "rms_offset_px": 0.31,
+      "largest_offset_that_can_be_reached_px": 0.97,
+      "sigma_above_data": {
+       "slope": 7.8,
+       "corr": 9.6,
+       "k3_outward": 5.7
+      },
+      "wind_needed_rms_m_s": 17.0,
+      "shear_needed_rms_m_s_per_km": 51.0
+     },
+     {
+      "train_fraction": 0.9,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.642,
+       0.047
+      ],
+      "linear": [
+       0.0,
+       0.012
+      ],
+      "corr": [
+       0.859,
+       0.026
+      ],
+      "k3_slope": [
+       0.028,
+       0.005
+      ],
+      "k3_outward": [
+       0.01,
+       0.002
+      ],
+      "rms_offset_px": 0.3,
+      "largest_offset_that_can_be_reached_px": 1.15,
+      "sigma_above_data": {
+       "slope": 7.6,
+       "corr": 10.4,
+       "k3_outward": 2.9
+      },
+      "wind_needed_rms_m_s": 10.0,
+      "shear_needed_rms_m_s_per_km": 31.0
+     },
+     {
+      "train_fraction": 0.7,
+      "fade_time_s": 0.3,
+      "exposure_left_s": 3.0,
+      "slope": [
+       1.282,
+       0.197
+      ],
+      "linear": [
+       -0.053,
+       0.041
+      ],
+      "corr": [
+       0.654,
+       0.071
+      ],
+      "k3_slope": [
+       0.1,
+       0.037
+      ],
+      "k3_outward": [
+       0.036,
+       0.013
+      ],
+      "rms_offset_px": 0.29,
+      "largest_offset_that_can_be_reached_px": 0.49,
+      "sigma_above_data": {
+       "slope": 6.4,
+       "corr": 8.0,
+       "k3_outward": 3.0
+      },
+      "wind_needed_rms_m_s": 95.0,
+      "shear_needed_rms_m_s_per_km": 292.0
+     },
+     {
+      "train_fraction": 0.7,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       1.195,
+       0.291
+      ],
+      "linear": [
+       -0.071,
+       0.065
+      ],
+      "corr": [
+       0.644,
+       0.089
+      ],
+      "k3_slope": [
+       0.06,
+       0.03
+      ],
+      "k3_outward": [
+       0.022,
+       0.011
+      ],
+      "rms_offset_px": 0.29,
+      "largest_offset_that_can_be_reached_px": 0.5,
+      "sigma_above_data": {
+       "slope": 4.1,
+       "corr": 7.9,
+       "k3_outward": 2.2
+      },
+      "wind_needed_rms_m_s": 27.0,
+      "shear_needed_rms_m_s_per_km": 84.0
+     },
+     {
+      "train_fraction": 0.7,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       1.242,
+       0.134
+      ],
+      "linear": [
+       0.004,
+       0.027
+      ],
+      "corr": [
+       0.813,
+       0.037
+      ],
+      "k3_slope": [
+       0.102,
+       0.013
+      ],
+      "k3_outward": [
+       0.03,
+       0.004
+      ],
+      "rms_offset_px": 0.3,
+      "largest_offset_that_can_be_reached_px": 0.72,
+      "sigma_above_data": {
+       "slope": 9.2,
+       "corr": 9.9,
+       "k3_outward": 7.2
+      },
+      "wind_needed_rms_m_s": 14.0,
+      "shear_needed_rms_m_s_per_km": 43.0
+     }
+    ],
+    "smallest_sigma_above_data": {
+     "slope": 4.1,
+     "corr": 7.9
+    },
+    "lowest_single_realisation_of_any_train": {
+     "slope": 0.28,
+     "corr": 0.23,
+     "out_of": 288
+    },
+    "at_most_this_fraction_of_the_offset_can_be_drift_2sigma": 0.71,
+    "km_per_px": 0.0359,
+    "height_difference_per_wave_km": 2.05
+   },
+   "1dx": {
+    "channel": "R",
+    "data": {
+     "slope": [
+      -0.035,
+      0.041
+     ],
+     "linear": [
+      -0.012,
+      0.038
+     ],
+     "corr": [
+      -0.087,
+      0.08
+     ],
+     "k3_slope": [
+      0.027,
+      0.019
+     ],
+     "k3_outward": [
+      0.03,
+      0.027
+     ]
+    },
+    "data_rms_offset_px": 0.9,
+    "realisations_per_case": 8,
+    "moving_point": {
+     "slope": [
+      0.029,
+      0.012
+     ],
+     "linear": [
+      -0.014,
+      0.006
+     ],
+     "corr": [
+      0.079,
+      0.029
+     ],
+     "k3_slope": [
+      -0.001,
+      0.007
+     ],
+     "k3_outward": [
+      0.001,
+      0.008
+     ],
+     "rms_offset_px": 0.92
+    },
+    "moving_point_all_light_3_ms_late_on_average": {
+     "slope": [
+      -0.045,
+      0.014
+     ],
+     "linear": [
+      -0.006,
+      0.014
+     ],
+     "corr": [
+      -0.099,
+      0.021
+     ],
+     "k3_slope": [
+      -0.012,
+      0.01
+     ],
+     "k3_outward": [
+      -0.014,
+      0.012
+     ],
+     "rms_offset_px": 0.85
+    },
+    "drifting_train": [
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 0.3,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.36,
+       0.081
+      ],
+      "linear": [
+       -0.015,
+       0.032
+      ],
+      "corr": [
+       0.481,
+       0.064
+      ],
+      "k3_slope": [
+       0.045,
+       0.04
+      ],
+      "k3_outward": [
+       0.043,
+       0.039
+      ],
+      "rms_offset_px": 0.94,
+      "largest_offset_that_can_be_reached_px": 1.61,
+      "sigma_above_data": {
+       "slope": 4.5,
+       "corr": 6.7,
+       "k3_outward": 0.3
+      },
+      "wind_needed_rms_m_s": 196.0,
+      "shear_needed_rms_m_s_per_km": 835.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.397,
+       0.041
+      ],
+      "linear": [
+       -0.016,
+       0.028
+      ],
+      "corr": [
+       0.521,
+       0.039
+      ],
+      "k3_slope": [
+       0.065,
+       0.056
+      ],
+      "k3_outward": [
+       0.056,
+       0.055
+      ],
+      "rms_offset_px": 0.93,
+      "largest_offset_that_can_be_reached_px": 1.64,
+      "sigma_above_data": {
+       "slope": 9.7,
+       "corr": 7.4,
+       "k3_outward": 0.4
+      },
+      "wind_needed_rms_m_s": 60.0,
+      "shear_needed_rms_m_s_per_km": 254.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.378,
+       0.047
+      ],
+      "linear": [
+       -0.032,
+       0.023
+      ],
+      "corr": [
+       0.596,
+       0.028
+      ],
+      "k3_slope": [
+       0.001,
+       0.024
+      ],
+      "k3_outward": [
+       0.001,
+       0.03
+      ],
+      "rms_offset_px": 0.95,
+      "largest_offset_that_can_be_reached_px": 2.32,
+      "sigma_above_data": {
+       "slope": 8.1,
+       "corr": 8.4,
+       "k3_outward": -0.9
+      },
+      "wind_needed_rms_m_s": 30.0,
+      "shear_needed_rms_m_s_per_km": 130.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 1.0,
+      "slope": [
+       0.287,
+       0.052
+      ],
+      "linear": [
+       -0.011,
+       0.029
+      ],
+      "corr": [
+       0.441,
+       0.035
+      ],
+      "k3_slope": [
+       -0.005,
+       0.006
+      ],
+      "k3_outward": [
+       -0.006,
+       0.008
+      ],
+      "rms_offset_px": 0.87,
+      "largest_offset_that_can_be_reached_px": 1.17,
+      "sigma_above_data": {
+       "slope": 5.7,
+       "corr": 6.5,
+       "k3_outward": -1.3
+      },
+      "wind_needed_rms_m_s": 71.0,
+      "shear_needed_rms_m_s_per_km": 303.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 1.0,
+      "slope": [
+       0.34,
+       0.044
+      ],
+      "linear": [
+       0.012,
+       0.025
+      ],
+      "corr": [
+       0.547,
+       0.038
+      ],
+      "k3_slope": [
+       0.001,
+       0.01
+      ],
+      "k3_outward": [
+       -0.008,
+       0.015
+      ],
+      "rms_offset_px": 0.94,
+      "largest_offset_that_can_be_reached_px": 2.32,
+      "sigma_above_data": {
+       "slope": 7.8,
+       "corr": 7.7,
+       "k3_outward": -1.3
+      },
+      "wind_needed_rms_m_s": 91.0,
+      "shear_needed_rms_m_s_per_km": 390.0
+     },
+     {
+      "train_fraction": 1.0,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 5.0,
+      "slope": [
+       0.398,
+       0.054
+      ],
+      "linear": [
+       -0.032,
+       0.025
+      ],
+      "corr": [
+       0.607,
+       0.046
+      ],
+      "k3_slope": [
+       0.033,
+       0.055
+      ],
+      "k3_outward": [
+       0.034,
+       0.052
+      ],
+      "rms_offset_px": 0.94,
+      "largest_offset_that_can_be_reached_px": 1.87,
+      "sigma_above_data": {
+       "slope": 7.4,
+       "corr": 8.4,
+       "k3_outward": 0.1
+      },
+      "wind_needed_rms_m_s": 22.0,
+      "shear_needed_rms_m_s_per_km": 94.0
+     },
+     {
+      "train_fraction": 0.9,
+      "fade_time_s": 0.3,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.334,
+       0.118
+      ],
+      "linear": [
+       -0.041,
+       0.047
+      ],
+      "corr": [
+       0.485,
+       0.067
+      ],
+      "k3_slope": [
+       0.029,
+       0.051
+      ],
+      "k3_outward": [
+       0.032,
+       0.059
+      ],
+      "rms_offset_px": 0.92,
+      "largest_offset_that_can_be_reached_px": 1.29,
+      "sigma_above_data": {
+       "slope": 2.9,
+       "corr": 6.7,
+       "k3_outward": 0.0
+      },
+      "wind_needed_rms_m_s": 250.0,
+      "shear_needed_rms_m_s_per_km": 1067.0
+     },
+     {
+      "train_fraction": 0.9,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.414,
+       0.065
+      ],
+      "linear": [
+       -0.027,
+       0.015
+      ],
+      "corr": [
+       0.498,
+       0.059
+      ],
+      "k3_slope": [
+       0.022,
+       0.014
+      ],
+      "k3_outward": [
+       0.023,
+       0.015
+      ],
+      "rms_offset_px": 0.91,
+      "largest_offset_that_can_be_reached_px": 1.32,
+      "sigma_above_data": {
+       "slope": 6.3,
+       "corr": 6.9,
+       "k3_outward": -0.2
+      },
+      "wind_needed_rms_m_s": 73.0,
+      "shear_needed_rms_m_s_per_km": 313.0
+     },
+     {
+      "train_fraction": 0.9,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.455,
+       0.074
+      ],
+      "linear": [
+       0.007,
+       0.033
+      ],
+      "corr": [
+       0.608,
+       0.03
+      ],
+      "k3_slope": [
+       0.054,
+       0.05
+      ],
+      "k3_outward": [
+       0.045,
+       0.051
+      ],
+      "rms_offset_px": 0.93,
+      "largest_offset_that_can_be_reached_px": 1.79,
+      "sigma_above_data": {
+       "slope": 6.1,
+       "corr": 8.6,
+       "k3_outward": 0.3
+      },
+      "wind_needed_rms_m_s": 36.0,
+      "shear_needed_rms_m_s_per_km": 152.0
+     },
+     {
+      "train_fraction": 0.7,
+      "fade_time_s": 0.3,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.746,
+       0.137
+      ],
+      "linear": [
+       -0.015,
+       0.047
+      ],
+      "corr": [
+       0.488,
+       0.039
+      ],
+      "k3_slope": [
+       0.056,
+       0.035
+      ],
+      "k3_outward": [
+       0.037,
+       0.033
+      ],
+      "rms_offset_px": 0.69,
+      "largest_offset_that_can_be_reached_px": 0.71,
+      "sigma_above_data": {
+       "slope": 5.2,
+       "corr": 7.0,
+       "k3_outward": 0.2
+      },
+      "wind_needed_rms_m_s": 298.0,
+      "shear_needed_rms_m_s_per_km": 1272.0
+     },
+     {
+      "train_fraction": 0.7,
+      "fade_time_s": 1.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.719,
+       0.075
+      ],
+      "linear": [
+       -0.028,
+       0.044
+      ],
+      "corr": [
+       0.458,
+       0.026
+      ],
+      "k3_slope": [
+       0.017,
+       0.033
+      ],
+      "k3_outward": [
+       0.015,
+       0.024
+      ],
+      "rms_offset_px": 0.72,
+      "largest_offset_that_can_be_reached_px": 0.74,
+      "sigma_above_data": {
+       "slope": 9.2,
+       "corr": 6.7,
+       "k3_outward": -0.5
+      },
+      "wind_needed_rms_m_s": 88.0,
+      "shear_needed_rms_m_s_per_km": 376.0
+     },
+     {
+      "train_fraction": 0.7,
+      "fade_time_s": 3.0,
+      "exposure_left_s": 3.0,
+      "slope": [
+       0.74,
+       0.222
+      ],
+      "linear": [
+       -0.078,
+       0.081
+      ],
+      "corr": [
+       0.583,
+       0.072
+      ],
+      "k3_slope": [
+       0.022,
+       0.031
+      ],
+      "k3_outward": [
+       0.031,
+       0.031
+      ],
+      "rms_offset_px": 0.81,
+      "largest_offset_that_can_be_reached_px": 0.99,
+      "sigma_above_data": {
+       "slope": 3.2,
+       "corr": 7.8,
+       "k3_outward": 0.1
+      },
+      "wind_needed_rms_m_s": 47.0,
+      "shear_needed_rms_m_s_per_km": 199.0
+     }
+    ],
+    "smallest_sigma_above_data": {
+     "slope": 2.9,
+     "corr": 6.5
+    },
+    "lowest_single_realisation_of_any_train": {
+     "slope": 0.2,
+     "corr": 0.32,
+     "out_of": 96
+    },
+    "at_most_this_fraction_of_the_offset_can_be_drift_2sigma": 0.53,
+    "km_per_px": 0.0378,
+    "height_difference_per_wave_km": 1.47
+   }
+  }
+ },
+ "c_light": {
+  "wing_beside_the_core": {
+   "what": "light 2.3-5.5 px from the ridge as a fraction of the streak light; -n is towards larger x in both pictures",
+   "streaks": {
+    "1dx": {
+     "R": {
+      "steps": 289,
+      "light_on_minus_n_side": 0.132,
+      "light_on_plus_n_side": 0.057,
+      "constant_difference": [
+       0.074,
+       0.014
+      ],
+      "part_following_the_offset_inner_side_positive": [
+       0.021,
+       0.021
+      ],
+      "part_with_offset_squared": [
+       -0.002,
+       0.022
+      ]
+     },
+     "G": {
+      "steps": 359,
+      "light_on_minus_n_side": 0.12,
+      "light_on_plus_n_side": 0.007,
+      "constant_difference": [
+       0.111,
+       0.011
+      ],
+      "part_following_the_offset_inner_side_positive": [
+       0.027,
+       0.011
+      ],
+      "part_with_offset_squared": [
+       0.016,
+       0.01
+      ]
+     },
+     "B": {
+      "steps": 145,
+      "light_on_minus_n_side": 0.176,
+      "light_on_plus_n_side": -0.02,
+      "constant_difference": [
+       0.195,
+       0.017
+      ],
+      "part_following_the_offset_inner_side_positive": [
+       0.005,
+       0.029
+      ],
+      "part_with_offset_squared": [
+       0.015,
+       0.031
+      ]
+     }
+    },
+    "spiral": {
+     "R": {
+      "steps": 372,
+      "light_on_minus_n_side": 0.044,
+      "light_on_plus_n_side": 0.053,
+      "constant_difference": [
+       -0.011,
+       0.007
+      ],
+      "part_following_the_offset_inner_side_positive": [
+       0.073,
+       0.011
+      ],
+      "part_with_offset_squared": [
+       0.028,
+       0.015
+      ]
+     },
+     "G": {
+      "steps": 390,
+      "light_on_minus_n_side": 0.037,
+      "light_on_plus_n_side": 0.066,
+      "constant_difference": [
+       -0.031,
+       0.005
+      ],
+      "part_following_the_offset_inner_side_positive": [
+       0.06,
+       0.005
+      ],
+      "part_with_offset_squared": [
+       0.005,
+       0.007
+      ]
+     },
+     "B": {
+      "steps": 401,
+      "light_on_minus_n_side": 0.017,
+      "light_on_plus_n_side": 0.061,
+      "constant_difference": [
+       -0.047,
+       0.006
+      ],
+      "part_following_the_offset_inner_side_positive": [
+       0.076,
+       0.008
+      ],
+      "part_with_offset_squared": [
+       -0.002,
+       0.009
+      ]
+     }
+    }
+   }
+  },
+  "stars": {
+   "1dx, around the streak": {
+    "R": {
+     "stars": 217,
+     "right_minus_left": [
+      0.038,
+      0.006
+     ],
+     "left": [
+      0.015,
+      0.005
+     ],
+     "right": [
+      0.053,
+      0.004
+     ],
+     "above_7_to_16_px": [
+      0.009,
+      0.009
+     ],
+     "below_7_to_16_px": [
+      -0.004,
+      0.007
+     ]
+    },
+    "G": {
+     "stars": 150,
+     "right_minus_left": [
+      0.045,
+      0.006
+     ],
+     "left": [
+      0.004,
+      0.006
+     ],
+     "right": [
+      0.049,
+      0.004
+     ],
+     "above_7_to_16_px": [
+      0.012,
+      0.007
+     ],
+     "below_7_to_16_px": [
+      -0.002,
+      0.008
+     ]
+    }
+   },
+   "1dx, mirrored about the lens axis": {
+    "R": {
+     "stars": 352,
+     "right_minus_left": [
+      -0.013,
+      0.007
+     ],
+     "left": [
+      0.039,
+      0.005
+     ],
+     "right": [
+      0.026,
+      0.005
+     ],
+     "above_7_to_16_px": [
+      -0.0,
+      0.004
+     ],
+     "below_7_to_16_px": [
+      -0.005,
+      0.005
+     ]
+    },
+    "G": {
+     "stars": 288,
+     "right_minus_left": [
+      -0.007,
+      0.007
+     ],
+     "left": [
+      0.025,
+      0.004
+     ],
+     "right": [
+      0.019,
+      0.006
+     ],
+     "above_7_to_16_px": [
+      0.005,
+      0.007
+     ],
+     "below_7_to_16_px": [
+      0.003,
+      0.007
+     ]
+    }
+   },
+   "spiral crop": {
+    "R": {
+     "stars": 117,
+     "right_minus_left": [
+      -0.004,
+      0.005
+     ],
+     "left": [
+      0.024,
+      0.003
+     ],
+     "right": [
+      0.02,
+      0.004
+     ],
+     "above_7_to_16_px": [
+      0.005,
+      0.004
+     ],
+     "below_7_to_16_px": [
+      0.002,
+      0.004
+     ]
+    },
+    "G": {
+     "stars": 101,
+     "right_minus_left": [
+      -0.008,
+      0.005
+     ],
+     "left": [
+      0.029,
+      0.004
+     ],
+     "right": [
+      0.021,
+      0.005
+     ],
+     "above_7_to_16_px": [
+      -0.001,
+      0.006
+     ],
+     "below_7_to_16_px": [
+      0.001,
+      0.005
+     ]
+    }
+   }
+  },
+  "delayed_light": {
+   "streaks": {
+    "1dx": {
+     "R": {
+      "later_and_earlier_15ms": [
+       [
+        0.138,
+        0.086
+       ],
+       [
+        -0.042,
+        0.108
+       ]
+      ],
+      "short_15ms_and_long_300ms": [
+       [
+        0.182,
+        0.174
+       ],
+       [
+        -0.065,
+        0.19
+       ]
+      ],
+      "later_15ms_and_light_on_the_straight_path": [
+       [
+        0.178,
+        0.079
+       ],
+       [
+        -0.088,
+        0.066
+       ]
+      ],
+      "gain_in_chi2_by_delay_ms": {
+       "3": [
+        2.0,
+        0.0
+       ],
+       "6": [
+        9.0,
+        0.0
+       ],
+       "15": [
+        14.0,
+        4.0
+       ],
+       "60": [
+        12.0,
+        11.0
+       ],
+       "300": [
+        11.0,
+        15.0
+       ]
+      }
+     },
+     "G": {
+      "later_and_earlier_15ms": [
+       [
+        0.176,
+        0.051
+       ],
+       [
+        0.013,
+        0.091
+       ]
+      ],
+      "short_15ms_and_long_300ms": [
+       [
+        0.384,
+        0.186
+       ],
+       [
+        -0.172,
+        0.205
+       ]
+      ],
+      "later_15ms_and_light_on_the_straight_path": [
+       [
+        0.176,
+        0.077
+       ],
+       [
+        0.011,
+        0.061
+       ]
+      ],
+      "gain_in_chi2_by_delay_ms": {
+       "3": [
+        14.0,
+        0.0
+       ],
+       "6": [
+        35.0,
+        8.0
+       ],
+       "15": [
+        45.0,
+        25.0
+       ],
+       "60": [
+        36.0,
+        41.0
+       ],
+       "300": [
+        31.0,
+        42.0
+       ]
+      }
+     },
+     "R, gamma": {
+      "later_and_earlier_15ms": [
+       [
+        0.123,
+        0.106
+       ],
+       [
+        -0.048,
+        0.107
+       ]
+      ]
+     },
+     "R, shoulder": {
+      "later_and_earlier_15ms": [
+       [
+        0.128,
+        0.054
+       ],
+       [
+        -0.037,
+        0.067
+       ]
+      ]
+     },
+     "artificial streak without delayed light": {
+      "later_and_earlier_15ms": [
+       [
+        0.03,
+        0.035
+       ],
+       [
+        -0.019,
+        0.037
+       ]
+      ]
+     },
+     "artificial streak with 20% delayed by 15 ms": {
+      "later_and_earlier_15ms": [
+       [
+        0.152,
+        0.053
+       ],
+       [
+        0.0,
+        0.041
+       ]
+      ]
+     },
+     "artificial streak with 20% delayed by 50 ms": {
+      "later_and_earlier_15ms": [
+       [
+        0.144,
+        0.094
+       ],
+       [
+        0.026,
+        0.088
+       ]
+      ]
+     }
+    },
+    "spiral": {
+     "R": {
+      "later_and_earlier_15ms": [
+       [
+        0.219,
+        0.042
+       ],
+       [
+        0.03,
+        0.041
+       ]
+      ],
+      "short_15ms_and_long_300ms": [
+       [
+        0.167,
+        0.077
+       ],
+       [
+        0.068,
+        0.064
+       ]
+      ],
+      "later_15ms_and_light_on_the_straight_path": [
+       [
+        0.206,
+        0.061
+       ],
+       [
+        0.039,
+        0.045
+       ]
+      ],
+      "gain_in_chi2_by_delay_ms": {
+       "3": [
+        149.0,
+        16.0
+       ],
+       "6": [
+        279.0,
+        86.0
+       ],
+       "15": [
+        370.0,
+        214.0
+       ],
+       "60": [
+        365.0,
+        311.0
+       ],
+       "300": [
+        338.0,
+        344.0
+       ]
+      }
+     },
+     "G": {
+      "later_and_earlier_15ms": [
+       [
+        0.231,
+        0.029
+       ],
+       [
+        -0.009,
+        0.025
+       ]
+      ],
+      "short_15ms_and_long_300ms": [
+       [
+        0.202,
+        0.054
+       ],
+       [
+        0.021,
+        0.04
+       ]
+      ],
+      "later_15ms_and_light_on_the_straight_path": [
+       [
+        0.208,
+        0.039
+       ],
+       [
+        0.019,
+        0.032
+       ]
+      ],
+      "gain_in_chi2_by_delay_ms": {
+       "3": [
+        231.0,
+        9.0
+       ],
+       "6": [
+        391.0,
+        76.0
+       ],
+       "15": [
+        471.0,
+        219.0
+       ],
+       "60": [
+        433.0,
+        335.0
+       ],
+       "300": [
+        381.0,
+        381.0
+       ]
+      }
+     },
+     "B": {
+      "later_and_earlier_15ms": [
+       [
+        0.246,
+        0.04
+       ],
+       [
+        -0.02,
+        0.032
+       ]
+      ],
+      "short_15ms_and_long_300ms": [
+       [
+        0.224,
+        0.063
+       ],
+       [
+        0.007,
+        0.042
+       ]
+      ],
+      "later_15ms_and_light_on_the_straight_path": [
+       [
+        0.245,
+        0.047
+       ],
+       [
+        -0.015,
+        0.036
+       ]
+      ],
+      "gain_in_chi2_by_delay_ms": {
+       "3": [
+        140.0,
+        6.0
+       ],
+       "6": [
+        243.0,
+        43.0
+       ],
+       "15": [
+        303.0,
+        129.0
+       ],
+       "60": [
+        279.0,
+        206.0
+       ],
+       "300": [
+        236.0,
+        237.0
+       ]
+      }
+     },
+     "R, gamma": {
+      "later_and_earlier_15ms": [
+       [
+        0.216,
+        0.062
+       ],
+       [
+        0.016,
+        0.068
+       ]
+      ]
+     },
+     "R, shoulder": {
+      "later_and_earlier_15ms": [
+       [
+        0.208,
+        0.032
+       ],
+       [
+        -0.014,
+        0.028
+       ]
+      ]
+     },
+     "artificial streak without delayed light": {
+      "later_and_earlier_15ms": [
+       [
+        0.006,
+        0.018
+       ],
+       [
+        0.014,
+        0.019
+       ]
+      ]
+     },
+     "artificial streak with 20% delayed by 15 ms": {
+      "later_and_earlier_15ms": [
+       [
+        0.197,
+        0.018
+       ],
+       [
+        -0.046,
+        0.006
+       ]
+      ]
+     },
+     "artificial streak with 20% delayed by 50 ms": {
+      "later_and_earlier_15ms": [
+       [
+        0.173,
+        0.017
+       ],
+       [
+        0.025,
+        0.03
+       ]
+      ]
+     }
+    }
+   },
+   "same_effect_from_a_tail_of_the_point_image": {
+    "needed_fraction_7_to_16_px_above_a_star": 0.065,
+    "seen": {
+     "R": [
+      0.005,
+      0.004
+     ],
+     "G": [
+      -0.001,
+      0.006
+     ]
+    }
+   },
+   "meaning": "later: a part of the light reaches the camera 10 to 60 ms after the head has passed a point of the sky and is displaced like the wave at that LATER moment. This is what a moving picture does to a short wake. If the displacement belonged to the place on the path (H3, H5) or to an air layer more than about 2 km away, which is frozen for 15 ms, the delayed light would have the offset of its place and the fraction would be 0; with drift (H4) it would lie further out. Air moving close to the camera is not excluded by this test. The 6194 streak is too thin for it (errors 0.1 to 0.2)."
+  }
+ },
+ "d_amplitude": {
+  "what": "horizontal shake amplitude (sine) in the star images at 0, 1/3, 2/3 and the end of the exposure [px], with the cross-section of the streak itself as the shake-free point image; errors from a bootstrap over the stars",
+  "exposure_s": 6.4,
+  "streaks": {
+   "1dx": {
+    "streak_sine_amplitude_px": [
+     1.24,
+     0.09
+    ],
+    "streak_rms_times_sqrt2_px": [
+     1.33,
+     0.09
+    ],
+    "streak_amplitude_by_thirds_px": {
+     "start": [
+      0.94,
+      0.09
+     ],
+     "middle": [
+      1.18,
+      0.05
+     ],
+     "end": [
+      1.49,
+      0.1
+     ]
+    },
+    "stars": {
+     "R": {
+      "stars": 217,
+      "amplitude_px": [
+       0.0,
+       0.63,
+       1.19,
+       1.5
+      ],
+      "sigma_px": [
+       0.08,
+       0.17,
+       0.11,
+       0.12
+      ],
+      "chi2_with_and_without_shake": [
+       2695.0,
+       3565.0
+      ]
+     }
+    },
+    "stars_control_M3": {
+     "bins_s": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "amplitude_px": [
+      0.37,
+      1.06,
+      1.41
+     ],
+     "err_px": [
+      0.06,
+      0.08,
+      0.08
+     ],
+     "range_over_variants_px": [
+      [
+       0.09,
+       0.69
+      ],
+      [
+       0.9,
+       1.34
+      ],
+      [
+       1.35,
+       1.66
+      ]
+     ]
+    },
+    "part_of_the_exposure_where_stars_and_streak_agree_within_2sigma": {
+     "this_script_sine": {
+      "from_to_s": [
+       2.4,
+       6.4
+      ],
+      "share_of_the_exposure": 0.63
+     },
+     "this_script_rms": {
+      "from_to_s": [
+       2.8,
+       6.4
+      ],
+      "share_of_the_exposure": 0.57
+     },
+     "M3_sine": {
+      "from_to_s": [
+       2.0,
+       6.4
+      ],
+      "share_of_the_exposure": 0.69
+     },
+     "M3_rms": {
+      "from_to_s": [
+       2.3,
+       6.4
+      ],
+      "share_of_the_exposure": 0.64
+     }
+    },
+    "star_amplitude_over_streak_sine_in_that_part": [
+     0.93,
+     0.18
+    ]
+   },
+   "spiral": {
+    "streak_sine_amplitude_px": [
+     1.66,
+     0.08
+    ],
+    "streak_rms_times_sqrt2_px": [
+     1.79,
+     0.09
+    ],
+    "streak_amplitude_by_thirds_px": {
+     "start": [
+      1.7,
+      0.11
+     ],
+     "middle": [
+      1.72,
+      0.15
+     ],
+     "end": [
+      1.56,
+      0.15
+     ]
+    },
+    "stars": {
+     "R": {
+      "stars": 117,
+      "amplitude_px": [
+       1.7,
+       2.03,
+       1.7,
+       0.0
+      ],
+      "sigma_px": [
+       0.18,
+       0.1,
+       0.13,
+       0.08
+      ],
+      "chi2_with_and_without_shake": [
+       3705.0,
+       9315.0
+      ]
+     },
+     "G": {
+      "stars": 101,
+      "amplitude_px": [
+       1.91,
+       1.59,
+       1.55,
+       0.0
+      ],
+      "sigma_px": [
+       0.24,
+       0.08,
+       0.13,
+       0.13
+      ],
+      "chi2_with_and_without_shake": [
+       2820.0,
+       5170.0
+      ]
+     }
+    },
+    "stars_control_M3": {
+     "bins_s": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "amplitude_px": [
+      1.71,
+      1.86,
+      1.24
+     ],
+     "err_px": [
+      0.12,
+      0.1,
+      0.17
+     ],
+     "range_over_variants_px": [
+      [
+       1.69,
+       1.83
+      ],
+      [
+       1.66,
+       2.05
+      ],
+      [
+       1.13,
+       1.45
+      ]
+     ]
+    },
+    "part_of_the_exposure_where_stars_and_streak_agree_within_2sigma": {
+     "this_script_sine": {
+      "from_to_s": [
+       0.0,
+       4.9
+      ],
+      "share_of_the_exposure": 0.77
+     },
+     "this_script_rms": {
+      "from_to_s": [
+       0.0,
+       4.8
+      ],
+      "share_of_the_exposure": 0.75
+     },
+     "M3_sine": {
+      "from_to_s": [
+       0.0,
+       6.4
+      ],
+      "share_of_the_exposure": 1.0
+     },
+     "M3_rms": {
+      "from_to_s": [
+       0.0,
+       5.1
+      ],
+      "share_of_the_exposure": 0.8
+     }
+    },
+    "star_amplitude_over_streak_sine_in_that_part": [
+     1.09,
+     0.13
+    ]
+   }
+  }
+ }
+}

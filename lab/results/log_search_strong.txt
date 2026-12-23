@@ -1,0 +1,29 @@
+strong: 946 clean cases of 1500 in 359 s; 7 set aside (0 with a caustic, 7 not converged to 1 arcsec); in the rest the layer would not fit above the ground
+largest regular swing: 34.0"
+
+24 mm: noticed twist 1.1% of all (obvious, 2 px or more: 0.0%); sideways-moving 1.1%, falling nan%
+   elevation 2-4: sideways 2.5%  falling nan%  (n=400)
+   elevation 4-8: sideways 0.0%  falling nan%  (n=397)
+   elevation 8-15: sideways 0.0%  falling nan%  (n=149)
+   layer 10-100 m up: 0.0% (n=93)
+   layer 100-500 m up: 0.8% (n=392)
+   layer 500-2000 m up: 1.5% (n=461)
+   median of the twisted ones: dT 9.37, grad 0.357, thick 26.2, zi 545, elev 2.49, wave_m 184, wave 0.42 deg, 3.9 waves, swing 26.6"; smallest step 5.6 K
+
+85 mm: noticed twist 9.8% of all (obvious, 2 px or more: 1.7%); sideways-moving 9.8%, falling nan%
+   elevation 2-4: sideways 14.8%  falling nan%  (n=400)
+   elevation 4-8: sideways 7.8%  falling nan%  (n=397)
+   elevation 8-15: sideways 2.0%  falling nan%  (n=149)
+   layer 10-100 m up: 3.2% (n=93)
+   layer 100-500 m up: 6.6% (n=392)
+   layer 500-2000 m up: 13.9% (n=461)
+   median of the twisted ones: dT 8.42, grad 0.511, thick 18.1, zi 835, elev 3.47, wave_m 127, wave 0.35 deg, 5.0 waves, swing 10.0"; smallest step 5.0 K
+
+200 mm: noticed twist 15.2% of all (obvious, 2 px or more: 12.3%); sideways-moving 15.2%, falling nan%
+   elevation 2-4: sideways 20.2%  falling nan%  (n=400)
+   elevation 4-8: sideways 13.9%  falling nan%  (n=397)
+   elevation 8-15: sideways 5.4%  falling nan%  (n=149)
+   layer 10-100 m up: 4.3% (n=93)
+   layer 100-500 m up: 10.7% (n=392)
+   layer 500-2000 m up: 21.3% (n=461)
+   median of the twisted ones: dT 8.33, grad 0.506, thick 17.8, zi 821, elev 3.59, wave_m 124, wave 0.32 deg, 5.0 waves, swing 7.3"; smallest step 5.0 K

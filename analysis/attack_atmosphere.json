@@ -1,0 +1,1041 @@
+{
+ "task": "X3: frequencies, amplitudes and the atmospheric prediction (adversarial check)",
+ "made_by": "analysis/attack_atmosphere.py",
+ "1_measurement": {
+  "method": "own star solutions (Hipparcos), own ridge estimator, one sinusoid + quadratic",
+  "streaks": {
+   "6194": {
+    "camera": {
+     "stars": 3395,
+     "median_residual_px": 0.169
+    },
+    "elevation_start_end_deg": [
+     37.01,
+     33.61
+    ],
+    "streak_from_vertical_deg": 4.9,
+    "arcsec_per_px_along": 49.61,
+    "arcsec_per_px_across": 50.94,
+    "angular_rate_arcsec_s": 36780.0,
+    "range_km": 143.2,
+    "height_km": 84.4,
+    "radiant_miss_deg": 0.07,
+    "whole_visible_streak": {
+     "mid_rate_arcsec_s": 35856,
+     "project_mid_rate": 35764,
+     "duration_s": 0.541,
+     "project_duration_s": 0.542,
+     "end_height_km": 78.0
+    },
+    "period_px": 42.58,
+    "period_arcmin": 35.21,
+    "cycles": 5.82,
+    "semi_amplitude_px": 0.443,
+    "semi_amplitude_arcsec": 22.6,
+    "rms_arcsec": 16.6,
+    "without_tone_curve_correction": {
+     "period_arcmin": 35.09,
+     "semi_amplitude_arcsec": 21.7
+    },
+    "half_cycles": 9,
+    "half_cycle_scatter": 0.079,
+    "period_error_from_half_cycles": 0.034
+   },
+   "4861": {
+    "camera": {
+     "stars": 3478,
+     "median_residual_px": 0.191
+    },
+    "elevation_start_end_deg": [
+     41.49,
+     40.29
+    ],
+    "streak_from_vertical_deg": 2.4,
+    "arcsec_per_px_along": 43.69,
+    "arcsec_per_px_across": 39.23,
+    "angular_rate_arcsec_s": 9617.0,
+    "range_km": 133.3,
+    "height_km": 88.5,
+    "radiant_miss_deg": -0.52,
+    "whole_visible_streak": {
+     "mid_rate_arcsec_s": 9582,
+     "project_mid_rate": 9766,
+     "duration_s": 0.555,
+     "project_duration_s": 0.553,
+     "end_height_km": 81.4
+    },
+    "period_px": 13.26,
+    "period_arcmin": 9.66,
+    "cycles": 7.46,
+    "semi_amplitude_px": 0.244,
+    "semi_amplitude_arcsec": 9.6,
+    "rms_arcsec": 9.3,
+    "without_tone_curve_correction": {
+     "period_arcmin": 9.67,
+     "semi_amplitude_arcsec": 9.3
+    },
+    "half_cycles": 12,
+    "half_cycle_scatter": 0.157,
+    "period_error_from_half_cycles": 0.045
+   },
+   "1dx": {
+    "camera": {
+     "stars": 508,
+     "median_residual_px": 0.372
+    },
+    "elevation_start_end_deg": [
+     10.19,
+     7.69
+    ],
+    "streak_from_vertical_deg": 3.8,
+    "arcsec_per_px_along": 17.4,
+    "arcsec_per_px_across": 17.22,
+    "angular_rate_arcsec_s": 15200.0,
+    "range_km": 452.6,
+    "height_km": 85.9,
+    "radiant_miss_deg": 0.01,
+    "whole_visible_streak": {
+     "mid_rate_arcsec_s": 15230,
+     "project_mid_rate": 15196,
+     "duration_s": 0.679,
+     "project_duration_s": 0.68,
+     "end_height_km": 76.8
+    },
+    "period_px": 43.12,
+    "period_arcmin": 12.5,
+    "cycles": 12.01,
+    "semi_amplitude_px": 1.26,
+    "semi_amplitude_arcsec": 21.7,
+    "rms_arcsec": 16.7,
+    "without_tone_curve_correction": {
+     "period_arcmin": 12.52,
+     "semi_amplitude_arcsec": 21.3
+    },
+    "half_cycles": 20,
+    "half_cycle_scatter": 0.055,
+    "period_error_from_half_cycles": 0.02
+   },
+   "spiral": {
+    "camera": {
+     "stars": 56,
+     "seconds_before_1dx": 33.12
+    },
+    "elevation_start_end_deg": [
+     7.68,
+     5.45
+    ],
+    "streak_from_vertical_deg": 2.9,
+    "arcsec_per_px_along": 17.35,
+    "arcsec_per_px_across": 16.9,
+    "angular_rate_arcsec_s": 12288.0,
+    "range_km": 551.3,
+    "height_km": 86.3,
+    "radiant_miss_deg": -0.25,
+    "whole_visible_streak": {
+     "mid_rate_arcsec_s": 12296,
+     "project_mid_rate": 12276,
+     "duration_s": 0.709,
+     "project_duration_s": 0.707,
+     "end_height_km": 76.1
+    },
+    "period_px": 36.33,
+    "period_arcmin": 10.5,
+    "cycles": 12.72,
+    "semi_amplitude_px": 1.602,
+    "semi_amplitude_arcsec": 27.1,
+    "rms_arcsec": 20.9,
+    "without_tone_curve_correction": {
+     "period_arcmin": 10.5,
+     "semi_amplitude_arcsec": 26.4
+    },
+    "half_cycles": 23,
+    "half_cycle_scatter": 0.067,
+    "period_error_from_half_cycles": 0.015
+   }
+  }
+ },
+ "4_turbulence": {
+  "independent_prediction": {
+   "6194": {
+    "Beijing winter 2.0in": {
+     "textbook_G_tilt_all_scales": 1.48,
+     "recorded_rms": 0.86,
+     "project_sim_A": 0.86,
+     "measured_over_predicted": 18.1,
+     "chance_of_the_measured_regularity": 0.0,
+     "strongest_wave_hz_16_50_84": [
+      4.6,
+      9.0,
+      21.5
+     ]
+    },
+    "HV5/7": {
+     "textbook_G_tilt_all_scales": 1.5,
+     "recorded_rms": 0.87,
+     "project_sim_A": 0.87,
+     "measured_over_predicted": 18.0
+    },
+    "ground layer 4in": {
+     "textbook_G_tilt_all_scales": 2.64,
+     "recorded_rms": 1.66,
+     "project_sim_A": 1.67,
+     "measured_over_predicted": 9.4
+    }
+   },
+   "4861": {
+    "Beijing winter 2.0in": {
+     "textbook_G_tilt_all_scales": 1.4,
+     "recorded_rms": 0.7,
+     "project_sim_A": 0.64,
+     "measured_over_predicted": 11.8,
+     "chance_of_the_measured_regularity": 0.0767,
+     "strongest_wave_hz_16_50_84": [
+      3.9,
+      6.7,
+      14.4
+     ]
+    },
+    "HV5/7": {
+     "textbook_G_tilt_all_scales": 1.41,
+     "recorded_rms": 0.71,
+     "project_sim_A": 0.66,
+     "measured_over_predicted": 11.7
+    },
+    "ground layer 4in": {
+     "textbook_G_tilt_all_scales": 2.49,
+     "recorded_rms": 1.35,
+     "project_sim_A": 1.24,
+     "measured_over_predicted": 6.2
+    }
+   },
+   "1dx": {
+    "Beijing winter 2.0in": {
+     "textbook_G_tilt_all_scales": 2.01,
+     "recorded_rms": 1.34,
+     "project_sim_A": 1.35,
+     "measured_over_predicted": 11.5,
+     "chance_of_the_measured_regularity": 0.0,
+     "strongest_wave_hz_16_50_84": [
+      2.5,
+      5.8,
+      13.4
+     ]
+    },
+    "HV5/7": {
+     "textbook_G_tilt_all_scales": 2.03,
+     "recorded_rms": 1.35,
+     "project_sim_A": 1.35,
+     "measured_over_predicted": 11.5
+    },
+    "ground layer 4in": {
+     "textbook_G_tilt_all_scales": 3.57,
+     "recorded_rms": 2.57,
+     "project_sim_A": 2.52,
+     "measured_over_predicted": 6.0
+    }
+   },
+   "spiral": {
+    "Beijing winter 2.0in": {
+     "textbook_G_tilt_all_scales": 2.34,
+     "recorded_rms": 1.52,
+     "project_sim_A": 1.51,
+     "measured_over_predicted": 14.1,
+     "chance_of_the_measured_regularity": 0.0,
+     "strongest_wave_hz_16_50_84": [
+      2.3,
+      4.9,
+      12.0
+     ]
+    },
+    "HV5/7": {
+     "textbook_G_tilt_all_scales": 2.36,
+     "recorded_rms": 1.53,
+     "project_sim_A": 1.53,
+     "measured_over_predicted": 14.0
+    },
+    "ground layer 4in": {
+     "textbook_G_tilt_all_scales": 4.17,
+     "recorded_rms": 2.96,
+     "project_sim_A": 2.9,
+     "measured_over_predicted": 7.2
+    }
+   }
+  },
+  "stress_tests_ratio_to_4_arcsec_case": {
+   "outer scale 300 m": {
+    "6194": 1.0,
+    "4861": 0.99,
+    "1dx": 1.0,
+    "spiral": 1.02
+   },
+   "outer scale 3 km": {
+    "6194": 1.01,
+    "4861": 0.98,
+    "1dx": 1.01,
+    "spiral": 1.02
+   },
+   "inner scale 10 mm with Hill bump": {
+    "6194": 1.08,
+    "4861": 1.06,
+    "1dx": 1.04,
+    "spiral": 1.04
+   },
+   "spectral slope 3.33 (rough)": {
+    "6194": 1.38,
+    "4861": 1.28,
+    "1dx": 1.13,
+    "spiral": 1.13
+   },
+   "spectral slope 3.9 (smooth), outer scale 300 m": {
+    "6194": 0.71,
+    "4861": 0.72,
+    "1dx": 0.8,
+    "spiral": 0.83
+   },
+   "no Fresnel term": {
+    "6194": 1.01,
+    "4861": 1.0,
+    "1dx": 1.0,
+    "spiral": 1.0
+   },
+   "no wind": {
+    "6194": 1.0,
+    "4861": 1.05,
+    "1dx": 0.95,
+    "spiral": 0.95
+   },
+   "wind x 3": {
+    "6194": 0.92,
+    "4861": 0.84,
+    "1dx": 0.99,
+    "spiral": 0.99
+   },
+   "all turbulence in the lowest 10 m": {
+    "6194": 1.12,
+    "4861": 1.0,
+    "1dx": 1.02,
+    "spiral": 1.02
+   },
+   "8 arcsec seeing": {
+    "6194": 1.78,
+    "4861": 1.78,
+    "1dx": 1.78,
+    "spiral": 1.78
+   },
+   "8 arcsec seeing, rough spectrum, Hill bump, all in the lowest 10 m": {
+    "6194": 3.19,
+    "4861": 2.43,
+    "1dx": 2.35,
+    "spiral": 2.34
+   }
+  },
+  "measured_over_4_arcsec_case": {
+   "6194": 9.4,
+   "4861": 6.2,
+   "1dx": 6.0,
+   "spiral": 7.2
+  },
+  "hard_bound_on_seeing": {
+   "6194": {
+    "line_of_sight_fwhm_arcsec": 37,
+    "zenith_fwhm_arcsec": 27
+   },
+   "4861": {
+    "line_of_sight_fwhm_arcsec": 20,
+    "zenith_fwhm_arcsec": 15
+   },
+   "1dx": {
+    "line_of_sight_fwhm_arcsec": 37,
+    "zenith_fwhm_arcsec": 12
+   },
+   "spiral": {
+    "line_of_sight_fwhm_arcsec": 50,
+    "zenith_fwhm_arcsec": 14
+   }
+  },
+  "irregular_warm_air_within_1_m_of_the_lens": {
+   "6194": {
+    "temperature_rms_K_over_1_m": 7.1,
+    "at_air_speed_m_s": 1.0
+   },
+   "4861": {
+    "temperature_rms_K_over_1_m": 4.3,
+    "at_air_speed_m_s": 1.0
+   },
+   "1dx": {
+    "temperature_rms_K_over_1_m": 18.1,
+    "at_air_speed_m_s": 3.0
+   },
+   "spiral": {
+    "temperature_rms_K_over_1_m": 25.2,
+    "at_air_speed_m_s": 3.0
+   }
+  }
+ },
+ "2_frequencies": {
+  "own_values_hz": {
+   "6194": {
+    "hz": 17.1,
+    "err": 0.9,
+    "err_period": 0.6
+   },
+   "4861": {
+    "hz": 16.1,
+    "err": 1.2,
+    "err_period": 0.9
+   },
+   "1dx": {
+    "hz": 20.0,
+    "err": 0.7,
+    "err_period": 0.4
+   },
+   "spiral": {
+    "hz": 19.2,
+    "err": 0.6,
+    "err_period": 0.3
+   }
+  },
+  "ln_ratio_of_pairs": {
+   "6194/4861": [
+    0.051,
+    0.089
+   ],
+   "6194/1dx": [
+    -0.158,
+    0.062
+   ],
+   "6194/spiral": [
+    -0.12,
+    0.058
+   ],
+   "4861/1dx": [
+    -0.216,
+    0.084
+   ],
+   "4861/spiral": [
+    -0.176,
+    0.084
+   ],
+   "1dx/spiral": [
+    0.04,
+    0.045
+   ]
+  },
+  "chi2_equal_within_cameras_2dof": 1.12,
+  "camera_difference_ln_ratio": [
+   0.169,
+   0.053
+  ],
+  "chance_that_unrelated_waves_agree_as_well": {
+   "log-uniform over all that each streak can hold": {
+    "pair_6D": 0.024,
+    "pair_1DX": 0.018,
+    "both": 0.0005,
+    "both_within_1_sigma": 0.0009,
+    "all_four_as_close_as_measured": 0.00049
+   },
+   "log-uniform 5-60 Hz": {
+    "pair_6D": 0.04,
+    "pair_1DX": 0.032,
+    "both": 0.0013,
+    "both_within_1_sigma": 0.0025,
+    "all_four_as_close_as_measured": 0.00244
+   },
+   "log-uniform 10-30 Hz": {
+    "pair_6D": 0.091,
+    "pair_1DX": 0.072,
+    "both": 0.0065,
+    "both_within_1_sigma": 0.0125,
+    "all_four_as_close_as_measured": 0.02475
+   },
+   "strongest wave of simulated turbulence": {
+    "pair_6D": 0.04,
+    "pair_1DX": 0.017,
+    "both": 0.0007,
+    "both_within_1_sigma": 0.0012,
+    "all_four_as_close_as_measured": 0.00274
+   }
+  },
+  "odds": {
+   "equal_frequency_to_equal_angular_period": 465,
+   "equal_frequency_to_unrelated_frequencies": {
+    "factor 49 wide": 114.9,
+    "factor 12 wide": 47.8,
+    "factor 3 wide": 9.7
+   },
+   "note": "air does not predict one angular period for two pictures taken 3.8 h apart in opposite directions; the second line is the comparison that matters"
+  }
+ },
+ "3_which_coordinate": {
+  "both_24mm_frames_probability_if_regular": {
+   "own, smoothing P/5": {
+    "time": 0.006,
+    "angle": 0.433
+   },
+   "own, smoothing P/6": {
+    "time": 0.011,
+    "angle": 0.256
+   },
+   "own, smoothing P/8": {
+    "time": 0.033,
+    "angle": 0.341
+   },
+   "ridge, smoothing P/5": {
+    "time": 0.006,
+    "angle": 0.247
+   },
+   "ridge, smoothing P/6": {
+    "time": 0.027,
+    "angle": 0.188
+   },
+   "ridge, smoothing P/8": {
+    "time": 0.035,
+    "angle": 0.15
+   },
+   "ridge_A, smoothing P/5": {
+    "time": 0.027,
+    "angle": 0.438
+   },
+   "ridge_A, smoothing P/6": {
+    "time": 0.058,
+    "angle": 0.585
+   },
+   "ridge_A, smoothing P/8": {
+    "time": 0.133,
+    "angle": 0.733
+   },
+   "ridge_B, smoothing P/5": {
+    "time": 0.104,
+    "angle": 0.646
+   },
+   "ridge_B, smoothing P/6": {
+    "time": 0.099,
+    "angle": 0.593
+   },
+   "ridge_B, smoothing P/8": {
+    "time": 0.107,
+    "angle": 0.528
+   }
+  },
+  "note": "R2 = share of the variance explained by one strictly periodic wave in that coordinate; likelihood uses the correlation of the residuals; change of half-cycle length: 0 is expected if the wave is regular in that coordinate",
+  "streaks": {
+   "6194": {
+    "elevation_deg": [
+     37.04,
+     33.63
+    ],
+    "predicted_period_change_flat_wave_percent": -15,
+    "effective_points": 20,
+    "R2": {
+     "time": 0.85,
+     "angle": 0.86,
+     "round eddies in a flat layer": 0.86,
+     "wave in a flat layer": 0.85
+    },
+    "ln_likelihood_against_time": {
+     "time": -0.0,
+     "angle": 0.8,
+     "round eddies in a flat layer": 0.6,
+     "wave in a flat layer": -0.2
+    },
+    "change_of_half_cycle_length_start_to_end_percent": {
+     "time": [
+      -19,
+      10
+     ],
+     "angle": [
+      -12,
+      10
+     ],
+     "round eddies in a flat layer": [
+      -6,
+      10
+     ],
+     "wave in a flat layer": [
+      0,
+      10
+     ]
+    },
+    "probability_of_that_change_if_regular": {
+     "time": 0.0644,
+     "angle": 0.2292,
+     "round eddies in a flat layer": 0.5246,
+     "wave in a flat layer": 0.9864
+    }
+   },
+   "4861": {
+    "elevation_deg": [
+     41.51,
+     40.31
+    ],
+    "predicted_period_change_flat_wave_percent": -5,
+    "effective_points": 31,
+    "R2": {
+     "time": 0.37,
+     "angle": 0.49,
+     "round eddies in a flat layer": 0.5,
+     "wave in a flat layer": 0.51
+    },
+    "ln_likelihood_against_time": {
+     "time": -0.0,
+     "angle": 3.5,
+     "round eddies in a flat layer": 3.6,
+     "wave in a flat layer": 3.8
+    },
+    "change_of_half_cycle_length_start_to_end_percent": {
+     "time": [
+      -29,
+      13
+     ],
+     "angle": [
+      -13,
+      12
+     ],
+     "round eddies in a flat layer": [
+      -11,
+      12
+     ],
+     "wave in a flat layer": [
+      -9,
+      12
+     ]
+    },
+    "probability_of_that_change_if_regular": {
+     "time": 0.0223,
+     "angle": 0.3049,
+     "round eddies in a flat layer": 0.3805,
+     "wave in a flat layer": 0.4687
+    }
+   },
+   "1dx": {
+    "elevation_deg": [
+     10.28,
+     7.81
+    ],
+    "predicted_period_change_flat_wave_percent": -42,
+    "effective_points": 66,
+    "R2": {
+     "time": 0.84,
+     "angle": 0.82,
+     "round eddies in a flat layer": 0.79,
+     "wave in a flat layer": 0.56
+    },
+    "ln_likelihood_against_time": {
+     "time": -0.0,
+     "angle": -3.4,
+     "round eddies in a flat layer": -9.6,
+     "wave in a flat layer": -33.9
+    },
+    "change_of_half_cycle_length_start_to_end_percent": {
+     "time": [
+      0,
+      7
+     ],
+     "angle": [
+      -2,
+      7
+     ],
+     "round eddies in a flat layer": [
+      21,
+      7
+     ],
+     "wave in a flat layer": [
+      51,
+      7
+     ]
+    },
+    "probability_of_that_change_if_regular": {
+     "time": 0.9515,
+     "angle": 0.7542,
+     "round eddies in a flat layer": 0.0083,
+     "wave in a flat layer": 0.0
+    },
+    "layer_leaning_towards_the_camera_ln_likelihood_against_time": {
+     "5 deg": -18.2,
+     "10 deg": -6.3,
+     "12 deg": -3.2,
+     "15 deg": -0.0,
+     "20 deg": 2.6,
+     "25 deg": 3.5,
+     "30 deg": 3.6,
+     "40 deg": 2.7
+    },
+    "best_R2_flat_layer_any_wave_direction_without_strong_focusing": 0.56
+   },
+   "spiral": {
+    "elevation_deg": [
+     7.79,
+     5.6
+    ],
+    "predicted_period_change_flat_wave_percent": -48,
+    "effective_points": 24,
+    "R2": {
+     "time": 0.83,
+     "angle": 0.84,
+     "round eddies in a flat layer": 0.51,
+     "wave in a flat layer": 0.27
+    },
+    "ln_likelihood_against_time": {
+     "time": -0.0,
+     "angle": 0.7,
+     "round eddies in a flat layer": -12.6,
+     "wave in a flat layer": -17.2
+    },
+    "change_of_half_cycle_length_start_to_end_percent": {
+     "time": [
+      -2,
+      5
+     ],
+     "angle": [
+      -5,
+      5
+     ],
+     "round eddies in a flat layer": [
+      26,
+      5
+     ],
+     "wave in a flat layer": [
+      67,
+      6
+     ]
+    },
+    "probability_of_that_change_if_regular": {
+     "time": 0.7035,
+     "angle": 0.384,
+     "round eddies in a flat layer": 0.0004,
+     "wave in a flat layer": 0.0
+    },
+    "layer_leaning_towards_the_camera_ln_likelihood_against_time": {
+     "5 deg": -13.9,
+     "10 deg": -9.7,
+     "12 deg": -8.4,
+     "15 deg": -6.8,
+     "20 deg": -4.8,
+     "25 deg": -3.4,
+     "30 deg": -2.4,
+     "40 deg": -1.1
+    },
+    "best_R2_flat_layer_any_wave_direction_without_strong_focusing": 0.27
+   }
+  }
+ },
+ "5_coherent_waves": {
+  "largest_sinusoidal_slope_of_billows": 0.67,
+  "streaks": {
+   "6194": {
+    "needed_arcsec": 20.8,
+    "best_wave_at_breaking_limit_arcsec": 2.4,
+    "where": "ERA5 12-13 21:00, centre 11221 m above the camera, depth 5049 m, phase planes tilted exactly along the line of sight",
+    "short_by": 8.7,
+    "best_below_4_km_arcsec": 1.6,
+    "an_unseen_sheet_of_2p5_K_adds_at_most_arcsec": 1.0,
+    "upright_wave_at_breaking_limit_arcsec": 0.2,
+    "project_sim_D_horizontal_max_arcsec": {
+     "0.02": 0.05,
+     "0.1": 0.27
+    },
+    "potential_temperature_step_needed_K": {
+     "slope_1": 77,
+     "billows": 114
+    },
+    "regular_warm_eddies_close_to_the_lens": {
+     "temperature_times_length_K_m": 0.34,
+     "eddy_spacing_cm": 1.5,
+     "air_speed_m_s": 0.3,
+     "heat_W": 3
+    },
+    "hot_plume_excess_temperature_K": 80
+   },
+   "4861": {
+    "needed_arcsec": 10.6,
+    "best_wave_at_breaking_limit_arcsec": 1.9,
+    "where": "balloon 54218 2013121400, centre 9685 m above the camera, depth 4358 m, phase planes tilted exactly along the line of sight",
+    "short_by": 5.6,
+    "best_below_4_km_arcsec": 1.3,
+    "an_unseen_sheet_of_2p5_K_adds_at_most_arcsec": 0.8,
+    "upright_wave_at_breaking_limit_arcsec": 0.0,
+    "project_sim_D_horizontal_max_arcsec": {
+     "0.02": 0.01,
+     "0.1": 0.06
+    },
+    "potential_temperature_step_needed_K": {
+     "slope_1": 44,
+     "billows": 66
+    },
+    "regular_warm_eddies_close_to_the_lens": {
+     "temperature_times_length_K_m": 0.17,
+     "eddy_spacing_cm": 1.5,
+     "air_speed_m_s": 0.2,
+     "heat_W": 2
+    },
+    "hot_plume_excess_temperature_K": 35
+   },
+   "1dx": {
+    "needed_arcsec": 20.1,
+    "best_wave_at_breaking_limit_arcsec": 6.4,
+    "where": "balloon 54218 2013121400, centre 9685 m above the camera, depth 4358 m, phase planes tilted exactly along the line of sight",
+    "short_by": 3.1,
+    "best_below_4_km_arcsec": 5.1,
+    "an_unseen_sheet_of_2p5_K_adds_at_most_arcsec": 3.5,
+    "upright_wave_at_breaking_limit_arcsec": 0.7,
+    "project_sim_D_horizontal_max_arcsec": {
+     "0.02": 0.25,
+     "0.1": 1.23
+    },
+    "potential_temperature_step_needed_K": {
+     "slope_1": 20,
+     "billows": 30
+    },
+    "regular_warm_eddies_close_to_the_lens": {
+     "temperature_times_length_K_m": 2.72,
+     "eddy_spacing_cm": 12.1,
+     "air_speed_m_s": 2.4,
+     "heat_W": 604
+    },
+    "hot_plume_excess_temperature_K": 76,
+    "if_the_layer_leans_enough_to_keep_the_beat": {
+     "least_lean_deg": 15,
+     "best_arcsec": 2.5,
+     "short_by": 8.1
+    }
+   },
+   "spiral": {
+    "needed_arcsec": 27.9,
+    "best_wave_at_breaking_limit_arcsec": 8.4,
+    "where": "balloon 54218 2013121400, centre 9685 m above the camera, depth 4358 m, phase planes tilted exactly along the line of sight",
+    "short_by": 3.3,
+    "best_below_4_km_arcsec": 6.7,
+    "an_unseen_sheet_of_2p5_K_adds_at_most_arcsec": 4.7,
+    "upright_wave_at_breaking_limit_arcsec": 1.1,
+    "project_sim_D_horizontal_max_arcsec": {
+     "0.02": 0.38,
+     "0.1": 1.89
+    },
+    "potential_temperature_step_needed_K": {
+     "slope_1": 21,
+     "billows": 31
+    },
+    "regular_warm_eddies_close_to_the_lens": {
+     "temperature_times_length_K_m": 3.77,
+     "eddy_spacing_cm": 12.1,
+     "air_speed_m_s": 2.3,
+     "heat_W": 814
+    },
+    "hot_plume_excess_temperature_K": 119,
+    "if_the_layer_leans_enough_to_keep_the_beat": {
+     "least_lean_deg": 30,
+     "best_arcsec": 1.6,
+     "short_by": 16.9
+    }
+   }
+  },
+  "measured_steps_K": {
+   "beijing_12UTC_2676_3028_m": 7.3,
+   "beijing_00UTC_2851_3024_m": 4.3,
+   "era5_site_lowest_100_m": {
+    "ERA5 12-13 15:00": 1.2,
+    "ERA5 12-13 19:00": 2.3,
+    "ERA5 12-13 21:00": 1.9
+   }
+  }
+ },
+ "6_real_sideways_flight": {
+  "6194": {
+   "semi_amplitude_m": 14.4,
+   "sideways_speed_km_s": 1.6,
+   "acceleration_needed_m_s2": 170000.0,
+   "assumed_mass_g": 1.0,
+   "air_can_give_m_s2": 366,
+   "too_large_by": 470,
+   "too_large_by_if_all_drag_acted_sideways_at_the_lowest_point": 97,
+   "largest_grain_that_could_follow_um": 46,
+   "amplitude_ratio_second_to_first_half": 2.04,
+   "air_density_ratio_same_halves": 2.7
+  },
+  "4861": {
+   "semi_amplitude_m": 6.9,
+   "sideways_speed_km_s": 0.7,
+   "acceleration_needed_m_s2": 72000.0,
+   "assumed_mass_g": 0.2,
+   "air_can_give_m_s2": 269,
+   "too_large_by": 269,
+   "too_large_by_if_all_drag_acted_sideways_at_the_lowest_point": 48,
+   "largest_grain_that_could_follow_um": 55,
+   "amplitude_ratio_second_to_first_half": 0.73,
+   "air_density_ratio_same_halves": 3.4
+  },
+  "1dx": {
+   "semi_amplitude_m": 44.1,
+   "sideways_speed_km_s": 5.6,
+   "acceleration_needed_m_s2": 720000.0,
+   "assumed_mass_g": 0.5,
+   "air_can_give_m_s2": 344,
+   "too_large_by": 2076,
+   "too_large_by_if_all_drag_acted_sideways_at_the_lowest_point": 258,
+   "largest_grain_that_could_follow_um": 14,
+   "amplitude_ratio_second_to_first_half": 1.42,
+   "air_density_ratio_same_halves": 4.4
+  },
+  "spiral": {
+   "semi_amplitude_m": 74.6,
+   "sideways_speed_km_s": 9.1,
+   "acceleration_needed_m_s2": 1100000.0,
+   "assumed_mass_g": 1.5,
+   "air_can_give_m_s2": 226,
+   "too_large_by": 4956,
+   "too_large_by_if_all_drag_acted_sideways_at_the_lowest_point": 548,
+   "largest_grain_that_could_follow_um": 9,
+   "amplitude_ratio_second_to_first_half": 0.92,
+   "air_density_ratio_same_halves": 4.9
+  }
+ },
+ "verdicts": [
+  {
+   "id": "a1",
+   "claim": "Mid-streak angular rates 35,760 / 9,770 / 15,200 / 12,280 arcsec/s (6194 / 4861 / 1dx / spiral), M4",
+   "verdict": "confirmed",
+   "evidence": "Own star solutions and own meteor geometry (begin height 97 km, Geminid radiant and speed) give 35,860 / 9,580 / 15,230 / 12,300 at mid-streak, i.e. within 2 %. They rest on Geminid membership and on the assumed begin height (about -1 % per km)."
+  },
+  {
+   "id": "a2",
+   "claim": "Periods and amplitudes of M1, M2 and R1",
+   "verdict": "confirmed",
+   "evidence": "Own ridges: periods 35.2 / 9.66 / 12.50 / 10.50 arcmin and semi-amplitudes 22.6 / 9.6 / 21.7 / 27.1 arcsec, against 34.6 / 9.58 / 12.55 / 10.50 arcmin and 20.8 / 10.6 / 20.1 / 27.9 arcsec. The 6194 value covers only the brighter 250 px. Leaving out the tone-curve correction changes amplitudes by 2-4 % and periods by at most 0.4 %."
+  },
+  {
+   "id": "a3",
+   "claim": "Frequencies 17.2 / 16.7 / 19.9 / 19.3 Hz, R1",
+   "verdict": "confirmed",
+   "evidence": "Own: 17.1 +- 0.9 / 16.1 +- 1.2 / 20.0 +- 0.7 / 19.2 +- 0.6 Hz."
+  },
+  {
+   "id": "a4",
+   "claim": "spiral was exposed 33.3 s before 1dx, R1b",
+   "verdict": "confirmed",
+   "evidence": "Hipparcos stars with the 1D X camera model and the crop origin (41, 1357) held fixed give 33.1 s."
+  },
+  {
+   "id": "a5",
+   "claim": "6D lens is a 24 mm f/2.8 (brief, camera.py)",
+   "verdict": "corrected",
+   "evidence": "EXIF: EF 24mm f/1.4L II USM used at f/2.8. The pupil is the same 8.6 mm, so no number changes. Neither lens has an image stabiliser, which removes a stabiliser oscillation as a cause."
+  },
+  {
+   "id": "b1",
+   "claim": "The two streaks of each camera have equal frequencies within errors",
+   "verdict": "confirmed",
+   "evidence": "ln ratios 0.05 +- 0.09 (6D) and 0.04 +- 0.05 (1D X); chi-square 1.1 for 2 degrees of freedom. Every begin height was varied on its own, which is the cautious choice."
+  },
+  {
+   "id": "b2",
+   "claim": "Chance agreement of both pairs about 0.3 %, R1",
+   "verdict": "confirmed",
+   "evidence": "0.05 % if frequencies are log-uniform over all a streak can hold, 0.1 % for 5-60 Hz, 0.7 % for 10-30 Hz, 0.1 % for the strongest waves of simulated turbulence. An equal angular period or an equal period in pixels would have been noticed too; allowing for three such chances gives roughly 0.2-2 %."
+  },
+  {
+   "id": "b3",
+   "claim": "Odds of 870 : 1 for equal frequency against equal angular period, R1; report text: 'if a structure in the air set the wave, its length on the sky would stay the same'",
+   "verdict": "corrected",
+   "evidence": "The number is about right (own 470 : 1), its meaning is not. Air does not predict equal angular periods for 6194 (azimuth 240 deg, elevation 36 deg) and 4861 (87 deg, 41 deg), taken 3.8 h apart through different air at different distances. Against unrelated frequencies, the fair rival, the odds are 10 : 1 to 115 : 1 before the allowance for several possible coincidences."
+  },
+  {
+   "id": "b4",
+   "claim": "Along each streak the evidence leans towards a constant angular period, R1",
+   "verdict": "confirmed, but weak",
+   "evidence": "In the 24 mm frames the half cycles shorten in time by 19 +- 10 % (6194) and 29 +- 13 % (4861) from start to end. Together that is p = 0.01 against a constant beat with my ridges, but 0.01-0.13 over four versions of the ridge and three smoothing widths; a constant angular period gives 0.15-0.73. In 1dx and spiral they are constant in time (0 +- 7 %, -2 +- 5 %) and equally constant in angle (-2 +- 7 %, -5 +- 5 %)."
+  },
+  {
+   "id": "b5",
+   "claim": "The two cameras differ in frequency by 3.3 sigma, R1",
+   "verdict": "confirmed",
+   "evidence": "16.6 against 19.6 Hz, 3.2 sigma."
+  },
+  {
+   "id": "c1",
+   "claim": "Turbulence engine (aoa.py, atmosphere.py, wiggle.py, sim_A)",
+   "verdict": "confirmed",
+   "evidence": "An independent Monte Carlo (sum of random plane waves) gives recorded rms values of 0.86 / 0.70 / 1.34 / 1.52 arcsec for the 2-arcsec winter case, sim_A 0.86 / 0.64 / 1.35 / 1.51; the 4-arcsec ground-layer case gives 1.66 / 1.35 / 2.57 / 2.96 against 1.67 / 1.24 / 2.52 / 2.90. The formulas match the textbook tilt variance. Reading the code showed no error that matters: seeing is quoted without the outer scale (about 10 % in amplitude) and 1/sin(e) replaces the air mass (up to 4 %)."
+  },
+  {
+   "id": "c2",
+   "claim": "Turbulence is too weak by a large factor",
+   "verdict": "confirmed",
+   "evidence": "Measured over predicted: 12-18 at 2 arcsec, 6-9 at 4 arcsec, 3.4-5.3 at 8 arcsec zenith seeing. Outer scale up to 3 km, inner scale, wind and Fresnel terms change the prediction by at most 16 %, a rough spectrum by up to 38 %, turbulence only in the lowest 10 m by up to 12 %. All unfavourable choices at once still leave a factor 2.5-3.1."
+  },
+  {
+   "id": "c3",
+   "claim": "Same, without any model",
+   "verdict": "confirmed by a stronger argument",
+   "evidence": "Image motion cannot exceed the blur of a long exposure through the same air. The measured rms therefore needs a line-of-sight seeing of at least about 37 / 20 / 37 / 50 arcsec (zenith 27 / 15 / 12 / 14), whatever the aperture, spectrum or strength of the turbulence."
+  },
+  {
+   "id": "c4",
+   "claim": "Random warm air close to the camera (person, car, wall, heater)",
+   "verdict": "not modelled by the project; excluded except for a flame or exhaust",
+   "evidence": "Within 1 m of the lens it needs temperature fluctuations of at least 18-25 K rms (85 mm) or 4-7 K rms (24 mm) over the whole metre."
+  },
+  {
+   "id": "c5",
+   "claim": "Regularity test: 4861 is as regular as turbulence in about one case of eight; the other three never",
+   "verdict": "confirmed",
+   "evidence": "Own: 8 % for 4861, 0 of 1,200 for the others. The pictures were selected because they look wavy, so small probabilities need a correction for the number of meteors photographed. The amplitude test does not."
+  },
+  {
+   "id": "d1",
+   "claim": "sim_D shows the best case for coherent waves (at most 1.9 arcsec sideways)",
+   "verdict": "refuted as an upper limit",
+   "evidence": "The formulas in waves.py are right, but the code allows only upright waves. With phase planes along the line of sight and the displacement at the breaking limit, the measured air allows up to 2.4 / 1.9 / 6.4 / 8.4 arcsec."
+  },
+  {
+   "id": "d2",
+   "claim": "Coherent waves in the free air cannot make the measured waves",
+   "verdict": "confirmed, with a smaller margin in size and a new, stronger argument from the pattern",
+   "evidence": "Size: short by 8.7 / 5.6 / 3.1 / 3.3 even at the breaking limit. Pattern: a wave of fixed length in a horizontal layer must shorten on the sky as sin^2(elevation), by 42 % along 1dx and 48 % along spiral. The measured waves keep their period; in layer coordinates they would have to stretch by 51 +- 7 % and 67 +- 6 %. To keep the beat the layer must lean towards the camera by at least about 15 and 30 deg, which shortens the path and leaves a shortfall of about 8 and 17."
+  },
+  {
+   "id": "d3",
+   "claim": "Do the soundings allow it?",
+   "verdict": "no",
+   "evidence": "Needed: a potential-temperature step of 20-30 K (85 mm) or 44-114 K (24 mm) displaced as one sheet. Measured: 7.3 K over 350 m at 2.7-3.0 km in the evening and 4.3 K at dawn, 1-2 K in the lowest 100 m of ERA5. Balloons may miss sheets up to 2.5 K; one such sheet would add at most 1.0 / 0.8 / 3.5 / 4.7 arcsec at slope 1."
+  },
+  {
+   "id": "d4",
+   "claim": "What air would work?",
+   "verdict": "constructed; not visible in any sounding",
+   "evidence": "(1) A plume 35-120 K hotter than the air, swinging across the line of sight at one distance (chimney). (2) Regular warm eddies within about 1 m of the lens. For 1dx and spiral: 2.7-3.8 K m, 12 cm spacing, 0.6-0.8 kW of heat blown past the lens. For 6194 and 4861: 0.2-0.3 K m, 1.5 cm spacing, 0.2-0.3 m/s, 2-3 W. The 6D was about 11 K warmer than the air (EXIF 0 and 2 C, ERA5 -11 and -10 C). Size alone therefore does not exclude lens-side air for the 24 mm frames; a steady 17 Hz beat in both, 3.8 h apart, would still be a coincidence."
+  },
+  {
+   "id": "e1",
+   "claim": "The meteoroid itself cannot fly the helix (limits.py)",
+   "verdict": "confirmed",
+   "evidence": "Needed 1.7e5 / 0.7e5 / 7.2e5 / 11e5 m/s^2. The air gives 230-370 m/s^2 for masses estimated from the brightness: short by 470 / 270 / 2,100 / 5,000. If all drag acted sideways at the lowest point it is still short by 97 / 48 / 260 / 550. Only grains below 9-55 micrometres could follow. The amplitude also does not follow the air density, which grows 2.7-4.9 times between the halves of the streaks while the amplitude changes by 2.0 / 0.7 / 1.4 / 0.9."
+  },
+  {
+   "id": "e2",
+   "claim": "Report text: excluded 'by a factor of about a thousand'",
+   "verdict": "corrected",
+   "evidence": "270 to 5,000, depending on the streak."
+  },
+  {
+   "id": "e3",
+   "claim": "The same limit excludes a twisted light source",
+   "verdict": "cannot tell for the 24 mm frames",
+   "evidence": "limits.py treats a solid body. Glowing gas thrown out by a spinning meteoroid is not bound by it: the project's literature notes list a spiral train 460 m wide (Shigeno 1998), larger than the 7-75 m needed here. For 1dx and spiral the stars decide; for 6194 and 4861 only the frequencies and the width test argue against it."
+  }
+ ],
+ "not_considered_before": [
+  "A regular wave in a horizontal air layer must shorten along a falling meteor as sin^2(elevation). This excludes such layers for 1dx and spiral independently of strength.",
+  "Regular warm eddies directly at the lens (waves.plume_tilt exists but no simulation uses it).",
+  "Phase planes tilted along the line of sight, which raise the wave limit 4 to 30 times above sim_D.",
+  "Rotating gas jets as the light source of 6194 and 4861.",
+  "Selection: the photographs were chosen because they look wavy."
+ ],
+ "caveats": [
+  "All frequencies assume Geminids first visible at 97 +- 3 km.",
+  "The own ridge of 6194 starts 120 px later than the visible streak; its faint first third was not measured.",
+  "The tone curves of the cameras and of Lightroom are unknown; only the sRGB curve was undone.",
+  "Coherent-wave limits use a displacement slope of 1 as the breaking limit and the measured or ERA5 temperature profiles; the nearest balloon flew 2.6 h away.",
+  "Masses come from rough magnitudes (+-0.7 mag or worse).",
+  "The star images, the train test and the satellite frame were not re-measured here."
+ ]
+}

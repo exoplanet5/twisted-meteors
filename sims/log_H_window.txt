@@ -1,0 +1,8 @@
+Meteor A, 85 mm                       2.509 -   201.48 Hz  usable
+Meteor B, 85 mm                       2.264 -   163.44 Hz  usable
+Meteor C, 24 mm                       3.645 -   248.47 Hz  usable
+Meteor D, 24 mm                       3.084 -    66.66 Hz  usable
+Starlink, 616 mm telescope            0.389 -   310.96 Hz  usable
+GNSS satellite (MEO), 616 mm          0.008 -     6.15 Hz  usable
+Geostationary satellite, 616 mm       0.005 -     2.89 Hz  usable
+Star on a fixed tripod, 85 mm, 6 s    0.250 -     0.20 Hz  nothing resolved

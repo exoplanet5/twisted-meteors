@@ -1,0 +1,8 @@
+check: A=3 p=744 b=45: ray-traced offset 3.00, modulation 2.53%, formula 2.53%
+check: A=3 p=744 b=20: ray-traced offset 3.00, modulation 0.92%, formula 0.92%
+check: A=6 p=618 b=45: ray-traced offset 6.00, modulation 6.11%, formula 6.10%
+check: A=10 p=618 b=60: ray-traced offset 10.00, modulation 18.02%, formula 17.61%
+1dx: a refractive wave at 45 deg must modulate the brightness by 18%; measured at most 8% -> wave within 24 deg of the streak (chance 0.27) and 48" of deflection along the streak, gradient 0.41 (1 = caustics)
+spiral: a refractive wave at 45 deg must modulate the brightness by 29%; measured at most 13% -> wave within 24 deg of the streak (chance 0.27) and 62" of deflection along the streak, gradient 0.63 (1 = caustics)
+6194: a refractive wave at 45 deg must modulate the brightness by 6%; measured at most 19% -> wave within 72 deg of the streak (chance 0.80) and 7" of deflection along the streak, gradient 0.02 (1 = caustics)
+4861: a refractive wave at 45 deg must modulate the brightness by 9%; measured at most 19% -> wave within 63 deg of the streak (chance 0.71) and 4" of deflection along the streak, gradient 0.05 (1 = caustics)

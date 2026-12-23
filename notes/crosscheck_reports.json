@@ -1,0 +1,888 @@
+{
+ "reconciled": {
+  "results": [
+   {
+    "item": "all four, in the order 6194 / 4861 / 1dx / spiral (used in every row below)",
+    "quantity": "agreement of ridge A with ridge B",
+    "value": "correlation 0.990 / 0.921 / 0.987 / 0.997; rms difference 2.2 / 3.9 / 2.7 / 1.7 arcsec (0.04 / 0.10 / 0.16 / 0.10 px)",
+    "uncertainty": "single 1 px steps of A against B: correlation 0.977 / 0.843 / 0.966 / 0.989, rms 3.3 / 5.4 / 4.3 / 3.3 arcsec, which is 0.46 / 0.86 / 0.86 / 0.98 of the quoted errors",
+    "method": "both ridges put on one pixel axis, A smoothed to the 4 px resolution of B; one outlier of A removed (6194, 118 px along the axis)"
+   },
+   {
+    "item": "all four",
+    "quantity": "semi-amplitude from three estimators on the same rows, corrected for blur",
+    "value": "A 20.6 / 9.9 / 21.9 / 28.7; B 21.0 / 10.4 / 22.2 / 28.3; independent estimator C 20.1 / 10.4 / 21.7 / 29.0 arcsec",
+    "uncertainty": "half range 2.0 / 2.6 / 1.1 / 1.2 %",
+    "method": "A's profile fits do not remove the blur along the track and lose 0.4 / 10.6 / 1.7 / 2.2 % of the wave. Checked with known waves drawn at the real place and angle and run through A's own code: 0.995 / 0.893 / 0.983 / 0.978 recovered"
+   },
+   {
+    "item": "1dx and spiral",
+    "quantity": "why A and B quoted periods 1-2 % apart",
+    "value": "A's arcsec scale is 1.05 % (1dx) and 1.75 % (spiral) shorter because A uses the refracted sky, while B and the time axis use star coordinates",
+    "uncertainty": "in common coordinates and on common rows the periods agree to 0.7 % (4861) and better than 0.1 % (the others); the rest is different row coverage",
+    "method": "scales compared at identical pixels and with the change of refraction with altitude"
+   },
+   {
+    "item": "all four",
+    "quantity": "angular period (star coordinates)",
+    "value": "34.6 / 9.58 / 12.55 / 10.50 arcmin",
+    "uncertainty": "+-0.92 / 0.12 / 0.14 / 0.05 for a wave of finite coherence; +-0.23 / 0.11 / 0.03 / 0.02 if strictly periodic",
+    "method": "best sinusoid + quadratic on the merged ridge; errors from profile likelihoods"
+   },
+   {
+    "item": "all four",
+    "quantity": "temporal frequency",
+    "value": "17.2 / 16.7 / 19.9 / 19.3 Hz",
+    "uncertainty": "total +-0.84 / 1.25 / 0.66 / 0.58; from the period +-0.52 / 0.92 / 0.22 / 0.11; from the angular rate +-0.66 / 0.85 / 0.63 / 0.57 (partly common to all four)",
+    "method": "mean angular rate over the measured ridge (35,780 / 9,600 / 14,990 / 12,160 arcsec/s, +-1,380 / 490 / 470 / 360) divided by the period; joint Monte Carlo of the time axes"
+   },
+   {
+    "item": "all four",
+    "quantity": "semi-amplitude; rms offset",
+    "value": "20.8 / 10.6 / 20.1 / 27.9 arcsec; rms 16.1 / 9.5 / 15.7 / 21.5 arcsec",
+    "uncertainty": "amplitude +-2.2 / 1.7 / 1.3 / 1.3; rms with the noise removed 15.6 / 8.3 / 15.5 / 21.4",
+    "method": "merged ridge; error = generalised least squares on top of the irregular rest, plus half the spread of A, B and C"
+   },
+   {
+    "item": "all four",
+    "quantity": "number of cycles; time covered by the measured ridge",
+    "value": "7.1 / 8.1 / 11.9 / 12.8 cycles; 0.41 / 0.49 / 0.60 / 0.66 s",
+    "uncertainty": "time +-0.016 / 0.025 / 0.019 / 0.020 s; the whole visible streaks last 0.55 / 0.56 / 0.69 / 0.71 s",
+    "method": "ridge length divided by period; time axis"
+   },
+   {
+    "item": "all four",
+    "quantity": "change of amplitude from start to end of the ridge",
+    "value": "x4 (6194), none detectable (4861), x2.9 (1dx), x0.67 (spiral)",
+    "uncertainty": "gain in ln likelihood over constant amplitude 4.6 / 0.4 / 15.6 / 3.7; the factor for 6194 is extrapolated from an exponential and very uncertain",
+    "method": "sinusoid with exponential envelope on top of random tilt"
+   },
+   {
+    "item": "pairs 6194/4861 and 1dx/spiral",
+    "quantity": "test (i): equal temporal frequency within one camera",
+    "value": "ln(frequency ratio) 0.031 and 0.031; chi-square 0.14 + 0.73 = 0.9 for 2 degrees of freedom: accepted",
+    "uncertainty": "+-0.084 and +-0.037; total chi-square 0.5 to 2.5 for any shared part of the begin-height error (0 to 100 %) and any assumed coherence",
+    "method": "joint Monte Carlo of the time axes (shared site, clock and half of the begin-height variance) + period errors"
+   },
+   {
+    "item": "pairs 6194/4861 and 1dx/spiral",
+    "quantity": "test (ii): equal angular period within one camera / at similar elevation",
+    "value": "period ratios 3.61 and 1.196; chi-square 1933 + 217 = 2150 for 2 degrees of freedom: rejected as a strict law. It would need a natural scatter of a factor 2.5 per streak (6D pair) and 13 % (1D X pair)",
+    "uncertainty": "at least 2035 in all variants; a pattern of fixed size at a fixed height (period ~ sin elevation) gives 2298 + 96",
+    "method": "same period errors, no angular rate needed"
+   },
+   {
+    "item": "both pairs",
+    "quantity": "likelihood ratio, equal frequency : equal angular period, both laws allowed the same free natural scatter",
+    "value": "about 870 : 1 (6D pair alone 76 : 1, 1D X pair alone 6 : 1)",
+    "uncertainty": "380 : 1 to 130,000 : 1, depending on the prior for the scatter. Unrelated periods would agree this well in frequency by chance in 11 % (6D) and 2.5 % (1D X) of cases",
+    "method": "scatter integrated over a log-uniform prior from 1 % to a factor e; alternatives half-normal 10 % and 30 %"
+   },
+   {
+    "item": "all four",
+    "quantity": "change of the angular period along each streak (start to end)",
+    "value": "observed -6 / -10 / -9 / +1 %; constant frequency predicts +12 / +22 / -5 / -6 %, constant angular period 0 %",
+    "uncertainty": "68 % spread of the predictions: +-22 / 52 / 6 / 4 % (constant frequency) and +-17 / 15 / 7 / 3 % (constant angular period)",
+    "method": "chirp fit; predictions from simulated waves of finite coherence on 80 random time axes including deceleration"
+   },
+   {
+    "item": "all four",
+    "quantity": "likelihood along the streaks, constant frequency against constant angular period",
+    "value": "ln ratio -1.8 / -0.9 / +1.0 / -2.5, sum -4.2: about 70 : 1 for a constant angular period. As chi-square both laws pass (3.8 and 2.5 for 4 degrees of freedom)",
+    "uncertainty": "sum -1.7 to -5.5 with B alone, C alone or half the noise. Strictly periodic waves fail under both laws (chi-square 18 and 22 for 4 degrees of freedom)",
+    "method": "Gaussian-process likelihood, averaged over the random time axes"
+   },
+   {
+    "item": "all four",
+    "quantity": "both tests together, equal frequency : equal angular period",
+    "value": "13 : 1 for equal frequency with a free natural scatter",
+    "uncertainty": "6 : 1 (half-normal 30 % scatter) to 1,900 : 1 (half-normal 10 % scatter)",
+    "method": "sum of the ln ratios of the two rows above and of the pairs"
+   },
+   {
+    "item": "6D pair against 1D X pair",
+    "quantity": "are the two cameras' frequencies the same?",
+    "value": "17.1 against 19.6 Hz, ratio 1.15; differ by 3.3 sigma. One frequency for all four: chi-square 11.5 for 3 degrees of freedom, p = 0.009",
+    "uncertainty": "17.1 +-0.7, 19.6 +-0.5 Hz; 2.9 to 3.8 sigma (p = 0.026 to 0.001) for a shared begin-height part of 0 to 100 %",
+    "method": "generalised least squares with the joint covariance"
+   },
+   {
+    "item": "all four",
+    "quantity": "narrow-band wave against random tilt: BIC(random tilt) - BIC(best narrow-band model)",
+    "value": "40.5 / 17.2 / 128 / 129",
+    "uncertainty": "33-51 / 15-20 / 110-137 / 115-140 for other samples, half the noise or B alone; 4861 with estimator C alone gives only 2.3",
+    "method": "Gaussian-process likelihood; tilt power f^(-2/3) below and f^(-11/3) above a free knee (best knees 17.5 / 17.1 / 19.9 / 19.0 Hz)"
+   },
+   {
+    "item": "all four",
+    "quantity": "how often random tilt with the best-fitting knee gives a periodogram peak as strong as observed",
+    "value": "0.012 % / 5.8 % / 0 of 400,000 / 0 of 400,000",
+    "uncertainty": "0.0008 % / 0.3 % / 0 / 0 if the tilt is stationary in angle instead of time. Least favourable other knee: 0.8 / 16 / 0.13 / 0.37 %, but these knees fit worse by 10 / 8 / 27 / 34 in ln likelihood",
+    "method": "400,000 random series per streak with the measured noise; statistic = share of variance explained by the strongest sinusoid"
+   },
+   {
+    "item": "all four",
+    "quantity": "how often random tilt mimics the observed likelihood ratio resonator / random tilt",
+    "value": "0 of 5,000 / 5 of 20,000 / 0 of 2,000 / 0 of 2,000",
+    "uncertainty": "observed ln ratio 22 / 10 / 67 / 54; largest random values 11 / 12 / 9 / 14",
+    "method": "parametric bootstrap, both models maximised on a grid for every series"
+   },
+   {
+    "item": "all four",
+    "quantity": "quality factor Q",
+    "value": "17 / 6.5 / 68 / 230",
+    "uncertainty": "95 % ranges 5.5-217 / 2.4-46 / 20-1,030 / above 36 without upper limit",
+    "method": "randomly driven resonator + random tilt, profile likelihood, time coordinate"
+   },
+   {
+    "item": "all four",
+    "quantity": "irregular motion left beside the wave",
+    "value": "10 / 6 / 6 / 10 arcsec rms",
+    "uncertainty": "upper limits, since extraction errors are included; not significant in 4861",
+    "method": "random-tilt part fitted together with the sinusoid. A strictly constant sinusoid with white noise describes 6194, 1dx and spiral no better than random tilt"
+   },
+   {
+    "item": "all four",
+    "quantity": "sideways motion if the wave were real motion at the meteor's range (144 / 134 / 454 / 552 km)",
+    "value": "semi-amplitude 14.5 / 6.8 / 44 / 75 m; peak speed 1.6 / 0.72 / 5.5 / 9.1 km/s; peak acceleration 1.7e5 / 0.75e5 / 6.9e5 / 11.0e5 m/s^2",
+    "uncertainty": "+-1.6 / 1.1 / 3.0 / 3.9 m; +-0.17 / 0.12 / 0.36 / 0.45 km/s; +-0.22e5 / 0.16e5 / 0.54e5 / 0.67e5 m/s^2",
+    "method": "amplitude x range, x 2 pi f, x (2 pi f)^2, with correlated errors of range and frequency"
+   },
+   {
+    "item": "all four",
+    "quantity": "flight path and height change per cycle at the meteor",
+    "value": "path 2.04 / 2.12 / 1.76 / 1.82 km; height 2.01 / 1.67 / 1.48 / 1.52 km",
+    "uncertainty": "same relative errors as the frequencies. Equal height steps within the pairs: chi-square 5.4 for 2 degrees of freedom, p = 0.07",
+    "method": "time-axis geometry"
+   },
+   {
+    "item": "4861",
+    "quantity": "could a beat with the colour mosaic make the wave?",
+    "value": "unlikely: nearest beat 12.86 px (third harmonic of a 38.6 px beat), wave 13.17 px; the ridge has only 2.6 and 1.0 arcsec at the fundamental and second harmonic, against 10.6 arcsec for the wave",
+    "uncertainty": "wave period +-0.16 px; straight test streaks show about 1.4 arcsec (95 %: 3.2) at these periods. The other three waves have no beat nearby",
+    "method": "least squares at the beat periods"
+   },
+   {
+    "item": "all four",
+    "quantity": "sensitivity to the tone curve",
+    "value": "without undoing the sRGB curve the amplitude changes by -1.0 / -0.1 / -0.2 / -0.6 % and the period by less than 0.1 %",
+    "uncertainty": "the ridge itself moves by 0.5 / 2.2 / 0.6 / 0.5 arcsec rms; the real camera and Lightroom curves are unknown",
+    "method": "estimator C on linearised and on raw JPEG values"
+   }
+  ],
+  "findings": "Methods A and B trace the same curve in all four streaks, and I merged them. Their quoted differences have three causes. A's profile fits lose part of the wave to blur along the track: 11 % in 4861, at most 2 % elsewhere. A gave periods in the refracted sky, 1.0 % (1dx) and 1.7 % (spiral) shorter. The two methods also cover different rows. After correction, A, B and a third estimator agree on the amplitudes within 3 %.\n\nIn time, the waves run at 17.2 +- 0.8 Hz (6194), 16.7 +- 1.2 (4861), 19.9 +- 0.7 (1dx) and 19.3 +- 0.6 Hz (spiral).\n\nThe two regularities give a mixed picture:\n\n- **Between the two streaks of each camera**, the frequencies agree within errors (chi-square 0.9 for 2 pairs), although the angular rates of the 6D pair differ by a factor of 3.7. The angular periods differ by factors of 3.6 and 1.2 (chi-square 2150).\n- **Along each streak**, the evidence leans the other way, about 70:1 for a constant angular period. This test is weak: the phase wanders as much as the two laws differ, and both laws pass a chi-square test.\n- **Together**, equal frequency is favoured. The odds are 13:1 if the angular period may scatter naturally by up to a factor e, and 1,900:1 if by about 10 %. A strictly equal angular period is ruled out.\n- **The two cameras differ**: 17.1 +- 0.7 against 19.6 +- 0.5 Hz, 3.3 sigma. A single frequency for all four is disfavoured (p = 0.009).\n\nAll four meteors have nearly the same speed, so equal frequency is the same as equal path length per cycle (about 2.1 and 1.8 km). This test alone cannot exclude a cause at the meteor.\n\nA narrow-band wave fits better than random image motion with an aperture-averaged turbulence spectrum in all four streaks (BIC difference 17 to 129). With the best-fitting knee, random motion gives as strong a periodogram peak in 0.01 % of trials for 6194 and in none of 400,000 for 1dx and spiral. For 4861 it does so in 6 % (0.3 % if the pattern is fixed in angle), so that streak is the weak case. A likelihood-ratio test is stricter and gives 0.03 % for 4861.\n\nThe waves are not perfect sinusoids. The quality factor is at least 5.5, 2.4, 20 and 36 (6194, 4861, 1dx, spiral; 95 %), and 6 to 10 arcsec rms of irregular motion remains.\n\nIf the meteoroids really moved this way, they would swing by 7 to 75 m, at sideways speeds of 0.7 to 9 km/s and accelerations of 0.7 to 11 x 10^5 m/s^2.",
+  "caveats": [
+   "Half of the equal-frequency test rests on 4861, the weakest streak. If its wave were an artefact, only the 1D X pair would remain. That pair alone gives 6:1 between the streaks, which the test along its two streaks cancels (about 1:4), once natural scatter is allowed.",
+   "There are only two pairs. If the periods were unrelated, both pairs would still agree this well in frequency by chance in about 0.3 % of cases.",
+   "Equal frequency speaks against a pattern at rest in the air that the line of sight sweeps over. It does not exclude a pattern blown past the camera by wind, whose rate does not depend on the meteor, nor a cause at the meteor.",
+   "The odds depend on how much natural scatter the angular period may have; I give the range instead of choosing one. The odds against constant frequency along the streaks vary from about 5:1 to 250:1 with the ridge and noise used. The sum always has the same sign, but 1dx alone leans the other way.",
+   "All frequencies rest on the Geminid clock (shower speed, first visible point at 97 +- 3 km). They change by 0.8-1.0 % per km of begin height, almost the same for all four. The begin heights would have to differ by about 15 km between the cameras to remove the 6D / 1D X difference.",
+   "Speed loss is taken as 0-2.5 km/s at the end of the streak. A larger loss would shift the along-streak test.",
+   "freq_hz includes the expected speed loss. Frequencies counted from t_s in the CSV files (constant speed) come out about 1 % higher.",
+   "Q has weak upper limits because each streak holds only 7-13 cycles. Probabilities from zero hits are limits set by the number of trials.",
+   "A and B use the same pixels, so merging does not reduce the noise; half their local difference is added to the errors. Neighbouring rows are correlated over about 4 px. The errors of 6194 are probably too large, because B includes an allowance for aliasing; halving them does not change the conclusion.",
+   "The faint beginnings and star-masked stretches come mostly from B alone (71 / 26 / 98 / 66 rows), so A does not check them there. The blur correction of A assumes a round PSF.",
+   "The amplitude in the table is an average. The local amplitude in 1dx grows by a factor of about 3, so speeds and accelerations near its end would be about 1.5 times larger.",
+   "I read stars_control.json but used none of its numbers. Whether the stars share the motion is outside this step.",
+   "Every stage runs in about a minute or less (longest 65 s), but the full chain 'reconcile.py all' would take about 9 minutes. I ran the stages separately and only tested that 'all' calls them in order. Partial results sit in the scratch folder and can be rebuilt by the script."
+  ],
+  "files": [
+   "~/atmosphere/twisted-meteor-research/analysis/meteor/reconcile.py",
+   "~/atmosphere/twisted-meteor-research/analysis/meteor/reconciled_summary.json",
+   "~/atmosphere/twisted-meteor-research/analysis/meteor/ridge_6194.csv",
+   "~/atmosphere/twisted-meteor-research/analysis/meteor/ridge_4861.csv",
+   "~/atmosphere/twisted-meteor-research/analysis/meteor/ridge_1dx.csv",
+   "~/atmosphere/twisted-meteor-research/analysis/meteor/ridge_spiral.csv",
+   "~/atmosphere/twisted-meteor-research/figures/diag_ridges.png"
+  ]
+ },
+ "loose_ends": {
+  "results": [
+   {
+    "item": "(a) 1dx frame",
+    "quantity": "camera clock error",
+    "value": "camera clock fast by 49.7 s; true mid-exposure 2013-12-13 20:40:02.11 UTC",
+    "uncertainty": "+-0.1 s at the terrain-matched site (+-0.3 s if the site is left free)",
+    "method": "two satellite trails fitted as finite lines, SGP4 tracks, least squares with TLE errors of 0.15/0.5/0.2 km (radial/in-track/cross-track)"
+   },
+   {
+    "item": "(a) 50 s or 60 s",
+    "quantity": "satellites against terrain",
+    "value": "50 s is right. The terrain value of 60 s is 10.3 s away. A 60 s offset would shift both trails by 418 and 292 px",
+    "uncertainty": "terrain +-12 s, so the two methods agree within 0.9 sigma",
+    "method": "comparison with timeaxis.py; terrain match repeated with the clock fixed at 49.5 s: position moves by less than 30 m, misfit 0.085 instead of 0.068 deg rms"
+   },
+   {
+    "item": "(a) site check",
+    "quantity": "distance of the predicted tracks from the trails (COSMOS 676, SL-14 R/B)",
+    "value": "terrain site 40.6942 N 117.1790 E: -0.04 and +0.05 km (chi2 1.5); first assumed site: -1.15 and -0.69 km (chi2 20.7)",
+    "uncertainty": "about 0.05-0.1 km from the picture, about 0.2 km from the TLEs; 6 degrees of freedom",
+    "method": "cross-track residuals with the camera model of timeaxis.py; c1dx.wcs gives -0.08 and +0.32 km because it is off by 1-2 px there"
+   },
+   {
+    "item": "(a) site from the satellites alone",
+    "quantity": "position relative to the terrain site",
+    "value": "0.7 km north, 0.1 km east; the first assumed site is rejected with chi2 27.6 for 2 dof",
+    "uncertainty": "+-2.1 km north-south, +-1.1 km east-west; first site still rejected (chi2 14.6) if TLE errors are doubled",
+    "method": "joint fit of clock, exposure time and site"
+   },
+   {
+    "item": "(a) identification",
+    "quantity": "other candidates among 10,674 catalogued objects within +-7 min",
+    "value": "only this pair gives the same clock for both trails (-46.6 and -46.5 s from the EXIF start); directions agree to 0.05 and 0.12 deg",
+    "uncertainty": "next candidates miss by 0.3-0.5 deg and give different clocks",
+    "method": "full catalogue search at the terrain site"
+   },
+   {
+    "item": "(a) 1dx frame",
+    "quantity": "true exposure time",
+    "value": "6.40 s",
+    "uncertainty": "+-0.09 s; M3's star trails gave 5.85-6.10 s, not reconciled",
+    "method": "length of both satellite trails; errors from artificial trails"
+   },
+   {
+    "item": "(a) effect on the time axis",
+    "quantity": "change of streak altitude and angular rate",
+    "value": "1dx +0.033 deg and +0.23 %; spiral +0.023 deg and +0.18 %",
+    "uncertainty": "far below the quoted 3-5 % of the rates",
+    "method": "twist.geometry with the corrected clock and crop position"
+   },
+   {
+    "item": "(b) spiral against 1dx",
+    "quantity": "time between the mid-exposures",
+    "value": "spiral was taken 33.3 s BEFORE 1dx (mid-exposure 20:39:28.8 UTC)",
+    "uncertainty": "+-0.2 s (statistical 0.02 s)",
+    "method": "shift of 234 common stars with the crop position fixed from the sensor noise pattern"
+   },
+   {
+    "item": "(b) spiral crop",
+    "quantity": "position in the 1D X frame",
+    "value": "x0 = 41, y0 = 1357 px, unscaled, same sensor",
+    "uncertainty": "exact pixel; 13.5 sigma peak (next 3.7), same offset in all four quadrants",
+    "method": "cross-correlation of the fixed pixel noise with the stars masked"
+   },
+   {
+    "item": "(b) error in M1",
+    "quantity": "M1's refraction clock applied to the 1dx frame itself (should be 0)",
+    "value": "-2.00 min for the same stars in 1dx; -2.35 min for spiral; difference -0.35 min",
+    "uncertainty": "+-0.14, +-0.18 and +-0.23 min",
+    "method": "M1's fit repeated on both frames: a zero-point error (clock and site 1.0 min, the rest air and lens model). M3 (-33 s) was right. M4 (-30 s) used a crop position 2.5 px off, worth 2.9 s"
+   },
+   {
+    "item": "(c) 1dx, spiral, 6194",
+    "quantity": "correlation of width^2 with offset^2 (measured)",
+    "value": "-0.09, -0.22, -0.10",
+    "uncertainty": "+-0.08, +-0.05, +-0.09; over tone curves and channels -0.11 to -0.01, -0.29 to -0.14, -0.10 to -0.08",
+    "method": "width per 1 px step against the smooth ridge offset; slow trend, brightness and slant removed; bootstrap over half waves"
+   },
+   {
+    "item": "(c) 1dx, spiral, 6194",
+    "quantity": "slope of width^2 against offset^2 (measured)",
+    "value": "-0.035, -0.037, -0.028 px^2/px^2",
+    "uncertainty": "+-0.041, +-0.015, +-0.088; the published ridge tables A and B give -0.08 to +0.06",
+    "method": "same regression"
+   },
+   {
+    "item": "(c) prediction for a drifting train (H4)",
+    "quantity": "correlation for fade times 0.3 / 1 / 3 s, all light in the train, 3 s of exposure left",
+    "value": "1dx +0.48/+0.52/+0.60; spiral +0.62/+0.63/+0.76; 6194 +0.73/+0.81/+0.80",
+    "uncertainty": "scatter +-0.03 to 0.06; slopes +0.36 to +0.68",
+    "method": "simulated streaks with the observed offsets on blank sky of the same picture, measured with the same code"
+   },
+   {
+    "item": "(c) H4 as the cause of the wave",
+    "quantity": "distance of the data from the closest simulated train",
+    "value": "at least 6.5 (1dx), 6.8 (spiral) and 7.9 (6194) sigma in the correlation: excluded",
+    "uncertainty": "12 cases: train fraction 0.7-1, fade 0.3-3 s, 1-5 s left; the slope alone separates by 2.9, 2.2 and 4.1 sigma at least",
+    "method": "480 simulated streaks; none has a correlation below +0.23"
+   },
+   {
+    "item": "(c) partial drift",
+    "quantity": "largest share of the offsets that drift could supply",
+    "value": "53 % (1dx), 29 % (spiral), 71 % (6194)",
+    "uncertainty": "2 sigma upper limits",
+    "method": "measured slope limit against the smallest predicted slope"
+   },
+   {
+    "item": "(c) 1dx, spiral, 6194",
+    "quantity": "skewness towards the offset (third cumulant, positive = tail outward)",
+    "value": "+0.030, -0.125, -0.004 px^3",
+    "uncertainty": "+-0.027, +-0.021, +-0.005; spiral -0.18 to -0.04 over tone curves and channels",
+    "method": "same regression. H4 needs zero or a positive sign; spiral has the opposite sign"
+   },
+   {
+    "item": "(c) one-sided wing of 1dx (M1)",
+    "quantity": "light 2.3-5.5 px from the ridge, larger-x side minus other side",
+    "value": "constant part 0.074 (R), 0.111 (G), 0.195 (B) of the streak light; part following the wave 0.021, 0.027, 0.005: not tied to the wave",
+    "uncertainty": "constant +-0.014, 0.011, 0.017; following +-0.021, 0.011, 0.029",
+    "method": "per-step wing light. Stars around the streak show the same side (+0.038 +-0.006 R), stars mirrored about the lens axis do not (-0.013 +-0.007): lens"
+   },
+   {
+    "item": "(c) spiral, delayed light",
+    "quantity": "share of the light that arrives late and carries the LATER wave displacement",
+    "value": "22 % (R), 23 % (G), 25 % (B); time-reversed control +3, -1, -2 %",
+    "uncertainty": "+-3 to 4 %; delay only known as roughly 10-60 ms; 1dx gives 14 +-9 % (R) and 18 +-5 % (G)",
+    "method": "joint profile fit; stable for three tone curves; artificial streaks give 1 % for no delayed light and 20 % for 20 %"
+   },
+   {
+    "item": "(d) 1dx",
+    "quantity": "wiggle amplitude against horizontal star shake",
+    "value": "streak 1.24 px (rms x sqrt2: 1.33); stars 0.0, 0.63, 1.19, 1.50 px at 0, 1/3, 2/3 and end of the exposure. They agree if the meteor came after about 2.4 s of 6.4 s",
+    "uncertainty": "streak +-0.09; stars +-0.1 to 0.2 plus 0.2 px model error",
+    "method": "217 stars near the streak, with the streak's own cross-section as the shake-free point image; consistent with M3 (0.37, 1.06, 1.41 px)"
+   },
+   {
+    "item": "(d) spiral",
+    "quantity": "wiggle amplitude against horizontal star shake",
+    "value": "streak 1.66 px (rms x sqrt2: 1.79); stars 1.70, 2.03, 1.70, 0.0 px. They agree if the meteor came before about 4.9 s of 6.4 s",
+    "uncertainty": "streak +-0.08; stars +-0.1 to 0.2 plus 0.2 px model error; the last value is poorly fixed (M3: 1.24 +-0.17 for the last 2 s)",
+    "method": "same, 117 stars"
+   },
+   {
+    "item": "satellite trail widths",
+    "quantity": "extra image motion along image y, averaged over the exposure",
+    "value": "below 21 arcsec (COSMOS 676) and 18 arcsec (SL-14 R/B)",
+    "uncertainty": "2 sigma limits; the COSMOS 676 trail is 2.6 sigma wider than the stars (extra variance +0.88 +-0.34 px^2)",
+    "method": "rewritten satellites_in_1dx_width.py"
+   }
+  ],
+  "findings": "All four loose ends are settled, with one open point: the exposure time.\n\n**(a) Clock and site.** 50 s is right. The 1D X clock was 49.7 +- 0.1 s fast. The terrain value of 60 +- 12 s agrees within its error but is less precise. At the terrain-matched site both satellites pass within 0.05 km of their predicted tracks; at the first assumed site they miss by 1.15 and 0.69 km. Without any terrain data, the satellites put the camera within about 1 km east-west and 2 km north-south of the terrain site. The time axis changes by only 0.2 %.\n\n**(b) Time between the pictures.** The spiral picture was taken 33.3 +- 0.2 s before 1dx. The fixed noise pattern of the sensor shows exactly which pixels the web crop came from, which removes the main uncertainty. M1's 2.3 min was a zero-point error: its refraction clock reads -2.0 min for the 1dx frame itself, where it should read 0.\n\n**(c) Drifting afterglow (H4).** Excluded as the cause of the wave in 1dx, spiral and 6194. Light carried away by wind would make the streak clearly wider where the offset is large. The simulations predict correlations of +0.4 to +0.9 between width squared and offset squared. The measured values are -0.09, -0.22 and -0.10, at least 6.5 sigma away in every case. Drift could still supply part of the offset, at most 29 % in spiral, 53 % in 1dx and 71 % in 6194.\n\nThe one-sided wing in 1dx does not follow the wave. Stars around the streak have it too, and stars on the other side of the lens axis do not, so it comes from the lens.\n\nAn unexpected result: spiral has a weak tail on the inner side of the wave, opposite to what drift would give. It is explained if about 22-25 % of the light arrives 10-60 ms late and lands where the picture has moved by then. Reversing the time order removes the effect, and star images show no tail that could imitate it. This means the displacement depends on time, not on the place along the path. That fits a moving camera (H2). It does not fit real meteoroid motion (H3), drift (H4), a fixed optical fault (H5) or air layers more than about 2 km away (part of H1). Moving air close to the camera is not excluded by this test. 1dx shows the same sign at 2-3 sigma; 6194 is too thin to test.\n\n**(d) Amplitudes.** Wiggle and star shake agree, provided the 1dx meteor came later than about 2.4 s into its exposure and the spiral meteor before about 4.9 s. The moment of each meteor within the exposure is unknown, so this is a consistency check, not a proof.",
+  "caveats": [
+   "Only one TLE set per satellite was available. The TLE errors are taken from the literature (Flohrer et al. 2009, LEO mean 0.10/0.47/0.13 km), not measured for these two objects.",
+   "Exposure time is not reconciled: the satellite trails give 6.40 +- 0.09 s, M3's star trails 5.85-6.10 s. In my own star model the preferred length depends on picture and colour channel (5.8 to more than 6.4 s). It changes the clock result by less than 0.2 s.",
+   "The terrain match with the clock fixed was rerun with M4's scratch scripts and elevation data. Those are not in the project, so only the resulting numbers are stored. The terrain alone prefers a clock near -75 s; the misfit at the satellite clock corresponds to 1-2 m of ridge height.",
+   "The full catalogue search needs an external TLE file (option --catalog). Without it the scripts keep the stored result. Everything else in the two satellite scripts runs from project files.",
+   "loose_ends.py stage b also reads ~/JPLDE/hip_main.dat, which lies outside the project folder.",
+   "The 0.2 s error in (b) assumes that the camera did not turn along the star motion. Perpendicular to it the turn is about 3 arcsec, so the tripod was very probably not touched.",
+   "In 1dx the blue channel is mostly clipped and green partly, so red is used for the test. Undoing the sRGB curve, leaving the values raw, or undoing a highlight roll-off does not change any conclusion.",
+   "The H4 simulations assume constant wind during the exposure and an afterglow that only fades. A glow that lights up only after it has drifted was not simulated. With 70 % or less of the light in the train, the 85 mm offsets cannot be reproduced at all.",
+   "In a few cases the slope of width squared alone separates data and simulation by only 2-3 sigma. The exclusion rests on the correlation, where none of 480 simulated streaks came close to the data.",
+   "The delayed-light result rests mainly on one recompressed web JPEG, whose colour channels are not independent. The delay itself is poorly known.",
+   "The star-shake model leaves residuals of up to 8 % of the peak. The spiral amplitude at the end of the exposure differs between my fit (near 0) and M3 (1.24 +- 0.17 px in the last 2 s).",
+   "timeaxis.py still contains the old epoch, crop offset (42.45, 1355.0) and -30.4 s. I did not change it; the effect is at most 0.25 %.",
+   "The COSMOS 676 trail is 2.6 sigma wider than nearby stars. The stars are brighter than the trail, so noise reduction may explain it; I did not test this."
+  ],
+  "files": [
+   "~/atmosphere/twisted-meteor-research/analysis/meteor/loose_ends.json",
+   "~/atmosphere/twisted-meteor-research/analysis/meteor/loose_ends.py",
+   "~/atmosphere/twisted-meteor-research/analysis/meteor/satellites_in_1dx.json",
+   "~/atmosphere/twisted-meteor-research/analysis/meteor/satellites_in_1dx_match.py",
+   "~/atmosphere/twisted-meteor-research/analysis/meteor/satellites_in_1dx_width.py",
+   "/private/tmp/claude-502/s/779143648897/scratchpad/R1b/plots/loose_ends_c.png"
+  ]
+ },
+ "attack": {
+  "stars": {
+   "results": [
+    {
+     "item": "KEY CLAIM: the stars of 1dx and spiral carry a horizontal shake of about the size of the meteor's wiggle",
+     "quantity": "extra horizontal displacement of the stars, rms over the exposure",
+     "value": "CONFIRMED. 1dx 14.1 arcsec (my own streak wiggle: 15.4); spiral 19.4 arcsec (my own streak wiggle: 21.1)",
+     "uncertainty": "over methods, colour channels and tone curves: 1dx 12-16, spiral 18-22 arcsec; bootstrap +-0.9 and +-0.4",
+     "method": "direct comparison of the two pictures with the lens image left completely free (chi2 2070 without shake, 285 with it, 168 numbers); second method: star image divided by diurnal trail and streak cross-section"
+    },
+    {
+     "item": "1dx star image, start -> end of exposure",
+     "quantity": "sigma, horizontal x vertical",
+     "value": "CONFIRMED. 0.94 x 0.93 -> 1.41 x 0.94 px (M3: 0.96 x 0.98 -> 1.44 x 0.97)",
+     "uncertainty": "+-0.01 to 0.02 px",
+     "method": "own code, 843 stars, gradient of the mean star along the diurnal trail; red, blue and non-linearised values show the same pattern"
+    },
+    {
+     "item": "spiral star image, start -> end of exposure",
+     "quantity": "sigma, horizontal x vertical",
+     "value": "CONFIRMED. 1.89 x 1.06 -> 1.49 x 0.95 px (M3: 1.85 x 1.00 -> 1.49 x 1.05)",
+     "uncertainty": "+-0.05 px",
+     "method": "same, 77 stars"
+    },
+    {
+     "item": "lens aberration, focus, processing as the cause",
+     "quantity": "null test: any unchanging image shape gives 0 (values x 0.001)",
+     "value": "REFUTED as mimics. Horizontal: 1dx +46.5, spiral -31.1 (opposite sign, same lens, nearly the same pixels). Vertical: 1dx +0.9",
+     "uncertainty": "+-3.1, +-6.0, +-2.9",
+     "method": "14 synthetic pictures with static faults (coma growing outwards, coma of a decentred lens in 3 directions, defocus, astigmatism, round image), two wrong tone curves, clarity, sharpening and JPEG give at most 3.3"
+    },
+    {
+     "item": "clarity, sharpening, tone curve, web recompression",
+     "quantity": "star widths after further processing of the real 1dx picture",
+     "value": "REFUTED as mimics: no step turns the 1dx star shape into the spiral shape",
+     "uncertainty": "7 processing steps tried",
+     "method": "JPEG 4:2:0 at quality 85 and 50, clarity, sharpening, blur, two gammas, then the same measurement"
+    },
+    {
+     "item": "field rotation and curvature of the diurnal trail",
+     "quantity": "size of the effect",
+     "value": "REFUTED as mimics: curvature about 1e-4 arcsec; the trail direction varies by +-1.5 deg over the field, about 0.07 px at the trail ends",
+     "uncertainty": "geometric calculation",
+     "method": "6 s arc and own diurnal vectors for every star"
+    },
+    {
+     "item": "slow clock",
+     "quantity": "shake amplitude at 0-2, 2-4, 4-6 s",
+     "value": "CONFIRMED. 1dx 0.5, 1.1, 1.6 px (M3: 0.4, 1.1, 1.4); spiral 1.71, 1.90, 1.17 px (M3: 1.7, 1.9, 1.2)",
+     "uncertainty": "1dx +-0.3, 0.1, 0.1; spiral +-0.07 px",
+     "method": "two-picture comparison; on synthetic pictures it returns the true amplitudes within 0.11 px"
+    },
+    {
+     "item": "duration at the streak's amplitude",
+     "quantity": "fraction of the exposure",
+     "value": "1dx 35-65 % CONFIRMED (chi2 364, 316, 344; 20 %: 462; 80 %: 472; 100 %: 658). Spiral CORRECTED to 80-90 % (333, 312; 65 %: 445; 100 %: 833)",
+     "uncertainty": "excluded means more than 50 in chi2; with free amplitude, 20 % at 2.3 px is only just excluded for 1dx",
+     "method": "on/off windows, best start time"
+    },
+    {
+     "item": "common to the whole field",
+     "quantity": "growth of the horizontal variance during the 1dx exposure",
+     "value": "CONFIRMED for strength and time history: 0.93-1.21 px^2 in 6 parts of the field. Phase: CANNOT TELL",
+     "uncertainty": "about +-0.15 px^2 each",
+     "method": "a star image is a time average and cannot show whether two stars moved in step"
+    },
+    {
+     "item": "brightness and colour channel",
+     "quantity": "growth of the horizontal variance, 1dx",
+     "value": "CONFIRMED independent: 0.94-1.23 px^2 in four brightness classes; R 1.18, G 1.11, B 1.16 px^2",
+     "uncertainty": "about +-0.05 to 0.2 px^2",
+     "method": "same width measurement on subsets"
+    },
+    {
+     "item": "altitude",
+     "quantity": "growth of the variance at 5.5 deg over that at 13.4 deg",
+     "value": "CONFIRMED independent: 1.09 (M3: 0.89 +- 0.14); proportionality to airmass would give 2.2",
+     "uncertainty": "+-0.16",
+     "method": "202 and 283 stars, altitudes from the plate solution, site and corrected time"
+    },
+    {
+     "item": "direction of the shake",
+     "quantity": "angle below picture-horizontal",
+     "value": "1dx +9 deg: consistent with M3 (+5 +- 3). Spiral CORRECTED to +8 deg (M3: 0 +- 4)",
+     "uncertainty": "+-6 and +-2 deg; the spiral difference is about 2 sigma",
+     "method": "two-picture comparison with a free direction for each picture"
+    },
+    {
+     "item": "frequency of the star motion",
+     "quantity": "can the stars show the streak's 19-20 Hz?",
+     "value": "CANNOT TELL. A slow drift fails (chi2 517 against 255), but a zigzag of 2-3 px within the exposure (about 0.4 Hz) fits as well as a fast shake (175 against 196)",
+     "uncertainty": "nominal chi2, equal numbers of parameters",
+     "method": "drift and shake histories with 4 and 6 nodes"
+    },
+    {
+     "item": "kind of motion in spiral (new)",
+     "quantity": "horizontal transfer of the star image at 1.6 rad/px",
+     "value": "-0.048: two-peaked profile, as a steady sine gives; gaussian random jitter is REFUTED",
+     "uncertainty": "+-0.009; synthetic pictures give -0.024 for a sine and +0.005 for random motion; two-picture chi2 285 against 588",
+     "method": "model-free transfer function plus two-picture comparison"
+    },
+    {
+     "item": "blur of the ground in 1dx (M3: inconclusive)",
+     "quantity": "horizontal minus vertical blur variance of the skyline",
+     "value": "CORRECTED: the ground shares the blur. 1.02 (RGB), 0.95 (G), 0.95 px^2 (R); controls 0.24 with equal blur, 1.18 with the stars' shake added",
+     "uncertainty": "+-0.18 to 0.19; controls +-0.09 and +-0.11; 3.3-3.8 sigma above the no-shake control",
+     "method": "740-811 pieces of the skyline without hand selection. Hand-picked towers: walls sigma 1.31 px, flat tops 0.76 px"
+    },
+    {
+     "item": "turbulence at any height, layers",
+     "quantity": "vertical over horizontal change of variance, 1dx",
+     "value": "REFUTED as the cause: 0.02, while turbulence gives about 1 and horizontal layers bend light mainly vertically",
+     "uncertainty": "+-0.06",
+     "method": "null test. Turbulence would also need a zenith seeing of 19 and 29 arcsec and would smear the instantaneous image to 48 and 77 arcsec; the streaks are only 33 and 44 arcsec wide"
+    },
+    {
+     "item": "warm plume or heater at the lens",
+     "quantity": "temperature difference across the 71 mm aperture",
+     "value": "NOT EXCLUDED by the star images alone, but implausible: 40 K for 0.16 m of path (1dx), 13 K for 0.68 m (spiral crop), reversing every 26 ms and even over the aperture",
+     "uncertainty": "scales with amplitude and inversely with path; path x gradient = 91 K (21 arcsec) and 121 K (28 arcsec)",
+     "method": "dn/dT = -1.12e-6 per K at 261 K and 970 hPa; path limit = aperture / field angle"
+    },
+    {
+     "item": "24 mm camera tracked the sky",
+     "quantity": "star transfer along / across the diurnal direction",
+     "value": "CONFIRMED. 0.942 (6194) and 1.048 (4861); a fixed camera gives 0.56 and 0.55",
+     "uncertainty": "+-0.010, +-0.011",
+     "method": "1147 and 2079 stars; the frame centres also differ by only 5.1 deg in right ascension while the sky turned 57 deg"
+    },
+    {
+     "item": "24 mm stars cannot decide",
+     "quantity": "elongation along picture-vertical",
+     "value": "CONFIRMED. 0.17 (6194) and 0.12 px^2 (4861) in green; the wiggle would add 0.084 and 0.036 px^2",
+     "uncertainty": "+-0.003 to 0.004 statistical; colour changes it (6194: B 0.26, R 0.15) and brightness changes the image size by up to 0.8 px^2",
+     "method": "field fit with a free radial lens pattern; at least part of the elongation comes from lens or sensor"
+    },
+    {
+     "item": "exposure time from the star trails (5.85-6.10 s)",
+     "quantity": "exposure of 1dx and spiral",
+     "value": "CORRECTED: the star value is biased low; about 6.0-6.3 s is more likely",
+     "uncertainty": "synthetic pictures of exactly 6.0 s read 5.72-5.88 s; this narrows but does not close the gap to 6.40 +- 0.09 s",
+     "method": "zero of the vertical projection, which a horizontal shake does not affect; readings 5.87 (G), 5.93 (R), 6.27 s (not linearised)"
+    },
+    {
+     "item": "time from spiral to 1dx",
+     "quantity": "interval",
+     "value": "CONFIRMED. 33.3 s",
+     "uncertainty": "+-0.1 s for the given crop position (41, 1357)",
+     "method": "shift of 39 common stars divided by the diurnal rate"
+    },
+    {
+     "item": "COSMOS 676 trail 2.6 sigma wider than the stars",
+     "quantity": "sigma across the trail",
+     "value": "EXPLAINED without vertical motion: trail 1.28 px; stars widen by 28 % from bright to faint, and 0.99 px x 1.28 = 1.27 px",
+     "uncertainty": "+-0.10 px",
+     "method": "star width against brightness; the trail's peak is only as high as the pixel noise"
+    }
+   ],
+   "findings": "The key claim stands; I could not break it. In both 85 mm pictures the stars carry an extra horizontal displacement of about the size of the meteor's wiggle: 14 against 15 arcsec rms in 1dx, and 19 against 21 in spiral.\n\n**Why it is not the lens or the processing**\n- In 1dx the star images start round and end wide. In spiral they start wide and get narrower. Both pictures show the same stars through the same lens on nearly the same pixels, 33 s apart, and their vertical widths agree.\n- An unchanging image shape must give zero in one test of a star trail. 1dx gives 15 sigma horizontally and nothing vertically.\n- Synthetic pictures with lens faults, wrong tone curves, sharpening and JPEG do not reproduce it.\n- The effect is equally strong in all parts of the field, in all brightness classes and colours, and at 5 and 13 degrees altitude.\n\n**New evidence**\n- The skyline in 1dx is blurred sideways by about as much as the stars (3 to 4 sigma). The motion therefore belongs to the camera, or to air in front of the towers, not to the sky beyond them. The earlier report had called this check inconclusive.\n- In spiral the star profile has two peaks. A steady sine gives that; random jitter does not.\n\n**Air**\n- Turbulence is refuted as the cause. It would move the stars vertically as well, but the vertical part is 2 +- 6 %. It would also blur the streaks more than observed.\n- A warm plume at the lens is the only air effect that acts mainly sideways. It would need differences of about 40 K across the lens (13 K for a longer path), reversing every 26 ms. That is implausible, but the star images alone do not exclude it.\n\n**What the stars cannot tell**\n- They do not show the frequency. A zigzag drift of 2-3 px within the exposure fits as well as a 19 Hz shake.\n- They show equal strength across the field, not that all stars moved in step. The argument \"only within 0.2 m of the lens\" therefore does not follow from them.\n\n**24 mm pictures**\nBoth statements are confirmed: the camera tracked the sky, and its stars cannot decide.\n\n**Corrections**\n- The shake in spiral points 8 +- 2 degrees below picture-horizontal, not 0, and lasted 80-90 % of the exposure.\n- Exposure times from star trails read 0.1-0.3 s too short because of the tone curve. This reduces the conflict with the satellites' 6.4 s.\n- The wide satellite trail needs no vertical motion, because faint objects are broader in this picture.\n\n**Alternatives not considered before**\n- The slow zigzag remains open.\n- A decentred lens element would pass the whole-field check, but the opposite behaviour of the two pictures excludes it.\n- Mirror shock is unlikely as the driver, because the shake grows during 1dx. What drove the motion is unknown.",
+   "caveats": [
+    "I reused raw inputs from the earlier round: the Gaia and Tycho-2 extracts, the plate solutions and the crop position of spiral. All star measurements and models are my own code.",
+    "The real camera and Lightroom tone curves are unknown. I tested the inverse sRGB curve, raw picture values and two assumed curves in the synthetic pictures.",
+    "The chi2 values are nominal, because neighbouring spatial frequencies are correlated. They rank models and are not exact probabilities.",
+    "The null test sees only changes during the exposure. A constant shake shows up only in the comparison with the other picture or with the streak's cross-section.",
+    "Spiral has only 77 to 101 usable stars, is a recompressed web crop and covers 6 degrees, so 'whole field' rests on 1dx.",
+    "The 1dx amplitude in the first 2 s is poorly fixed: 0.3-0.9 px over colour channels and tone curves.",
+    "Skyline test: natural roughness and plants moving in the wind add blur. The distant mountains alone give a weak result (0.41 +- 0.46 px^2 in RGB). A third tower with a ruined top, seen against a mountain, shows no difference between walls and top. I chose the tower edges by hand, but not the skyline pieces.",
+    "I did not measure the distances of the towers, so 'beyond the towers' has no number.",
+    "The two-peaked star profile in spiral fits a steady sine, but a zigzag drift could also produce it.",
+    "A nominal 6 s exposure may really be 2^(8/3) = 6.35 s. That is my inference from the 1/3-stop series, not checked for this camera.",
+    "Not checked: static corrugation limits, streak frequencies, and what mechanically drove the motion.",
+    "Two script stages take about 68 s, and the full synthetic set about 3 minutes if not run in parts. If the scratch catalogues are deleted, the script downloads them again; I did not test that path.",
+    "My diagnostic plots are only in the scratch folder, because the task named two output files."
+   ],
+   "files": [
+    "~/atmosphere/twisted-meteor-research/analysis/attack_stars.json",
+    "~/atmosphere/twisted-meteor-research/analysis/attack_stars.py",
+    "/private/tmp/claude-502/s/779143648897/scratchpad/X1/v_final.png"
+   ]
+  },
+  "satellite": {
+   "results": [
+    {
+     "item": "(a) DATE-OBS marks the end of the exposure",
+     "quantity": "shutter opening",
+     "value": "CONFIRMED. 2024-03-13 20:57:58.5 UTC, 300.5 s before DATE-OBS (report: 20:57:58.3)",
+     "uncertainty": "0.4 s scatter; extreme element sets -301.3 to -299.6 s",
+     "method": "Two independent lines. (1) Header only: average air mass 1.41669 fits the 300 s before DATE-OBS (1.4171), not the 300 s after (1.4401). (2) Own SGP4 run on own plate solution (1018 Gaia stars, 0.1 arcsec). STARLINK-6268, due only in the header window, is absent. STARLINK-30385, due at the top edge as the shutter closes, left no trail."
+    },
+    {
+     "item": "(a) T1 = STARLINK-6278, T2 = STARLINK-30387",
+     "quantity": "identity and chance coincidence",
+     "value": "CONFIRMED. Offsets across the trail -17 to +103 arcsec (T1) and 53 to 113 arcsec (T2); direction within 0.012 and 0.024 deg. Within 700 arcsec and 2 deg, T1 has 1 candidate and T2 has 2.",
+     "uncertainty": "accidental match about 3e-4 per trail over a 2100 s search; 0.005 to 0.006 with a loose 1 deg direction limit",
+     "method": "blind search of 22,770 objects over +-3 h. The second T2 candidate, STARLINK-30385, starts at DATE-OBS but misses by 464 to 597 arcsec and 0.88 deg."
+    },
+    {
+     "item": "(b) Speeds and time axis",
+     "quantity": "angular speed, crossing time",
+     "value": "CONFIRMED. T1 1618 arcsec/s (1587 to 1648), 3.849 s, entering 198.3 s after opening. T2 1662 arcsec/s, 1.883 s.",
+     "uncertainty": "below 0.2 % over 9 and 10 element sets; T1 entry about 0.5 s",
+     "method": "own SGP4 run"
+    },
+    {
+     "item": "(b) 72 Hz line as an independent check of the speeds",
+     "quantity": "what it proves",
+     "value": "CORRECTED. It confirms the speed ratio and the speed change along T1 (4.3 % from the line, 3.8 % from the orbit), not the absolute speeds.",
+     "uncertainty": "frequency ratio 1.00076 +- 0.00020",
+     "method": "72.023 +- 0.007 Hz (T1), 71.968 +- 0.012 Hz (T2); a common error of both speeds would not show"
+    },
+    {
+     "item": "(c) T1 ringing",
+     "quantity": "frequency, decay, amplitude",
+     "value": "CONFIRMED. 9.18 to 9.29 Hz, decay 0.8 to 2.5 s, amplitude 1.3 to 1.6 arcsec; the reported 1.67 is at the upper end",
+     "uncertainty": "2 sigma for the decay, over the best-fitting signal shapes",
+     "method": "own extraction (rms 1.20 arcsec, correlation 0.998 with the published series); damped sines with correlated noise"
+    },
+    {
+     "item": "(c) 'The ringing starts after a sudden 2.4 arcsec step'",
+     "quantity": "onset",
+     "value": "CORRECTED. The image first moves 3.4 arcsec the other way (1.447 to 1.517 s); the step follows at 1.520 s.",
+     "uncertainty": "cannot tell whether the earlier push or the step (a release) set off the ringing",
+     "method": "raw pixels; ringing phase extrapolated back gives a crest at 1.513 s, observed at 1.512 s. Both steps are real (about 2.6 arcsec in 8 ms)."
+    },
+    {
+     "item": "(c) Could turbulence make the ringing?",
+     "quantity": "9 Hz rms over 1.1 s",
+     "value": "CONFIRMED that it cannot. Observed 0.86 arcsec; simulated maximum 0.55, or 0.77 at any other frequency; 0 of 3360 trails",
+     "uncertainty": "190 and 279 mm, three height profiles, seeing 3 and 4 arcsec, ground wind up to 10 m/s",
+     "method": "own turbulence model with look-elsewhere. Independent of strength: one tone explains 76 % of the 5-15 Hz variance, turbulence at most 61 % (2000 trails)."
+    },
+    {
+     "item": "(c) New: the two jolts repeat",
+     "quantity": "waveform correlation, 0.351 s apart",
+     "value": "0.90 at 15-200 Hz (highest elsewhere in T1 0.61). Power also rises 6 times at 42-55 Hz and 5 times at 90-110 Hz, then falls back.",
+     "uncertainty": "p = 0.001; p = 0.0015 with the step itself left out. The test was devised after seeing the data.",
+     "method": "4000 surrogates with the same spectrum and two identical steps"
+    },
+    {
+     "item": "(c) Rest of T1",
+     "quantity": "share that turbulence supplies",
+     "value": "CORRECTED. 12 to 23 % of the variance (report: 14 to 44 %). The largest movement is an 8.8 arcsec swing within 0.2 s at 3.6 to 3.8 s, which the report does not discuss.",
+     "uncertainty": "largest simulated swing 7.2 arcsec, 0 of 3360, including 10 m/s ground wind",
+     "method": "atmospheres that fit both T2 and the first 0.7 s of T1, applied to all of T1"
+    },
+    {
+     "item": "(c) Steps against turbulence",
+     "quantity": "8 ms step",
+     "value": "CONFIRMED for any atmosphere that T2 allows. 0 of 1680 trails at 3 arcsec seeing; 0.8 % at 4 arcsec, nearly all with most of the turbulence at high altitude, which T2 excludes.",
+     "uncertainty": "largest simulated 3.2 arcsec, observed 2.6",
+     "method": "same Monte Carlo"
+    },
+    {
+     "item": "(d) 72 Hz line",
+     "quantity": "real or artefact",
+     "value": "CONFIRMED real. 0.195 arcsec (T1) and 0.209 arcsec (T2); the only line the two trails share",
+     "uncertainty": "local background about 0.012 to 0.015 arcsec",
+     "method": "Straight simulated trails give at most 0.005 arcsec (T1). T1 loses the line against distance (0.08) or row number (0.09), and the row and column periods differ between trails. Template-free centroids on the raw frame give 72.03 and 71.97 Hz."
+    },
+    {
+     "item": "(d) Axis of the 72 Hz motion",
+     "quantity": "position angle on the sky",
+     "value": "CONFIRMED as shared. 93 deg (T1) and 86 deg (T2), that is east-west: the direction of the right-ascension drive, and also of the camera x axis",
+     "uncertainty": "about 3 deg each; motor or fan cannot be decided",
+     "method": "offset plus brightness; injected motions recovered to 2 deg"
+    },
+    {
+     "item": "(e) Turbulence explains the rest of T2",
+     "quantity": "fit or real test",
+     "value": "PARTLY CONFIRMED. A real test of the spectrum: 18 % of 504 assumption sets pass for T2, 0 % for T1, even without 8-11 Hz. Not a seeing measurement: 1.5 to 4 arcsec all pass. T2 fixes only the turbulence above 500 m, 1.1 arcsec.",
+     "uncertainty": "0.7 to 1.4 arcsec (5-95 %)",
+     "method": "own model over aperture, height profile, wind, outer scale and seeing"
+    },
+    {
+     "item": "(e) T2 band by band",
+     "quantity": "rms in 0.6-5, 5-8, 8-11, 11-15, 15-70, 80-200 Hz",
+     "value": "0.38, 0.13, 0.07, 0.10, 0.14, 0.05 arcsec, as reported. Observed/predicted, untuned: seeing 2 arcsec 1.24, 1.19, 0.93, 1.35, 1.00, 1.42 (p = 0.69); seeing 3 arcsec 0.88, 0.85, 0.66, 0.96, 0.71, 0.94 (p = 0.005)",
+     "uncertainty": "one trail scatters by about 20 % per band, 8 % at 15-70 Hz, 40 % at 80-200 Hz",
+     "method": "279 mm, standard Hufnagel-Valley profile, sounding wind"
+    },
+    {
+     "item": "(e) T2 brightness",
+     "quantity": "fluctuation, 3-300 Hz",
+     "value": "PARTLY CONFIRMED. 5.6 % observed, 4.5 to 5.5 % predicted; single bands off by factors of 0.6 to 1.8",
+     "uncertainty": "needs the 8.7 arcsec size of the satellite; a point source would give 6.4 to 7.9 %",
+     "method": "scintillation plus trail stretching, no extra free parameter"
+    },
+    {
+     "item": "(e) Seeing during T1, reported 2.5 to 3.0 arcsec",
+     "quantity": "seeing",
+     "value": "CORRECTED. Upper limit of about 3 arcsec",
+     "uncertainty": "no lower limit from the trail width",
+     "method": "the width (2.37 px = 3.0 arcsec) also contains optics, focus and the satellite's own size"
+    },
+    {
+     "item": "(f) Aperture",
+     "quantity": "minimum diameter",
+     "value": "CONFIRMED. At least 185 to 196 mm, or 203 to 215 mm with a 0.41 obstruction; 155 mm would need 143 to 160 % throughput. 279 mm needs 59 %, plausible but still an inference.",
+     "uncertainty": "range for extinction 0.12 to 0.20 mag; sensor curve approximate",
+     "method": "own gain 0.34 e/ADU (0.30 from the flats), zero point V = 21.80, colour term -0.03, which rules out an unfiltered camera"
+    },
+    {
+     "item": "(g) 300 s star images",
+     "quantity": "image motion budget",
+     "value": "CONFIRMED. 1.21 arcsec rms allowed; FWHM 3.36 px measured, 3.20 px with T1-like and 2.61 px with T2-like motion throughout",
+     "uncertainty": "835 stars; misfit about 1 % of the peak",
+     "method": "line profiles across T1, not Gaussian moments"
+    },
+    {
+     "item": "(g) 'T1 is therefore typical for this exposure'",
+     "quantity": "share of the exposure with T1-like motion",
+     "value": "CANNOT TELL. Any share from 0 to 100 % fits once slow drift is allowed.",
+     "uncertainty": "misfit 0.6 to 0.8 % of the peak in every case",
+     "method": "two-part motion model plus drift; a 4 s crossing cannot show slow drift"
+    },
+    {
+     "item": "(h) Ringing in MEO and GEO trails, reported below 0.005 arcsec",
+     "quantity": "remaining amplitude",
+     "value": "CORRECTED. MEO 0.11 to 0.13 arcsec; GEO up to 0.006 arcsec. Still invisible by eye.",
+     "uncertainty": "for 1.45 to 1.67 arcsec in T1",
+     "method": "measured short-exposure profile; the report blurred with the 300 s star width, which already contains the slow motion. The project's own sim_F log (7.6 % survival) agrees with the MEO value."
+    },
+    {
+     "item": "(h) Wander of slow trails",
+     "quantity": "rms for seeing 2 / 3 / 4 arcsec",
+     "value": "CONFIRMED for turbulence alone. MEO 0.44 / 0.62 / 0.79 arcsec. Mount motion like T1's would leave 0.86 arcsec rms and 5.9 arcsec peak to peak in 122 arcsec of MEO trail.",
+     "uncertainty": "279 mm, standard profile; no slow trail in this frame to test it",
+     "method": "own model; measured T1 motion painted into a slow trail"
+    }
+   ],
+   "findings": "The main conclusions about the satellite frame survive. Six statements need correcting, and one inference has no support.\n\n**What holds**\n- DATE-OBS marks the end of the exposure. The header proves this without any orbit data: its average air mass only fits the 300 s before DATE-OBS.\n- T1 is STARLINK-6278 and T2 is STARLINK-30387. An accidental match this good has a chance of about 3 in 10,000 per trail.\n- The speeds, the 72 Hz line, the aperture limit and the star-image numbers all reproduce.\n- Turbulence cannot make the 9.2 Hz ringing in T1: none of 3360 simulated trails came close, and the tone is purer than any simulated one.\n\n**New support for telescope motion in T1**\n- The two jolts, 0.351 s apart, repeat nearly the same waveform (correlation 0.90, chance about 0.1 %).\n- Other frequencies were excited in the same event.\n- The 72 Hz motion runs east-west, the direction of the right-ascension drive.\n\n**What must be corrected**\n- The step did not come first. The image had already moved 3.4 arcsec the other way during the 0.07 s before it.\n- Turbulence supplies 12 to 23 % of T1's variance, not up to 44 %. T1's largest movement is an 8.8 arcsec swing near its end, which the report does not discuss and turbulence does not reach.\n- The 72 Hz line confirms the ratio of the two speeds, not the speeds themselves.\n- The seeing of 2.5 to 3 arcsec during T1 is an upper limit.\n- In MEO trails the ringing would shrink to about 0.1 arcsec, not below 0.005.\n- \"3.1 arcsec seeing\" from T2 is not a measurement.\n\n**Is the T2 agreement a real test?** Partly. The shape of the spectrum is tested: T2 passes and T1 fails, even with the ringing band left out. The strength is not: any seeing from 1.5 to 4 arcsec passes once the height profile is free. T2 only fixes the turbulence above about 500 m, at a normal 1.1 arcsec. Small wind shake with a similar spectrum cannot be excluded.\n\n**What cannot be told:** whether T1 is typical of the whole exposure. Slow drift would widen the stars in the same way.\n\n**Alternatives nobody had considered**\n- T2 might start because the satellite left Earth's shadow. It did so only 8 s earlier, but that transition takes 8 s and the trail starts within 1.3 ms, so this is excluded.\n- Glints moving across the satellite, and an atmospheric wave, are also excluded.\n- Whether a motor or a fan causes the 72 Hz line stays open.\n\nFor the project's question, this frame shows that telescope motion can draw a near-periodic wave on a fast trail. It does not show what happened in the meteor photographs.",
+   "caveats": [
+    "The repeated-waveform test was devised after seeing the data, so its chance value of about 0.1 % is optimistic.",
+    "The mechanical origin is inferred from the signal. No mount, guider or wind log exists, and the cause of the jolts is unknown.",
+    "The direction of the 9 Hz ringing (position angle 82 deg) is not evidence for the mount: with that night's cross wind, turbulence would link brightness and motion in the same way. Only the coherent 72 Hz line gives a usable axis.",
+    "My turbulence model shares its basic assumptions with the report's (frozen flow, von Karman spectrum, Beijing winds). The code is independent, the physics is not.",
+    "The quiet first 0.7 s of T1 was picked because it is quiet, which may lower the turbulence share slightly. T2 carries most of that constraint.",
+    "The T2 brightness check depends on an assumed 8.7 arcsec bar for the satellite. I did not fit the reported 31.8 m body model.",
+    "Sensor efficiency, extinction and the 11 m span of the T1 satellite are approximate values from memory. The 279 mm aperture remains an inference.",
+    "Not checked: the winds and soundings themselves (task M6), and the row-by-row start of the exposure, which could shift absolute times by a few tenths of a second.",
+    "My fit of one faint dust ring gave an obstruction ratio of about 0.46, against the reported 0.40 to 0.43. It is too noisy to count as a correction and is not in the JSON.",
+    "The tone-curve instruction does not apply here: the frame is linear FITS data.",
+    "The script runs in 76 s with one process and at most 1.4 GB of memory; each step can be run alone in under 30 s. It reads element sets, Gaia stars and soundings from the scratch folder, so it cannot be rerun once that is cleared. The element sets used for the two satellites and the plate solution are stored in the JSON."
+   ],
+   "files": [
+    "~/atmosphere/twisted-meteor-research/analysis/attack_satellite.json",
+    "~/atmosphere/twisted-meteor-research/analysis/attack_satellite.py"
+   ]
+  },
+  "atmosphere": {
+   "results": [
+    {
+     "item": "(a) mid-streak angular rates, order 6194 / 4861 / 1dx / spiral (used in every row)",
+     "quantity": "arcsec/s",
+     "value": "CONFIRMED: own 35,860 / 9,580 / 15,230 / 12,300 against 35,760 / 9,770 / 15,200 / 12,280",
+     "uncertainty": "agreement within 2 %; the values themselves +-3 to 5 %, about -1 % per km of begin height",
+     "method": "own star solutions (3,395 / 3,478 / 508 Hipparcos stars; spiral tied to the 1D X camera) and own geometry: Geminid radiant and speed, first visible point at 97 km"
+    },
+    {
+     "item": "(a) periods and semi-amplitudes",
+     "quantity": "arcmin; arcsec",
+     "value": "CONFIRMED: 35.2 / 9.66 / 12.50 / 10.50 arcmin; 22.6 / 9.6 / 21.7 / 27.1 arcsec (R1: 34.6 / 9.58 / 12.55 / 10.50; 20.8 / 10.6 / 20.1 / 27.9)",
+     "uncertainty": "period +-3.4 / 4.5 / 2.0 / 1.5 %; leaving out the sRGB correction changes amplitudes by 2-4 %, periods by at most 0.4 %",
+     "method": "own ridge estimator on the original JPEGs, one sinusoid plus quadratic; my 6194 ridge covers only the brighter 250 px"
+    },
+    {
+     "item": "(a) frequencies",
+     "quantity": "Hz",
+     "value": "CONFIRMED: 17.1 / 16.1 / 20.0 / 19.2 (R1: 17.2 / 16.7 / 19.9 / 19.3)",
+     "uncertainty": "+-0.9 / 1.2 / 0.7 / 0.6",
+     "method": "own Monte Carlo; begin height of every meteor varied on its own, +-3 km"
+    },
+    {
+     "item": "(a) time between spiral and 1dx",
+     "quantity": "s",
+     "value": "CONFIRMED: 33.1 s (R1b: 33.3)",
+     "uncertainty": "camera model of 1dx and crop origin (41, 1357) held fixed",
+     "method": "56 Hipparcos stars"
+    },
+    {
+     "item": "(a) 6D lens",
+     "quantity": "identity",
+     "value": "CORRECTED: EF 24mm f/1.4L II USM used at f/2.8, not a 24 mm f/2.8 lens. Pupil unchanged (8.6 mm), so no number changes. Neither lens has a stabiliser",
+     "uncertainty": "none",
+     "method": "EXIF"
+    },
+    {
+     "item": "(b) pairwise agreement",
+     "quantity": "ln frequency ratio within each camera",
+     "value": "CONFIRMED: 0.05 (6D) and 0.04 (1D X); chi-square 1.1 for 2 degrees of freedom",
+     "uncertainty": "+-0.09 and +-0.05",
+     "method": "own Monte Carlo"
+    },
+    {
+     "item": "(b) chance of that agreement",
+     "quantity": "probability that unrelated waves agree as well in both pairs",
+     "value": "CONFIRMED in size: 0.05 to 0.7 % (R1: 0.3 %)",
+     "uncertainty": "0.2-2 % after allowing for about three coincidences that would also have been noticed",
+     "method": "log-uniform frequencies in three ranges, and the strongest waves of simulated turbulence"
+    },
+    {
+     "item": "(b) odds of 870 : 1",
+     "quantity": "meaning of the odds",
+     "value": "CORRECTED: number about right (own 465 : 1), but the rival law (equal angular period) is not what air predicts for two pictures 3.8 h apart at azimuths 240 and 87 deg. Against unrelated frequencies: 10 : 1 to 115 : 1",
+     "uncertainty": "depends on the assumed frequency range",
+     "method": "own likelihoods with a free natural scatter"
+    },
+    {
+     "item": "(b) beat along each streak",
+     "quantity": "change of half-cycle length in time, start to end",
+     "value": "R1's lean towards constant angular period CONFIRMED, but weak: -19 % (6194), -29 % (4861), 0 % (1dx), -2 % (spiral)",
+     "uncertainty": "+-10 / 13 / 7 / 5 %. The 24 mm frames together: p = 0.01 to 0.13 against a constant beat, 0.15 to 0.73 for a constant angular period",
+     "method": "zero crossings; own, R1, A and B ridges, three smoothing widths"
+    },
+    {
+     "item": "(b) the two cameras differ",
+     "quantity": "mean frequencies",
+     "value": "CONFIRMED: 16.6 against 19.6 Hz",
+     "uncertainty": "3.2 sigma",
+     "method": "own Monte Carlo"
+    },
+    {
+     "item": "(c) turbulence engine",
+     "quantity": "recorded rms, zenith seeing 2 arcsec; 4 arcsec",
+     "value": "CONFIRMED: own 0.86 / 0.70 / 1.34 / 1.52 arcsec (sim_A 0.86 / 0.64 / 1.35 / 1.51); 1.66 / 1.35 / 2.57 / 2.96 (sim_A 1.67 / 1.24 / 2.52 / 2.90)",
+     "uncertainty": "code reading found only small approximations: about 10 % (seeing quoted without outer scale) and up to 4 % (1/sin e for the air mass)",
+     "method": "independent Monte Carlo of random plane waves per layer, plus the textbook tilt variance"
+    },
+    {
+     "item": "(c) shortfall of turbulence",
+     "quantity": "measured / predicted rms",
+     "value": "CONFIRMED: 12-18 at 2 arcsec, 6-9 at 4 arcsec, 3.4-5.3 at 8 arcsec zenith seeing; all unfavourable choices at once still 2.5-3.1",
+     "uncertainty": "outer scale, inner scale, wind and Fresnel term change the prediction by at most 16 %, a rough spectrum by 38 %, all turbulence in the lowest 10 m by 12 %",
+     "method": "stress tests with the own engine"
+    },
+    {
+     "item": "(c) bound without a model",
+     "quantity": "seeing needed as a minimum",
+     "value": "line of sight 37 / 20 / 37 / 50 arcsec FWHM, i.e. zenith 27 / 15 / 12 / 14 arcsec",
+     "uncertainty": "holds approximately for any aperture, spectrum and strength",
+     "method": "image motion cannot exceed the long-exposure blur of the same air"
+    },
+    {
+     "item": "(c) irregular warm air within 1 m of the lens",
+     "quantity": "temperature fluctuation needed",
+     "value": "7 / 4 / 18 / 25 K rms over the whole metre: flame or exhaust, not a person or a wall. The project did not model this",
+     "uncertainty": "best air speed, eddies up to 0.3 m",
+     "method": "own engine, single near layer"
+    },
+    {
+     "item": "(d) sim_D as best case for coherent waves (at most 1.9 arcsec sideways)",
+     "quantity": "largest horizontal semi-amplitude the measured air allows",
+     "value": "REFUTED as an upper limit: up to 2.4 / 1.9 / 6.4 / 8.4 arcsec if the phase planes lie along the line of sight and the wave is at breaking",
+     "uncertainty": "slope 1 taken as the breaking limit; one unseen 2.5 K sheet would give at most 1.0 / 0.8 / 3.5 / 4.7 arcsec",
+     "method": "line-of-sight integration through four balloon and three ERA5 profiles; formulas in waves.py themselves are right"
+    },
+    {
+     "item": "(d) coherent free-air waves as the cause",
+     "quantity": "shortfall in size",
+     "value": "EXCLUSION CONFIRMED: short by 8.7 / 5.6 / 3.1 / 3.3 at the breaking limit; 8 (1dx) and 17 (spiral) once the layer leans enough to fit the pattern",
+     "uncertainty": "needs a potential-temperature step of 20-30 K (85 mm) or 44-114 K (24 mm); largest measured step 7.3 K over 350 m",
+     "method": "same integration, billow roll-up model, soundings"
+    },
+    {
+     "item": "(d) new test: regular wave in a horizontal air layer",
+     "quantity": "stretch of its wavelength needed along the streak",
+     "value": "EXCLUDED for 1dx and spiral whatever the strength: +51 % and +67 %. Not testable in 6194 (0 %) and 4861 (-9 %)",
+     "uncertainty": "+-7 and +-6 % (24 mm: +-10 and +-12 %)",
+     "method": "angular period in a flat layer goes as sin^2(elevation), i.e. -42 % and -48 % along the streak; the measured period stays constant"
+    },
+    {
+     "item": "(d) air that would work",
+     "quantity": "what it requires",
+     "value": "Hot plume 35-120 K above the air, or regular warm eddies at the lens: 2.7-3.8 K m, 12 cm apart, 0.6-0.8 kW (85 mm); 0.2-0.3 K m, 1.5 cm apart, 2-3 W (24 mm)",
+     "uncertainty": "CANNOT TELL for the 24 mm frames from size alone; the 6D was about 11 K warmer than the air (EXIF 0 and 2 C, ERA5 -11 and -10 C)",
+     "method": "closed formulas with the measured amplitudes and frequencies"
+    },
+    {
+     "item": "(e) real helical flight (limits.py)",
+     "quantity": "acceleration needed / available",
+     "value": "EXCLUSION CONFIRMED: 1.7e5 / 0.7e5 / 7.2e5 / 11e5 m/s^2 needed, short by 470 / 270 / 2,100 / 5,000 (the page says about a thousand)",
+     "uncertainty": "still 97 / 48 / 260 / 550 if all drag acted sideways at the lowest point; masses from rough magnitudes",
+     "method": "own amplitude, frequency, range and standard air density"
+    },
+    {
+     "item": "(e) glowing gas from a spinning body",
+     "quantity": "covered by limits.py?",
+     "value": "CANNOT TELL for 6194 and 4861: the limit holds only for a solid body, and a spiral train 460 m wide is on record (Shigeno 1998, from the project's notes); 7-75 m are needed here",
+     "uncertainty": "not opened by me; for 1dx and spiral the star shake speaks against it",
+     "method": "literature notes F2"
+    }
+   ],
+   "findings": "The main conclusion survives: the air between camera and meteor did not bend these streaks, and no meteoroid can fly such a path. Two supporting arguments must be corrected, and the two 24 mm frames keep real gaps.\n\n**(a) Frequencies and sizes: confirmed.** My own star solutions, ridges and geometry give 17.1, 16.1, 20.0 and 19.2 Hz (6194, 4861, 1dx, spiral). Angular rates agree within 2 %, amplitudes within 10 %.\n\n**(b) Pairwise agreement: confirmed, but only moderately strong.** The two streaks of each camera agree within errors. Unrelated waves would do so in 0.05-0.7 % of cases, or 0.2-2 % after allowing for other coincidences that would have been noticed.\n- The 870:1 odds are misleading. They reject an equal angular period, which air does not predict for pictures taken hours apart in opposite directions. The fair odds are 10:1 to 115:1.\n- In the 24 mm frames the beat seems to speed up along the streak (p = 0.01-0.13).\n\n**(c) Turbulence: confirmed.** An independent engine reproduces the project's numbers within 10 %.\n- Outer scale, very low layers, wind or another spectrum change the prediction by at most 38 %.\n- Even 8 arcsec zenith seeing with every unfavourable choice stays 2.5-3.1 times too small.\n- Without any model, the measured motion needs at least 12-27 arcsec zenith seeing.\n\n**(d) Coherent waves: conclusion confirmed, stated limit refuted.** The project's \"at most 1.9 arcsec sideways\" covers only upright waves. Waves tilted along the line of sight could reach 6-8 arcsec in the 85 mm frames and about 2 arcsec in the others. That is still 3-9 times too small.\n\nA new test is stronger. A regular wave in a horizontal air layer must shorten on the sky by 42 % along 1dx and 48 % along spiral. The measured period stays constant, which excludes such layers there whatever their strength.\n\nOnly two kinds of air would work, and no sounding shows either: a plume 35-120 K hotter than the air, or regular warm eddies right at the lens. For the 85 mm lens the eddies need roughly a kilowatt of heat. For the 24 mm lens 2-3 W would do, and that camera was about 11 K warmer than the air. Size alone therefore cannot exclude lens-side air in 6194 and 4861, although the same 17 Hz twice, 3.8 h apart, would be a coincidence.\n\n**(e) Helical flight: excluded for a solid body,** by factors of 270 to 5,000. The limit does not cover glowing gas thrown out by a spinning meteoroid. For the 24 mm frames that stays open on these numbers.\n\n**Overall:** 1dx and spiral are firmly not caused by air. For 6194 and 4861 free air is excluded by size only; camera motion there is the likeliest cause, not a proven one.",
+   "caveats": [
+    "All frequencies assume that the meteors are Geminids first visible at 97 +- 3 km. If one is not a Geminid, its frequency is invalid; 4861 is the least certain.",
+    "My 6194 ridge starts 120 px after the first visible point, so its faint first third was not measured.",
+    "Only the sRGB curve was undone. The tone curves of the cameras and of Lightroom are unknown.",
+    "The wave limits take a displacement slope of 1 as the breaking limit and rely on balloons and ERA5. The nearest balloon flew 2.6 h away, and thin sheets up to 2.5 K can be missing.",
+    "The flat-layer test could be escaped by a layer leaning towards the camera by about 15 deg (1dx) or 30 deg (spiral). That shortens the light path and leaves a shortfall of about 8 and 17.",
+    "The test does not apply to random turbulence, only to regular structures.",
+    "The near-lens estimates are simple formulas, not flow simulations. The 11 K compares the EXIF camera temperature with ERA5 air at an assumed site.",
+    "The photographs were chosen because they look wavy, so small probabilities for regularity need a correction for the number of meteors photographed. The size argument does not.",
+    "Not re-measured: star shake, train test, delayed light, satellite frame, sim_I and the weather decoding. Statements about star shake rest on M3 and R1b.",
+    "I read Shigeno (1998) only through the project's literature notes.",
+    "The project's reconciled amplitudes were used for the turbulence, wave and helix ratios; mine agree within 10 %.",
+    "The verdict texts in the JSON were written by hand and are kept when the script is rerun. The script takes about 75 s with 2 threads and needs ~/JPLDE/hip_main.dat, outside the project.",
+    "The diagnostic plot is in the scratch folder: /private/tmp/claude-502/s/779143648897/scratchpad/X3/final3.png"
+   ],
+   "files": [
+    "~/atmosphere/twisted-meteor-research/analysis/attack_atmosphere.json",
+    "~/atmosphere/twisted-meteor-research/analysis/attack_atmosphere.py"
+   ]
+  }
+ }
+}

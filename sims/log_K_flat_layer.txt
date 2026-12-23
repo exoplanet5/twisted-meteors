@@ -1,0 +1,4 @@
+1dx: elevation 10.1 -> 7.6 deg, a flat-layer wave must change its length by -43%. Variance explained: constant beat in time 93%; constant length on the sky 92%; wave in a flat air layer 62%
+spiral: elevation 7.6 -> 5.4 deg, a flat-layer wave must change its length by -50%. Variance explained: constant beat in time 84%; constant length on the sky 85%; wave in a flat air layer 32%
+6194: elevation 37.7 -> 33.6 deg, a flat-layer wave must change its length by -18%. Variance explained: constant beat in time 84%; constant length on the sky 86%; wave in a flat air layer 86%
+4861: elevation 41.5 -> 40.2 deg, a flat-layer wave must change its length by -5%. Variance explained: constant beat in time 47%; constant length on the sky 62%; wave in a flat air layer 63%

@@ -1,0 +1,11 @@
+"""Browser engine against the Python tool: turbulence statistics and billow bending."""
+import sys, os, json, subprocess, numpy as np; R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, R + "/src"); from twist import lab, wiggle as wg
+base = dict(f=85, N=1.2, pitch=6.95, psf=1.0, elev=9, pa=180, xi=70, speed=35, path=25, H=-20, U10=3, z0=.03, T=268, free=1, cam=1.6, dT=0, thick=2, zi=100, psi=60, stage="52", drift=1); C = {"typical night": {}, "warm lake": dict(H=250, U10=5, z0=.0005, T=262), "24 mm desert": dict(f=24, N=2.8, pitch=6.55, H=400, elev=20), "billows sideways 5 deg": dict(dT=6, thick=2.5, zi=120, pa=90, elev=5, H=-15, U10=2), "billows falling 5 deg": dict(dT=6, thick=2.5, zi=120, pa=180, elev=5, psi=75, H=-15, U10=2), "billows sideways 16 deg": dict(dT=6, thick=2, zi=150, pa=90, elev=16, psi=30, stage="62", H=-15, U10=2)}
+js = """const E=require('./engine.js');E.init(require('../../report/tilt_table.json'),require('./fields.json'));const C=JSON.parse(process.argv[2]),o={};for(const k in C){let a=0,b=0;const N=C[k].dT?1:24;for(let i=0;i<N;i++){const r=E.run({...C[k]},i+1);a+=r.turbRms**2/N;b+=r.waveRms**2/N}o[k]=[Math.sqrt(a),Math.sqrt(b)]}console.log(JSON.stringify(o))"""
+cs = {k: {**base, **v} for k, v in C.items()}; J = json.loads(subprocess.run(["node", "-e", js, "x", json.dumps(cs)], cwd=R + "/lab/page", capture_output=True, text=True, check=True).stdout); ok = True
+for k, p in cs.items():
+    sc = {"camera": {"f_mm": p["f"], "N": p["N"], "pitch_um": p["pitch"], "psf_px": p["psf"]}, "meteor": {"elev_deg": p["elev"], "pa_deg": p["pa"], "xi_deg": p["xi"]}, "ground": {"H": p["H"], "U10": p["U10"], "z0": p["z0"], "T": p["T"]}}
+    if p["dT"]: v = lab.run({**sc, "solids": [{"type": "billow", "dT": p["dT"], "thick": p["thick"], "zi": p["zi"], "psi_deg": p["psi"], "stage": int(p["stage"])}]}, nt=420, turbulence=False, lens_rays=1)["m"]["rms"]; g = J[k][1]; tol = 0.15
+    else: v = float(np.sqrt((lab.turbulence_stats(sc, 200)["rms"] ** 2).mean())); g = J[k][0]; tol = 0.18
+    d = g / v - 1; p_ = abs(d) < tol; ok &= p_; print(f"[{'ok' if p_ else 'FAIL'}] {k}: python {v:.2f}\"  browser {g:.2f}\" ({100*d:+.0f}%)")
+print("ALL OK" if ok else "SOME FAILED")

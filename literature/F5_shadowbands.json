@@ -1,0 +1,1132 @@
+{
+  "topic": "Shadow bands at total solar eclipses as an analogue for atmospheric refraction made visible by an unusual source geometry; scintillation theory for extended and line-like sources; comparison with a fast point source recorded as a streak",
+  "synthesis": "SHADOW BANDS. The best-supported account is weak scintillation: ordinary turbulence lit by a narrow, elongated source [Codona1986, Zhan2021, Georgobiani1995]. The crescent acts as a filter |B(z k)|^2 on the turbulence spectrum and the Fresnel term sin^2(z k^2/2k0) removes large scales, leaving bands parallel to the crescent. The two visible scales are L_source = z R_S tau (30 cm for z = 1 km, 2 min from totality) and L_Fresnel = sqrt(lambda z) (2.5 cm at 1 km) [Codona1986]. Observed spacings are mostly 3-30 cm and usually shrink towards totality (30 to 10 cm [Strickling2001]; 66 to 7 cm [Gaviola1948]). Contrast is a few per cent or less [Codona1986, Jones1994, Jones1996]. Speeds are 0.5-15 m/s, near wind speed [Rotch1908, Quann1971, Jones1994, Conti2026], with power at 1-50 Hz [Marschall1984, Quann1971]. Bands rotate with the crescent, by almost 90 deg in one case [Quann1971]. Most of the effect arises below 2 km; the tropopause matters only in the last seconds [Codona1986].\n\nDISAGREEMENTS. A 4.5 Hz signal at 25 km and on the ground was read as non-atmospheric [Madhani2020]. More sensitive balloon sensors saw none in 2024, but without usable ground data [Deskevich2026]; a 2020 ground study with the same diode model saw none either [Schmiegelow2022]. I found the infrasound idea only in press reports; it was criticised because bands move at wind speed, not about 400 m/s [BBC2008]. A 2026 interference preprint [Sretenovic2026] predicts spacing that grows towards totality, opposite to most records (inference).\n\nEXTENDED SOURCES. A disk of angular size theta averages over theta*z, so high layers are suppressed. Height weights are h^(5/6) or h^2 for a star, h^(-1/3) for the Sun and h^0 for image motion [Beckers1993]. Planets respond most at z ~ D/theta [Tokovinin2007]. A full Moon senses about 1 km, a thin crescent Moon more than 10 km [Hickson2020].\n\nSIMILARITIES WITH A METEOR STREAK (inference). The same refractive-index field acts, low elevation strengthens both, and an unusual source geometry turns turbulence into a line-like picture.\n\nDIFFERENCES. (1) Shadow bands record intensity (wavefront curvature); a streak records angle (slope) [Osborn2015, Tokovinin2023]. (2) Angle has no height weighting, so the strongest layers, often near the ground, dominate [Beckers1993, Osborn2015]. (3) Inference: a wiggle of angular period p samples a scale z*p, or 4-9 m at 1 km and 44-87 m at 10 km for 0.25-0.5 deg. Shadow-band scales of 10 cm would subtend only 2-21 arcsec, about a pixel or less here. (4) Inference: the meteor sweeps the layer far faster than wind, so the pattern is frozen.\n\nQUASI-PERIODICITY. Filtering gives intensity a preferred scale, not a strict period. Star shadow patterns show anticorrelation dips near 10 ms, but only in good summer conditions [Dravins1997], and published regular patterns were selected from many irregular ones [Gaviola1948, Gaviola1949]. Angle lacks this low-frequency cut-off: tilt includes scales up to about 1000 D [Tokovinin2023]. Star trails still look oscillatory, with peaks about 1 min apart, yet fit a random process with no strict period [Land1954]. In my simulation (inference), a sinusoid of at least 4 cycles explains half the variance of random angle records in about 5% of cases when 8 cycles are resolved, 1% for 12 and under 0.1% for 20.\n\nIMPLICATIONS. Amplitude is the harder test for H1. Measured star-trail deviations are 0.1-1 arcsec [Land1954, Schlesinger1927] and satellite-flash image motion about 0.7-1.2 arcsec [Lambeck1968]. Beckers' formula gives 0.7-6 arcsec rms for these lenses at r0 = 10-1 cm, below one pixel; one pixel needs r0 near 1-2 mm, which would also blur the stars (inference). The alternative is a coherent refractive wave, which should modulate the meteor's flux by at least 4 pi A/p, 90 deg out of phase with the displacement (24% for A = 17 arcsec, p = 0.25 deg; inference, ray-traced). Pure transverse camera motion gives no first-order modulation (inference). A telescope push producing an oscillating star trail is documented [Gaviola1949], so H2 cannot be excluded on appearance alone.",
+  "sources": [
+    {
+      "id": "Codona1986",
+      "authors": "Codona, J.L.",
+      "year": "1986",
+      "title": "The scintillation theory of eclipse shadow bands",
+      "venue": "Astronomy and Astrophysics 164, 415-427",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1986A%26A...164..415C",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Thin-screen spectrum, Eq. 9: Phi_I(k) = I_total^2 delta(k) + (2pi)^4 8pi k0^2 l |B(z k)|^2 sin^2(z k^2/2k0) Phi_mu(k), with Phi_mu = 0.033 Cn2 k^(-11/3); k = spatial wavenumber, k0 = 2 pi/lambda, l = layer thickness. Scintillation index m^2 is Eq. 10.",
+        "Crescent filter, Eq. 16: |B(z k)|^2 ~ 8pi B0^2 R_S^4 (1+eps)^(1/2) / [(2pi)^4 (z k R_S)^3] * sin^2{(z k R_S/2)[eps-(eps+tau)cos Psi]}, valid for z k R_S >> 1 and |Psi| < phi_M; eps = (R_M-R_S)/R_S, tau ~ minutes from totality/30.",
+        "Scales: L_source = z R_S tau (Eq. 21), L_Fresnel = sqrt(lambda z) (Eq. 22), L_peak = 2pi z R_S tau sqrt(6 a2) (Eq. 20), and L_parallel ~ z R_S sin(phi_S) along the bands.",
+        "Contrast is higher at short wavelength; spacing scales as sqrt(lambda) very near totality and is wavelength independent more than about 20 s away. Poor seeing favours visible bands; m^2 scales as sec(zeta)^(4/3).",
+        "Contributing turbulence is below 2 km; the summary says the tropopause has no impact until 2-3 s from totality, while Sect. 6 says a noticeable effect within 5-10 s.",
+        "Checked numerically here: Eq. 16 is right, but Eq. 13 as printed lacks a factor (R_M/R_S)^2 on the Moon term. For eps=0.05, tau=0.01 the printed form overestimates I_total 2.5 times; Fig. 5 matches the corrected form."
+      ],
+      "quote": "The turbulence mainly responsible for shadow bands is found to be below two kilometers in altitude.",
+      "bears_on": [
+        "H1",
+        "background"
+      ],
+      "direction": "mixed"
+    },
+    {
+      "id": "Codona1991",
+      "authors": "Codona, J.L. (as quoted by W.R. Corliss, Science Frontiers 77)",
+      "year": "1991",
+      "title": "The Enigma of Shadow Bands (opened only through the Science Frontiers summary 'Eclipse Shadow-band Anomalies')",
+      "venue": "Sky and Telescope 81, 482",
+      "url": "https://science-frontiers.com/sf077/sf077a04.htm",
+      "kind": "web_page",
+      "opened": "page",
+      "key_facts": [
+        "Summary page: spacing decreases to a few centimetres as totality approaches; turbulence tens or hundreds of feet above the ground is responsible.",
+        "Unexplained reports listed: superposed bands of different colours and speeds, and bands of giant size."
+      ],
+      "quote": "Shadow bands seem to move perpendicularly to their length, but this is only an illusion.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Marschall1984",
+      "authors": "Marschall, L.A.; Mahon, R.; Henry, R.C.",
+      "year": "1984",
+      "title": "Observations of shadow bands at the total solar eclipse of 16 February 1980",
+      "venue": "Applied Optics 23(23), 4390-4393",
+      "url": "https://doi.org/10.1364/AO.23.004390",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Spatially separated PIN diodes detected variations in a 1-500 Hz band in the half-minutes before and after totality.",
+        "Sharp drop-off above 50 Hz; spectrum similar to stellar scintillation, so consistent with an atmospheric origin.",
+        "Its 2-3% modulation is known here only from later papers that quote it [Madhani2020, Deskevich2026]."
+      ],
+      "quote": "Cross-correlations between the detector outputs are low, suggesting a short persistence time for the turbulent elements causing the patterns.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Quann1971",
+      "authors": "Quann, J.J.; Daly, C.J.",
+      "year": "1971",
+      "title": "The shadow band phenomenon (NASA TM X-626-71-189; later J. Atmos. Terr. Phys. 34, 577, 1972)",
+      "venue": "NASA Goddard Space Flight Center preprint",
+      "url": "https://ntrs.nasa.gov/api/citations/19710016278/downloads/19710016278.pdf",
+      "kind": "report",
+      "opened": "full_text",
+      "key_facts": [
+        "7 March 1970, Wallops Station, just outside totality: bands were tangent to the crescent and turned with it through almost 90 deg.",
+        "Two systems at once: 3 in (7.6 cm) spacing at 10 ft/s and 6 ft (1.8 m) spacing at 50 ft/s; the coarse one was more intense and lasted longer.",
+        "Geometric limits on layer height: below 500 ft for the fine bands and below 12,000 ft for the coarse ones.",
+        "Most energy at 1-25 Hz (range 1-50 Hz) with a -5/3 slope. Blue and UV cells responded earlier and longer than green-yellow; the infrared cell saw nothing. The authors blamed limb darkening."
+      ],
+      "quote": "The fact that there exist individual bands that move independently of each other nullifies the theory of single slit diffraction.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Hults1971",
+      "authors": "Hults, M.E.; Burgess, R.D.; Mitchell, D.A.; Warn, D.W.",
+      "year": "1971",
+      "title": "Visual, Photographic and Photoelectric Detection of Shadow Bands at the March 7, 1970, Solar Eclipse",
+      "venue": "Nature 231, 255-258",
+      "url": "https://doi.org/10.1038/231255a0",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Only the opening paragraph is free. Second-hand: spacings of 3-8 cm and 15-20 cm [Sretenovic2026]; bands rotated for observers off the centre line [Codona1986]; about 2 m/s and 10 cm at Greenville, i.e. about 20 Hz [Hults1973]."
+      ],
+      "quote": "the orientation of the bands was related to the shape of the shadow on the surface of the Earth, but many of the data were difficult to interpret",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Hults1973",
+      "authors": "Hults, M.E.; Warn, D.W.; Mitchell, D.A.; Barton, G.D.",
+      "year": "1973",
+      "title": "Optical, Radio and Temperature Observations at the 10 July 1972 and 30 June 1973 Total Solar Eclipses",
+      "venue": "Proceedings of the Indiana Academy of Science, pp. 371-381",
+      "url": "https://journals.indianapolis.iu.edu/index.php/ias/article/download/7919/8028/",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "1972: steady light fluctuation near 6 Hz, plus about 22 Hz between 50 s and 10 s before totality.",
+        "Two cells 30 cm apart showed no obvious correlation, so no speed could be derived.",
+        "Haze greatly reduces band visibility."
+      ],
+      "quote": "The bands were strongest in blue, weaker in red and weakest in green-yellow light.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Jones1994",
+      "authors": "Jones, B.W.; Jones, C.A.L.",
+      "year": "1994",
+      "title": "Shadow bands during the total solar eclipse of 11 July 1991",
+      "venue": "Journal of Atmospheric and Terrestrial Physics 56(12), 1535-1543",
+      "url": "http://bailer-jones.www3.mpia.de/shadband.html",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Two silicon photodiodes 100 mm apart, Baja California, Sun near the zenith.",
+        "About 0.04 W/m^2 peak to peak on 1-3 W/m^2; speed about 1.8 m/s; power spectra agree with Codona."
+      ],
+      "quote": "The cross-correlation function indicates that the shadow bands were moving at about 1.8 m/s perpendicular to their extent.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Jones1996",
+      "authors": "Jones, B.W.",
+      "year": "1996",
+      "title": "Shadow bands during the total solar eclipse of 3 November 1994",
+      "venue": "Journal of Atmospheric and Terrestrial Physics 58(12), 1309-1316",
+      "url": "https://doi.org/10.1016/0021-9169(95)00162-X",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Site 4500 m above sea level in northern Chile, Sun at 32.4 deg altitude: about 0.008 W/m^2 rms on 2-8 W/m^2; speed about 1.8 m/s.",
+        "Abstract read on the author's ScienceDirect listing."
+      ],
+      "quote": "The power spectral density functions are in accord with the shadow band theory of Codona (1986).",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Jones1999",
+      "authors": "Jones, B.W.",
+      "year": "1999",
+      "title": "Shadow bands during the total solar eclipse of 26 February 1998",
+      "venue": "Journal of Atmospheric and Solar-Terrestrial Physics 61(13), 965-974",
+      "url": "https://doi.org/10.1016/S1364-6826(99)00072-3",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Four photodiodes on a 105 mm square; power spectra broadly in accord with Codona.",
+        "Abstract read on the author's ScienceDirect listing."
+      ],
+      "quote": "This is also the case for the two earlier eclipses, but there are instructive differences between the three occasions.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Gladysz2005",
+      "authors": "Gladysz, S.; Redfern, M.; Jones, B.W.",
+      "year": "2005",
+      "title": "Shadow bands observed during the total solar eclipse of 4 December 2002, by high-resolution imaging",
+      "venue": "Journal of Atmospheric and Solar-Terrestrial Physics 67(10), 899-906",
+      "url": "https://doi.org/10.1016/j.jastp.2005.02.012",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "First analysis based on images rather than photometry (Botswana). The abstract gives no value for the inferred layer height.",
+        "The abstract mentions neither laser speckle nor infrasound."
+      ],
+      "quote": "The plots' shapes are in excellent agreement with those predicted by theory. From them, the height of the scattering layer producing shadow bands was inferred.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Strickling2001",
+      "authors": "Strickling, W.",
+      "year": "2001",
+      "title": "Shadow bands during a total solar eclipse",
+      "venue": "Personal web page with video analysis, 2001 and 2006 eclipses",
+      "url": "https://www.strickling.net/shadowbands.htm",
+      "kind": "web_page",
+      "opened": "page",
+      "key_facts": [
+        "21 June 2001, 487 m altitude: spacing fell from about 30 cm to about 10 cm before totality, and bands turned about 50 deg between second and third contact because the site was off the centre line.",
+        "States that similar bands are reported at sunrise or sunset behind ridges or linear clouds, a similar line-source geometry."
+      ],
+      "quote": "It was at the beginning of visibility appr. 30 cm and before the totality approx. 10 cm.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Firneis2006",
+      "authors": "Firneis, M.G.; Marx, P.C.; Leitner, J.J.",
+      "year": "2006",
+      "title": "Time-Frequency Analysis of Shadow Bands During Recent Solar Eclipses",
+      "venue": "COSPAR 2006 abstract 02302",
+      "url": "https://meetings.copernicus.org/www.cosis.net/abstracts/COSPAR2006/02302/COSPAR2006-A-02302.pdf",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "1999 Austria: 20 cm before and 25 cm after totality. 2001 Lusaka: 5 cm before and 10 cm after; attributed to different layer heights.",
+        "Aircraft at 12,600 m, annular eclipse of 31 May 2003, 3 cm radio wavelength: contrast only 0.5%; a 20-120 m wavelength was inferred with simulated data."
+      ],
+      "quote": "a wavelength of the phenomenon of 20 cm before totality and 25 cm after totality was determined",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Zhan2021",
+      "authors": "Zhan, H.; Voelz, D.G.",
+      "year": "2021",
+      "title": "Modeling solar eclipse shadow bands using wave optics simulation through distributed turbulence",
+      "venue": "Applied Optics 60(27), 8426-8434",
+      "url": "https://doi.org/10.1364/AO.431996",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Independent wave-optics simulation: crescent source, turbulent phase screens, ground intensity.",
+        "Pattern structure, evolution and height contributions agree with Codona, who places the relevant turbulence in the bottom 2-3 km."
+      ],
+      "quote": "excellent correspondence is found with the theory",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Schmiegelow2022",
+      "authors": "Schmiegelow, C.T.; Drechsler, M.; Filgueira, L.E.; Nunez Barreto, N.A.; Meconi, F.",
+      "year": "2022",
+      "title": "Observation of atmospheric scintillation during the 2020 total eclipse in northern Patagonia",
+      "venue": "Papers in Physics 14, 140013",
+      "url": "https://doi.org/10.4279/PIP.140013",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Ground photodiodes of the model used in 2017 saw noise rise at least tenfold within +-200 s of totality, with no coherent 4.5 Hz signal.",
+        "Power-law spectra with exponents about -1 to -1.8 (1-100 Hz fit). Wind gusts exceeded 60 km/h and no bands were seen by eye or camera."
+      ],
+      "quote": "The signals observed were all of chaotic nature, and no leading tone in the low frequency range was detected.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Madhani2020",
+      "authors": "Madhani, J.P.; Chu, G.E.; Vazquez Gomez, C.; Bartel, S.; Clark, R.J.; Coban, L.W.; Hartman, M.; Potosky, E.M.; Rao, S.M.; Turnshek, D.A.",
+      "year": "2020",
+      "title": "Observation of Eclipse Shadow Bands Using High Altitude Balloon and Ground-Based Photodiode Arrays",
+      "venue": "Journal of Atmospheric and Solar-Terrestrial Physics 211, 105420",
+      "url": "https://arxiv.org/abs/1911.05841",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "21 Aug 2017, Tennessee: about 4.5 Hz in all 20 diodes, on the ground and at 25 km, coherent over more than 10 cm, fading in totality. The authors could not reproduce it as an electronic artefact.",
+        "Chaotic 5-30 Hz signals appeared only on the ground, were mostly uncorrelated over 10 cm, and fit scintillation.",
+        "Ground video: spacing about 13 cm (10-15 cm), bands roughly parallel to the crescent. The 59 cm/s speed assumes the 4.5 Hz signal is the band passage rate. No strong colour dependence."
+      ],
+      "quote": "This signal cannot be due to atmospheric scintillation and we ran a check to make sure this signal is not an artifact of our electronics.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "mixed"
+    },
+    {
+      "id": "Deskevich2026",
+      "authors": "Deskevich, G.; Bach, N.; Borysiak, K.; Clark, R.J.; Coban, L.W.; et al.; Turnshek, D.A.",
+      "year": "2026",
+      "title": "An Eclipse-Ballooning Study of Shadow Bands During the April 2024 Total Eclipse",
+      "venue": "arXiv:2601.13335v3 (preprint)",
+      "url": "https://arxiv.org/abs/2601.13335",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "8 April 2024: no 4.5 Hz or other persistent narrow-band signal at 20 and 25 km (Texas) or 3.6 km (aircraft, Vermont).",
+        "Injected 4.5 Hz signals were recovered at 0.0030 and 0.0009 V and were marginal at 0.0003 V, where 1% modulation is about 0.01 V.",
+        "Clouds made the Texas ground data unusable, so it does not test ground bands. A New Brunswick ground video gave 2.7 +- 0.26 Hz.",
+        "The test targets persistent narrow-band signals, not broadband scintillation."
+      ],
+      "quote": "the 2024 results do not support the presence of a persistent above-PBL photodiode signature comparable to the 4.5 Hz signal reported during the 2017 eclipse-ballooning study",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Conti2026",
+      "authors": "Conti, J.P.",
+      "year": "2026",
+      "title": "A Quantitative Image-Processing Framework for Eclipse Shadow Band Analysis",
+      "venue": "arXiv:2605.09621 (preprint, independent researcher)",
+      "url": "https://arxiv.org/abs/2605.09621",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Video from 2019 (Argentina, low Sun) and 2024 (Magog, Canada): band speeds about 4 and 7 m/s; power at higher spatial frequency rises towards second contact, as Codona predicts.",
+        "Two band systems at different angles were present at once in 2019, possibly from different layers."
+      ],
+      "quote": "This study found that eclipse shadow band orientation can rotate by up to 50° from a single observation location over the course of minutes.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Sretenovic2026",
+      "authors": "Sretenovic, B.",
+      "year": "2026",
+      "title": "The Optics of Shadow Bands",
+      "venue": "arXiv:2606.28366v3 (preprint, independent researcher)",
+      "url": "https://arxiv.org/abs/2606.28366",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Alternative theory: interference between the photospheric sliver and the chromosphere, spacing lambda z/d, about 4 cm at 5 s and about 10 cm at totality.",
+        "Inference: the same formula with its Table 1 gives about 5 mm at 1 min and 2 mm at 3 min, against observed decimetre spacings. It also treats mutually incoherent parts of the Sun as a coherent double slit."
+      ],
+      "quote": "the Sun's extended structure produces a celestial analog of Young's double-slit experiment, generating an interference and fringes on the ground",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Rotch1908",
+      "authors": "Rotch, A.L.",
+      "year": "1908",
+      "title": "The Eclipse Shadow-Bands",
+      "venue": "Annals of the Astronomical Observatory of Harvard College 58, 217-222",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1908AnHar..58..217R",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Burgos, 30 Aug 1905: bands seen from a balloon at 3800 m, finer than on the ground, moving 1.5 m/s. Rotch concluded they formed above 4000 m.",
+        "Ground: widths 1-10 cm, spacing 3-25 cm. Motion generally followed the surface wind and was much slower than the Moon's shadow, which rules out fringes bordering the shadow.",
+        "In 1893 bands were weaker on a hill than on the plain some hundred metres lower, pointing to the air between.",
+        "Similar undulations appear when the first rays of the Sun, rising behind an object, enter a room."
+      ],
+      "quote": "In one of the balloons the bands were more clearly seen at the height of 3800 metres than on the ground, and were much finer (0.6 to 0.8 cm.) and nearer together (1.2 to 1.6 cm.)",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Ryves1927",
+      "authors": "Ryves, P.M.",
+      "year": "1927",
+      "title": "Note on the Shadow-Bands",
+      "venue": "Monthly Notices of the Royal Astronomical Society 87, 645-646",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1927MNRAS..87..645R",
+      "kind": "paper",
+      "opened": "page",
+      "key_facts": [
+        "Early statement of the line-source filter: a point source (Venus, arc lamp, distant searchlight) gives mottling, an elongated source gives bands."
+      ],
+      "quote": "in this case the source of light, though very small in one direction, is of appreciable length in the direction of its major axis",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Feldman1938",
+      "authors": "Feldman, R.L.",
+      "year": "1938",
+      "title": "Shadow Bands, Part I",
+      "venue": "Popular Astronomy 46, 187-200",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1938PA.....46..187F",
+      "kind": "paper",
+      "opened": "page",
+      "key_facts": [
+        "Pages 187-188 and 197-200 read. Compiles direction reports and argues for a diffraction origin against refraction.",
+        "The tangential orientation he stresses also follows from the crescent filter in scintillation theory [Codona1986]."
+      ],
+      "quote": "the shadow bands are in every case where carefully observed, parallel to the nearest edge of the shadow and consequently a portion of a complete ring of bands",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Gaviola1948",
+      "authors": "Gaviola, E.",
+      "year": "1948",
+      "title": "On Shadow Bands at Total Eclipses of the Sun",
+      "venue": "Popular Astronomy 56, 353-359",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1948PA.....56..353G",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Compilation: spacings of 66 to 7 cm, shortest and with best contrast immediately around totality.",
+        "Bands photographed by starlight on a 60-inch mirror: 6-9 cm systems, plus others of 18-90 cm, up to three at once.",
+        "Attributed to waves on inversion layers. A band system casts a visible shadow only if L > d sin(alpha), a geometric form of the source filter.",
+        "10 cm bands seen 2 min from totality imply layers below about 300 m."
+      ],
+      "quote": "Most of the time only an irregular \"boiling\" of the light can be observed. The pictures shown have been selected among many more taken because they show some regular band structure.",
+      "bears_on": [
+        "H1",
+        "background"
+      ],
+      "direction": "mixed"
+    },
+    {
+      "id": "Gaviola1949",
+      "authors": "Gaviola, E.",
+      "year": "1949",
+      "title": "On seeing, fine structure of stellar images, and inversion layer spectra",
+      "venue": "Astronomical Journal 54, 155-160",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1949AJ.....54..155G",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Bright stars were shot across a plate at 20-26 cm/s (f = 3150 cm): a point source recorded as a streak. Images danced and pulsated with diameters of 2-5 arcsec.",
+        "For an aperture smaller than half the wave length and a layer well inside its focal distance, he expects dancing of a fine image with little or no scintillation.",
+        "The regular shadow patterns shown were chosen from ten times as many pictures.",
+        "Mechanical example: on a double-star plate the drive's 'sudden push produced oscillations in declination'."
+      ],
+      "quote": "Any particular fine-structure configuration lasts only from thousandths to hundredths of a second.",
+      "bears_on": [
+        "H1",
+        "H2"
+      ],
+      "direction": "mixed"
+    },
+    {
+      "id": "BBC2008",
+      "authors": "BBC News (reporting S. Eves and B.W. Jones)",
+      "year": "2008",
+      "title": "Sound 'cause of shadow spectacle'",
+      "venue": "BBC News, 21 May 2008",
+      "url": "http://news.bbc.co.uk/2/hi/science/nature/7347180.stm",
+      "kind": "web_page",
+      "opened": "page",
+      "key_facts": [
+        "Stuart Eves (the name is Eves, not Eaves) proposed that supersonic shadow cooling creates an infrasound front that refracts light.",
+        "Barrie Jones objected on speed grounds and said the accepted theory works."
+      ],
+      "quote": "Infrasonic waves in the atmosphere would move at the speed of sound, which would be something like 400m/s. Shadow bands move at wind speed, so they can be anything from stationary to a few metres per second.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Jones1999b",
+      "authors": "Jones, B.W.",
+      "year": "1999",
+      "title": "A search for atmospheric pressure waves from the total solar eclipse of 9 March 1997",
+      "venue": "Journal of Atmospheric and Solar-Terrestrial Physics 61(14)",
+      "url": "https://www.sciencedirect.com/author/7404958328/barrie-w-jones",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Three microbarometers in south-east England found no eclipse pressure wave.",
+        "An earlier paper on the 22 July 1990 eclipse (Jones and Lambourne 1992, abstract on the same page) reported a possible wave of order 30 Pa lasting about 2 h, far slower than shadow bands."
+      ],
+      "quote": "Though no pressure waves of eclipse origin have been identified, useful upper limits to wave amplitudes are established.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Georgobiani1995",
+      "authors": "Georgobiani, D.; Kuhn, J.R.; Beckers, J.M.",
+      "year": "1995",
+      "title": "Using eclipse observations to test scintillation models",
+      "venue": "Solar Physics 156, 1-5",
+      "url": "https://doi.org/10.1007/BF00669570",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "sigma^2 = C * integral of k^(1/3) G(k) d2k, where G is the normalised power spectrum of the eclipsed solar image, i.e. the source shape is the filter.",
+        "Annular eclipse of 10 May 1994, 1.7 cm aperture, 667 nm: variance rises near second contact broadly as modelled, but the model is incomplete.",
+        "Transparency fluctuations are excluded, because they would fall towards contact."
+      ],
+      "quote": "The increase in variance near second contact is more rapid in the data than the model",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Beckers1993",
+      "authors": "Beckers, J.M.",
+      "year": "1993",
+      "title": "On the relation between scintillation and seeing observations of extended objects",
+      "venue": "Solar Physics 145, 399-402",
+      "url": "https://doi.org/10.1007/BF00690665",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "The aperture is replaced by the cone width D(xi) = d + Omega*xi, giving sigma_I^2 ~ 20 Omega^(-7/3) cos(zeta)^(-2/3) * integral of h^(-1/3) Cn2 dh for the Sun.",
+        "For stars the h exponent is 5/6 (small aperture) or 2 (large aperture).",
+        "Image motion: sigma_m^2 = 0.35 lambda^2 D^(-1/3) r0^(-5/3) = 5.82 D^(-1/3) sec(zeta) * integral of Cn2 dh, with no height weighting.",
+        "Seykora (1993) found a 0.95 correlation between solar scintillation and limb motion."
+      ],
+      "quote": "lower layers in the atmosphere are given a higher weight in their scintillation contribution, opposite to the case of stellar observations",
+      "bears_on": [
+        "H1",
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Beckers2001",
+      "authors": "Beckers, J.M.",
+      "year": "2001",
+      "title": "A Seeing Monitor for Solar and Other Extended Object Observations",
+      "venue": "Experimental Astronomy 12, 1",
+      "url": "https://doi.org/10.1023/A:1015712720291",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "SHABAR (shadow band ranger): six linear scintillometers plus a solar image-motion monitor separate ground-layer from free-atmosphere seeing; usable on the Moon and planets."
+      ],
+      "quote": "is determined for heights corresponding to the first ∼500 m along the line-of-sight",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "SocasNavarro2005",
+      "authors": "Socas-Navarro, H.; Beckers, J.; Brandt, P.; et al.",
+      "year": "2005",
+      "title": "Solar Site Survey for the Advanced Technology Solar Telescope. I. Analysis of the Seeing Data",
+      "venue": "Publications of the Astronomical Society of the Pacific 117, 1296-1305",
+      "url": "https://arxiv.org/abs/astro-ph/0508690",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Kernel for a disk: B(d) = 0.38 * integral of W Cn2 dh, W = 32 pi h^2 sec^3(z)/(a+alpha h sec z)^(7/3) * Q(s), s = d/(a+alpha h sec z), Q(s) = integral of J1(pi f)^2 J0(2 pi f s) f^(-2/3) df.",
+        "Image motion often exceeded what the scintillation predicted ('missing scintillation'); a finite outer scale, wind filtering or high-altitude seeing are suggested."
+      ],
+      "quote": "source of image degradation that does not produce scintillation",
+      "bears_on": [
+        "H1",
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Tokovinin2006",
+      "authors": "Tokovinin, A.",
+      "year": "2006",
+      "title": "A concept of Lunar Scintillometer (LuSci)",
+      "venue": "CTIO internal note, 4 October 2006",
+      "url": "http://www.ctio.noirlab.edu/~atokovin/profiler/lusci3.pdf",
+      "kind": "report",
+      "opened": "full_text",
+      "key_facts": [
+        "For the full Moon the weighting function peaks near z ~ 600 r (r = detector baseline), then falls as z^(-1/3), faster once the beam footprint exceeds the outer scale (about 1 km and above)."
+      ],
+      "quote": "as a purely geometric-optics effect (no dependence on wavelength or saturation)",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Tokovinin2007",
+      "authors": "Tokovinin, A.",
+      "year": "2007",
+      "title": "Turbulence profiles from the scintillation of stars, planets, and Moon",
+      "venue": "Workshop on Astronomical Site Evaluation, RevMexAA (Serie de Conferencias) 31",
+      "url": "https://www.ctio.noirlab.edu/~atokovin/papers/scint.pdf",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Star: spectrum f^(-11/3) sin^2(pi lambda z f^2) rises as f^(1/3) at low frequency (nearly white curvature) and has its first maximum near the inverse Fresnel radius, so it is band-limited.",
+        "Extended source: multiply by the filter of a circle of diameter theta*z. Planet weighting functions peak at z ~ D/theta, within the first kilometre.",
+        "At height h, lenses of size about theta*h contribute most."
+      ],
+      "quote": "the scintillation is weakened, being produced only by large lenses. This is the regime where geometric optics is applicable, so such scintillation is achromatic",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Hickson2020",
+      "authors": "Hickson, P.; Feng, L.; Hellemeier, J.A.; Shen, Z.; et al.",
+      "year": "2020",
+      "title": "Optical turbulence at Ali, China - Results from the first year of lunar scintillometer observations",
+      "venue": "Monthly Notices of the Royal Astronomical Society (arXiv:1910.02128)",
+      "url": "https://arxiv.org/abs/1910.02128",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "General filter for any source shape: W(r,z) = [Gamma(8/3) sin(pi/3) z^2/2pi] * integral d2k k^(1/3) exp(i k.r) F_L F_k F_Omega F_D.",
+        "F_L = [1+(2pi/k L0)^2]^(-11/6); F_k = sinc^2(z k^2/2pi k0); F_Omega = |integral d2x I(x/z) exp(-i k.x)|^2, the source filter, into which a crescent can be inserted directly.",
+        "Useful range is about 1 km for the full Moon and beyond 10 km for a thin crescent (phase angle 150 deg)."
+      ],
+      "quote": "The scintillation increases greatly for thin crescent phases, and the range of sensitivity increases by more than an order of magnitude compared to the full moon.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Young1969",
+      "authors": "Young, A.T.",
+      "year": "1969",
+      "title": "Photometric Error Analysis. VIII. The Temporal Power Spectrum of Scintillation",
+      "venue": "Applied Optics 8(5), 869-885",
+      "url": "https://opg.optica.org/ao/abstract.cfm?uri=ao-8-5-869",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Extends scintillation theory to planets; telescopic scintillation comes from the whole atmosphere, with a turbulent scale height near 8 km."
+      ],
+      "quote": "The twinkling seen with the naked eye arises within 1 km of the ground and is more closely related to telescopic seeing than to telescopic scintillation.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Young1970",
+      "authors": "Young, A.T.",
+      "year": "1970",
+      "title": "Shadow Bands and the March Solar Eclipse, I and II",
+      "venue": "Sky and Telescope 39, 176 and 40, 242",
+      "url": "no accessible page found; cited in Codona 1986",
+      "kind": "paper",
+      "opened": "not_opened",
+      "key_facts": [
+        "According to Codona1986: part I conjectured that the Moon's shadow might increase turbulence through cooling; part II reported higher contrast at short wavelengths and band width increasing with wavelength near totality."
+      ],
+      "quote": "",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Burgess1969",
+      "authors": "Burgess, R.D.; Hults, M.E.",
+      "year": "1969",
+      "title": "A Shadow Bands Experiment",
+      "venue": "Sky and Telescope, August 1969, p. 95",
+      "url": "no accessible page found; cited in Quann and Daly 1971",
+      "kind": "paper",
+      "opened": "not_opened",
+      "key_facts": [
+        "Cited by Quann1971 for the debate over whether bands are atmospheric or single-slit diffraction."
+      ],
+      "quote": "",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Dravins1997",
+      "authors": "Dravins, D.; Lindegren, L.; Mezey, E.; Young, A.T.",
+      "year": "1997",
+      "title": "Atmospheric Intensity Scintillation of Stars. I. Statistical Distributions and Temporal Properties",
+      "venue": "Publications of the Astronomical Society of the Pacific 109, 173-207",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1997PASP..109..173D",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Anticorrelation dips at delays near 10 ms, often in good summer conditions and never in winter; attributed to a single dominant wind layer, smeared out by wind shear otherwise.",
+        "Roddier's theory for a 10 km layer gives a dip at about 8 cm, i.e. 8 ms at 10 m/s.",
+        "Eclipse bands are elongated because of the crescent; star patterns are statistically isotropic.",
+        "Naked-eye twinkling (5 mm aperture, below about 15 Hz) comes mostly from within 1 km of the ground."
+      ],
+      "quote": "sufficiently regular and long-lived to preserve a pattern of alternating brighter and darker structures in the [one-dimensional] autocovariance function",
+      "bears_on": [
+        "H1",
+        "background"
+      ],
+      "direction": "mixed"
+    },
+    {
+      "id": "Hosfeld1955",
+      "authors": "Hosfeld, R.",
+      "year": "1955",
+      "title": "Scintillation, stellar shadow bands and winds aloft",
+      "venue": "Astronomical Journal 60, 164 (abstract)",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1955AJ.....60Q.164H",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Star shadow patterns were elongated along the 700 mb wind, contrary to the isotropy stated by Codona1986 and Dravins1997; motion blur contributes."
+      ],
+      "quote": "Photographs of the Perkins Observatory 69-inch telescope mirror with exposure times from 1/100 to 1/20 of a second show streaks whose lengths increase with increasing exposure time.",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Osborn2015",
+      "authors": "Osborn, J.; Foehring, D.; Dhillon, V.S.; Wilson, R.W.",
+      "year": "2015",
+      "title": "Atmospheric scintillation in astronomical photometry",
+      "venue": "Monthly Notices of the Royal Astronomical Society 452, 1707-1716",
+      "url": "https://arxiv.org/abs/1506.06921",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Image displacement is a first-order effect of local wavefront tilt, dominated by the strongest layer, often near the ground; scintillation is dominated by high layers.",
+        "Speckle size is the Fresnel radius sqrt(lambda z): about 7 cm for 10 km at 500 nm, whatever the turbulence strength."
+      ],
+      "quote": "Scintillation is a second order effect as it is caused by the second derivative or curvature of the wavefront.",
+      "bears_on": [
+        "H1",
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Tokovinin2023",
+      "authors": "Tokovinin, A.",
+      "year": "2023",
+      "title": "The Elusive Nature of \"Seeing\"",
+      "venue": "Atmosphere 14(11), 1694",
+      "url": "https://doi.org/10.3390/atmos14111694",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Distortions up to about 1000 D in size still contribute to the tilt variance of a telescope of diameter D.",
+        "The strongest turbulence is usually at low altitude and produces negligible scintillation.",
+        "Random tilt from wind shake or tracking is a major problem for small portable instruments (relevant to H2).",
+        "Near-ground index fluctuations can be non-turbulent, for example from gravity waves or quasi-laminar flow with temperature gradients (relevant to coherent-wave versions of H1)."
+      ],
+      "quote": "Absolute tilts are sensitive to large scales, differential tilts sense a narrow range around 0.1 m, and scintillation probes even smaller scales where the propagation effects become important",
+      "bears_on": [
+        "H1",
+        "H2"
+      ],
+      "direction": "mixed"
+    },
+    {
+      "id": "Conan1995",
+      "authors": "Conan, J.-M.; Rousset, G.; Madec, P.-Y.",
+      "year": "1995",
+      "title": "Wave-front temporal spectra in high-resolution imaging through turbulence",
+      "venue": "Journal of the Optical Society of America A 12(7), 1559-1570",
+      "url": "https://doi.org/10.1364/JOSAA.12.001559",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Independent support for the curvature/slope contrast: slope (Shack-Hartmann) signals keep low temporal frequencies that curvature signals suppress."
+      ],
+      "quote": "The curvature sensor is shown to be much less sensitive than the Shack–Hartmann sensor to the low temporal frequencies.",
+      "bears_on": [
+        "H1",
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "Land1954",
+      "authors": "Land, G.",
+      "year": "1954",
+      "title": "Anomalies in Atmospheric Refraction",
+      "venue": "Astronomical Journal 59, 19-26",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1954AJ.....59...19L",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "21 star trails show slow transverse oscillations with a mean peak interval of 1.0 min; average deviation 0.11 arcsec reduced to the zenith, growing about as sec z.",
+        "Six of 21 trails exceed 1 arcsec total range. Faster oscillations of order 1 s are superposed.",
+        "Van Woerkom's analysis: the curves show the features of oscillations but are compatible with a Markoff or moving-average random process.",
+        "Hitting the telescope tube gave quickly damped vibrations, unlike the atmospheric oscillations."
+      ],
+      "quote": "Series generated by these processes have no period in the strict sense. However, there is a unimodal distribution of the distances between the peaks.",
+      "bears_on": [
+        "H1",
+        "H2"
+      ],
+      "direction": "mixed"
+    },
+    {
+      "id": "Schlesinger1927",
+      "authors": "Schlesinger, F.",
+      "year": "1927",
+      "title": "Some Aspects of Astronomical Photography of Precision (George Darwin Lecture)",
+      "venue": "Monthly Notices of the Royal Astronomical Society 87, 506",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1927MNRAS..87..506S",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "A 3-min star trail wandered by up to 0.4-0.5 arcsec; two stars 20 arcmin apart moved almost identically.",
+        "The slow fluctuations are present to about the same extent in good and bad seeing."
+      ],
+      "quote": "they have a period that is roughly of the order of a minute of time, and an amplitude that is about a second of arc",
+      "bears_on": [
+        "H1"
+      ],
+      "direction": "mixed"
+    },
+    {
+      "id": "Lambeck1968",
+      "authors": "Lambeck, K.",
+      "year": "1968",
+      "title": "Effect of random atmospheric refraction on optical satellite observations (cover title: Irregular atmospheric effects on satellite observations)",
+      "venue": "Smithsonian Astrophysical Observatory Special Report 269",
+      "url": "https://ntrs.nasa.gov/api/citations/19680020234/downloads/19680020234.pdf",
+      "kind": "report",
+      "opened": "full_text",
+      "key_facts": [
+        "Average image motion for a flashing satellite: about 0.7 arcsec (Baker-Nunn camera) and about 1.2 arcsec (K-50, 200 mm aperture).",
+        "Slow wandering (0.3-0.5 arcsec, about 1 min) can displace a satellite trail systematically; air masses about 50 m across are suggested for it, and about 10-20 cm for the rapid motion.",
+        "Residuals of satellite-trail breaks with a 300 mm lens imply about 1.3 arcsec across and 1.8 arcsec along track."
+      ],
+      "quote": "displacements in the satellite image - both along track and across track - may occur because of the much faster velocity of this object",
+      "bears_on": [
+        "H1"
+      ],
+      "direction": "mixed"
+    },
+    {
+      "id": "Taylor2013",
+      "authors": "Taylor, M.S.; McGraw, J.T.; Zimmer, P.C.; Pier, J.R.",
+      "year": "2013",
+      "title": "On the source of astrometric anomalous refraction",
+      "venue": "Astronomical Journal 145, 82",
+      "url": "https://doi.org/10.1088/0004-6256/145/3/82",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Ubiquitous whole-field image motion of several tenths of an arcsecond on time scales of about 10 min in drift-scan data; relevant to long satellite-trail exposures."
+      ],
+      "quote": "a low-frequency, large angular scale (∼2°) motion of the entire image plane with respect to the celestial coordinate system",
+      "bears_on": [
+        "H1",
+        "background"
+      ],
+      "direction": "mixed"
+    },
+    {
+      "id": "Telepun2019",
+      "authors": "Telepun, G.; Gallagher, D.; Adams, M.; Stahl, H.P.",
+      "year": "2019",
+      "title": "Qualitative Shadow Band Observations from Three Sites in the Southeast",
+      "venue": "ASP Conference Series 516, 437",
+      "url": "https://ui.adsabs.harvard.edu/abs/2019ASPC..516..437T/abstract",
+      "kind": "paper",
+      "opened": "snippet_only",
+      "key_facts": [
+        "Search snippet only: 2017 bands filmed at three sites within 176 miles moved differently, attributed to atmospheric effects."
+      ],
+      "quote": "",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    },
+    {
+      "id": "CNN2026",
+      "authors": "Hunt, K.",
+      "year": "2026",
+      "title": "An eerie phenomenon occurs around eclipse totality. Scientists are trying to unravel the mystery",
+      "venue": "CNN, 8 August 2026",
+      "url": "https://edition.cnn.com/2026/08/08/science/shadow-bands-total-solar-eclipse",
+      "kind": "web_page",
+      "opened": "page",
+      "key_facts": [
+        "Written before the 12 August 2026 eclipse: one ground sensor planned at Leon, Spain, and a citizen video project; no results."
+      ],
+      "quote": "At best, Turnshek said he hopes to detect and capture video of the shadow bands",
+      "bears_on": [
+        "background"
+      ],
+      "direction": "neutral"
+    }
+  ],
+  "numbers": [
+    {
+      "quantity": "Band spacing, evolution before totality",
+      "value": "about 30 cm falling to about 10 cm",
+      "conditions": "Video of a 1.4 x 2.4 m cloth, 21 June 2001, 487 m altitude",
+      "source_id": "Strickling2001"
+    },
+    {
+      "quantity": "Band spacing, range in older reports",
+      "value": "66 to 7 cm, shortest next to totality",
+      "conditions": "Compilation of eclipse reports",
+      "source_id": "Gaviola1948"
+    },
+    {
+      "quantity": "Band spacing, ground and balloon in 1905",
+      "value": "3-25 cm on the ground; 1.2-1.6 cm at 3800 m",
+      "conditions": "Visual, 30 August 1905; the balloon bands moved at 1.5 m/s",
+      "source_id": "Rotch1908"
+    },
+    {
+      "quantity": "Band spacing, two systems at once",
+      "value": "7.6 cm at 3.0 m/s and 1.8 m at 15 m/s",
+      "conditions": "Visual, 7 March 1970; converted from 3 in, 10 ft/s, 6 ft and 50 ft/s",
+      "source_id": "Quann1971"
+    },
+    {
+      "quantity": "Band spacing, 2017",
+      "value": "13 cm (10-15 cm)",
+      "conditions": "Ground video, Tennessee",
+      "source_id": "Madhani2020"
+    },
+    {
+      "quantity": "Band spacing, 1999 and 2001",
+      "value": "20 cm before and 25 cm after; 5 cm before and 10 cm after",
+      "conditions": "Rectified video, Austria 1999 and Lusaka 2001",
+      "source_id": "Firneis2006"
+    },
+    {
+      "quantity": "Theoretical source scale L_source = z R_S tau",
+      "value": "about 30 cm",
+      "conditions": "Screen at 1 km, 2 min from totality; decreases linearly with time to totality",
+      "source_id": "Codona1986"
+    },
+    {
+      "quantity": "Theoretical Fresnel scale sqrt(lambda z)",
+      "value": "about 2.5 cm at 1 km",
+      "conditions": "Visible light; same formula gives 7-8 cm at 10 km",
+      "source_id": "Codona1986"
+    },
+    {
+      "quantity": "Common contrast",
+      "value": "2-3%",
+      "conditions": "Near totality; the same range is quoted from Marschall 1984 by Madhani2020 and Deskevich2026",
+      "source_id": "Codona1986"
+    },
+    {
+      "quantity": "Theoretical rms contrast",
+      "value": "about 2.6% at tau = 0.002 (3.6 s); about 1.3% at tau = 0.01 (18 s)",
+      "conditions": "600 nm, eps = 0.05, Sun at zenith, modified Hufnagel profile; read by eye from Fig. 13 (m^2), reading error about 10%",
+      "source_id": "Codona1986"
+    },
+    {
+      "quantity": "Measured peak-to-peak modulation, 1991",
+      "value": "0.04 W/m^2 on 1-3 W/m^2, i.e. 1.3-4%",
+      "conditions": "Sun near zenith, Baja California; the ratio is my arithmetic",
+      "source_id": "Jones1994"
+    },
+    {
+      "quantity": "Measured rms modulation, 1994",
+      "value": "0.008 W/m^2 on 2-8 W/m^2, i.e. 0.1-0.4%",
+      "conditions": "4500 m altitude, Sun at 32.4 deg; the ratio is my arithmetic",
+      "source_id": "Jones1996"
+    },
+    {
+      "quantity": "Scintillation index near second contact, annular eclipse",
+      "value": "rises from about 0.5e-6 to about 1.5e-6",
+      "conditions": "10 May 1994, 1.7 cm aperture, 667 nm; read by eye from Fig. 2",
+      "source_id": "Georgobiani1995"
+    },
+    {
+      "quantity": "Band drift speed, photodiode correlation",
+      "value": "about 1.8 m/s in both 1991 and 1994",
+      "conditions": "Two diodes 100 mm apart",
+      "source_id": "Jones1996"
+    },
+    {
+      "quantity": "Band drift speed, video",
+      "value": "about 4 m/s (2019) and about 7 m/s (2024)",
+      "conditions": "Rodeo, Argentina and Magog, Canada; preprint",
+      "source_id": "Conti2026"
+    },
+    {
+      "quantity": "Band rotation",
+      "value": "almost 90 deg",
+      "conditions": "18:36-18:39 UT, 7 March 1970, just outside totality; equal to the crescent rotation",
+      "source_id": "Quann1971"
+    },
+    {
+      "quantity": "Typical low-altitude scattering distance",
+      "value": "about 1 km at 3.6 s from totality, about 0.1 km at 3 min",
+      "conditions": "Sun at zenith, eps = 0.05; read by eye from Fig. 14a",
+      "source_id": "Codona1986"
+    },
+    {
+      "quantity": "Temporal frequency content",
+      "value": "sharp drop above 50 Hz",
+      "conditions": "1-500 Hz band, 16 February 1980",
+      "source_id": "Marschall1984"
+    },
+    {
+      "quantity": "Dominant frequencies, 1972",
+      "value": "about 6 Hz throughout; about 22 Hz from 50 to 10 s before totality",
+      "conditions": "Eight-channel filter bank, 2-28 Hz, Nova Scotia",
+      "source_id": "Hults1973"
+    },
+    {
+      "quantity": "Persistent frequency, 2017",
+      "value": "about 4.5 Hz",
+      "conditions": "25 km altitude and ground, 600 Hz sampling; not reproduced since",
+      "source_id": "Madhani2020"
+    },
+    {
+      "quantity": "Dominant video frequency, 2024",
+      "value": "2.7 +- 0.26 Hz",
+      "conditions": "Ground video on snow, New Brunswick",
+      "source_id": "Deskevich2026"
+    },
+    {
+      "quantity": "Temporal spectrum slopes in theory",
+      "value": "f^(-5/3) between v/L_source and v/L_Fresnel; f^(-17/3) above v/L_Fresnel",
+      "conditions": "Thin screen; bend near 30 Hz corresponds to about 1 m/s in the 1980 data",
+      "source_id": "Codona1986"
+    },
+    {
+      "quantity": "Height weighting exponents",
+      "value": "star scintillation h^(5/6) or h^2; Sun h^(-1/3); image motion h^0",
+      "conditions": "Kolmogorov turbulence, weak scintillation; small or large aperture for the star",
+      "source_id": "Beckers1993"
+    },
+    {
+      "quantity": "Useful range of lunar scintillation",
+      "value": "about 1 km (full Moon); more than 10 km (thin crescent)",
+      "conditions": "Phase angle 0 and 150 deg, outer scale 20 m",
+      "source_id": "Hickson2020"
+    },
+    {
+      "quantity": "Full-Moon irradiance fluctuation",
+      "value": "about 0.5e-3 (scintillation index about 1e-7)",
+      "conditions": "Good astronomical site",
+      "source_id": "Hickson2020"
+    },
+    {
+      "quantity": "Anticorrelation dip in starlight",
+      "value": "delay about 10 ms measured; about 8 cm in theory",
+      "conditions": "La Palma, small apertures, good summer nights only; theory for a 10 km layer",
+      "source_id": "Dravins1997"
+    },
+    {
+      "quantity": "Slow star-trail oscillation",
+      "value": "mean peak interval 1.0 min; average deviation 0.13-0.28 arcsec; mean range 0.38-0.86 arcsec",
+      "conditions": "21 trails, zenith distance 20-56 deg",
+      "source_id": "Land1954"
+    },
+    {
+      "quantity": "Image motion of satellite flashes",
+      "value": "about 0.7 arcsec (Baker-Nunn); about 1.2 arcsec (200 mm aperture)",
+      "conditions": "Average seeing, empirical fit with about 25% scatter",
+      "source_id": "Lambeck1968"
+    },
+    {
+      "quantity": "Lifetime of image fine structure in star streaks",
+      "value": "0.001-0.03 s",
+      "conditions": "1.5 m reflector, star moved at 20-26 cm/s in the focal plane, 0.36-0.47 deg/s by my arithmetic",
+      "source_id": "Gaviola1949"
+    },
+    {
+      "quantity": "INFERENCE: angle-of-arrival rms for the project lenses",
+      "value": "0.65, 1.2, 2.5, 4.4 arcsec (71 mm aperture); 0.92, 1.6, 3.5, 6.3 arcsec (8.6 mm)",
+      "conditions": "Beckers 1993 Eq. 4, one axis, 500 nm, line-of-sight r0 = 10, 5, 2, 1 cm; pixels are 17 and 55 arcsec. An rms of one pixel would need r0 of about 2.0 mm and 0.7 mm, i.e. star images about 50 and 140 arcsec wide",
+      "source_id": "own_inference"
+    },
+    {
+      "quantity": "INFERENCE: turbulence scale sampled by a wiggle",
+      "value": "4.4-8.7 m at 1 km; 44-87 m at 10 km",
+      "conditions": "Angular period 0.25-0.5 deg, assumed and not measured from the images",
+      "source_id": "own_inference"
+    },
+    {
+      "quantity": "INFERENCE: angular size of a 10 cm shadow-band scale",
+      "value": "21 arcsec at 1 km; 2 arcsec at 10 km",
+      "conditions": "Simple geometry",
+      "source_id": "own_inference"
+    },
+    {
+      "quantity": "INFERENCE: how periodic shadow-band intensity is",
+      "value": "half-power frequency ratio 3.0-4.3; first autocovariance dip -0.13 to -0.25; no later maximum",
+      "conditions": "Codona Eq. 9, single layer at 0.1-3 km, 5-60 s from totality. With his full Hufnagel profile the dip vanishes. Contrast of 1.7% at 10 s agrees with his Fig. 13",
+      "source_id": "own_inference"
+    },
+    {
+      "quantity": "INFERENCE: chance that random angle records look sinusoidal",
+      "value": "about 5-6% (8 resolved cycles), about 1% (12), below 0.1% (20)",
+      "conditions": "Best sinusoid of at least 4 cycles explains at least half the variance; transverse angle, one layer, straight-line fit removed, L0 = 25 m and 10 km, 20000 trials. Selection of rare images is not included",
+      "source_id": "own_inference"
+    },
+    {
+      "quantity": "INFERENCE: flux modulation that must accompany a refractive wiggle",
+      "value": "2 pi A/(p sin b cos b), at least 4 pi A/p = 24% for A = 17.2 arcsec and p = 900 arcsec; per unit streak length 2 pi A tan(b)/p",
+      "conditions": "One plane refractive wave in a thin layer, b = angle between wave vector and streak, 90 deg out of phase with displacement, independent of layer distance; checked by ray tracing",
+      "source_id": "own_inference"
+    }
+  ],
+  "not_found": [
+    "Gladysz, Redfern & Jones 2017: not found. The matching paper is from 2005 (2002 eclipse); its abstract makes no laser-speckle or infrasound claim.",
+    "A journal paper by Eves (2008) on infrasound: not found, only BBC and Universe Today reports. No peer-reviewed rebuttal found either; the criticism is Barrie Jones's statement to the BBC.",
+    "Young 1970 (Sky and Telescope, two parts) and Burgess & Hults 1969: no accessible copy, known only through later citations.",
+    "Full texts not obtained: Marschall 1984 (access refused), Hults 1971, Jones 1994/1996/1999, Gladysz 2005, Zhan & Voelz 2021, Beckers 2001. Marschall's 2-3% contrast and Hults's 1971 spacings are therefore second-hand, and the layer height inferred by Gladysz is unknown to me.",
+    "Published shadow-band measurements from the 12 August 2026 eclipse: none found by 22 December 2026, only previews.",
+    "An accepted explanation of the 2017 4.5 Hz signal: not found. The 2024 test had no usable ground data, so the conflict is unresolved.",
+    "Any source that applies shadow-band or scintillation theory to wavy meteor streaks, or that gives the angle-of-arrival spectrum for a line of sight sweeping at meteor speed: none found in these searches, which targeted shadow bands. That part of the comparison is inference.",
+    "Kaiser 2004 (Pan-STARRS memo on lunar scintillation) and Roddier 1981 are cited by sources used here but were not opened.",
+    "The wiggle period and amplitude in the project images were not measured here; 0.25-0.5 deg is an assumed example.",
+    "The simulations cover one isotropic Kolmogorov or von Karman layer. Anisotropic, stratified or wave-like layers were not simulated, only the single plane-wave case. Scripts: /private/tmp/claude-502/s/779143648897/scratchpad/F5/src/"
+  ]
+}

@@ -1,0 +1,1287 @@
+{
+ "topic": "Photographic record of twisted, spiral, helical, corkscrew, wavy or zigzag meteor streaks, 1990s to 2026 (with earlier precedents), and how each was explained at the time",
+ "synthesis": "Two different things are called \"twisted meteors\". Class 1 is a wavy streak: the meteor's own trace undulates within one exposure. Class 2 is a train: the afterglow is bent by high-altitude wind over seconds to minutes. Many pages mix them, for example [LiveScience2025].\n\nAPOD. Among 11,507 indexed entries (to 2026-12-20), searched by title and text, only two are presented as class 1: Westlake's 1986 telescope frame [APOD20050202] and Rendtel's 2010 fisheye frame [APOD20100602]. Clark's 2016 \"spiral\" [APOD20160905] is a straight streak with displaced green afterglow, so closer to class 2. The other twisted entries are trains, attributed to wind where a cause is given. For class 1, APOD moved from \"Evidently\" twisting (2005) to \"No one is sure\" (2010), and it never mentions seeing.\n\nExplanations at the time.\n- H3 (spin, asymmetric ablation, charge): APOD, [Clark2016], [Qadrdan2020], [WuZhang2005]. None tested it against camera motion.\n- H2 (vibration): raised by Olmsted in 1932 [Olmsted1932], later by N. James [BAA2017] and C. Peterson [Asterisk2016].\n- H1 (seeing): only forum remarks were found, with the reply that turbulence is random while the wave is regular [Slashdot2005].\n- The fullest review, written by two of the photographers, does not mention seeing and leaves the cause open [IMOHandbook2022].\n\nBest comparisons. No wavy streak recorded by two independently mounted cameras was found. The two-station cases are trains: a spiral with 300 m spacing, carried by gas and not by the meteoroid [Shigeno1998], and [Wu2007].\n\nEvidence for H2:\n- On a windy night one camera with a loose ball head gave many zigzag meteors, and the owner's other cameras gave none [DPReview2023].\n- A photographer suspected his own hand on the shutter for a wave at the start of a streak [Vetter2024].\n- One satellite trail shows mirror-slap zigzag for about 1 s, then only seeing: about 6 arcsec peak to peak against 0.4 arcsec rms (our measurement) [Astropix2017].\n\nEvidence against a simple H2 [IMOHandbook2022]: Bader's 21 s frame holds a straight meteor and, about 10 s later, a wavy one nearer the horizon. Rendtel's tripod was only 20 cm high and his shutter tests were negative. In our view a brief shake is still possible in both.\n\nOther causes. H4 can reshape a single frame when the exposure is long, 3 min in [APOD20151116]. H5 is documented only as one-pixel stair-stepping [Adobe2022].\n\nSizes. Wide-field waves are arcminutes: about 5 falling to below 1 arcmin for Rendtel, 1.7 to 4.9 arcmin peak to peak for Ward (our measurements), and roughly 7 and 20 arcmin for two 2001 Leonids if at 100 km [WuZhang2005]. The seeing wobble quoted for satellite streaks is about 0.7 to 1.3 arcsec [Rachith2026], and Clark's core is straight to about 4 arcsec rms (our measurement) in seeing he called terrible. So ordinary seeing looks one to three orders of magnitude too small for the wide-field cases (not scaled here for small lenses or low elevation); no source addresses coherent refractive layers. The long-focus cases are much smaller, about 5 arcsec for Westlake (our measurement) and 7 to 8 arcsec crest to trough for Olmsted, so size alone does not exclude H1 there.\n\nFrequencies. Wide-field cases cluster near 8 to 25 Hz, overlapping the roughly 10 Hz reported for tripods, but durations are assumed. Westlake's 2.4 arcmin wave needs a meteor of about 2.4 deg/s to be 60 Hz (the handbook does call it \"rather slow\"); at 10 deg/s it would be about 250 Hz, which seems hard for a mount.\n\nRates. 2 of about 1610 [WuZhang2005]; 3 of 603 Harvard plates [Beech1988]; at least 10 in one Tenerife trip but none from the UK for the same observer [SPA2017]; reportedly none in 75,000 for rigid all-sky cameras [Asterisk2010, search extract only]. Clustering by set-up favours H2, but site and elevation were not controlled.\n\nOpen test. Two independent mounts on the same meteor would separate H2 from H1, H3 and H4. The CILBO double-station data set spans Ward's December 2017 nights [Drolshagen2019]; no comparison was found.",
+ "sources": [
+  {
+   "id": "APOD20050202",
+   "authors": "J. Westlake (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2005",
+   "title": "A Twisted Meteor Train",
+   "venue": "NASA APOD, 2005 February 2",
+   "url": "https://apod.nasa.gov/apod/ap050202.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 1 (wavy streak in one exposure), although APOD calls it a 'train'. Taken 1986 Jan 1 while imaging Comet Halley.",
+    "APOD wording: 'Did this meteor leave a twisting path? Evidently.' and 'Non-uniform meteors may evaporate more on one side than another.' Seeing, refraction and camera motion are not mentioned.",
+    "The page gives no equipment or exposure; see SpaceCom2005 and IMOHandbook2022 (8-inch reflector, guided, 2 min on slide film).",
+    "[our measurement on the published JPEG] plate-solved at 6.65 arcsec/px, centre RA 22h17m Dec -2.3 deg; wave period 2.3-2.5 arcmin, sine amplitude about 5 arcsec, visible trail 1.17 deg; stars elongated about 1.7:1 in one common direction about 45 deg to the trail (compatible with vibration, not proof of it).",
+    "Old APOD addresses now redirect to science.nasa.gov/image-article/apod-...; the text was read there."
+   ],
+   "quote": "This may cause a rotating meteor to wobble slightly in its path, and also to spray fast moving debris in a nearly spiral path.",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "APOD20100602",
+   "authors": "J. Rendtel (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2010",
+   "title": "A Twisted Meteor Trail Over Tenerife",
+   "venue": "NASA APOD, 2010 June 2",
+   "url": "https://apod.nasa.gov/apod/ap100602.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 1. EXIF of the full-size file: Canon EOS 20D, ISO 1600, 59 s, camera clock 2010-05-19 04:06:43 (= 03:06:43 UT if local summer time). Lens f = 8 mm Peleng fisheye (IMOHandbook2022).",
+    "APOD wording: 'Did this meteor take a twisting path? No one is sure. Considered opinions are solicited.' Attributing it to the meteor itself 'remains somewhat controversial'.",
+    "If real, APOD suggests the body was 'markedly non-spherical in shape, non-uniform in composition, or electrically charged'. Seeing and refraction are not mentioned.",
+    "[our measurement on the published JPEG] eight periods of about 20 px (about 0.9 deg); amplitude falls along the trail from about 5 arcmin to below 1 arcmin (scale +-30%, equidistant fisheye assumed), i.e. it looks like a damped oscillation if the meteor moved toward the bright end; the direction of motion is unknown."
+   ],
+   "quote": "appears to swagger as much as several minutes of arc, which the experienced astrophotographer did not think could be attributed to drifting of the resulting train or motion of the camera mount",
+   "bears_on": [
+    "H2",
+    "H3",
+    "H4"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "APOD20160905",
+   "authors": "R. N. Clark (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2016",
+   "title": "Spiral Meteor through the Heart Nebula",
+   "venue": "NASA APOD, 2016 September 5",
+   "url": "https://apod.nasa.gov/apod/ap160905.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "NOT a wavy streak: a straight yellow core with green afterglow displaced to opposite sides along the path, in a single 1-min exposure. Closer to CLASS 2 (afterglow displaced during the exposure).",
+    "One of 18 one-minute exposures; Perseid, night of 2016 Aug 11/12. Equipment in Clark2016.",
+    "[our measurement on the published JPEG] red-channel core over 1.29 deg is straight to 4.3 arcsec rms (0.4 px at 10.8 arcsec/px, star contamination included) with no dominant period, on a night whose seeing the photographer called 'terrible'."
+   ],
+   "quote": "the unusually short and asymmetric train may indicate that the sand-sized grain at the center of the glow is momentarily spinning as it ablates, causing its path to be slightly spiral",
+   "bears_on": [
+    "H3",
+    "H4",
+    "H1"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "APOD20080107",
+   "authors": "J. Vaubaillon et al. (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2008",
+   "title": "Quadrantid Meteors and Aurora from the Air",
+   "venue": "NASA APOD, 2008 January 7",
+   "url": "https://apod.nasa.gov/apod/ap080107.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "Composite of many short exposures taken from a Gulfstream V aircraft; APOD says nothing about trail shape.",
+    "[our reading of the image, by eye] at least one streak (right side, below the aurora) has clear kinks near its end while its near-parallel neighbour is almost straight. A camera on a moving aircraft is a known shaking platform.",
+    "Cited as a similar example in the 2010 APOD forum thread (search extract only, Asterisk2010)."
+   ],
+   "quote": "Pictured above is a composite image combining many short exposures.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD19981127",
+   "authors": "T. Bailey (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "1998",
+   "title": "Twisting Meteor Train",
+   "venue": "NASA APOD, 1998 November 27",
+   "url": "https://apod.nasa.gov/apod/ap981127.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "Leonid persistent train photographed by an Iowa astrophotographer, with a second meteor in the frame."
+   ],
+   "quote": "Twisting in high altitude winds, these trails or trains typically were visible for many minutes.",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20000428",
+   "authors": "J. Drummond / Starfire Optical Range (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2000",
+   "title": "Leonid Glowworm",
+   "venue": "NASA APOD, 2000 April 28",
+   "url": "https://apod.nasa.gov/apod/ap000428.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "1998 Leonid train probed with a copper-vapour laser lidar."
+   ],
+   "quote": "Visible for many minutes, they are blown by winds at altitudes up to 100 kilometers and can take on progressively twisted worm-like shapes.",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20011122",
+   "authors": "J. Lodriguss (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2001",
+   "title": "Fireball, Smoke Trail, Meteor Storm",
+   "venue": "NASA APOD, 2001 November 22",
+   "url": "https://apod.nasa.gov/apod/ap011122.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "Single 5-min exposure with three Leonids; one leaves a drifting train."
+   ],
+   "quote": "The brightest meteor, a fireball, dramatically changes colors along its path and leaves a smokey persistant trail drifting in high-altitude winds.",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20011130",
+   "authors": "P. Raymundo (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2001",
+   "title": "Meteor Storm Sights and Sounds",
+   "venue": "NASA APOD, 2001 November 30",
+   "url": "https://apod.nasa.gov/apod/ap011130.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "Four-frame animation of a Leonid train, Salvador, Brazil."
+   ],
+   "quote": "This dramatic four-frame animation shows a fireball meteor and its developing persistent “smoke” train",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20081108",
+   "authors": "M. E. A. Mahir, M. H. Shaddad, P. Jenniskens (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2008",
+   "title": "On the Trail of 2008 TC3",
+   "venue": "NASA APOD, 2008 November 8",
+   "url": "https://apod.nasa.gov/apod/ap081108.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "Video frame of the twisted long-lasting trail of asteroid 2008 TC3."
+   ],
+   "quote": "On October 7, the early dawn over northern Sudan revealed this twisted, high altitude trail.",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20111122",
+   "authors": "J. Rendtel (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2011",
+   "title": "Leonid Fireball over Tenerife",
+   "venue": "NASA APOD, 2011 November 22",
+   "url": "https://apod.nasa.gov/apod/ap111122.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "Leonid fireball with train insets a few minutes later (EOS 20D, 8 mm fisheye, 1 min, per IMOHandbook2022)."
+   ],
+   "quote": "high altitude winds disperse the faint, smokey trail",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20151116",
+   "authors": "I. Scheggia (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2015",
+   "title": "A Blazing Fireball between the Orion Nebula and Rigel",
+   "venue": "NASA APOD, 2015 November 16",
+   "url": "https://apod.nasa.gov/apod/ap151116.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "The train's displacement was recorded INSIDE one 3-min exposure, so class 2 can mimic a deformed streak in a single frame."
+   ],
+   "quote": "Persistent trains often drift, so that the long 3-minute exposure actually captured the initial wind-blown displacement of these bright former ions.",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20160819",
+   "authors": "J. Perez (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2016",
+   "title": "Perseid Fireball at Sunset Crater",
+   "venue": "NASA APOD, 2016 August 19",
+   "url": "https://apod.nasa.gov/apod/ap160819.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "Train evolution over a 3-min sequence."
+   ],
+   "quote": "The camera ultimately captured a dramatic timelapse video of the twisting, drifting train.",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20180817",
+   "authors": "P. Horalek (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2018",
+   "title": "Perseid Fireball and Persistent Train",
+   "venue": "NASA APOD, 2018 August 17",
+   "url": "https://apod.nasa.gov/apod/ap180817.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "Train followed in frames 1 min apart; faint remnants after an hour."
+   ],
+   "quote": "this Perseid left a lingering visible trail known as a persistent train, wafting in the upper atmosphere",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20181219",
+   "authors": "D. Rowe (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2018",
+   "title": "A Rainbow Geminid Meteor",
+   "venue": "NASA APOD, 2018 December 19",
+   "url": "https://apod.nasa.gov/apod/ap181219.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "The start of the wind-blown trail is visible in the meteor frame."
+   ],
+   "quote": "it left a wind-blown ionization trail that remained visible for several minutes, the start of which can be seen here",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20190430",
+   "authors": "A. Chokshi (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2019",
+   "title": "Meteor Misses Galaxy",
+   "venue": "NASA APOD, 2019 April 30 (repeated 2024 July 14)",
+   "url": "https://apod.nasa.gov/apod/ap190430.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "Telescopic field at M33; displaced afterglow beside a streak in one exposure."
+   ],
+   "quote": "the wind high in Earth's atmosphere blew the meteor's glowing evaporative molecule train away from the galaxy, in angular projection",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20230724",
+   "authors": "M. Kleinburger (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2023",
+   "title": "Chemicals Glow as a Meteor Disintegrates",
+   "venue": "NASA APOD, 2023 July 24",
+   "url": "https://apod.nasa.gov/apod/ap230724.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "Fireball with train visible for almost a minute."
+   ],
+   "quote": "it left a wind-blown ionization trail that remained visible for almost a minute",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20250816",
+   "authors": "R. & O. Coppe (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2025",
+   "title": "A Cool GIF of a 2025 Perseid",
+   "venue": "NASA APOD, 2025 August 16",
+   "url": "https://apod.nasa.gov/apod/ap250816.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "Animated frames of a Perseid train."
+   ],
+   "quote": "a smoke-like persistent train can often be followed for many minutes wafting in the winds at altitudes of 60 to 90 kilometers",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "APOD20260803",
+   "authors": "T. Burnett (photo); R. Nemiroff & J. Bonnell (text)",
+   "year": "2026",
+   "title": "Vaporizing Meteor Photobombs the Lacerta Nebula",
+   "venue": "NASA APOD, 2026 August 3",
+   "url": "https://science.nasa.gov/image-article/apod/apod-2026-august-3-vaporizing-meteor-photobombs-the-lacerta-nebula/",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 (train or afterglow moved by high-altitude wind), not a wavy streak.",
+    "Deep telescopic frame: straight streak with striated wind-blown wisps on one side; the core itself is straight."
+   ],
+   "quote": "itself vaporizes and leaves wind-blown gas and dust with colors that give clues to its composition",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "SpaceCom2005",
+   "authors": "R. R. Britt / J. Westlake",
+   "year": "2005",
+   "title": "Corkscrew Meteor Mystery",
+   "venue": "Space.com Image of the Day, 2005 January 7",
+   "url": "http://web.archive.org/web/20050111011320/http://www.space.com:80/imageoftheday/image_of_day_050107.html",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Origin of the 2005 APOD image. Westlake: homemade 8-inch reflector, slide film, 2-min exposure; he saw the meteor cross the field about 1 min in.",
+    "Counted 'no fewer than 25 twists'. No cause offered; presented as a 19-year-old mystery.",
+    "Site and mount are not stated. Read as an archived copy."
+   ],
+   "quote": "Crossing the tail of Halley's comet was a corkscrew meteor trail with no fewer than 25 twists in it",
+   "bears_on": [
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Slashdot2005",
+   "authors": "Slashdot users (PrvtBurrito, Theory of Everything, barakn, Stoutlimb and others)",
+   "year": "2005",
+   "title": "The Corkscrew Meteor (43 comments)",
+   "venue": "Slashdot, 2005 January 7-8",
+   "url": "https://science.slashdot.org/story/05/01/07/2226253/the-corkscrew-meteor",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Only explicit statement of the seeing idea (H1) found for a wavy streak; opinion, no measurement.",
+    "Reply by a self-described astronomer: 'seeing (turbulence) is random. The \"corkscrew\" is clearly not--it appears sinusoidal'; prefers a vibrating mount. An anonymous poster says of his own naked-eye sightings: 'It's not atmospheric distortion. It's way too periodic.'",
+    "Mains-hum idea: 60 Hz with 25 twists implies a crossing time of 0.42 s.",
+    "Same-frame argument: stars are smeared along the same axis as the wave, which is oblique to the trail."
+   ],
+   "quote": "The reason the stars don't appear in this way is because they are fixed objects in a time lapse photo and are averages of all the waves.",
+   "bears_on": [
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Asterisk2005",
+   "authors": "GoatGuy, D. Cordell and others",
+   "year": "2005",
+   "title": "APOD 'Meteor Wiggling'",
+   "venue": "Starship Asterisk* APOD forum, thread 382",
+   "url": "http://web.archive.org/web/20241107120649/https://asterisk.apod.com/viewtopic.php?t=382",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "GoatGuy: stars are oblate by the same amount as the wobble and the wave is skewed in the same sense, so vibration (for example 60 Hz drive noise).",
+    "D. Cordell (Michigan Tech) defends APOD: 'No, it could not have been camera jitter', arguing that the star blur would have been larger.",
+    "Read as an archived copy; the live forum refuses automated readers."
+   ],
+   "quote": "the distant stars are oblate -- to the same amplitude as the meteor's supposed wobble",
+   "bears_on": [
+    "H2",
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Asterisk2010",
+   "authors": "J. Rendtel, C. L. Peterson and others",
+   "year": "2010",
+   "title": "APOD: A Twisted Meteor Trail Over Tenerife (2010 Jun 02)",
+   "venue": "Starship Asterisk* APOD forum, thread 19638 (at least 7 pages)",
+   "url": "https://asterisk.apod.com/viewtopic.php?t=19638&start=100",
+   "kind": "web_page",
+   "opened": "snippet_only",
+   "key_facts": [
+    "NOT OPENED: the live forum blocks automated reading and no archived copy was found. Everything here comes from search-index extracts.",
+    "Rendtel reportedly wrote that vibration was his first thought, that he used 59 s exposures with 1 s gaps and an electronic release, and that coma makes short vibration hard to see in the stars.",
+    "Peterson reportedly wrote that rigid all-sky cameras gave him about 75,000 trails and none wiggled, and that tripods and piers resonate near 10 Hz.",
+    "Another user reportedly showed a 2010 April 30 trail (Canon Rebel, 40 s) whose wobble starts large and dies out."
+   ],
+   "quote": "",
+   "bears_on": [
+    "H2",
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Asterisk2016",
+   "authors": "C. L. Peterson (Cloudbait Observatory), geckzilla and others",
+   "year": "2016",
+   "title": "APOD: Spiral Meteor through the Heart Nebula (2016 Sep 05)",
+   "venue": "Starship Asterisk* APOD forum, thread 36336",
+   "url": "http://web.archive.org/web/20250115051109/https://asterisk.apod.com/viewtopic.php?t=36336",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Peterson on Clark's image: the path is 'perfectly straight'; the green shape is ionised gas blown in different directions at different heights (H4).",
+    "Peterson on the 2005 image: 'doesn't show a wiggling meteor, either, but rather a wiggling optical system' (H2).",
+    "He argues that a meteoroid could not survive the forces of a visible spiral. Expert opinion, no measurement. Read as an archived copy."
+   ],
+   "quote": "even the best small telescopes and camera mounts wiggle. Photographers are seldom aware of this, because it all averages out into a very small increase in stellar diameters, largely indistinguishable from seeing effects.",
+   "bears_on": [
+    "H2",
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "BAA2017",
+   "authors": "W. (Bill) Ward, N. James, R. Leadbeater and others",
+   "year": "2017",
+   "title": "The curious case of the corkscrew meteors",
+   "venue": "British Astronomical Association forum, 2017 December 16-23",
+   "url": "https://britastro.org/forums/topic/the-curious-case-of-the-corkscrew-meteors",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 1. Ward recorded at least 10 wavy meteors in one Tenerife Geminid trip. Canon 1000D, 30 mm f/1.4, ISO 1600, 27 s (one at 43 s); untracked mount implied by trailed stars.",
+    "Ward first favoured spin; he noted windy nights, a rig sheltered by a wall and car, and no mirror lock-up in use; later 'disappointed this could all be a mechanical resonance'.",
+    "James: about 7 cycles, amplitude about 600 m, 1 s duration and 60 km/s would need a transverse force more than 40 times the drag, so not physically possible; favours wind vibration.",
+    "[our measurement on the published JPEG] image 1 plate-solved at 44.9 arcsec/px, 23-28 deg from the Geminid radiant and pointing back to it within 0.4 deg; period 0.66 deg; peak-to-peak grows along the direction of motion from 1.7 to 4.9 arcmin; geometry gives 9-13 Hz for 150-100 km range."
+   ],
+   "quote": "This can have a negligible effect on the star images since they are integrated over minutes but show up very clearly on meteors which are only present for a fraction of a second.",
+   "bears_on": [
+    "H2",
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "SPA2017",
+   "authors": "T. Heywood (Society for Popular Astronomy Meteor Section)",
+   "year": "2017",
+   "title": "Notable Meteors & Fireballs: 2017 December (section 'Corkscrewing Geminids?')",
+   "venue": "SPA Meteor Section",
+   "url": "https://www.popastro.com/meteor/2017/12/10/notable-meteors-fireballs-2017-december/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Ward had 10 such meteors on this trip and one on an earlier trip, and none from the UK.",
+    "Suggested reason: airline baggage limits meant a less sturdy tripod in Tenerife; wind and mirror slap are also named.",
+    "States the decisive test: the same meteor from more than one place."
+   ],
+   "quote": "If this \"corkscrewing\" is genuine, then the only way to prove it will require the same meteor to be imaged from more than one location.",
+   "bears_on": [
+    "H2",
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "IMOHandbook2022",
+   "authors": "J. Rendtel & W. Ward (chapter 5); J. Rendtel (ed.)",
+   "year": "2022",
+   "title": "Handbook for Meteor Observers, section 5.7 'Unusual meteor trails', pp. 115-117",
+   "venue": "International Meteor Organization, ISBN 978-2-87355-034-9",
+   "url": "https://www.imo.net/files/books/Handbook_for_meteors_observers.pdf",
+   "kind": "book",
+   "opened": "full_text",
+   "key_facts": [
+    "Most careful review found, but co-written by the photographers of two of its four cases. Seeing and refraction are not mentioned at all.",
+    "Rendtel 2010: eight periods, about 8 Hz if the meteor lasted 1 s; tripod only about 20 cm high; shutter effect 'not likely as shown by several tests later' (no details or reference).",
+    "Ward 2017: 5-6 wobbles, 10-12 Hz if 0.5 s; three cameras on one tripod and one controller; mirror slap plus wind resonance is suggested, but frames before and after show nothing.",
+    "Bader, Wuerzburg, 2011 Aug 12 00:09 UT, 10 mm lens, 21 s: two meteors about 10 s apart (mag -2 and -4) in ONE frame; the first is straight, the second, nearer the horizon, is wavy. The authors conclude vibration and train effects are excluded.",
+    "Caution from us: a brief shake lasting only one meteor is not excluded, and the exposure was ended just after the second meteor.",
+    "1 arcmin is roughly 100 m at about 300 km. The stated periodicity '6-12 ms' conflicts with its own 8-12 Hz (about 80-125 ms), which weakens its comparison with Shigeno1998."
+   ],
+   "quote": "At the moment we have no conclusive information whether a meteoroid is physically able to move in the way the images suggest.",
+   "bears_on": [
+    "H2",
+    "H3",
+    "H4"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "DPReview2023",
+   "authors": "t_wade, J. Pane, 1DSmII and others",
+   "year": "2023",
+   "title": "The Very Zigzaggy Meteor",
+   "venue": "DPReview Astrophotography forum, 2023 October 22-26",
+   "url": "https://www.dpreview.com/forums/thread/4732852",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 1 and the closest thing to a controlled comparison: several cameras ran at one site and only one gave many zigzag meteors.",
+    "Cause found by the photographer after inspecting his gear: slightly loose ball head and camera plate, in 15-20 mph wind with gusts to 30 mph.",
+    "He first guessed an atmospheric effect ('differing densities aloft') and withdrew it.",
+    "J. Pane: star elongation is similar to the meteor's displacement.",
+    "Not stated: lens and exposure of this frame, or whether another camera caught the same meteor.",
+    "[our measurement on the published JPEG] 32 waves of 8-9 px, amplitude 1.0-1.4 px, with a near-straight gap; stars elongated 1.5:1 along the displacement direction. Plate solution failed, so no angular scale."
+   ],
+   "quote": "it produced the weird corkscrew effect with many meteors I captured with this camera. All other cameras have not exhibited this behavior.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Vetter2024",
+   "authors": "D. Vetter and others",
+   "year": "2024",
+   "title": "Vergluehender Himmelskoerper mit Bewegung",
+   "venue": "Forum Astronomie.de, 2024 October 20",
+   "url": "https://forum.astronomie.de/threads/vergluehender-himmelskoerper-mit-bewegung.370246/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 1. Meteor beside Comet C/2023 A3: he describes one trace that is a snake line at the start and another that is straight. Mirrorless camera on an Omegon Minitrack LX4 on a concrete pillar.",
+    "He pressed the shutter by hand on seeing the meteor and suggested that this may have caused the initial oscillation. Images could not be downloaded."
+   ],
+   "quote": "vielleicht hat meine manuelle Auslösung für eine leichte Bewegung gesorgt, welche zu Beginn diese Schwingung zeigt",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Qadrdan2020",
+   "authors": "O. Qadrdan (Ghadrdan)",
+   "year": "2020",
+   "title": "Zigzagging Perseid meteor",
+   "venue": "Sky & Telescope online gallery, 2020 August 17",
+   "url": "http://web.archive.org/web/20240414132947/https://skyandtelescope.org/online-gallery/zigzagging-perseid-meteor/",
+   "kind": "photo_page",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 1. Composite from Baraghan, Iran, 2018 August 13; Fujifilm X-E2, 12 mm f/2.0, iOptron SkyTracker (tracked). Exposure not stated.",
+    "One of about nine meteors is wavy, in its later part; the others look straight. The picture is a stacked composite, so this is not a same-moment test.",
+    "Photographer's explanation: shape and aerodynamics; no test. Read as an archived copy."
+   ],
+   "quote": "this might be a great example for explaining that differences in the shape and aerodynamics can cause a different path for a meteor as in passes through the atmosphere",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Clark2016",
+   "authors": "R. N. Clark",
+   "year": "2016",
+   "title": "A Spiral Meteor Spears the Heart",
+   "venue": "ClarkVision.com gallery, and DPReview thread 4045872 (2016 August 25)",
+   "url": "https://clarkvision.com/galleries/gallery.astrophoto-1/web/heart-nebula+meteor-300mm.rnclark.av18.c08.12.2016.0J6A0119-64.g-1400s.html",
+   "kind": "photo_page",
+   "opened": "page",
+   "key_facts": [
+    "Canon 7D Mark II, 300 mm f/2.8, ISO 3200, 18 x 1 min, AstroTrac; web image 10.8 arcsec/px. About 5 deg from the Perseid radiant.",
+    "'Seeing was terrible': about two thirds of the frames were rejected for blur, yet the streak core is straight (see APOD20160905).",
+    "In the DPReview thread he says his 15 mm and 24 mm cameras on the same area did not record this meteor, so there is no second view."
+   ],
+   "quote": "The spiral must be caused by gases rapidly evaporating from one side of the meteoroid as it burns up in the atmosphere.",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Clark2018",
+   "authors": "R. N. Clark",
+   "year": "2018",
+   "title": "Spiral Perseid Meteors, Heart and Soul Nebulae, Star Clusters and Comet 21P",
+   "venue": "ClarkVision.com gallery",
+   "url": "https://clarkvision.com/galleries/gallery.meteor/web/perseus-cass-105mm-c08-13-2018-rnclark-img5592-692-av101.h-1546x1034vs.html",
+   "kind": "photo_page",
+   "opened": "page",
+   "key_facts": [
+    "Canon 6D Mark II, 105 mm f/1.4, ISO 1600, 101 x 30 s, tracked, unguided. Again displaced green afterglow, not wavy cores.",
+    "Clark concludes that rotation is common. CloudyNights2023 users read the same picture as wind shear, because the sideways displacement has the same order with height in meteor after meteor."
+   ],
+   "quote": "every meteor I captured with 100+ mm focal lengths show apparent rotation",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "CloudyNights2023",
+   "authors": "t-ara-fan, Mark9473, sharkmelley, freestar8n, rnclark and others",
+   "year": "2023-2024",
+   "title": "What makes a spiral meteor?",
+   "venue": "Cloudy Nights forum, topic 904160",
+   "url": "https://www.cloudynights.com/forums/topic/904160-what-makes-a-spiral-meteor/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Mainly about displaced green afterglow: 105 mm on a Canon 7D Mark II, green band 16 px wide, about 62 m at an assumed 100 km.",
+    "Majority view: wind shear on the glowing gas. Clark replies with rotation speeds from Hawkes and Jones (1978).",
+    "freestar8n: evidence for spirals is either a train seconds later or a long exposure with 'vibrations or tracking errors'.",
+    "wolfman12473 (2024) posted a very regular zigzag trail with stars elongated across it; others blamed vibration or a satellite. [our measurement on the published JPEG] period 9.2 arcmin, amplitude about 1 arcmin at 20.4 arcsec/px."
+   ],
+   "quote": "The spiral effect is from winds blowing in different direction at different altitude.",
+   "bears_on": [
+    "H2",
+    "H3",
+    "H4"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Oates1989",
+   "authors": "M. Oates",
+   "year": "1989",
+   "title": "Perseid Meteor, 1989 August 12, 23:21:55 UT",
+   "venue": "Members' page, mikeoates.org/mas (Manchester Astronomical Society, inferred from the address)",
+   "url": "http://web.archive.org/web/20060928090505/http://www.mikeoates.org/mas/members/metcomet/3-views.htm",
+   "kind": "photo_page",
+   "opened": "page",
+   "key_facts": [
+    "Four cameras (50 mm f/2 lenses, four films including infrared) recorded the SAME fireball, but on one bracket and tripod, so a shared shake would not be separated.",
+    "The three published views all show the same straight core with flares; the 'spiral' refers to flares around it, not to a wavy path."
+   ],
+   "quote": "The flares seem to form a spiral around the main meteor trail. Could it be that the meteor was spinning very quickly as it moved along ?",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Shigeno1998",
+   "authors": "Y. Shigeno, M. Toda, M. Kobayashi",
+   "year": "1998",
+   "title": "A Spiral Meteor Train",
+   "venue": "WGN, Journal of the IMO 26:5, 220-225",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1998JIMO...26..220S",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "CLASS 2, two stations 72.0 km apart in Japan: mag -4 Leonid, 1997 Nov 17 17:42:26 UT, range about 250 km. Nikon F4s 200 mm f/2 (17:42:35-39) and Nikon F3 85 mm f/1.4 (17:42:36-40), i.e. 9-14 s AFTER the meteor.",
+    "Spiral between 97.7 and 92.8 km height: spacing 300 +- 39 m, period 4.17 +- 0.54 ms at 72 km/s (240 Hz), diameter 461 +- 64 m.",
+    "A meteoroid on that spiral would need 3.1e8 m/s2, against 380 m/s2 of drag; so only the emitted gas spirals.",
+    "Shigeno had measured more than 1000 double-station photographic and TV meteors without seeing a non-linear one. Cites Sky & Telescope, January 1989, for a photographed spiral trail."
+   ],
+   "quote": "We calculated the centrifugal acceleration and atmospheric drag of the meteoroid, and found that it is not the meteoroid but only the emitted gas which is making a spiral motion.",
+   "bears_on": [
+    "H3",
+    "H4"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "WuZhang2005",
+   "authors": "Wu Guang-Jie, Zhang Zhou-Sheng",
+   "year": "2005",
+   "title": "Unusual Phenomena in Photographic Observations of Meteor Shower (in Chinese)",
+   "venue": "Astronomical Research & Technology 2(1), 60-66",
+   "url": "http://www.ati.ac.cn/en/article/pdf/preview/1742.pdf",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "CLASS 1: 2 'snake-crawling' streaks among more than 1610 meteors on 348 photographs of the 2001 Leonid storm.",
+    "Leo 284 (Wang Kai): Beijing suburbs, 01:32 Beijing time, 5 min exposure, 14 meteors in the frame, about 7 cycles, 5.956 km per cycle, full amplitude 0.208 km. Leo 303 (Guan Xuefei): 03:20, 3 min, 18 meteors, about 6 cycles, 2.818 km, 0.595 km. All for an ASSUMED 100 km height.",
+    "Derived by us: 71 km/s gives about 12 Hz and 25 Hz; full amplitudes are about 7 and 20 arcmin at 100 km range.",
+    "CLASS 2: spiral trains with 'spokes', including four two-station groups. The authors favour charged meteoroids in the geomagnetic field; camera vibration is not discussed for the wavy streaks.",
+    "Read as extracted text; the figures were not seen."
+   ],
+   "quote": "在拍摄到的1610颗流星中，意外发现了有2颗流星的行进路径类似正弦曲线，其发生概率约800分之一，堪称罕见。",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "WuZhang2006",
+   "authors": "Wu G.-J., Zhang Z.-S.",
+   "year": "2006",
+   "title": "A screw-like meteoric train photographed by double-station observations",
+   "venue": "New Astronomy 12, 104-110",
+   "url": "https://doi.org/10.1016/j.newast.2006.07.001",
+   "kind": "paper",
+   "opened": "snippet_only",
+   "key_facts": [
+    "CLASS 2. First analysis of the two-station Leonid train; Wu2007 says this paper ascribed the shape to high-altitude wind. Only an extract of the abstract was seen."
+   ],
+   "quote": "",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Wu2007",
+   "authors": "Wu Guang-Jie",
+   "year": "2007",
+   "title": "An Alternative Explanation for a Screw-like Meteoric Train Photographed by Double-Station Observations",
+   "venue": "Chin. J. Astron. Astrophys. 7(6), 814-822",
+   "url": "https://doi.org/10.1088/1009-9271/7/6/09",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "CLASS 2, two stations 26.9 km apart near Beijing, 2001 Nov 19 05:19-05:25 Beijing time; 50 mm lenses on fixed cameras, exposures 49-292 s.",
+    "The train loop expands at about 83 and 30 m/s and drifts at about 32 m/s. Errors in the Y direction are over ten times those in X, partly because the base line is short.",
+    "Interprets it as a left-hand screw path of a negatively charged meteoroid and links it to the 'snake-crawl' streaks; no test against camera motion."
+   ],
+   "quote": "We think that the “snake-crawl” behavior of a meteor may be a reflection of the interaction of the charged meteoroid with the geomagnetic field.",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "WuZhang2003",
+   "authors": "Wu G.-J., Zhang Z.-S.",
+   "year": "2003",
+   "title": "Special meteoric phenomena recorded in ancient Chinese documents and their modern confirmation",
+   "venue": "Chinese Astronomy and Astrophysics 27, 435-446",
+   "url": "https://doi.org/10.1016/S0275-1062(03)90067-1",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "Links old records of snake-like meteors with modern colour photographs. This is the paper behind APOD's 'noted before' link."
+   ],
+   "quote": "Modern color photography of meteors much more authentically record and display other special meteoric phenomena and their occurrence and evolution.",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Beech1988",
+   "authors": "M. Beech",
+   "year": "1988",
+   "title": "Non-linear meteor trails",
+   "venue": "Earth, Moon, and Planets 42, 185-199",
+   "url": "https://doi.org/10.1007/BF00054546",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Visual: 38 of 7077 meteors (0.54%) non-linear, about 40% of such trails sinusoidal.",
+    "Photographic: Harvard plates, 1 of 386 (Fisher & Olmsted 1931) and 2 of 217 (Hoffleit 1937) sinusoidal. No curved trail ever photographed, to his knowledge.",
+    "None reported by the 1950s camera networks; he assumes they were overlooked.",
+    "Proposes torque-free precession for sinusoidal trails but admits it is not certain that it can operate; asks for two-station photographs. Quotes Olmsted's rotation idea but not her camera-vibration alternative."
+   ],
+   "quote": "These studies suggest that 3/603 or 0.5% of the photographic meteors, that is roughly one in two hundred images, will show an S type trail.",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Olmsted1932",
+   "authors": "M. Olmsted",
+   "year": "1932",
+   "title": "An Unusual Meteor Trail",
+   "venue": "Harvard College Observatory Bulletin 888, 16-19",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1932BHarO.888...16O",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "CLASS 1. Plate RH 2075, Cambridge (Mass.), 1930 Apr 9-10; 8 deg of trail near RA 13.3-13.7h, Dec -7 to -12 deg (never above about 40 deg altitude from Cambridge).",
+    "Measured mean wavelengths 12.72 and 17.10 arcmin, crest-to-trough 0.12 and 0.14 arcmin (7-8 arcsec) in two sections; 7-10 brightness flickers per wave, not correlated with the wave.",
+    "Offers rotation or a gas jet, OR a vibrating camera (about 0.1 arcmin across the trail). Notes a few other slightly sinuous trails at Harvard.",
+    "Derived by us: 10-30 deg/s would mean about 35-140 Hz; the speed is unknown."
+   ],
+   "quote": "Possibly the lack of correlation of density variation with the phase of the waves intimates a flickering meteor photographed on a vibrating plate.",
+   "bears_on": [
+    "H2",
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "SkyTel1989",
+   "authors": "Sky & Telescope staff",
+   "year": "1989",
+   "title": "News Notes: Spinning Meteors",
+   "venue": "Sky & Telescope 77, January 1989, 11-12",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1998JIMO...26..220S",
+   "kind": "report",
+   "opened": "not_opened",
+   "key_facts": [
+    "Known only from the reference list of Shigeno1998 (the URL is that citing paper), which says it 'published an example of a photographed spiral meteor trail'. Photographer and details unknown."
+   ],
+   "quote": "",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Astropix2017",
+   "authors": "J. Lodriguss",
+   "year": "2017",
+   "title": "Mirror Slap and Shutter Shock",
+   "venue": "Astropix.com",
+   "url": "http://www.astropix.com/wp/mirror-slap-and-shutter-shock/",
+   "kind": "photo_page",
+   "opened": "page",
+   "key_facts": [
+    "Control case: a satellite (known straight path) and stars in ONE 2 s frame, 420 mm f/6.5, DSLR on a Losmandy GM8 mount.",
+    "The start of the trail zigzags along the same axis in which a faint star is elongated; the author blames mirror slap and shutter opening.",
+    "[our measurement on the published JPEG] scale 1.90 arcsec/px from Mizar-Alcor; zigzag about 9 Hz, up to 6 arcsec peak to peak, decaying over about half the trail; the second half has only about 0.4 arcsec rms, which the author calls normal seeing."
+   ],
+   "quote": "The vibration takes about 1 second to die down completely, then you can see normal seeing variations in the rest of the trail.",
+   "bears_on": [
+    "H2",
+    "H1"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Rachith2026",
+   "authors": "E. Rachith, S. Hellmich, V. Fiszbin, B. Y. Irureta-Goyena, A. Price, J.-P. Kneib",
+   "year": "2026",
+   "title": "Streak detection in the VST/OmegaCAM archive using deep learning",
+   "venue": "Astronomy & Astrophysics (accepted 2026 June 15); arXiv:2606.30286",
+   "url": "https://arxiv.org/abs/2606.30286",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Independent evidence that seeing does make moving-source streaks wobble, at arcsecond level.",
+    "Typical amplitude quoted as 3.5-6.5 px, set equal to seeing of 0.72-1.3 arcsec; wobble period about 78 ms, from a coherence time of 3.9 ms and an ASSUMED factor of 20.",
+    "Satellite streaks at Paranal, not meteors or camera lenses. Read: abstract, the astrometry discussion and Appendix C."
+   ],
+   "quote": "the seeing effect produces a visible wobble in OmegaCAM streaks",
+   "bears_on": [
+    "H1"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "DegenhardtGural2009",
+   "authors": "S. Degenhardt, P. Gural",
+   "year": "2009",
+   "title": "A telescopic meteor observed during the Metis campaign",
+   "venue": "WGN, Journal of the IMO 37:1, 33-36",
+   "url": "https://articles.adsabs.harvard.edu/pdf/2009JIMO...37...33D",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "The same meteor in FIVE separate cameras up to 12.5 km apart, 2008 Sep 12, toward a star at 16.8 deg altitude through haze; 18 arcsec resolution, 60 fields/s, 2.33 deg/s, about 1 s, range 321-345 km.",
+    "The per-field positions in their Fig. 2 plot as five straight parallel tracks (our reading by eye); the paper does not discuss straightness, so this only limits waves of several arcmin."
+   ],
+   "quote": "Thus five of the eleven stations had recorded the same meteor, and all of them displayed an easily visible parallax of the meteor's position relative to the star HIP 14764.",
+   "bears_on": [
+    "H1",
+    "H3"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Vida2021",
+   "authors": "D. Vida et al.",
+   "year": "2021",
+   "title": "The Global Meteor Network - Methodology and first results",
+   "venue": "MNRAS 506, 5046-5074; arXiv:2107.12335",
+   "url": "https://doi.org/10.1093/mnras/stab2008",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Base rate from fixed video cameras: median offsets from straight-line trajectories are about 1 arcmin for 3.6 mm lenses and about 10 arcsec for 16 mm lenses (25 frames/s).",
+    "So ordinary meteors are straight at that level; medians do not exclude rare wavy ones, which the paper does not discuss. Read: abstract and the trajectory-residual section."
+   ],
+   "quote": "Most trajectories have fit residuals (angular differences between observations and the trajectory) that are around 1 arc minute",
+   "bears_on": [
+    "H1",
+    "H3"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "BetrunkeneSat2022",
+   "authors": "FrankFeustel, DerOndre and others",
+   "year": "2022 (inferred)",
+   "title": "Betrunkene Satelliten?",
+   "venue": "Forum Astronomie.de, thread 343101",
+   "url": "https://forum.astronomie.de/threads/betrunkene-satelliten.343101/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Wavy SATELLITE trails in 5-min exposures, 1088 mm focal length, 0.71 arcsec/px: about 300 waves across one frame, estimated 1-10 Hz. The owner weighs seeing against a camera fan and finds the regularity odd for seeing.",
+    "DerOndre: at 560 mm, 10 s, after a hand-pressed shutter, the trail wiggles briefly and is then straight.",
+    "Unresolved. In a sister thread (304999, from 2021 April 5) a poster found the same oscillation on an aircraft and on satellites in one session and then suspected his mount."
+   ],
+   "quote": "Hm, das könnte durchaus zum Seeing passen. Aber so regelmäßig?",
+   "bears_on": [
+    "H1",
+    "H2"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "CloudyNights2014",
+   "authors": "austin.grant, averen, freestar8n and others",
+   "year": "2014",
+   "title": "Sinusoidal Satellite Trails...What's Going On Here?",
+   "venue": "Cloudy Nights forum, topic 483219",
+   "url": "https://www.cloudynights.com/forums/topic/483219-sinusoidal-satellite-trailswhats-going-on-here/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Two parallel sinusoidal trails in a 10-min frame, 8-inch SCT, 0.68 arcsec/px, about 2 arcsec, 10 Hz or faster; stars elongated even in 1 s frames.",
+    "Posters suspect vibration (fan or mount). The cause was not proven in the posts read."
+   ],
+   "quote": "At .7 arcseconds per pixel, it looks like the vibration is on the order of 2-arcseconds.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "EvilMad2007",
+   "authors": "Evil Mad Scientist Laboratories",
+   "year": "2007",
+   "title": "Visualizing image stabilization",
+   "venue": "Evil Mad Scientist blog",
+   "url": "https://www.evilmadscientist.com/2007/visualizing-image-stabilization/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Star trails on a tripod show a squiggle at the start even with a timer delay of a few seconds; with image stabilisation on, the trail is bent into a wandering loop."
+   ],
+   "quote": "there is still a small, squiggly tail at the base of each star track, presumably due to residual vibration of the tripod.",
+   "bears_on": [
+    "H2",
+    "H5"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Adobe2022",
+   "authors": "darwinAndrew, D Fosse",
+   "year": "2022",
+   "title": "Fix a distorted meteor in a photo",
+   "venue": "Adobe Community, 2022 August 2",
+   "url": "https://community.adobe.com/t5/photoshop-ecosystem-discussions/fix-a-distorted-meteor-in-a-photo/m-p/13109130/highlight/true",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Near-vertical meteor looks stair-stepped: Fujifilm X-T4, 16 mm f/2.8, ISO 3200, 15 s. Accepted answer: aliasing of a line almost parallel to the pixel columns. One-pixel steps, not a sine wave."
+   ],
+   "quote": "a few pixels were illuminated vertically and then stepped a pixel to the left",
+   "bears_on": [
+    "H5"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Rendtel2013",
+   "authors": "J. Rendtel",
+   "year": "2013",
+   "title": "Moderne Moeglichkeiten der Meteorfotografie",
+   "venue": "VdS-Journal 45 (II/2013), 10-13",
+   "url": "https://journal.sternfreunde.de/Jpdf/VdS-Journal_45.pdf",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Practical guidance by the 2010 photographer: balance a rotating shutter or put it on a separate tripod so that the camera does not oscillate. His wavy meteor is not mentioned."
+   ],
+   "quote": "Den Shutter muss man sorgfältig auswuchten, um Schwingungen der Kamera zu vermeiden",
+   "bears_on": [
+    "H2",
+    "background"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Cordonnier2024",
+   "authors": "L. E. Cordonnier, K. S. Obenberger, J. M. Holmes, G. B. Taylor, D. Vida",
+   "year": "2024",
+   "title": "Not So Fast: A New Catalog of Meteor Persistent Trains",
+   "venue": "JGR Space Physics 129; arXiv:2407.18344",
+   "url": "https://doi.org/10.1029/2024JA032643",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "CLASS 2. 636 of 4726 co-detected meteors left trains, many of them slow and dim, so trains are commoner than the Leonid work suggested. Read: abstract and introduction."
+   ],
+   "quote": "wind shears are capable of producing large-scale morphologies such as loops, spirals, and bright knots in the trains",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "LiveScience2025",
+   "authors": "B. Specktor / G. Masi (Virtual Telescope Project)",
+   "year": "2025",
+   "title": "'Miracle' photo captures Comet Lemmon and meteor seemingly entwined over Earth",
+   "venue": "Live Science, 2025 October 28",
+   "url": "https://www.livescience.com/space/comets/miracle-photo-captures-comet-lemmon-and-meteor-seemingly-entwined-over-earth",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2 presented as a 'corkscrewing' meteor: a train changing over several minutes, 2025 Oct 24, Manciano, Italy.",
+    "Example of the mix-up: it quotes the 0.5% rate of non-linear meteors, which refers to paths, not trains (Beech1988)."
+   ],
+   "quote": "During this time, winds blowing at different altitudes can sculpt those trails into meandering streamer shapes like the one seen here.",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "AMS2016",
+   "authors": "American Meteor Society; D. Adkins (photo)",
+   "year": "2016",
+   "title": "Bright Fireball over Arizona",
+   "venue": "American Meteor Society news",
+   "url": "https://www.amsmeteors.org/2016/06/bright-fireball-over-arizona/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "CLASS 2: sunlit smoke trail of the 2016 June 2 fireball, twisted by wind. A reader comment blames wobbling fragments instead."
+   ],
+   "quote": "The winds of the upper atmosphere have caused the trail to twist and turn.",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Stokan2014",
+   "authors": "E. Stokan, M. D. Campbell-Brown",
+   "year": "2014",
+   "title": "Transverse motion of fragmenting faint meteors observed with the Canadian Automated Meteor Observatory",
+   "venue": "Icarus 232, 1-12",
+   "url": "https://doi.org/10.1016/j.icarus.2014.01.002",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "Real sideways motion exists: fragments of 8 of 9 faint meteors moved apart at about 100 m/s, but with negligible transverse acceleration, i.e. spreading, not a wave or spiral."
+   ],
+   "quote": "Transverse speeds of the order 100 m s-1 were observed, while models of aerodynamic loading predict speeds of the order 0.5 m s-1.",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Drolshagen2019",
+   "authors": "E. Drolshagen, T. Ott, D. Koschny, G. Drolshagen, A. K. Schmidt, B. Poppe",
+   "year": "2019",
+   "title": "Velocity distribution of larger meteoroids and small asteroids impacting Earth",
+   "venue": "arXiv:2011.07775",
+   "url": "https://arxiv.org/abs/2011.07775",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Used only for one fact: ESA's double-station video pair CILBO (Tenerife and La Palma, 22 x 28 deg fields) has data over a period that includes Ward's December 2017 nights. No comparison with his meteors was found. Read: abstract and the CILBO section."
+   ],
+   "quote": "CILBO has been active since 2011 and the data set used in this work was collected between 13 September 2011 and 27 January 2018.",
+   "bears_on": [
+    "background"
+   ],
+   "direction": "neutral"
+  }
+ ],
+ "numbers": [
+  {
+   "quantity": "APOD entries presented as a wavy streak (class 1)",
+   "value": "2 (2005-02-02, 2010-06-02)",
+   "conditions": "presented as such in title or text; index of 11,507 entries, 1995-06-16 to 2026-12-20, 550 title-selected pages text-searched, images not inspected one by one; 2016-09-05 is a straight streak with displaced afterglow; 2008-01-07 (aircraft) has unremarked kinks",
+   "source_id": "APOD20050202"
+  },
+  {
+   "quantity": "Rate of wavy streaks, 2001 Leonid photographs",
+   "value": "2 of more than 1610 (about 1 in 800)",
+   "conditions": "348 amateur film photographs, China, 2001 Nov 19; exposures of the two frames 3 and 5 min",
+   "source_id": "WuZhang2005"
+  },
+  {
+   "quantity": "Rate of sinusoidal trails on Harvard plates",
+   "value": "3 of 603 (0.5%)",
+   "conditions": "1 of 386 plus 2 of 217, as reported by Beech",
+   "source_id": "Beech1988"
+  },
+  {
+   "quantity": "Rate of non-linear meteors, visual",
+   "value": "38 of 7077 (0.54%)",
+   "conditions": "Denning 1885-86 and Olivier 1900-1909",
+   "source_id": "Beech1988"
+  },
+  {
+   "quantity": "Wavy meteors in one observing trip",
+   "value": "at least 10",
+   "conditions": "one Tenerife trip, December 2017, Canon 1000D 30 mm f/1.4, 27-43 s; DSLRs not used on the windiest first night; none from the UK",
+   "source_id": "SPA2017"
+  },
+  {
+   "quantity": "Wavy trails in rigid all-sky cameras",
+   "value": "0 of about 75,000",
+   "conditions": "C. Peterson's own count as of June 2010; search extract only",
+   "source_id": "Asterisk2010"
+  },
+  {
+   "quantity": "Rendtel 2010 amplitude",
+   "value": "'several minutes of arc' (APOD); about 5 falling to below 1 arcmin (our measurement)",
+   "conditions": "EOS 20D, 8 mm fisheye, 59 s; our scale +-30%",
+   "source_id": "APOD20100602"
+  },
+  {
+   "quantity": "Rendtel 2010 wave count and frequency",
+   "value": "8 periods; about 8 Hz",
+   "conditions": "frequency assumes a 1 s meteor",
+   "source_id": "IMOHandbook2022"
+  },
+  {
+   "quantity": "Ward 2017 frequency",
+   "value": "10-12 Hz (handbook); 9-13 Hz (our geometry)",
+   "conditions": "handbook: 5-6 wobbles in an assumed 0.5 s; ours: Geminid at 35 km/s, 150-100 km range",
+   "source_id": "IMOHandbook2022"
+  },
+  {
+   "quantity": "Ward 2017 image 1 period and peak-to-peak",
+   "value": "0.66 deg; 1.7 growing to 4.9 arcmin",
+   "conditions": "our measurement, plate-solved at 44.9 arcsec/px",
+   "source_id": "BAA2017"
+  },
+  {
+   "quantity": "Snake meteor Leo 284: length per cycle, full amplitude",
+   "value": "5.956 km, 0.208 km (about 12 Hz, 7 arcmin)",
+   "conditions": "100 km height assumed by the authors; Hz and arcmin derived by us with 71 km/s and 100 km range",
+   "source_id": "WuZhang2005"
+  },
+  {
+   "quantity": "Snake meteor Leo 303: length per cycle, full amplitude",
+   "value": "2.818 km, 0.595 km (about 25 Hz, 20 arcmin)",
+   "conditions": "as above",
+   "source_id": "WuZhang2005"
+  },
+  {
+   "quantity": "Westlake 1986 number of twists",
+   "value": "no fewer than 25",
+   "conditions": "8-inch reflector, 2 min exposure",
+   "source_id": "SpaceCom2005"
+  },
+  {
+   "quantity": "Westlake 1986 period and amplitude",
+   "value": "2.3-2.5 arcmin; about 5 arcsec (sine amplitude)",
+   "conditions": "our measurement, plate-solved at 6.65 arcsec/px; 60 Hz would need about 2.4 deg/s",
+   "source_id": "APOD20050202"
+  },
+  {
+   "quantity": "Olmsted 1930 plate: wavelength, crest-to-trough",
+   "value": "12.72 and 17.10 arcmin; 0.12 and 0.14 arcmin",
+   "conditions": "two sections of 3.0 and 2.7 cm of trail, plate RH 2075",
+   "source_id": "Olmsted1932"
+  },
+  {
+   "quantity": "Mirror-slap zigzag on a satellite trail",
+   "value": "about 9 Hz, up to 6 arcsec peak to peak, gone after about 1 s",
+   "conditions": "2 s exposure, 420 mm; damping time from the author, the rest our measurement",
+   "source_id": "Astropix2017"
+  },
+  {
+   "quantity": "Residual wobble called seeing on the same trail",
+   "value": "about 0.4 arcsec rms",
+   "conditions": "second half of the same 2 s trail; our measurement",
+   "source_id": "Astropix2017"
+  },
+  {
+   "quantity": "Seeing wobble of satellite streaks",
+   "value": "0.72-1.3 arcsec, period about 78 ms",
+   "conditions": "VST/OmegaCAM, Paranal; period rests on an assumed factor of 20 on a 3.9 ms coherence time",
+   "source_id": "Rachith2026"
+  },
+  {
+   "quantity": "Straightness of a meteor core in 'terrible' seeing",
+   "value": "4.3 arcsec rms over 1.29 deg",
+   "conditions": "300 mm f/2.8, 1 min tracked exposure; our measurement on the 10.8 arcsec/px web image",
+   "source_id": "APOD20160905"
+  },
+  {
+   "quantity": "Median offset from straight trajectories",
+   "value": "about 1 arcmin; about 10 arcsec",
+   "conditions": "Global Meteor Network 3.6 mm and 16 mm cameras",
+   "source_id": "Vida2021"
+  },
+  {
+   "quantity": "Spiral train spacing, period, diameter",
+   "value": "300 +- 39 m; 4.17 +- 0.54 ms; 461 +- 64 m",
+   "conditions": "two stations 72.0 km apart, 9-14 s after the meteor, height 95.0-92.8 km, 72 km/s assumed",
+   "source_id": "Shigeno1998"
+  },
+  {
+   "quantity": "Acceleration needed for a spiralling meteoroid, against drag",
+   "value": "3.1e8 m/s2 against 380 m/s2",
+   "conditions": "mag -4 Leonid, 5.8 g, 94 km height",
+   "source_id": "Shigeno1998"
+  },
+  {
+   "quantity": "Transverse force needed for a wavy meteoroid path",
+   "value": "more than 40 times the drag force",
+   "conditions": "rough estimate: 60 km/s, 1 s, 7 cycles, 600 m amplitude",
+   "source_id": "BAA2017"
+  },
+  {
+   "quantity": "Wind when only the loose camera gave zigzags",
+   "value": "15-20 mph, gusts to 30 mph (about 7-9 and 13 m/s)",
+   "conditions": "photographer based in Oregon, October 2023; loose ball head and plate",
+   "source_id": "DPReview2023"
+  },
+  {
+   "quantity": "Train expansion speed",
+   "value": "about 83 and 30 m/s (major and minor axis)",
+   "conditions": "two stations 26.9 km apart, 2001 Leonid train over about 5 min",
+   "source_id": "Wu2007"
+  }
+ ],
+ "not_found": [
+  "No case was found in which a wavy STREAK (class 1) was recorded by two independently mounted cameras or from two sites. The two-station cases are trains (Shigeno1998, Wu2007). DPReview2023 does not say whether a second camera caught the same meteors.",
+  "No expert or peer-reviewed source attributes a wavy meteor streak to seeing, scintillation or refraction. Only forum remarks were found (Slashdot2005; a first guess, later withdrawn, in DPReview2023).",
+  "The 2010 APOD forum thread could not be opened (automated access refused, no archived copy), so Rendtel's and Peterson's 2010 statements rest on search extracts.",
+  "Sky & Telescope January 1989 'Spinning Meteors', Beech's 1989 Astronomy Now and 1992 WGN notes, and the original Fisher/Olmsted 1931 and Hoffleit 1937 papers were not accessible.",
+  "Rendtel's 'several tests' of the shutter effect: no published description found, including in the Meteoros issues checked (2010 June-October, 2011 August-November, 2018 January-March). P. Bader's own report of the 2011 frame was not found either.",
+  "The 2004 AGU abstract SH51D-0295, which both APOD captions cite for a rotating meteor, could not be read; its content is unconfirmed.",
+  "The Twitter discussion of Ward's image was not opened.",
+  "No relevant wavy streak was found on Spaceweather (only wind-twisted trains and rocket spirals), EarthSky, Reddit, Stack Exchange, or in German, Russian, Chinese or Japanese general web searches beyond the items listed.",
+  "DPReview thread 4136386 ('Meteor') came up in searches but could not be opened. One suggested search service (Exa) reached its free quota early, so that index was hardly used.",
+  "Elevation, wind and exact time are missing for most cases. Westlake's site, Ward's UT times, and the lens and exposure of the DPReview2023 frame are not stated.",
+  "APOD coverage limit: entries were chosen by title and their text searched in the Chinese-language mirror, then quoted from NASA's English pages; an entry with a neutral title could have been missed. The images were not inspected one by one, so unremarked wavy streaks in meteor-shower composites are possible.",
+  "Our measurements were made on compressed web images and are indicative only."
+ ]
+}

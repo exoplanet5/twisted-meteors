@@ -1,0 +1,32 @@
+{
+ "title": "Geometry of photograph A (falling, 9 deg up) through the strong billows of natural_twist_85mm_6deg",
+ "meteor": {
+  "elev_deg": 9.02,
+  "pa_deg": 183.9,
+  "xi_deg": 70.5,
+  "speed_kms": 35.43,
+  "height_km": 86.9,
+  "path_km": 24.1
+ },
+ "ground": {
+  "H": -50.0,
+  "U10": 3.0
+ },
+ "free_seeing": 1.0,
+ "seed": 1,
+ "solids": [
+  {
+   "type": "billow3d",
+   "dT": 12.278203513365622,
+   "thick": 42.22411234996831,
+   "zi": 1126.6926431007905,
+   "psi_deg": 53.11616583247894,
+   "stage": 52,
+   "drift": 11.966775358856742,
+   "shift": [
+    4178.004098030781,
+    38557.21267671199
+   ]
+  }
+ ]
+}

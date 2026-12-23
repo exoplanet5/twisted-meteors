@@ -1,0 +1,1 @@
+dU=2.58 m/s, wavelength 21 m: growth 0.1067 /s, linear theory 0.1081 /s (-1%)

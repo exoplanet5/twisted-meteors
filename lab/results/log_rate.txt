@@ -1,0 +1,28 @@
+height above horizon: distance, airmass, trail brightness lost (extinction 0.25 mag per airmass), meteors left for population index 2.5
+   2 deg:   876 km, airmass 19.5,  7.0 mag fainter, 1 in 596 as many reach the same apparent brightness
+   3 deg:   791 km, airmass 15.1,  5.8 mag fainter, 1 in 198 as many reach the same apparent brightness
+   5 deg:   654 km, airmass 10.3,  4.4 mag fainter, 1 in 55 as many reach the same apparent brightness
+   8 deg:   506 km, airmass  6.8,  3.2 mag fainter, 1 in 19 as many reach the same apparent brightness
+  10 deg:   436 km, airmass  5.6,  2.7 mag fainter, 1 in 12 as many reach the same apparent brightness
+  15 deg:   319 km, airmass  3.8,  2.0 mag fainter, 1 in 6 as many reach the same apparent brightness
+  30 deg:   176 km, airmass  2.0,  0.9 mag fainter, 1 in 2 as many reach the same apparent brightness
+
+share of all recorded meteors (whole sky above 2 deg) that lie 2-8 deg up, and 2-5 deg up:
+  population index 2.0, extinction 0.2: 27.72 %  and 11.811 %
+  population index 2.0, extinction 0.25: 23.16 %  and 8.894 %
+  population index 2.0, extinction 0.35: 15.95 %  and 4.929 %
+  population index 2.5, extinction 0.2: 18.29 %  and 6.554 %
+  population index 2.5, extinction 0.25: 14.11 %  and 4.369 %
+  population index 2.5, extinction 0.35: 8.32 %  and 1.903 %
+  population index 3.0, extinction 0.2: 12.53 %  and 3.868 %
+  population index 3.0, extinction 0.25: 9.05 %  and 2.329 %
+  population index 3.0, extinction 0.35: 4.70 %  and 0.833 %
+
+a field aimed 2-17 deg up records 3.15 times as many meteors per square degree as one aimed 37-53 deg up
+
+blind search, nights with a billow layer in view: noticeable twist for meteors 2-8 deg up (1166 cases): 24 mm 0.1 %, 85 mm 1.1 %, 200 mm 5.1 %; for all heights: 24 mm 0.04 %, 85 mm 0.53 %, 200 mm 2.86 %
+share of night time with organised billows on an inversion: taken as 0.3 % to 3 % (1 % central) at a site prone to inversions
+  24 mm: one air-made twist per 116,600 low meteors (38,867 to 388,667); per 826,588 recorded meteors of a whole-sky sample (140,187 to 8,263,444)
+  85 mm: one air-made twist per 8,969 low meteors (2,990 to 29,897); per 63,584 recorded meteors of a whole-sky sample (10,784 to 635,650)
+  200 mm: one air-made twist per 1,943 low meteors (648 to 6,478); per 13,776 recorded meteors of a whole-sky sample (2,336 to 137,724)
+reported wavy streaks: 2 of 1,610 and 3 of 603 photographed meteors, about 1 in 200 to 1 in 800

@@ -1,0 +1,66 @@
+[
+ {
+  "name": "Meteor A, 85 mm",
+  "omega": 14990.0,
+  "f_min": 2.5085067217046912,
+  "f_max": 201.4784946236559,
+  "duration": 0.5979653102068045,
+  "usable": true
+ },
+ {
+  "name": "Meteor B, 85 mm",
+  "omega": 12160.0,
+  "f_min": 2.2642999104956014,
+  "f_max": 163.44086021505376,
+  "duration": 0.6624564144736842,
+  "usable": true
+ },
+ {
+  "name": "Meteor C, 24 mm",
+  "omega": 35780.0,
+  "f_min": 3.6447648016363754,
+  "f_max": 248.47222222222223,
+  "duration": 0.41154918949133595,
+  "usable": true
+ },
+ {
+  "name": "Meteor D, 24 mm",
+  "omega": 9599.0,
+  "f_min": 3.083758465156324,
+  "f_max": 66.65972222222223,
+  "duration": 0.4864194186894468,
+  "usable": true
+ },
+ {
+  "name": "Starlink, 616 mm telescope",
+  "omega": 1617,
+  "f_min": 0.3888888888888889,
+  "f_max": 310.96153846153845,
+  "duration": 3.9,
+  "usable": true
+ },
+ {
+  "name": "GNSS satellite (MEO), 616 mm",
+  "omega": 32.0,
+  "f_min": 0.007696007696007696,
+  "f_max": 6.153846153846153,
+  "duration": 195,
+  "usable": true
+ },
+ {
+  "name": "Geostationary satellite, 616 mm",
+  "omega": 15.04,
+  "f_min": 0.005,
+  "f_max": 2.8923076923076922,
+  "duration": 300,
+  "usable": true
+ },
+ {
+  "name": "Star on a fixed tripod, 85 mm, 6 s",
+  "omega": 15,
+  "f_min": 0.25,
+  "f_max": 0.20161290322580644,
+  "duration": 6,
+  "usable": false
+ }
+]

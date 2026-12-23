@@ -1,0 +1,3731 @@
+{
+ "meta": {
+  "conventions": "heights are geopotential metres above sea level; wind direction is where the wind blows from; times UTC; local time is UTC+8",
+  "sources": {
+   "sondes": "NOAA NCEI Integrated Global Radiosonde Archive v2.2, stations CHM00054511 and CHM00054218, https://www.ncei.noaa.gov/data/integrated-global-radiosonde-archive/ ; decoded values checked against the University of Wyoming archive (all common levels agree within 0.1 K, 13 m and 1.1 m/s)",
+   "era5_surface": "ERA5 hourly through the Open-Meteo archive API (models=era5, elevation correction off); skin temperature, fluxes, boundary-layer height, gusts and neighbour ranges from the ARCO-ERA5 bucket gcp-public-data-arco-era5",
+   "era5_profiles": "ARCO-ERA5: raw/date-variable-pressure_level (37 levels) and ar/model-level-1h-0p25deg.zarr-v1 (137 levels, levels 60-137 used)",
+   "surface_reports": "SYNOP from Ogimet and NOAA Integrated Surface Database; METAR of ZBAA from the Iowa Environmental Mesonet"
+  },
+  "not_available": [
+   "Zhangjiakou 54401: no ascents in IGRA between 2003 and 2014 or after 2020, and none at Wyoming for either night",
+   "one-second (unthinned) sonde data for either night: not in an open archive",
+   "no sonde was released between 11:15 and 23:15 UTC: the exposures lie 3.7 h (4861), 4.5 h (6194), 2.6 h (1dx) and 2.1 h (satellite) from the nearest release, and Beijing lies about 117 km from the Great Wall site and 61 km from Baihuashan",
+   "wind, temperature or turbulence measured at either site"
+  ],
+  "position_note": "station 54511 is placed at its WMO-listed coordinates 39.93 N 116.28 E; its surface height in the 2013 files follows from the reported pressures and the 1000 hPa height (32 m, WMO lists a barometer height of 32.5 m)",
+  "error_note": "Ri_16_84 comes from adding independent errors of 0.5 K and 1.5 m/s per wind component (assumed, not measured) to the reported levels; because noise adds shear, the interval leans low. ERA5 blocks carry no such interval: see era5_minus_observations",
+  "field_notes": "dn: refractive-index step 79e-6 p dtheta/(T theta) that a displaced layer carries (visible light, dry air); lowest_100m, lowest_1km and layer_1_3km count height from the lowest level of the profile (32-34 m Beijing, 658-673 m Chifeng, 639 m ERA5 at Jinshanling, 794 m ERA5 at Baihuashan); inversion_from_2m starts at the ERA5 2 m temperature; obukhov_length_m uses the ERA5 friction velocity, which leaves out the drag of unresolved hills; with_orographic_drag uses the total surface stress; stability uses temperature and height, not pressure, because the 2024 files hold pressures that disagree with the heights by 4-23 m rms (up to about 100 m); surface inversions of the sondes join a shelter thermometer to a sensor released seconds earlier, so strengths over the first 30-70 m are uncertain by 1-2 K (estimate); neutral_within_error: N2 is smaller than its assumed error, so Ri has no meaning there",
+  "resolution_note": "2013: 3-6 temperature and 5-6 wind levels in the lowest km, gaps of 1.4-2.4 km between 1 and 5 km. 2024: 9-18 levels in the lowest km, 90-190 m median spacing above; winds are one value per minute of ascent joined by straight lines (rms misfit 0.07-0.3 m/s to that model), i.e. one independent wind per 350-380 m. ERA5: 20 m apart at the ground, about 100 m at 1 km, 270-300 m near the jet, 0.25 deg (about 25 km) horizontally",
+  "gust_note": "gust_10m is the largest gust of the hour as parametrised in ERA5. SYNOP gust_mps is the largest gust of the preceding hours (the reports imply about 12 h), not a gust at the time of the exposure",
+  "rank_note": "rank_in_beijing_record: percentile of the value among Beijing ascents of the same month and nominal hour (December 2006-2020, March 2017-2026)",
+  "wmo_rule": "FM-35 significant levels only guarantee that straight lines between levels stay within 1 K (2 K above the tropopause), 10 deg and 5 m/s of the ascent; inversions thinner than 20 hPa (about 150-170 m near the ground) and weaker than 2.5 K need not be reported (WMO-No. 306, Vol. I.1, 32.3.1.1 and 35.3.1.2-3)"
+ },
+ "assumed_sonde_errors": {
+  "T_K": 0.5,
+  "wind_component_mps": 1.5
+ },
+ "nights": {
+  "20131213": {
+   "site": "jinshanling",
+   "site_lat_lon_height": [
+    40.7,
+    117.2,
+    600.0
+   ],
+   "exposures": {
+    "4861": {
+     "start_utc": "2013-12-13 14:59:49",
+     "length_s": 8.0,
+     "site": "jinshanling",
+     "local_time": "2013-12-13 22:59:53",
+     "wind_10m": {
+      "wspd_mps": 1.9,
+      "wdir_deg": 18.0,
+      "range_mps": [
+       0.769,
+       4.43
+      ]
+     },
+     "gust_10m": {
+      "gust_mps": 5.71,
+      "hour_ending": "2013-12-13 15:00",
+      "range_mps": [
+       3.53,
+       13.7
+      ]
+     },
+     "wind_100m": {
+      "wspd_mps": 2.53,
+      "wdir_deg": 8.98,
+      "range_mps": [
+       1.4,
+       8.59
+      ]
+     },
+     "range_is": "smallest and largest value within 1 hour and all mountain cells (>300 m) within 1 deg, because the site is not known",
+     "T_2m_C": -10.0,
+     "T_skin_C": -9.49,
+     "RH_2m_pct": 37.0,
+     "msl_hPa": 1027.0,
+     "cloud_pct": 0.0,
+     "precipitable_water_mm": 1.21,
+     "boundary_layer_height_m": 63.7,
+     "friction_velocity_mps": 0.0472,
+     "sensible_heat_flux_up_Wm2": -2.37,
+     "obukhov_length_m": 3.75,
+     "with_orographic_drag": {
+      "friction_velocity_mps": 0.462,
+      "obukhov_length_m": 3533.0
+     },
+     "inversion_from_2m": {
+      "dT_K": 3.34,
+      "top_above_ground_m": 49.8
+     },
+     "free_air_wind_at_site_height": {
+      "ERA5_nearest_hour": {
+       "700 m": {
+        "wdir_deg": 14.4,
+        "wspd_mps": 2.33
+       },
+       "1000 m": {
+        "wdir_deg": 323.1,
+        "wspd_mps": 4.95
+       }
+      },
+      "Beijing_sonde_2013121312": {
+       "700 m": {
+        "wdir_deg": 249.0,
+        "wspd_mps": 4.67
+       },
+       "1000 m": {
+        "wdir_deg": 256.6,
+        "wspd_mps": 4.97
+       }
+      },
+      "Beijing_sonde_2013121400": {
+       "700 m": {
+        "wdir_deg": 315.4,
+        "wspd_mps": 13.5
+       },
+       "1000 m": {
+        "wdir_deg": 310.0,
+        "wspd_mps": 17.8
+       }
+      }
+     },
+     "profile_hour": "2013-12-13 15:00",
+     "profile": {
+      "surface_height_m": 639.0,
+      "surface_inversion": {
+       "base_m": 639.0,
+       "top_m": 679.6,
+       "depth_m": 40.6,
+       "dT_K": 0.459,
+       "dtheta_K": 0.869,
+       "gradient_K_per_100m": 1.13,
+       "dV_mps": 0.965,
+       "dn": 9e-07,
+       "surface_based": true
+      },
+      "inversions_below_6km": [],
+      "tropopause": {
+       "z_m": 9934.0,
+       "p_hPa": 255.6,
+       "T_K": 219.2,
+       "theta_K": 323.7
+      },
+      "jet_5_16km": {
+       "z_m": 6689.0,
+       "p_hPa": 417.7,
+       "wspd_mps": 43.1,
+       "wdir_deg": 313.4
+      },
+      "strongest_wind_lowest_3km": {
+       "z_m": 3636.0,
+       "wspd_mps": 23.1,
+       "wdir_deg": 310.1
+      },
+      "lowest_100m": {
+       "h0_m": 0.0,
+       "h1_m": 100.0,
+       "z0_m": 639.0,
+       "z1_m": 739.0,
+       "T0_K": 266.0,
+       "T1_K": 266.3,
+       "dtheta_v_K": 1.23,
+       "lapse_K_per_km": -2.44,
+       "N_per_s": 0.0211,
+       "buoyancy_period_s": 297.2,
+       "shear_per_s": 0.0145,
+       "dV_mps": 1.45,
+       "Ri": 2.12,
+       "n_T_levels": 5,
+       "n_wind_levels": 5
+      },
+      "lowest_1km": {
+       "h0_m": 0.0,
+       "h1_m": 1000.0,
+       "z0_m": 639.0,
+       "z1_m": 1639.0,
+       "T0_K": 266.0,
+       "T1_K": 260.8,
+       "dtheta_v_K": 4.69,
+       "lapse_K_per_km": 5.19,
+       "N_per_s": 0.013,
+       "buoyancy_period_s": 483.6,
+       "shear_per_s": 0.0131,
+       "dV_mps": 13.1,
+       "Ri": 0.986,
+       "n_T_levels": 21,
+       "n_wind_levels": 21
+      },
+      "layer_1_3km": {
+       "h0_m": 1000.0,
+       "h1_m": 3000.0,
+       "z0_m": 1639.0,
+       "z1_m": 3639.0,
+       "T0_K": 260.8,
+       "T1_K": 253.0,
+       "dtheta_v_K": 12.7,
+       "lapse_K_per_km": 3.92,
+       "N_per_s": 0.0149,
+       "buoyancy_period_s": 421.6,
+       "shear_per_s": 0.00484,
+       "dV_mps": 9.67,
+       "Ri": 9.5,
+       "n_T_levels": 13,
+       "n_wind_levels": 13
+      },
+      "layers_with_Ri_below_1_500m_window": [
+       {
+        "z0_m": 750.0,
+        "z1_m": 1500.0,
+        "min_Ri": 0.459,
+        "at_z_m": 1000.0,
+        "shear_there_per_s": 0.0145,
+        "N2_there_per_s2": 9.62e-05,
+        "neutral_within_error": false
+       }
+      ]
+     },
+     "line_of_sight": {
+      "alt_deg": 40.9,
+      "az_deg": 87.2
+     },
+     "wind_aloft_at_exposure_time": [
+      {
+       "z_m": 1000,
+       "wspd_mps": 5.13,
+       "wdir_deg": 323.4,
+       "range_km": 0.611,
+       "across_sightline_mps": 4.65,
+       "across_in_azimuth_mps": 4.26,
+       "across_in_altitude_mps": -1.87
+      },
+      {
+       "z_m": 1200,
+       "wspd_mps": 7.82,
+       "wdir_deg": 312.8,
+       "range_km": 0.916,
+       "across_sightline_mps": 6.63,
+       "across_in_azimuth_mps": 5.58,
+       "across_in_altitude_mps": -3.58
+      },
+      {
+       "z_m": 1500,
+       "wspd_mps": 11.8,
+       "wdir_deg": 309.2,
+       "range_km": 1.37,
+       "across_sightline_mps": 9.72,
+       "across_in_azimuth_mps": 7.85,
+       "across_in_altitude_mps": -5.73
+      },
+      {
+       "z_m": 2000,
+       "wspd_mps": 15.6,
+       "wdir_deg": 309.2,
+       "range_km": 2.14,
+       "across_sightline_mps": 12.9,
+       "across_in_azimuth_mps": 10.4,
+       "across_in_altitude_mps": -7.6
+      },
+      {
+       "z_m": 3000,
+       "wspd_mps": 18.7,
+       "wdir_deg": 309.5,
+       "range_km": 3.66,
+       "across_sightline_mps": 15.5,
+       "across_in_azimuth_mps": 12.6,
+       "across_in_altitude_mps": -9.08
+      },
+      {
+       "z_m": 5000,
+       "wspd_mps": 36.3,
+       "wdir_deg": 311.6,
+       "range_km": 6.72,
+       "across_sightline_mps": 30.6,
+       "across_in_azimuth_mps": 25.4,
+       "across_in_altitude_mps": -17.0
+      },
+      {
+       "z_m": 7000,
+       "wspd_mps": 43.1,
+       "wdir_deg": 313.6,
+       "range_km": 9.77,
+       "across_sightline_mps": 36.8,
+       "across_in_azimuth_mps": 31.2,
+       "across_in_altitude_mps": -19.5
+      },
+      {
+       "z_m": 9000,
+       "wspd_mps": 42.2,
+       "wdir_deg": 296.8,
+       "range_km": 12.8,
+       "across_sightline_mps": 31.8,
+       "across_in_azimuth_mps": 20.8,
+       "across_in_altitude_mps": -24.0
+      },
+      {
+       "z_m": 11000,
+       "wspd_mps": 38.0,
+       "wdir_deg": 283.1,
+       "range_km": 15.9,
+       "across_sightline_mps": 26.1,
+       "across_in_azimuth_mps": 10.4,
+       "across_in_altitude_mps": -24.0
+      },
+      {
+       "z_m": 13000,
+       "wspd_mps": 32.8,
+       "wdir_deg": 278.4,
+       "range_km": 18.9,
+       "across_sightline_mps": 22.0,
+       "across_in_azimuth_mps": 6.35,
+       "across_in_altitude_mps": -21.1
+      },
+      {
+       "z_m": 15000,
+       "wspd_mps": 26.5,
+       "wdir_deg": 273.8,
+       "range_km": 22.0,
+       "across_sightline_mps": 17.5,
+       "across_in_azimuth_mps": 3.01,
+       "across_in_altitude_mps": -17.3
+      }
+     ],
+     "nearest_surface_reports": [
+      {
+       "station": "54423",
+       "name": "Chengde",
+       "elev_m": 423,
+       "distance_km": 65.3,
+       "minutes_from_exposure": 0.0,
+       "wspd_mps": 1.0,
+       "wdir_deg": 90.0,
+       "gust_mps": null,
+       "T_C": -7.8
+      },
+      {
+       "station": "54511",
+       "name": "Beijing",
+       "elev_m": 32,
+       "distance_km": 116.5,
+       "minutes_from_exposure": 0.0,
+       "wspd_mps": 1.0,
+       "wdir_deg": 290.0,
+       "gust_mps": null,
+       "T_C": -4.6
+      },
+      {
+       "station": "ZBAA",
+       "name": "Beijing Capital airport",
+       "elev_m": 35,
+       "distance_km": 86.8,
+       "minutes_from_exposure": 0.0,
+       "wspd_mps": 4.0,
+       "wdir_deg": 360.0,
+       "gust_mps": null,
+       "T_C": -7.0
+      }
+     ]
+    },
+    "6194": {
+     "start_utc": "2013-12-13 18:47:14",
+     "length_s": 8.0,
+     "site": "jinshanling",
+     "local_time": "2013-12-14 02:47:18",
+     "wind_10m": {
+      "wspd_mps": 1.57,
+      "wdir_deg": 19.0,
+      "range_mps": [
+       1.31,
+       4.83
+      ]
+     },
+     "gust_10m": {
+      "gust_mps": 6.36,
+      "hour_ending": "2013-12-13 19:00",
+      "range_mps": [
+       4.82,
+       13.3
+      ]
+     },
+     "wind_100m": {
+      "wspd_mps": 3.22,
+      "wdir_deg": 7.19,
+      "range_mps": [
+       1.81,
+       9.18
+      ]
+     },
+     "range_is": "smallest and largest value within 1 hour and all mountain cells (>300 m) within 1 deg, because the site is not known",
+     "T_2m_C": -11.0,
+     "T_skin_C": -11.2,
+     "RH_2m_pct": 37.6,
+     "msl_hPa": 1029.0,
+     "cloud_pct": 0.0,
+     "precipitable_water_mm": 1.26,
+     "boundary_layer_height_m": 53.5,
+     "friction_velocity_mps": 0.0532,
+     "sensible_heat_flux_up_Wm2": -6.99,
+     "obukhov_length_m": 1.85,
+     "with_orographic_drag": {
+      "friction_velocity_mps": 0.521,
+      "obukhov_length_m": 1710.0
+     },
+     "inversion_from_2m": {
+      "dT_K": 2.75,
+      "top_above_ground_m": 97.4
+     },
+     "free_air_wind_at_site_height": {
+      "ERA5_nearest_hour": {
+       "700 m": {
+        "wdir_deg": 11.6,
+        "wspd_mps": 3.07
+       },
+       "1000 m": {
+        "wdir_deg": 331.6,
+        "wspd_mps": 6.2
+       }
+      },
+      "Beijing_sonde_2013121312": {
+       "700 m": {
+        "wdir_deg": 249.0,
+        "wspd_mps": 4.67
+       },
+       "1000 m": {
+        "wdir_deg": 256.6,
+        "wspd_mps": 4.97
+       }
+      },
+      "Beijing_sonde_2013121400": {
+       "700 m": {
+        "wdir_deg": 315.4,
+        "wspd_mps": 13.5
+       },
+       "1000 m": {
+        "wdir_deg": 310.0,
+        "wspd_mps": 17.8
+       }
+      }
+     },
+     "profile_hour": "2013-12-13 19:00",
+     "profile": {
+      "surface_height_m": 638.9,
+      "surface_inversion": {
+       "base_m": 638.9,
+       "top_m": 727.2,
+       "depth_m": 88.3,
+       "dT_K": 1.26,
+       "dtheta_K": 2.15,
+       "gradient_K_per_100m": 1.42,
+       "dV_mps": 2.08,
+       "dn": 2.26e-06,
+       "surface_based": true
+      },
+      "inversions_below_6km": [
+       {
+        "base_m": 638.9,
+        "top_m": 727.2,
+        "depth_m": 88.3,
+        "dT_K": 1.26,
+        "dtheta_K": 2.15,
+        "gradient_K_per_100m": 1.42,
+        "dV_mps": 2.08,
+        "dn": 2.26e-06,
+        "surface_based": true
+       }
+      ],
+      "tropopause": {
+       "z_m": 9672.0,
+       "p_hPa": 266.9,
+       "T_K": 219.2,
+       "theta_K": 319.7
+      },
+      "jet_5_16km": {
+       "z_m": 9126.0,
+       "p_hPa": 290.5,
+       "wspd_mps": 39.3,
+       "wdir_deg": 298.7
+      },
+      "strongest_wind_lowest_3km": {
+       "z_m": 3429.0,
+       "wspd_mps": 23.2,
+       "wdir_deg": 310.4
+      },
+      "lowest_100m": {
+       "h0_m": 0.0,
+       "h1_m": 100.0,
+       "z0_m": 638.9,
+       "z1_m": 738.9,
+       "T0_K": 263.6,
+       "T1_K": 264.8,
+       "dtheta_v_K": 2.25,
+       "lapse_K_per_km": -12.4,
+       "N_per_s": 0.0286,
+       "buoyancy_period_s": 219.5,
+       "shear_per_s": 0.0217,
+       "dV_mps": 2.17,
+       "Ri": 1.74,
+       "n_T_levels": 5,
+       "n_wind_levels": 5
+      },
+      "lowest_1km": {
+       "h0_m": 0.0,
+       "h1_m": 1000.0,
+       "z0_m": 638.9,
+       "z1_m": 1639.0,
+       "T0_K": 263.6,
+       "T1_K": 260.8,
+       "dtheta_v_K": 7.15,
+       "lapse_K_per_km": 2.8,
+       "N_per_s": 0.0161,
+       "buoyancy_period_s": 390.7,
+       "shear_per_s": 0.0137,
+       "dV_mps": 13.7,
+       "Ri": 1.37,
+       "n_T_levels": 21,
+       "n_wind_levels": 21
+      },
+      "layer_1_3km": {
+       "h0_m": 1000.0,
+       "h1_m": 3000.0,
+       "z0_m": 1639.0,
+       "z1_m": 3639.0,
+       "T0_K": 260.8,
+       "T1_K": 255.6,
+       "dtheta_v_K": 15.6,
+       "lapse_K_per_km": 2.58,
+       "N_per_s": 0.0165,
+       "buoyancy_period_s": 381.1,
+       "shear_per_s": 0.0057,
+       "dV_mps": 11.4,
+       "Ri": 8.36,
+       "n_T_levels": 12,
+       "n_wind_levels": 12
+      },
+      "layers_with_Ri_below_1_500m_window": [
+       {
+        "z0_m": 750.0,
+        "z1_m": 1500.0,
+        "min_Ri": 0.512,
+        "at_z_m": 1000.0,
+        "shear_there_per_s": 0.0148,
+        "N2_there_per_s2": 0.000112,
+        "neutral_within_error": false
+       }
+      ]
+     },
+     "line_of_sight": {
+      "alt_deg": 35.9,
+      "az_deg": 239.4
+     },
+     "wind_aloft_at_exposure_time": [
+      {
+       "z_m": 1000,
+       "wspd_mps": 6.22,
+       "wdir_deg": 331.4,
+       "range_km": 0.682,
+       "across_sightline_mps": 6.21,
+       "across_in_azimuth_mps": -6.21,
+       "across_in_altitude_mps": -0.126
+      },
+      {
+       "z_m": 1200,
+       "wspd_mps": 8.98,
+       "wdir_deg": 324.7,
+       "range_km": 1.02,
+       "across_sightline_mps": 8.95,
+       "across_in_azimuth_mps": -8.94,
+       "across_in_altitude_mps": 0.438
+      },
+      {
+       "z_m": 1500,
+       "wspd_mps": 12.9,
+       "wdir_deg": 323.5,
+       "range_km": 1.53,
+       "across_sightline_mps": 12.8,
+       "across_in_azimuth_mps": -12.8,
+       "across_in_altitude_mps": 0.782
+      },
+      {
+       "z_m": 2000,
+       "wspd_mps": 14.8,
+       "wdir_deg": 320.4,
+       "range_km": 2.39,
+       "across_sightline_mps": 14.7,
+       "across_in_azimuth_mps": -14.6,
+       "across_in_altitude_mps": 1.37
+      },
+      {
+       "z_m": 3000,
+       "wspd_mps": 18.9,
+       "wdir_deg": 311.7,
+       "range_km": 4.09,
+       "across_sightline_mps": 18.3,
+       "across_in_azimuth_mps": -18.0,
+       "across_in_altitude_mps": 3.37
+      },
+      {
+       "z_m": 5000,
+       "wspd_mps": 32.6,
+       "wdir_deg": 314.8,
+       "range_km": 7.5,
+       "across_sightline_mps": 31.9,
+       "across_in_azimuth_mps": -31.5,
+       "across_in_altitude_mps": 4.85
+      },
+      {
+       "z_m": 7000,
+       "wspd_mps": 34.6,
+       "wdir_deg": 310.2,
+       "range_km": 10.9,
+       "across_sightline_mps": 33.4,
+       "across_in_azimuth_mps": -32.7,
+       "across_in_altitude_mps": 6.71
+      },
+      {
+       "z_m": 9000,
+       "wspd_mps": 39.1,
+       "wdir_deg": 299.2,
+       "range_km": 14.3,
+       "across_sightline_mps": 35.7,
+       "across_in_azimuth_mps": -33.8,
+       "across_in_altitude_mps": 11.6
+      },
+      {
+       "z_m": 11000,
+       "wspd_mps": 37.1,
+       "wdir_deg": 283.7,
+       "range_km": 17.7,
+       "across_sightline_mps": 30.2,
+       "across_in_azimuth_mps": -25.9,
+       "across_in_altitude_mps": 15.6
+      },
+      {
+       "z_m": 13000,
+       "wspd_mps": 35.9,
+       "wdir_deg": 272.7,
+       "range_km": 21.1,
+       "across_sightline_mps": 26.4,
+       "across_in_azimuth_mps": -19.7,
+       "across_in_altitude_mps": 17.6
+      },
+      {
+       "z_m": 15000,
+       "wspd_mps": 27.8,
+       "wdir_deg": 271.1,
+       "range_km": 24.6,
+       "across_sightline_mps": 20.2,
+       "across_in_azimuth_mps": -14.6,
+       "across_in_altitude_mps": 13.9
+      }
+     ],
+     "nearest_surface_reports": [
+      {
+       "station": "54308",
+       "name": "Fengning",
+       "elev_m": 661,
+       "distance_km": 77.1,
+       "minutes_from_exposure": -47.0,
+       "wspd_mps": 1.0,
+       "wdir_deg": 320.0,
+       "gust_mps": null,
+       "T_C": -11.1
+      },
+      {
+       "station": "54311",
+       "name": "Weichang",
+       "elev_m": 844,
+       "distance_km": 145.7,
+       "minutes_from_exposure": -47.0,
+       "wspd_mps": 3.0,
+       "wdir_deg": 340.0,
+       "gust_mps": null,
+       "T_C": -14.2
+      },
+      {
+       "station": "54423",
+       "name": "Chengde",
+       "elev_m": 423,
+       "distance_km": 65.3,
+       "minutes_from_exposure": -47.0,
+       "wspd_mps": 2.0,
+       "wdir_deg": 70.0,
+       "gust_mps": null,
+       "T_C": -9.9
+      },
+      {
+       "station": "54511",
+       "name": "Beijing",
+       "elev_m": 32,
+       "distance_km": 116.5,
+       "minutes_from_exposure": -47.0,
+       "wspd_mps": 2.0,
+       "wdir_deg": 70.0,
+       "gust_mps": null,
+       "T_C": -3.9
+      },
+      {
+       "station": "ZBAA",
+       "name": "Beijing Capital airport",
+       "elev_m": 35,
+       "distance_km": 86.8,
+       "minutes_from_exposure": 13.0,
+       "wspd_mps": 3.0,
+       "wdir_deg": 340.0,
+       "gust_mps": null,
+       "T_C": -8.0
+      }
+     ]
+    },
+    "1dx": {
+     "start_utc": "2013-12-13 20:40:48",
+     "length_s": 6.0,
+     "site": "jinshanling",
+     "local_time": "2013-12-14 04:40:51",
+     "wind_10m": {
+      "wspd_mps": 1.76,
+      "wdir_deg": 8.39,
+      "range_mps": [
+       1.38,
+       2.26
+      ]
+     },
+     "gust_10m": {
+      "gust_mps": 6.68,
+      "hour_ending": "2013-12-13 21:00",
+      "range_mps": [
+       4.97,
+       7.68
+      ]
+     },
+     "wind_100m": {
+      "wspd_mps": 3.94,
+      "wdir_deg": 2.23,
+      "range_mps": [
+       3.47,
+       5.17
+      ]
+     },
+     "range_is": "smallest and largest value within 1 hour and the 3x3 cells around the site",
+     "T_2m_C": -11.9,
+     "T_skin_C": -11.6,
+     "RH_2m_pct": 38.3,
+     "msl_hPa": 1029.0,
+     "cloud_pct": 0.0,
+     "precipitable_water_mm": 1.34,
+     "boundary_layer_height_m": 79.2,
+     "friction_velocity_mps": 0.0634,
+     "sensible_heat_flux_up_Wm2": -7.95,
+     "obukhov_length_m": 2.73,
+     "with_orographic_drag": {
+      "friction_velocity_mps": 0.614,
+      "obukhov_length_m": 2472.0
+     },
+     "inversion_from_2m": {
+      "dT_K": 2.73,
+      "top_above_ground_m": 97.1
+     },
+     "free_air_wind_at_site_height": {
+      "ERA5_nearest_hour": {
+       "700 m": {
+        "wdir_deg": 3.91,
+        "wspd_mps": 3.4
+       },
+       "1000 m": {
+        "wdir_deg": 341.1,
+        "wspd_mps": 8.06
+       }
+      },
+      "Beijing_sonde_2013121312": {
+       "700 m": {
+        "wdir_deg": 249.0,
+        "wspd_mps": 4.67
+       },
+       "1000 m": {
+        "wdir_deg": 256.6,
+        "wspd_mps": 4.97
+       }
+      },
+      "Beijing_sonde_2013121400": {
+       "700 m": {
+        "wdir_deg": 315.4,
+        "wspd_mps": 13.5
+       },
+       "1000 m": {
+        "wdir_deg": 310.0,
+        "wspd_mps": 17.8
+       }
+      }
+     },
+     "profile_hour": "2013-12-13 21:00",
+     "profile": {
+      "surface_height_m": 638.9,
+      "surface_inversion": {
+       "base_m": 638.9,
+       "top_m": 726.9,
+       "depth_m": 88.0,
+       "dT_K": 0.871,
+       "dtheta_K": 1.76,
+       "gradient_K_per_100m": 0.99,
+       "dV_mps": 2.6,
+       "dn": 1.86e-06,
+       "surface_based": true
+      },
+      "inversions_below_6km": [
+       {
+        "base_m": 638.9,
+        "top_m": 726.9,
+        "depth_m": 88.0,
+        "dT_K": 0.871,
+        "dtheta_K": 1.76,
+        "gradient_K_per_100m": 0.99,
+        "dV_mps": 2.6,
+        "dn": 1.86e-06,
+        "surface_based": true
+       }
+      ],
+      "tropopause": {
+       "z_m": 9955.0,
+       "p_hPa": 255.7,
+       "T_K": 217.6,
+       "theta_K": 321.2
+      },
+      "jet_5_16km": {
+       "z_m": 10793.0,
+       "p_hPa": 224.2,
+       "wspd_mps": 39.5,
+       "wdir_deg": 286.5
+      },
+      "strongest_wind_lowest_3km": {
+       "z_m": 3434.0,
+       "wspd_mps": 25.0,
+       "wdir_deg": 309.2
+      },
+      "lowest_100m": {
+       "h0_m": 0.0,
+       "h1_m": 100.0,
+       "z0_m": 638.9,
+       "z1_m": 738.9,
+       "T0_K": 263.1,
+       "T1_K": 263.9,
+       "dtheta_v_K": 1.85,
+       "lapse_K_per_km": -8.53,
+       "N_per_s": 0.026,
+       "buoyancy_period_s": 241.3,
+       "shear_per_s": 0.0281,
+       "dV_mps": 2.81,
+       "Ri": 0.856,
+       "n_T_levels": 5,
+       "n_wind_levels": 5
+      },
+      "lowest_1km": {
+       "h0_m": 0.0,
+       "h1_m": 1000.0,
+       "z0_m": 638.9,
+       "z1_m": 1639.0,
+       "T0_K": 263.1,
+       "T1_K": 261.2,
+       "dtheta_v_K": 8.16,
+       "lapse_K_per_km": 1.83,
+       "N_per_s": 0.0172,
+       "buoyancy_period_s": 365.9,
+       "shear_per_s": 0.0147,
+       "dV_mps": 14.7,
+       "Ri": 1.37,
+       "n_T_levels": 21,
+       "n_wind_levels": 21
+      },
+      "layer_1_3km": {
+       "h0_m": 1000.0,
+       "h1_m": 3000.0,
+       "z0_m": 1639.0,
+       "z1_m": 3639.0,
+       "T0_K": 261.2,
+       "T1_K": 257.4,
+       "dtheta_v_K": 17.1,
+       "lapse_K_per_km": 1.92,
+       "N_per_s": 0.0172,
+       "buoyancy_period_s": 365.3,
+       "shear_per_s": 0.00701,
+       "dV_mps": 14.0,
+       "Ri": 6.03,
+       "n_T_levels": 12,
+       "n_wind_levels": 12
+      },
+      "layers_with_Ri_below_1_500m_window": [
+       {
+        "z0_m": 750.0,
+        "z1_m": 1250.0,
+        "min_Ri": 0.518,
+        "at_z_m": 1000.0,
+        "shear_there_per_s": 0.017,
+        "N2_there_per_s2": 0.00015,
+        "neutral_within_error": false
+       }
+      ]
+     },
+     "line_of_sight": {
+      "alt_deg": 9.3,
+      "az_deg": 93.2
+     },
+     "wind_aloft_at_exposure_time": [
+      {
+       "z_m": 1000,
+       "wspd_mps": 8.06,
+       "wdir_deg": 342.2,
+       "range_km": 2.48,
+       "across_sightline_mps": 7.54,
+       "across_in_azimuth_mps": 7.53,
+       "across_in_altitude_mps": -0.467
+      },
+      {
+       "z_m": 1200,
+       "wspd_mps": 11.3,
+       "wdir_deg": 337.1,
+       "range_km": 3.71,
+       "across_sightline_mps": 10.2,
+       "across_in_azimuth_mps": 10.2,
+       "across_in_altitude_mps": -0.802
+      },
+      {
+       "z_m": 1500,
+       "wspd_mps": 15.0,
+       "wdir_deg": 335.1,
+       "range_km": 5.57,
+       "across_sightline_mps": 13.2,
+       "across_in_azimuth_mps": 13.2,
+       "across_in_altitude_mps": -1.14
+      },
+      {
+       "z_m": 2000,
+       "wspd_mps": 15.7,
+       "wdir_deg": 329.9,
+       "range_km": 8.66,
+       "across_sightline_mps": 13.2,
+       "across_in_azimuth_mps": 13.1,
+       "across_in_altitude_mps": -1.39
+      },
+      {
+       "z_m": 3000,
+       "wspd_mps": 21.2,
+       "wdir_deg": 313.3,
+       "range_km": 14.9,
+       "across_sightline_mps": 13.9,
+       "across_in_azimuth_mps": 13.7,
+       "across_in_altitude_mps": -2.62
+      },
+      {
+       "z_m": 5000,
+       "wspd_mps": 30.9,
+       "wdir_deg": 310.2,
+       "range_km": 27.2,
+       "across_sightline_mps": 19.0,
+       "across_in_azimuth_mps": 18.6,
+       "across_in_altitude_mps": -3.99
+      },
+      {
+       "z_m": 7000,
+       "wspd_mps": 32.9,
+       "wdir_deg": 305.9,
+       "range_km": 39.6,
+       "across_sightline_mps": 18.3,
+       "across_in_azimuth_mps": 17.8,
+       "across_in_altitude_mps": -4.47
+      },
+      {
+       "z_m": 9000,
+       "wspd_mps": 37.9,
+       "wdir_deg": 296.6,
+       "range_km": 52.0,
+       "across_sightline_mps": 16.1,
+       "across_in_azimuth_mps": 15.0,
+       "across_in_altitude_mps": -5.62
+      },
+      {
+       "z_m": 11000,
+       "wspd_mps": 38.9,
+       "wdir_deg": 284.3,
+       "range_km": 64.4,
+       "across_sightline_mps": 9.73,
+       "across_in_azimuth_mps": 7.53,
+       "across_in_altitude_mps": -6.17
+      },
+      {
+       "z_m": 13000,
+       "wspd_mps": 36.3,
+       "wdir_deg": 272.1,
+       "range_km": 76.7,
+       "across_sightline_mps": 5.91,
+       "across_in_azimuth_mps": -0.705,
+       "across_in_altitude_mps": -5.87
+      },
+      {
+       "z_m": 15000,
+       "wspd_mps": 29.8,
+       "wdir_deg": 272.8,
+       "range_km": 89.1,
+       "across_sightline_mps": 4.81,
+       "across_in_azimuth_mps": -0.191,
+       "across_in_altitude_mps": -4.81
+      }
+     ],
+     "nearest_surface_reports": [
+      {
+       "station": "54308",
+       "name": "Fengning",
+       "elev_m": 661,
+       "distance_km": 77.1,
+       "minutes_from_exposure": 19.0,
+       "wspd_mps": 5.0,
+       "wdir_deg": 320.0,
+       "gust_mps": null,
+       "T_C": -11.6
+      },
+      {
+       "station": "54311",
+       "name": "Weichang",
+       "elev_m": 844,
+       "distance_km": 145.7,
+       "minutes_from_exposure": 19.0,
+       "wspd_mps": 5.0,
+       "wdir_deg": 360.0,
+       "gust_mps": null,
+       "T_C": -14.7
+      },
+      {
+       "station": "54423",
+       "name": "Chengde",
+       "elev_m": 423,
+       "distance_km": 65.3,
+       "minutes_from_exposure": 19.0,
+       "wspd_mps": 1.0,
+       "wdir_deg": 40.0,
+       "gust_mps": null,
+       "T_C": -11.2
+      },
+      {
+       "station": "54511",
+       "name": "Beijing",
+       "elev_m": 32,
+       "distance_km": 116.5,
+       "minutes_from_exposure": 19.0,
+       "wspd_mps": 1.0,
+       "wdir_deg": 70.0,
+       "gust_mps": null,
+       "T_C": -4.7
+      },
+      {
+       "station": "ZBAA",
+       "name": "Beijing Capital airport",
+       "elev_m": 35,
+       "distance_km": 86.8,
+       "minutes_from_exposure": -11.0,
+       "wspd_mps": 1.0,
+       "wdir_deg": null,
+       "gust_mps": null,
+       "T_C": -9.0
+      }
+     ]
+    }
+   },
+   "soundings": {
+    "54511_2013121312": {
+     "surface_height_m": 32.0,
+     "surface_inversion": {
+      "base_m": 32.0,
+      "top_m": 72.0,
+      "depth_m": 40.0,
+      "dT_K": 1.1,
+      "dtheta_K": 1.48,
+      "gradient_K_per_100m": 2.75,
+      "dV_mps": 0.645,
+      "dn": 1.59e-06,
+      "surface_based": true
+     },
+     "inversions_below_6km": [
+      {
+       "base_m": 32.0,
+       "top_m": 72.0,
+       "depth_m": 40.0,
+       "dT_K": 1.1,
+       "dtheta_K": 1.48,
+       "gradient_K_per_100m": 2.75,
+       "dV_mps": 0.645,
+       "dn": 1.59e-06,
+       "surface_based": true
+      },
+      {
+       "base_m": 827.0,
+       "top_m": 999.0,
+       "depth_m": 172.0,
+       "dT_K": 1.8,
+       "dtheta_K": 3.58,
+       "gradient_K_per_100m": 1.05,
+       "dV_mps": 0.503,
+       "dn": 3.47e-06,
+       "surface_based": false
+      },
+      {
+       "base_m": 2676.0,
+       "top_m": 3028.0,
+       "depth_m": 352.0,
+       "dT_K": 3.2,
+       "dtheta_K": 7.32,
+       "gradient_K_per_100m": 0.909,
+       "dV_mps": 4.08,
+       "dn": 5.56e-06,
+       "surface_based": false
+      }
+     ],
+     "tropopause": {
+      "z_m": 10840.0,
+      "p_hPa": 223.0,
+      "T_K": 216.4,
+      "theta_K": 332.3
+     },
+     "jet_5_16km": {
+      "z_m": 9225.0,
+      "p_hPa": 287.0,
+      "wspd_mps": 39.0,
+      "wdir_deg": 285.0
+     },
+     "strongest_wind_lowest_3km": {
+      "z_m": 2952.0,
+      "wspd_mps": 27.0,
+      "wdir_deg": 315.0
+     },
+     "lowest_100m": {
+      "h0_m": 0.0,
+      "h1_m": 100.0,
+      "z0_m": 32.0,
+      "z1_m": 132.0,
+      "T0_K": 272.9,
+      "T1_K": 273.5,
+      "dtheta_v_K": 1.64,
+      "lapse_K_per_km": -6.68,
+      "N_per_s": 0.0243,
+      "buoyancy_period_s": 258.4,
+      "shear_per_s": 0.0161,
+      "dV_mps": 1.61,
+      "Ri": 2.27,
+      "n_T_levels": 2,
+      "n_wind_levels": 1,
+      "Ri_16_84": [
+       0.204,
+       2.82
+      ],
+      "dV_error_mps": 2.12
+     },
+     "lowest_1km": {
+      "h0_m": 0.0,
+      "h1_m": 1000.0,
+      "z0_m": 32.0,
+      "z1_m": 1032.0,
+      "T0_K": 272.9,
+      "T1_K": 269.6,
+      "dtheta_v_K": 6.56,
+      "lapse_K_per_km": 3.25,
+      "N_per_s": 0.0153,
+      "buoyancy_period_s": 411.3,
+      "shear_per_s": 0.00414,
+      "dV_mps": 4.14,
+      "Ri": 13.6,
+      "n_T_levels": 6,
+      "n_wind_levels": 5,
+      "Ri_16_84": [
+       5.33,
+       28.3
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layer_1_3km": {
+      "h0_m": 1000.0,
+      "h1_m": 3000.0,
+      "z0_m": 1032.0,
+      "z1_m": 3032.0,
+      "T0_K": 269.6,
+      "T1_K": 260.2,
+      "dtheta_v_K": 11.0,
+      "lapse_K_per_km": 4.68,
+      "N_per_s": 0.0137,
+      "buoyancy_period_s": 459.4,
+      "shear_per_s": 0.0124,
+      "dV_mps": 24.8,
+      "Ri": 1.21,
+      "n_T_levels": 4,
+      "n_wind_levels": 5,
+      "Ri_16_84": [
+       1.01,
+       1.45
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layers_with_Ri_below_1_500m_window": [
+      {
+       "z0_m": 1000.0,
+       "z1_m": 2750.0,
+       "min_Ri": 0.415,
+       "at_z_m": 1750.0,
+       "shear_there_per_s": 0.0139,
+       "N2_there_per_s2": 8.01e-05,
+       "neutral_within_error": false,
+       "Ri_16_84": [
+        0.269,
+        0.652
+       ]
+      }
+     ],
+     "station": "Beijing",
+     "release_utc": "about 11:15",
+     "n_levels": 61,
+     "n_T_levels": 42,
+     "n_wind_levels": 38,
+     "vertical_resolution": {
+      "0-1000 m": {
+       "T": {
+        "n": 6,
+        "median_spacing_m": 75.5,
+        "largest_gap_m": 618.0
+       },
+       "wind": {
+        "n": 5,
+        "median_spacing_m": 127.0,
+        "largest_gap_m": 618.0
+       }
+      },
+      "1000-5000 m": {
+       "T": {
+        "n": 5,
+        "median_spacing_m": 417.5,
+        "largest_gap_m": 1603.0
+       },
+       "wind": {
+        "n": 7,
+        "median_spacing_m": 267.5,
+        "largest_gap_m": 1412.0
+       }
+      },
+      "5000-12000 m": {
+       "T": {
+        "n": 9,
+        "median_spacing_m": 460.0,
+        "largest_gap_m": 1491.0
+       },
+       "wind": {
+        "n": 8,
+        "median_spacing_m": 700.0,
+        "largest_gap_m": 1910.0
+       }
+      },
+      "12000-20000 m": {
+       "T": {
+        "n": 8,
+        "median_spacing_m": 810.0,
+        "largest_gap_m": 2104.0
+       },
+       "wind": {
+        "n": 6,
+        "median_spacing_m": 1342.0,
+        "largest_gap_m": 2534.0
+       }
+      }
+     },
+     "balloon_drift_km": {
+      "5 km": 14.5,
+      "10 km": 41.8,
+      "16 km": 74.4
+     },
+     "distance_to_site_km": 116.5,
+     "code": "FM-35 TEMP (selected levels only)",
+     "rank_in_beijing_record_same_month_and_hour": {
+      "wind 925 hPa [m/s]": {
+       "value": 5.0,
+       "percentile": 31.1,
+       "median": 7.0,
+       "p10_p90": [
+        3.0,
+        14.0
+       ],
+       "n": 452
+      },
+      "wind 850 hPa [m/s]": {
+       "value": 7.0,
+       "percentile": 27.3,
+       "median": 10.0,
+       "p10_p90": [
+        4.0,
+        17.0
+       ],
+       "n": 455
+      },
+      "wind 700 hPa [m/s]": {
+       "value": 27.0,
+       "percentile": 98.1,
+       "median": 14.0,
+       "p10_p90": [
+        7.0,
+        22.0
+       ],
+       "n": 453
+      },
+      "wind 500 hPa [m/s]": {
+       "value": 31.0,
+       "percentile": 80.6,
+       "median": 23.0,
+       "p10_p90": [
+        13.0,
+        35.0
+       ],
+       "n": 433
+      },
+      "wind 300 hPa [m/s]": {
+       "value": 38.0,
+       "percentile": 57.1,
+       "median": 36.0,
+       "p10_p90": [
+        19.0,
+        53.0
+       ],
+       "n": 429
+      },
+      "wind 200 hPa [m/s]": {
+       "value": 36.0,
+       "percentile": 34.7,
+       "median": 40.0,
+       "p10_p90": [
+        26.0,
+        57.0
+       ],
+       "n": 426
+      },
+      "strongest wind 500-100 hPa [m/s]": {
+       "value": 39.0,
+       "percentile": 27.3,
+       "median": 45.0,
+       "p10_p90": [
+        32.0,
+        61.0
+       ],
+       "n": 451
+      },
+      "surface inversion strength [K]": {
+       "value": 1.1,
+       "percentile": 56.7,
+       "median": 0.2,
+       "p10_p90": [
+        0.0,
+        3.6
+       ],
+       "n": 447
+      },
+      "surface inversion depth [m]": {
+       "value": 39.4,
+       "percentile": 56.3,
+       "median": 16.1,
+       "p10_p90": [
+        0.0,
+        175.6
+       ],
+       "n": 447
+      }
+     }
+    },
+    "54511_2013121400": {
+     "surface_height_m": 32.0,
+     "surface_inversion": {
+      "base_m": 32.0,
+      "top_m": 452.0,
+      "depth_m": 420.0,
+      "dT_K": 1.6,
+      "dtheta_K": 5.71,
+      "gradient_K_per_100m": 0.381,
+      "dV_mps": 9.96,
+      "dn": 6.14e-06,
+      "surface_based": true
+     },
+     "inversions_below_6km": [
+      {
+       "base_m": 32.0,
+       "top_m": 452.0,
+       "depth_m": 420.0,
+       "dT_K": 1.6,
+       "dtheta_K": 5.71,
+       "gradient_K_per_100m": 0.381,
+       "dV_mps": 9.96,
+       "dn": 6.14e-06,
+       "surface_based": true
+      },
+      {
+       "base_m": 2851.0,
+       "top_m": 3024.0,
+       "depth_m": 173.0,
+       "dT_K": 2.2,
+       "dtheta_K": 4.3,
+       "gradient_K_per_100m": 1.27,
+       "dV_mps": 0.0,
+       "dn": 3.18e-06,
+       "surface_based": false
+      }
+     ],
+     "tropopause": {
+      "z_m": 10998.0,
+      "p_hPa": 220.0,
+      "T_K": 216.2,
+      "theta_K": 333.3
+     },
+     "jet_5_16km": {
+      "z_m": 12503.0,
+      "p_hPa": 174.0,
+      "wspd_mps": 45.0,
+      "wdir_deg": 260.0
+     },
+     "strongest_wind_lowest_3km": {
+      "z_m": 1274.0,
+      "wspd_mps": 19.0,
+      "wdir_deg": 305.0
+     },
+     "lowest_100m": {
+      "h0_m": 0.0,
+      "h1_m": 100.0,
+      "z0_m": 32.0,
+      "z1_m": 132.0,
+      "T0_K": 269.9,
+      "T1_K": 270.2,
+      "dtheta_v_K": 1.27,
+      "lapse_K_per_km": -3.08,
+      "N_per_s": 0.0215,
+      "buoyancy_period_s": 291.6,
+      "shear_per_s": 0.067,
+      "dV_mps": 6.7,
+      "Ri": 0.104,
+      "n_T_levels": 1,
+      "n_wind_levels": 1,
+      "Ri_16_84": [
+       0.0347,
+       0.209
+      ],
+      "dV_error_mps": 2.12
+     },
+     "lowest_1km": {
+      "h0_m": 0.0,
+      "h1_m": 1000.0,
+      "z0_m": 32.0,
+      "z1_m": 1032.0,
+      "T0_K": 269.9,
+      "T1_K": 268.9,
+      "dtheta_v_K": 8.83,
+      "lapse_K_per_km": 0.981,
+      "N_per_s": 0.0179,
+      "buoyancy_period_s": 351.6,
+      "shear_per_s": 0.0186,
+      "dV_mps": 18.6,
+      "Ri": 0.926,
+      "n_T_levels": 4,
+      "n_wind_levels": 6,
+      "Ri_16_84": [
+       0.73,
+       1.18
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layer_1_3km": {
+      "h0_m": 1000.0,
+      "h1_m": 3000.0,
+      "z0_m": 1032.0,
+      "z1_m": 3032.0,
+      "T0_K": 268.9,
+      "T1_K": 262.2,
+      "dtheta_v_K": 13.8,
+      "lapse_K_per_km": 3.33,
+      "N_per_s": 0.0154,
+      "buoyancy_period_s": 408.6,
+      "shear_per_s": 0.000474,
+      "dV_mps": 0.947,
+      "Ri": 1053.0,
+      "n_T_levels": 4,
+      "n_wind_levels": 3,
+      "Ri_16_84": [
+       53.9,
+       783.3
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layers_with_Ri_below_1_500m_window": [
+      {
+       "z0_m": 250.0,
+       "z1_m": 1000.0,
+       "min_Ri": 0.689,
+       "at_z_m": 750.0,
+       "shear_there_per_s": 0.0167,
+       "N2_there_per_s2": 0.000193,
+       "neutral_within_error": false,
+       "Ri_16_84": [
+        0.45,
+        0.978
+       ]
+      }
+     ],
+     "station": "Beijing",
+     "release_utc": "about 23:15 on the previous day",
+     "n_levels": 73,
+     "n_T_levels": 40,
+     "n_wind_levels": 52,
+     "vertical_resolution": {
+      "0-1000 m": {
+       "T": {
+        "n": 4,
+        "median_spacing_m": 210.0,
+        "largest_gap_m": 393.0
+       },
+       "wind": {
+        "n": 6,
+        "median_spacing_m": 137.0,
+        "largest_gap_m": 382.0
+       }
+      },
+      "1000-5000 m": {
+       "T": {
+        "n": 5,
+        "median_spacing_m": 665.5,
+        "largest_gap_m": 1341.0
+       },
+       "wind": {
+        "n": 5,
+        "median_spacing_m": 415.5,
+        "largest_gap_m": 1492.0
+       }
+      },
+      "5000-12000 m": {
+       "T": {
+        "n": 10,
+        "median_spacing_m": 478.0,
+        "largest_gap_m": 1920.0
+       },
+       "wind": {
+        "n": 12,
+        "median_spacing_m": 310.0,
+        "largest_gap_m": 1581.0
+       }
+      },
+      "12000-20000 m": {
+       "T": {
+        "n": 10,
+        "median_spacing_m": 813.0,
+        "largest_gap_m": 1467.0
+       },
+       "wind": {
+        "n": 9,
+        "median_spacing_m": 789.0,
+        "largest_gap_m": 1702.0
+       }
+      }
+     },
+     "balloon_drift_km": {
+      "5 km": 13.8,
+      "10 km": 33.4,
+      "16 km": 68.6
+     },
+     "distance_to_site_km": 116.5,
+     "code": "FM-35 TEMP (selected levels only)",
+     "rank_in_beijing_record_same_month_and_hour": {
+      "wind 925 hPa [m/s]": {
+       "value": 16.0,
+       "percentile": 90.5,
+       "median": 9.0,
+       "p10_p90": [
+        3.0,
+        16.0
+       ],
+       "n": 447
+      },
+      "wind 850 hPa [m/s]": {
+       "value": 19.0,
+       "percentile": 93.2,
+       "median": 11.0,
+       "p10_p90": [
+        4.0,
+        18.0
+       ],
+       "n": 449
+      },
+      "wind 700 hPa [m/s]": {
+       "value": 19.0,
+       "percentile": 82.3,
+       "median": 13.0,
+       "p10_p90": [
+        8.0,
+        21.0
+       ],
+       "n": 449
+      },
+      "wind 500 hPa [m/s]": {
+       "value": 19.0,
+       "percentile": 32.4,
+       "median": 23.0,
+       "p10_p90": [
+        12.0,
+        35.7
+       ],
+       "n": 434
+      },
+      "wind 300 hPa [m/s]": {
+       "value": 28.0,
+       "percentile": 28.0,
+       "median": 35.0,
+       "p10_p90": [
+        20.0,
+        54.0
+       ],
+       "n": 431
+      },
+      "wind 200 hPa [m/s]": {
+       "value": 39.0,
+       "percentile": 47.3,
+       "median": 40.0,
+       "p10_p90": [
+        26.0,
+        57.0
+       ],
+       "n": 430
+      },
+      "strongest wind 500-100 hPa [m/s]": {
+       "value": 45.0,
+       "percentile": 50.3,
+       "median": 45.0,
+       "p10_p90": [
+        33.0,
+        62.5
+       ],
+       "n": 446
+      },
+      "surface inversion strength [K]": {
+       "value": 1.6,
+       "percentile": 49.5,
+       "median": 1.7,
+       "p10_p90": [
+        0.0,
+        6.5
+       ],
+       "n": 444
+      },
+      "surface inversion depth [m]": {
+       "value": 420.6,
+       "percentile": 90.9,
+       "median": 69.5,
+       "p10_p90": [
+        0.0,
+        404.2
+       ],
+       "n": 444
+      }
+     }
+    },
+    "54218_2013121312": {
+     "surface_height_m": 670.0,
+     "surface_inversion": {
+      "base_m": 670.0,
+      "top_m": 810.0,
+      "depth_m": 140.0,
+      "dT_K": 0.6,
+      "dtheta_K": 2.0,
+      "gradient_K_per_100m": 0.429,
+      "dV_mps": 4.1,
+      "dn": 2.11e-06,
+      "surface_based": true
+     },
+     "inversions_below_6km": [
+      {
+       "base_m": 670.0,
+       "top_m": 810.0,
+       "depth_m": 140.0,
+       "dT_K": 0.6,
+       "dtheta_K": 2.0,
+       "gradient_K_per_100m": 0.429,
+       "dV_mps": 4.1,
+       "dn": 2.11e-06,
+       "surface_based": true
+      },
+      {
+       "base_m": 1676.0,
+       "top_m": 1832.0,
+       "depth_m": 156.0,
+       "dT_K": 1.2,
+       "dtheta_K": 2.88,
+       "gradient_K_per_100m": 0.769,
+       "dV_mps": 2.64,
+       "dn": 2.68e-06,
+       "surface_based": false
+      }
+     ],
+     "tropopause": {
+      "z_m": 7926.0,
+      "p_hPa": 342.0,
+      "T_K": 223.8,
+      "theta_K": 304.1
+     },
+     "jet_5_16km": {
+      "z_m": 8468.0,
+      "p_hPa": 315.0,
+      "wspd_mps": 38.0,
+      "wdir_deg": 295.0
+     },
+     "strongest_wind_lowest_3km": {
+      "z_m": 2786.0,
+      "wspd_mps": 23.0,
+      "wdir_deg": 320.0
+     },
+     "lowest_100m": {
+      "h0_m": 0.0,
+      "h1_m": 100.0,
+      "z0_m": 670.0,
+      "z1_m": 770.0,
+      "T0_K": 261.6,
+      "T1_K": 262.1,
+      "dtheta_v_K": 1.43,
+      "lapse_K_per_km": -4.29,
+      "N_per_s": 0.0229,
+      "buoyancy_period_s": 274.1,
+      "shear_per_s": 0.0293,
+      "dV_mps": 2.93,
+      "Ri": 0.612,
+      "n_T_levels": 1,
+      "n_wind_levels": 1,
+      "Ri_16_84": [
+       0.112,
+       1.56
+      ],
+      "dV_error_mps": 2.12
+     },
+     "lowest_1km": {
+      "h0_m": 0.0,
+      "h1_m": 1000.0,
+      "z0_m": 670.0,
+      "z1_m": 1670.0,
+      "T0_K": 261.6,
+      "T1_K": 255.3,
+      "dtheta_v_K": 3.5,
+      "lapse_K_per_km": 6.36,
+      "N_per_s": 0.0114,
+      "buoyancy_period_s": 553.1,
+      "shear_per_s": 0.0124,
+      "dV_mps": 12.4,
+      "Ri": 0.846,
+      "n_T_levels": 3,
+      "n_wind_levels": 5,
+      "Ri_16_84": [
+       0.539,
+       1.18
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layer_1_3km": {
+      "h0_m": 1000.0,
+      "h1_m": 3000.0,
+      "z0_m": 1670.0,
+      "z1_m": 3670.0,
+      "T0_K": 255.3,
+      "T1_K": 249.1,
+      "dtheta_v_K": 14.6,
+      "lapse_K_per_km": 3.09,
+      "N_per_s": 0.0161,
+      "buoyancy_period_s": 390.5,
+      "shear_per_s": 0.00514,
+      "dV_mps": 10.3,
+      "Ri": 9.8,
+      "n_T_levels": 3,
+      "n_wind_levels": 3,
+      "Ri_16_84": [
+       6.6,
+       15.2
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layers_with_Ri_below_1_500m_window": [
+      {
+       "z0_m": 750.0,
+       "z1_m": 1750.0,
+       "min_Ri": 0.465,
+       "at_z_m": 1000.0,
+       "shear_there_per_s": 0.0152,
+       "N2_there_per_s2": 0.000108,
+       "neutral_within_error": false,
+       "Ri_16_84": [
+        0.248,
+        0.815
+       ]
+      },
+      {
+       "z0_m": 6750.0,
+       "z1_m": 7250.0,
+       "min_Ri": 0.795,
+       "at_z_m": 7000.0,
+       "shear_there_per_s": 0.0118,
+       "N2_there_per_s2": 0.000111,
+       "neutral_within_error": false,
+       "Ri_16_84": [
+        0.432,
+        1.56
+       ]
+      }
+     ],
+     "station": "Chifeng",
+     "release_utc": "about 11:15",
+     "n_levels": 53,
+     "n_T_levels": 34,
+     "n_wind_levels": 36,
+     "vertical_resolution": {
+      "0-1000 m": {
+       "T": {
+        "n": 3,
+        "median_spacing_m": 218.0,
+        "largest_gap_m": 642.0
+       },
+       "wind": {
+        "n": 5,
+        "median_spacing_m": 218.0,
+        "largest_gap_m": 313.0
+       }
+      },
+      "1000-5000 m": {
+       "T": {
+        "n": 5,
+        "median_spacing_m": 256.0,
+        "largest_gap_m": 2256.0
+       },
+       "wind": {
+        "n": 4,
+        "median_spacing_m": 331.0,
+        "largest_gap_m": 2438.0
+       }
+      },
+      "5000-12000 m": {
+       "T": {
+        "n": 7,
+        "median_spacing_m": 821.5,
+        "largest_gap_m": 1210.0
+       },
+       "wind": {
+        "n": 9,
+        "median_spacing_m": 638.5,
+        "largest_gap_m": 1480.0
+       }
+      },
+      "12000-20000 m": {
+       "T": {
+        "n": 12,
+        "median_spacing_m": 364.0,
+        "largest_gap_m": 2003.0
+       },
+       "wind": {
+        "n": 9,
+        "median_spacing_m": 638.5,
+        "largest_gap_m": 1829.0
+       }
+      }
+     },
+     "balloon_drift_km": {
+      "5 km": 13.4,
+      "10 km": 37.6,
+      "16 km": 65.4
+     },
+     "distance_to_site_km": 223.6,
+     "code": "FM-35 TEMP (selected levels only)"
+    },
+    "54218_2013121400": {
+     "surface_height_m": 673.0,
+     "surface_inversion": {
+      "base_m": 673.0,
+      "top_m": 828.0,
+      "depth_m": 155.0,
+      "dT_K": 0.4,
+      "dtheta_K": 1.95,
+      "gradient_K_per_100m": 0.258,
+      "dV_mps": 7.2,
+      "dn": 2.08e-06,
+      "surface_based": true
+     },
+     "inversions_below_6km": [
+      {
+       "base_m": 2023.0,
+       "top_m": 2167.0,
+       "depth_m": 144.0,
+       "dT_K": 1.2,
+       "dtheta_K": 2.8,
+       "gradient_K_per_100m": 0.833,
+       "dV_mps": 1.37,
+       "dn": 2.44e-06,
+       "surface_based": false
+      },
+      {
+       "base_m": 5566.0,
+       "top_m": 6028.0,
+       "depth_m": 462.0,
+       "dT_K": 0.6,
+       "dtheta_K": 6.34,
+       "gradient_K_per_100m": 0.13,
+       "dV_mps": 9.34,
+       "dn": 3.3e-06,
+       "surface_based": false
+      }
+     ],
+     "tropopause": {
+      "z_m": 9788.0,
+      "p_hPa": 260.0,
+      "T_K": 219.4,
+      "theta_K": 322.5
+     },
+     "jet_5_16km": {
+      "z_m": 6423.0,
+      "p_hPa": 431.0,
+      "wspd_mps": 50.0,
+      "wdir_deg": 310.0
+     },
+     "strongest_wind_lowest_3km": {
+      "z_m": 2255.0,
+      "wspd_mps": 23.0,
+      "wdir_deg": 335.0
+     },
+     "lowest_100m": {
+      "h0_m": 0.0,
+      "h1_m": 100.0,
+      "z0_m": 673.0,
+      "z1_m": 773.0,
+      "T0_K": 260.4,
+      "T1_K": 260.7,
+      "dtheta_v_K": 1.26,
+      "lapse_K_per_km": -2.58,
+      "N_per_s": 0.0216,
+      "buoyancy_period_s": 291.3,
+      "shear_per_s": 0.049,
+      "dV_mps": 4.9,
+      "Ri": 0.194,
+      "n_T_levels": 1,
+      "n_wind_levels": 1,
+      "Ri_16_84": [
+       0.0536,
+       0.416
+      ],
+      "dV_error_mps": 2.12
+     },
+     "lowest_1km": {
+      "h0_m": 0.0,
+      "h1_m": 1000.0,
+      "z0_m": 673.0,
+      "z1_m": 1673.0,
+      "T0_K": 260.4,
+      "T1_K": 257.5,
+      "dtheta_v_K": 7.07,
+      "lapse_K_per_km": 2.91,
+      "N_per_s": 0.0161,
+      "buoyancy_period_s": 390.3,
+      "shear_per_s": 0.019,
+      "dV_mps": 19.0,
+      "Ri": 0.715,
+      "n_T_levels": 3,
+      "n_wind_levels": 6,
+      "Ri_16_84": [
+       0.553,
+       0.88
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layer_1_3km": {
+      "h0_m": 1000.0,
+      "h1_m": 3000.0,
+      "z0_m": 1673.0,
+      "z1_m": 3673.0,
+      "T0_K": 257.5,
+      "T1_K": 251.4,
+      "dtheta_v_K": 14.6,
+      "lapse_K_per_km": 3.05,
+      "N_per_s": 0.0161,
+      "buoyancy_period_s": 391.3,
+      "shear_per_s": 0.00123,
+      "dV_mps": 2.45,
+      "Ri": 171.5,
+      "n_T_levels": 4,
+      "n_wind_levels": 3,
+      "Ri_16_84": [
+       40.1,
+       362.3
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layers_with_Ri_below_1_500m_window": [
+      {
+       "z0_m": 750.0,
+       "z1_m": 1500.0,
+       "min_Ri": 0.403,
+       "at_z_m": 1000.0,
+       "shear_there_per_s": 0.0246,
+       "N2_there_per_s2": 0.000245,
+       "neutral_within_error": false,
+       "Ri_16_84": [
+        0.285,
+        0.566
+       ]
+      },
+      {
+       "z0_m": 4750.0,
+       "z1_m": 6000.0,
+       "min_Ri": 0.253,
+       "at_z_m": 5250.0,
+       "shear_there_per_s": 0.0242,
+       "N2_there_per_s2": 0.000148,
+       "neutral_within_error": false,
+       "Ri_16_84": [
+        0.17,
+        0.356
+       ]
+      }
+     ],
+     "station": "Chifeng",
+     "release_utc": "about 23:15 on the previous day",
+     "n_levels": 69,
+     "n_T_levels": 40,
+     "n_wind_levels": 47,
+     "vertical_resolution": {
+      "0-1000 m": {
+       "T": {
+        "n": 3,
+        "median_spacing_m": 202.0,
+        "largest_gap_m": 643.0
+       },
+       "wind": {
+        "n": 6,
+        "median_spacing_m": 147.5,
+        "largest_gap_m": 332.0
+       }
+      },
+      "1000-5000 m": {
+       "T": {
+        "n": 6,
+        "median_spacing_m": 338.0,
+        "largest_gap_m": 2110.0
+       },
+       "wind": {
+        "n": 6,
+        "median_spacing_m": 581.0,
+        "largest_gap_m": 1373.0
+       }
+      },
+      "5000-12000 m": {
+       "T": {
+        "n": 10,
+        "median_spacing_m": 486.0,
+        "largest_gap_m": 1352.0
+       },
+       "wind": {
+        "n": 9,
+        "median_spacing_m": 577.0,
+        "largest_gap_m": 1920.0
+       }
+      },
+      "12000-20000 m": {
+       "T": {
+        "n": 10,
+        "median_spacing_m": 474.0,
+        "largest_gap_m": 1376.0
+       },
+       "wind": {
+        "n": 13,
+        "median_spacing_m": 542.5,
+        "largest_gap_m": 1149.0
+       }
+      }
+     },
+     "balloon_drift_km": {
+      "5 km": 12.6,
+      "10 km": 46.1,
+      "16 km": 75.9
+     },
+     "distance_to_site_km": 223.6,
+     "code": "FM-35 TEMP (selected levels only)"
+    }
+   },
+   "era5_minus_observations": {
+    "sondes": {
+     "54511_2013121312": {
+      "0-3 km": {
+       "T_rms_K": 1.4,
+       "vector_wind_rms_mps": 2.3,
+       "wind_speed_mean_difference_mps": -1.7,
+       "n_T": 9,
+       "n_wind": 10
+      },
+      "3-16 km": {
+       "T_rms_K": 1.2,
+       "vector_wind_rms_mps": 3.5,
+       "wind_speed_mean_difference_mps": -1.2,
+       "n_T": 15,
+       "n_wind": 12
+      }
+     },
+     "54511_2013121400": {
+      "0-3 km": {
+       "T_rms_K": 1.6,
+       "vector_wind_rms_mps": 5.2,
+       "wind_speed_mean_difference_mps": -4.4,
+       "n_T": 6,
+       "n_wind": 8
+      },
+      "3-16 km": {
+       "T_rms_K": 1.4,
+       "vector_wind_rms_mps": 2.9,
+       "wind_speed_mean_difference_mps": -0.9,
+       "n_T": 18,
+       "n_wind": 19
+      }
+     },
+     "54218_2013121312": {
+      "0-3 km": {
+       "T_rms_K": 1.0,
+       "vector_wind_rms_mps": 2.6,
+       "wind_speed_mean_difference_mps": -0.9,
+       "n_T": 6,
+       "n_wind": 8
+      },
+      "3-16 km": {
+       "T_rms_K": 2.0,
+       "vector_wind_rms_mps": 4.8,
+       "wind_speed_mean_difference_mps": 0.1,
+       "n_T": 13,
+       "n_wind": 14
+      }
+     },
+     "54218_2013121400": {
+      "0-3 km": {
+       "T_rms_K": 1.2,
+       "vector_wind_rms_mps": 3.2,
+       "wind_speed_mean_difference_mps": -2.0,
+       "n_T": 6,
+       "n_wind": 9
+      },
+      "3-16 km": {
+       "T_rms_K": 1.5,
+       "vector_wind_rms_mps": 4.0,
+       "wind_speed_mean_difference_mps": -1.5,
+       "n_T": 19,
+       "n_wind": 19
+      }
+     }
+    },
+    "surface_stations": {
+     "n": 32,
+     "stations": [
+      "54308",
+      "54311",
+      "54423",
+      "54511",
+      "ZBAA"
+     ],
+     "wind_10m_mean_difference_mps": -0.17,
+     "wind_10m_rms_mps": 1.33,
+     "T_2m_rms_K": 2.1,
+     "strongest_reported_mean_wind_mps": 5.0
+    },
+    "note": "The sondes and most of the station pressures were assimilated by ERA5, so the sonde comparison is not independent; 10 m winds over land are generally not used by ERA5."
+   }
+  },
+  "20240313": {
+   "site": "baihuashan",
+   "site_lat_lon_height": [
+    39.8,
+    115.6,
+    1165.0
+   ],
+   "exposures": {
+    "satellite": {
+     "start_utc": "2024-03-13 21:02:59",
+     "length_s": 300.0,
+     "site": "baihuashan",
+     "local_time": "2024-03-14 05:05:29",
+     "wind_10m": {
+      "wspd_mps": 0.787,
+      "wdir_deg": 320.4,
+      "range_mps": [
+       0.732,
+       1.78
+      ]
+     },
+     "gust_10m": {
+      "gust_mps": 3.88,
+      "hour_ending": "2024-03-13 22:00",
+      "range_mps": [
+       3.25,
+       5.96
+      ]
+     },
+     "wind_100m": {
+      "wspd_mps": 0.751,
+      "wdir_deg": 335.1,
+      "range_mps": [
+       0.579,
+       2.54
+      ]
+     },
+     "range_is": "smallest and largest value within 1 hour and the 3x3 cells around the site",
+     "T_2m_C": 0.373,
+     "T_skin_C": -2.66,
+     "RH_2m_pct": 43.0,
+     "msl_hPa": 1019.0,
+     "cloud_pct": 0.0,
+     "precipitable_water_mm": 3.2,
+     "boundary_layer_height_m": 11.2,
+     "friction_velocity_mps": 0.0393,
+     "sensible_heat_flux_up_Wm2": -24.6,
+     "obukhov_length_m": 0.206,
+     "with_orographic_drag": {
+      "friction_velocity_mps": 0.401,
+      "obukhov_length_m": 217.0
+     },
+     "inversion_from_2m": {
+      "dT_K": 8.71,
+      "top_above_ground_m": 52.1
+     },
+     "free_air_wind_at_site_height": {
+      "ERA5_nearest_hour": {
+       "1165 m": {
+        "wdir_deg": 292.8,
+        "wspd_mps": 0.199
+       }
+      },
+      "Beijing_sonde_2024031312": {
+       "1165 m": {
+        "wdir_deg": 294.0,
+        "wspd_mps": 7.34
+       }
+      },
+      "Beijing_sonde_2024031400": {
+       "1165 m": {
+        "wdir_deg": 282.8,
+        "wspd_mps": 3.53
+       }
+      }
+     },
+     "profile_hour": "2024-03-13 21:00",
+     "profile": {
+      "surface_height_m": 793.5,
+      "surface_inversion": {
+       "base_m": 793.5,
+       "top_m": 836.1,
+       "depth_m": 42.6,
+       "dT_K": 9.52,
+       "dtheta_K": 10.2,
+       "gradient_K_per_100m": 22.3,
+       "dV_mps": 1.01,
+       "dn": 9.42e-06,
+       "surface_based": true
+      },
+      "inversions_below_6km": [
+       {
+        "base_m": 793.5,
+        "top_m": 836.1,
+        "depth_m": 42.6,
+        "dT_K": 9.52,
+        "dtheta_K": 10.2,
+        "gradient_K_per_100m": 22.3,
+        "dV_mps": 1.01,
+        "dn": 9.42e-06,
+        "surface_based": true
+       }
+      ],
+      "tropopause": {
+       "z_m": 10392.0,
+       "p_hPa": 243.6,
+       "T_K": 215.8,
+       "theta_K": 323.1
+      },
+      "jet_5_16km": {
+       "z_m": 14567.0,
+       "p_hPa": 127.1,
+       "wspd_mps": 33.7,
+       "wdir_deg": 290.0
+      },
+      "strongest_wind_lowest_3km": {
+       "z_m": 3464.0,
+       "wspd_mps": 12.5,
+       "wdir_deg": 331.1
+      },
+      "lowest_100m": {
+       "h0_m": 0.0,
+       "h1_m": 100.0,
+       "z0_m": 793.5,
+       "z1_m": 893.5,
+       "T0_K": 272.7,
+       "T1_K": 282.0,
+       "dtheta_v_K": 10.4,
+       "lapse_K_per_km": -93.1,
+       "N_per_s": 0.06,
+       "buoyancy_period_s": 104.7,
+       "shear_per_s": 0.0148,
+       "dV_mps": 1.48,
+       "Ri": 16.5,
+       "n_T_levels": 5,
+       "n_wind_levels": 5
+      },
+      "lowest_1km": {
+       "h0_m": 0.0,
+       "h1_m": 1000.0,
+       "z0_m": 793.5,
+       "z1_m": 1794.0,
+       "T0_K": 272.7,
+       "T1_K": 275.0,
+       "dtheta_v_K": 12.3,
+       "lapse_K_per_km": -2.33,
+       "N_per_s": 0.0207,
+       "buoyancy_period_s": 303.6,
+       "shear_per_s": 0.00266,
+       "dV_mps": 2.66,
+       "Ri": 60.7,
+       "n_T_levels": 20,
+       "n_wind_levels": 20
+      },
+      "layer_1_3km": {
+       "h0_m": 1000.0,
+       "h1_m": 3000.0,
+       "z0_m": 1794.0,
+       "z1_m": 3794.0,
+       "T0_K": 275.0,
+       "T1_K": 259.4,
+       "dtheta_v_K": 4.15,
+       "lapse_K_per_km": 7.82,
+       "N_per_s": 0.00829,
+       "buoyancy_period_s": 758.1,
+       "shear_per_s": 0.00505,
+       "dV_mps": 10.1,
+       "Ri": 2.69,
+       "n_T_levels": 13,
+       "n_wind_levels": 13
+      },
+      "layers_with_Ri_below_1_500m_window": [
+       {
+        "z0_m": 2250.0,
+        "z1_m": 3000.0,
+        "min_Ri": 0.846,
+        "at_z_m": 2750.0,
+        "shear_there_per_s": 0.00694,
+        "N2_there_per_s2": 4.07e-05,
+        "neutral_within_error": true
+       }
+      ]
+     },
+     "line_of_sight": {
+      "alt_deg": 44.1,
+      "az_deg": 290.2
+     },
+     "wind_aloft_at_exposure_time": [
+      {
+       "z_m": 1200,
+       "wspd_mps": 0.702,
+       "wdir_deg": 254.1,
+       "range_km": 0.0503,
+       "across_sightline_mps": 0.572,
+       "across_in_azimuth_mps": 0.413,
+       "across_in_altitude_mps": 0.395
+      },
+      {
+       "z_m": 1500,
+       "wspd_mps": 2.32,
+       "wdir_deg": 264.8,
+       "range_km": 0.481,
+       "across_sightline_mps": 1.76,
+       "across_in_azimuth_mps": 0.992,
+       "across_in_altitude_mps": 1.46
+      },
+      {
+       "z_m": 2000,
+       "wspd_mps": 5.36,
+       "wdir_deg": 292.2,
+       "range_km": 1.2,
+       "across_sightline_mps": 3.73,
+       "across_in_azimuth_mps": -0.19,
+       "across_in_altitude_mps": 3.73
+      },
+      {
+       "z_m": 3000,
+       "wspd_mps": 10.9,
+       "wdir_deg": 322.9,
+       "range_km": 2.64,
+       "across_sightline_mps": 8.67,
+       "across_in_azimuth_mps": -5.89,
+       "across_in_altitude_mps": 6.37
+      },
+      {
+       "z_m": 5000,
+       "wspd_mps": 12.7,
+       "wdir_deg": 349.2,
+       "range_km": 5.51,
+       "across_sightline_mps": 11.8,
+       "across_in_azimuth_mps": -10.9,
+       "across_in_altitude_mps": 4.54
+      },
+      {
+       "z_m": 7000,
+       "wspd_mps": 17.2,
+       "wdir_deg": 358.5,
+       "range_km": 8.39,
+       "across_sightline_mps": 16.6,
+       "across_in_azimuth_mps": -16.0,
+       "across_in_altitude_mps": 4.42
+      },
+      {
+       "z_m": 9000,
+       "wspd_mps": 17.8,
+       "wdir_deg": 1.62,
+       "range_km": 11.3,
+       "across_sightline_mps": 17.3,
+       "across_in_azimuth_mps": -16.9,
+       "across_in_altitude_mps": 3.94
+      },
+      {
+       "z_m": 11000,
+       "wspd_mps": 25.6,
+       "wdir_deg": 311.0,
+       "range_km": 14.1,
+       "across_sightline_mps": 19.0,
+       "across_in_azimuth_mps": -9.13,
+       "across_in_altitude_mps": 16.6
+      },
+      {
+       "z_m": 13000,
+       "wspd_mps": 33.1,
+       "wdir_deg": 292.6,
+       "range_km": 17.0,
+       "across_sightline_mps": 23.0,
+       "across_in_azimuth_mps": -1.39,
+       "across_in_altitude_mps": 23.0
+      },
+      {
+       "z_m": 15000,
+       "wspd_mps": 32.5,
+       "wdir_deg": 289.4,
+       "range_km": 19.9,
+       "across_sightline_mps": 22.6,
+       "across_in_azimuth_mps": 0.427,
+       "across_in_altitude_mps": 22.6
+      }
+     ],
+     "nearest_surface_reports": [
+      {
+       "station": "53593",
+       "name": "Yu Xian",
+       "elev_m": 910,
+       "distance_km": 85.8,
+       "minutes_from_exposure": -5.0,
+       "wspd_mps": 1.0,
+       "wdir_deg": 280.0,
+       "gust_mps": 4.0,
+       "T_C": -7.7
+      },
+      {
+       "station": "54405",
+       "name": "Huailai",
+       "elev_m": 538,
+       "distance_km": 64.8,
+       "minutes_from_exposure": -5.0,
+       "wspd_mps": 1.0,
+       "wdir_deg": 190.0,
+       "gust_mps": 9.0,
+       "T_C": -0.1
+      },
+      {
+       "station": "54511",
+       "name": "Beijing",
+       "elev_m": 32,
+       "distance_km": 61.3,
+       "minutes_from_exposure": -5.0,
+       "wspd_mps": 1.0,
+       "wdir_deg": 50.0,
+       "gust_mps": 5.0,
+       "T_C": 2.7
+      },
+      {
+       "station": "ZBAA",
+       "name": "Beijing Capital airport",
+       "elev_m": 35,
+       "distance_km": 90.5,
+       "minutes_from_exposure": -5.0,
+       "wspd_mps": 3.0,
+       "wdir_deg": 350.0,
+       "gust_mps": null,
+       "T_C": 2.0
+      }
+     ]
+    }
+   },
+   "soundings": {
+    "54511_2024031312": {
+     "surface_height_m": 34.0,
+     "surface_inversion": {
+      "base_m": 34.0,
+      "top_m": 78.0,
+      "depth_m": 44.0,
+      "dT_K": 1.6,
+      "dtheta_K": 2.0,
+      "gradient_K_per_100m": 3.64,
+      "dV_mps": 1.63,
+      "dn": 1.91e-06,
+      "surface_based": true
+     },
+     "inversions_below_6km": [
+      {
+       "base_m": 34.0,
+       "top_m": 78.0,
+       "depth_m": 44.0,
+       "dT_K": 1.6,
+       "dtheta_K": 2.0,
+       "gradient_K_per_100m": 3.64,
+       "dV_mps": 1.63,
+       "dn": 1.91e-06,
+       "surface_based": true
+      }
+     ],
+     "tropopause": {
+      "z_m": 10716.0,
+      "p_hPa": 230.7,
+      "T_K": 213.8,
+      "theta_K": 325.0
+     },
+     "jet_5_16km": {
+      "z_m": 12292.0,
+      "p_hPa": 179.6,
+      "wspd_mps": 35.9,
+      "wdir_deg": 291.0
+     },
+     "strongest_wind_lowest_3km": {
+      "z_m": 2208.0,
+      "wspd_mps": 8.9,
+      "wdir_deg": 316.0
+     },
+     "lowest_100m": {
+      "h0_m": 0.0,
+      "h1_m": 100.0,
+      "z0_m": 34.0,
+      "z1_m": 134.0,
+      "T0_K": 288.6,
+      "T1_K": 290.1,
+      "dtheta_v_K": 2.53,
+      "lapse_K_per_km": -15.0,
+      "N_per_s": 0.0293,
+      "buoyancy_period_s": 214.5,
+      "shear_per_s": 0.0373,
+      "dV_mps": 3.73,
+      "Ri": 0.618,
+      "n_T_levels": 4,
+      "n_wind_levels": 4,
+      "Ri_16_84": [
+       0.187,
+       1.28
+      ],
+      "dV_error_mps": 2.12
+     },
+     "lowest_1km": {
+      "h0_m": 0.0,
+      "h1_m": 1000.0,
+      "z0_m": 34.0,
+      "z1_m": 1034.0,
+      "T0_K": 288.6,
+      "T1_K": 282.7,
+      "dtheta_v_K": 3.84,
+      "lapse_K_per_km": 5.86,
+      "N_per_s": 0.0115,
+      "buoyancy_period_s": 547.2,
+      "shear_per_s": 0.00559,
+      "dV_mps": 5.59,
+      "Ri": 4.22,
+      "n_T_levels": 11,
+      "n_wind_levels": 11,
+      "Ri_16_84": [
+       1.97,
+       8.58
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layer_1_3km": {
+      "h0_m": 1000.0,
+      "h1_m": 3000.0,
+      "z0_m": 1034.0,
+      "z1_m": 3034.0,
+      "T0_K": 282.7,
+      "T1_K": 263.8,
+      "dtheta_v_K": 0.545,
+      "lapse_K_per_km": 9.47,
+      "N_per_s": 0.00303,
+      "buoyancy_period_s": 2076.0,
+      "shear_per_s": 0.00229,
+      "dV_mps": 4.57,
+      "Ri": 1.75,
+      "n_T_levels": 7,
+      "n_wind_levels": 7,
+      "Ri_16_84": [
+       -0.643,
+       5.23
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layers_with_Ri_below_1_500m_window": [
+      {
+       "z0_m": 250.0,
+       "z1_m": 1500.0,
+       "min_Ri": 0.383,
+       "at_z_m": 750.0,
+       "shear_there_per_s": 0.0113,
+       "N2_there_per_s2": 4.86e-05,
+       "neutral_within_error": true,
+       "Ri_16_84": [
+        0.0861,
+        1.06
+       ]
+      },
+      {
+       "z0_m": 2250.0,
+       "z1_m": 3000.0,
+       "min_Ri": -36.1,
+       "at_z_m": 2750.0,
+       "shear_there_per_s": 0.000404,
+       "N2_there_per_s2": -5.88e-06,
+       "neutral_within_error": true,
+       "Ri_16_84": [
+        -3.35,
+        3.61
+       ]
+      },
+      {
+       "z0_m": 4000.0,
+       "z1_m": 4500.0,
+       "min_Ri": 0.003,
+       "at_z_m": 4250.0,
+       "shear_there_per_s": 0.00623,
+       "N2_there_per_s2": 1.16e-07,
+       "neutral_within_error": true,
+       "Ri_16_84": [
+        -1.73,
+        0.68
+       ]
+      }
+     ],
+     "station": "Beijing",
+     "release_utc": "about 11:15",
+     "n_levels": 166,
+     "n_T_levels": 166,
+     "n_wind_levels": 164,
+     "vertical_resolution": {
+      "0-1000 m": {
+       "T": {
+        "n": 11,
+        "median_spacing_m": 53.0,
+        "largest_gap_m": 270.0
+       },
+       "wind": {
+        "n": 11,
+        "median_spacing_m": 53.0,
+        "largest_gap_m": 270.0
+       }
+      },
+      "1000-5000 m": {
+       "T": {
+        "n": 18,
+        "median_spacing_m": 162.0,
+        "largest_gap_m": 798.0
+       },
+       "wind": {
+        "n": 18,
+        "median_spacing_m": 162.0,
+        "largest_gap_m": 798.0
+       }
+      },
+      "5000-12000 m": {
+       "T": {
+        "n": 38,
+        "median_spacing_m": 150.0,
+        "largest_gap_m": 687.0
+       },
+       "wind": {
+        "n": 38,
+        "median_spacing_m": 150.0,
+        "largest_gap_m": 687.0
+       }
+      },
+      "12000-20000 m": {
+       "T": {
+        "n": 34,
+        "median_spacing_m": 175.0,
+        "largest_gap_m": 630.0
+       },
+       "wind": {
+        "n": 34,
+        "median_spacing_m": 175.0,
+        "largest_gap_m": 630.0
+       }
+      }
+     },
+     "balloon_drift_km": {
+      "5 km": 7.65,
+      "10 km": 22.8,
+      "16 km": 48.9
+     },
+     "distance_to_site_km": 61.3,
+     "code": "BUFR (selected levels, wind once per minute)",
+     "rank_in_beijing_record_same_month_and_hour": {
+      "wind 925 hPa [m/s]": {
+       "value": 6.2,
+       "percentile": 38.5,
+       "median": 8.0,
+       "p10_p90": [
+        3.2,
+        13.0
+       ],
+       "n": 282
+      },
+      "wind 850 hPa [m/s]": {
+       "value": 7.4,
+       "percentile": 44.0,
+       "median": 8.2,
+       "p10_p90": [
+        3.8,
+        14.9
+       ],
+       "n": 282
+      },
+      "wind 700 hPa [m/s]": {
+       "value": 8.8,
+       "percentile": 23.3,
+       "median": 12.0,
+       "p10_p90": [
+        6.0,
+        20.0
+       ],
+       "n": 275
+      },
+      "wind 500 hPa [m/s]": {
+       "value": 18.0,
+       "percentile": 44.6,
+       "median": 19.0,
+       "p10_p90": [
+        9.4,
+        31.9
+       ],
+       "n": 241
+      },
+      "wind 300 hPa [m/s]": {
+       "value": 22.5,
+       "percentile": 24.2,
+       "median": 34.0,
+       "p10_p90": [
+        16.0,
+        51.2
+       ],
+       "n": 246
+      },
+      "wind 200 hPa [m/s]": {
+       "value": 30.0,
+       "percentile": 28.0,
+       "median": 37.0,
+       "p10_p90": [
+        22.3,
+        51.2
+       ],
+       "n": 243
+      },
+      "strongest wind 500-100 hPa [m/s]": {
+       "value": 35.9,
+       "percentile": 29.7,
+       "median": 42.3,
+       "p10_p90": [
+        28.0,
+        58.9
+       ],
+       "n": 281
+      },
+      "surface inversion strength [K]": {
+       "value": 1.6,
+       "percentile": 86.3,
+       "median": 0.2,
+       "p10_p90": [
+        0.0,
+        2.1
+       ],
+       "n": 233
+      },
+      "surface inversion depth [m]": {
+       "value": 41.9,
+       "percentile": 68.9,
+       "median": 10.9,
+       "p10_p90": [
+        0.0,
+        76.7
+       ],
+       "n": 233
+      }
+     }
+    },
+    "54511_2024031400": {
+     "surface_height_m": 34.0,
+     "surface_inversion": {
+      "base_m": 34.0,
+      "top_m": 65.0,
+      "depth_m": 31.0,
+      "dT_K": 4.1,
+      "dtheta_K": 4.42,
+      "gradient_K_per_100m": 13.2,
+      "dV_mps": 0.628,
+      "dn": 4.52e-06,
+      "surface_based": true
+     },
+     "inversions_below_6km": [
+      {
+       "base_m": 34.0,
+       "top_m": 65.0,
+       "depth_m": 31.0,
+       "dT_K": 4.1,
+       "dtheta_K": 4.42,
+       "gradient_K_per_100m": 13.2,
+       "dV_mps": 0.628,
+       "dn": 4.52e-06,
+       "surface_based": true
+      },
+      {
+       "base_m": 208.0,
+       "top_m": 286.0,
+       "depth_m": 78.0,
+       "dT_K": 1.0,
+       "dtheta_K": 1.74,
+       "gradient_K_per_100m": 1.28,
+       "dV_mps": 0.11,
+       "dn": 1.7e-06,
+       "surface_based": false
+      },
+      {
+       "base_m": 378.0,
+       "top_m": 424.0,
+       "depth_m": 46.0,
+       "dT_K": 1.3,
+       "dtheta_K": 1.74,
+       "gradient_K_per_100m": 2.83,
+       "dV_mps": 0.103,
+       "dn": 1.65e-06,
+       "surface_based": false
+      },
+      {
+       "base_m": 5515.0,
+       "top_m": 5556.0,
+       "depth_m": 41.0,
+       "dT_K": 0.7,
+       "dtheta_K": 1.3,
+       "gradient_K_per_100m": 1.71,
+       "dV_mps": 0.2,
+       "dn": 6.87e-07,
+       "surface_based": false
+      }
+     ],
+     "tropopause": {
+      "z_m": 10625.0,
+      "p_hPa": 235.9,
+      "T_K": 212.1,
+      "theta_K": 320.4
+     },
+     "jet_5_16km": {
+      "z_m": 14414.0,
+      "p_hPa": 130.2,
+      "wspd_mps": 35.2,
+      "wdir_deg": 290.0
+     },
+     "strongest_wind_lowest_3km": {
+      "z_m": 2494.0,
+      "wspd_mps": 9.6,
+      "wdir_deg": 307.0
+     },
+     "lowest_100m": {
+      "h0_m": 0.0,
+      "h1_m": 100.0,
+      "z0_m": 34.0,
+      "z1_m": 134.0,
+      "T0_K": 278.4,
+      "T1_K": 282.4,
+      "dtheta_v_K": 5.1,
+      "lapse_K_per_km": -41.0,
+      "N_per_s": 0.0422,
+      "buoyancy_period_s": 148.7,
+      "shear_per_s": 0.022,
+      "dV_mps": 2.2,
+      "Ri": 3.68,
+      "n_T_levels": 4,
+      "n_wind_levels": 4,
+      "Ri_16_84": [
+       0.692,
+       7.58
+      ],
+      "dV_error_mps": 2.12
+     },
+     "lowest_1km": {
+      "h0_m": 0.0,
+      "h1_m": 1000.0,
+      "z0_m": 34.0,
+      "z1_m": 1034.0,
+      "T0_K": 278.4,
+      "T1_K": 281.1,
+      "dtheta_v_K": 12.5,
+      "lapse_K_per_km": -2.77,
+      "N_per_s": 0.0209,
+      "buoyancy_period_s": 300.6,
+      "shear_per_s": 0.00284,
+      "dV_mps": 2.84,
+      "Ri": 54.1,
+      "n_T_levels": 15,
+      "n_wind_levels": 15,
+      "Ri_16_84": [
+       13.9,
+       104.7
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layer_1_3km": {
+      "h0_m": 1000.0,
+      "h1_m": 3000.0,
+      "z0_m": 1034.0,
+      "z1_m": 3034.0,
+      "T0_K": 281.1,
+      "T1_K": 264.5,
+      "dtheta_v_K": 2.91,
+      "lapse_K_per_km": 8.31,
+      "N_per_s": 0.00699,
+      "buoyancy_period_s": 899.5,
+      "shear_per_s": 0.00446,
+      "dV_mps": 8.93,
+      "Ri": 2.45,
+      "n_T_levels": 11,
+      "n_wind_levels": 11,
+      "Ri_16_84": [
+       1.37,
+       4.21
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layers_with_Ri_below_1_500m_window": [
+      {
+       "z0_m": 1500.0,
+       "z1_m": 2500.0,
+       "min_Ri": 0.59,
+       "at_z_m": 2000.0,
+       "shear_there_per_s": 0.00918,
+       "N2_there_per_s2": 4.97e-05,
+       "neutral_within_error": true,
+       "Ri_16_84": [
+        0.0673,
+        1.5
+       ]
+      },
+      {
+       "z0_m": 2500.0,
+       "z1_m": 3000.0,
+       "min_Ri": 0.814,
+       "at_z_m": 2750.0,
+       "shear_there_per_s": 0.00707,
+       "N2_there_per_s2": 4.08e-05,
+       "neutral_within_error": true,
+       "Ri_16_84": [
+        -0.133,
+        1.93
+       ]
+      },
+      {
+       "z0_m": 6000.0,
+       "z1_m": 7500.0,
+       "min_Ri": 0.299,
+       "at_z_m": 6750.0,
+       "shear_there_per_s": 0.0106,
+       "N2_there_per_s2": 3.33e-05,
+       "neutral_within_error": true,
+       "Ri_16_84": [
+        0.00619,
+        0.74
+       ]
+      },
+      {
+       "z0_m": 8750.0,
+       "z1_m": 9750.0,
+       "min_Ri": 0.354,
+       "at_z_m": 9250.0,
+       "shear_there_per_s": 0.0183,
+       "N2_there_per_s2": 0.000119,
+       "neutral_within_error": false,
+       "Ri_16_84": [
+        0.159,
+        0.539
+       ]
+      },
+      {
+       "z0_m": 9750.0,
+       "z1_m": 10750.0,
+       "min_Ri": 0.306,
+       "at_z_m": 10250.0,
+       "shear_there_per_s": 0.0197,
+       "N2_there_per_s2": 0.000118,
+       "neutral_within_error": false,
+       "Ri_16_84": [
+        0.136,
+        0.545
+       ]
+      }
+     ],
+     "station": "Beijing",
+     "release_utc": "about 23:15 on the previous day",
+     "n_levels": 194,
+     "n_T_levels": 194,
+     "n_wind_levels": 192,
+     "vertical_resolution": {
+      "0-1000 m": {
+       "T": {
+        "n": 15,
+        "median_spacing_m": 35.0,
+        "largest_gap_m": 275.0
+       },
+       "wind": {
+        "n": 15,
+        "median_spacing_m": 35.0,
+        "largest_gap_m": 275.0
+       }
+      },
+      "1000-5000 m": {
+       "T": {
+        "n": 21,
+        "median_spacing_m": 190.5,
+        "largest_gap_m": 562.0
+       },
+       "wind": {
+        "n": 21,
+        "median_spacing_m": 190.5,
+        "largest_gap_m": 562.0
+       }
+      },
+      "5000-12000 m": {
+       "T": {
+        "n": 41,
+        "median_spacing_m": 100.5,
+        "largest_gap_m": 530.0
+       },
+       "wind": {
+        "n": 41,
+        "median_spacing_m": 100.5,
+        "largest_gap_m": 530.0
+       }
+      },
+      "12000-20000 m": {
+       "T": {
+        "n": 37,
+        "median_spacing_m": 140.5,
+        "largest_gap_m": 677.0
+       },
+       "wind": {
+        "n": 37,
+        "median_spacing_m": 140.5,
+        "largest_gap_m": 677.0
+       }
+      }
+     },
+     "balloon_drift_km": {
+      "5 km": 6.46,
+      "10 km": 20.0,
+      "16 km": 38.0
+     },
+     "distance_to_site_km": 61.3,
+     "code": "BUFR (selected levels, wind once per minute)",
+     "rank_in_beijing_record_same_month_and_hour": {
+      "wind 925 hPa [m/s]": {
+       "value": 1.2,
+       "percentile": 1.2,
+       "median": 7.6,
+       "p10_p90": [
+        3.0,
+        13.0
+       ],
+       "n": 281
+      },
+      "wind 850 hPa [m/s]": {
+       "value": 5.3,
+       "percentile": 23.0,
+       "median": 9.0,
+       "p10_p90": [
+        3.6,
+        15.3
+       ],
+       "n": 285
+      },
+      "wind 700 hPa [m/s]": {
+       "value": 11.0,
+       "percentile": 50.2,
+       "median": 11.0,
+       "p10_p90": [
+        6.0,
+        19.1
+       ],
+       "n": 279
+      },
+      "wind 500 hPa [m/s]": {
+       "value": 11.9,
+       "percentile": 14.1,
+       "median": 18.6,
+       "p10_p90": [
+        10.0,
+        32.5
+       ],
+       "n": 241
+      },
+      "wind 300 hPa [m/s]": {
+       "value": 21.0,
+       "percentile": 19.3,
+       "median": 33.9,
+       "p10_p90": [
+        15.0,
+        52.9
+       ],
+       "n": 243
+      },
+      "wind 200 hPa [m/s]": {
+       "value": 27.3,
+       "percentile": 20.2,
+       "median": 36.1,
+       "p10_p90": [
+        22.0,
+        52.9
+       ],
+       "n": 245
+      },
+      "strongest wind 500-100 hPa [m/s]": {
+       "value": 35.2,
+       "percentile": 24.5,
+       "median": 42.8,
+       "p10_p90": [
+        28.9,
+        60.1
+       ],
+       "n": 284
+      },
+      "surface inversion strength [K]": {
+       "value": 4.1,
+       "percentile": 81.2,
+       "median": 1.0,
+       "p10_p90": [
+        0.0,
+        6.6
+       ],
+       "n": 239
+      },
+      "surface inversion depth [m]": {
+       "value": 34.8,
+       "percentile": 49.2,
+       "median": 35.3,
+       "p10_p90": [
+        0.0,
+        253.0
+       ],
+       "n": 239
+      }
+     }
+    },
+    "54218_2024031312": {
+     "surface_height_m": 658.0,
+     "surface_inversion": {
+      "base_m": 658.0,
+      "top_m": 701.0,
+      "depth_m": 43.0,
+      "dT_K": 2.1,
+      "dtheta_K": 2.59,
+      "gradient_K_per_100m": 4.88,
+      "dV_mps": 0.566,
+      "dn": 2.39e-06,
+      "surface_based": true
+     },
+     "inversions_below_6km": [
+      {
+       "base_m": 658.0,
+       "top_m": 701.0,
+       "depth_m": 43.0,
+       "dT_K": 2.1,
+       "dtheta_K": 2.59,
+       "gradient_K_per_100m": 4.88,
+       "dV_mps": 0.566,
+       "dn": 2.39e-06,
+       "surface_based": true
+      },
+      {
+       "base_m": 4477.0,
+       "top_m": 4527.0,
+       "depth_m": 50.0,
+       "dT_K": 0.6,
+       "dtheta_K": 1.3,
+       "gradient_K_per_100m": 1.2,
+       "dV_mps": 0.205,
+       "dn": 8.04e-07,
+       "surface_based": false
+      }
+     ],
+     "tropopause": {
+      "z_m": 10029.0,
+      "p_hPa": 253.1,
+      "T_K": 215.9,
+      "theta_K": 319.8
+     },
+     "jet_5_16km": {
+      "z_m": 13338.0,
+      "p_hPa": 151.0,
+      "wspd_mps": 31.4,
+      "wdir_deg": 287.0
+     },
+     "strongest_wind_lowest_3km": {
+      "z_m": 3612.0,
+      "wspd_mps": 10.1,
+      "wdir_deg": 293.0
+     },
+     "lowest_100m": {
+      "h0_m": 0.0,
+      "h1_m": 100.0,
+      "z0_m": 658.0,
+      "z1_m": 758.0,
+      "T0_K": 280.1,
+      "T1_K": 281.8,
+      "dtheta_v_K": 2.74,
+      "lapse_K_per_km": -17.2,
+      "N_per_s": 0.0306,
+      "buoyancy_period_s": 205.6,
+      "shear_per_s": 0.0118,
+      "dV_mps": 1.18,
+      "Ri": 6.68,
+      "n_T_levels": 3,
+      "n_wind_levels": 3,
+      "Ri_16_84": [
+       0.487,
+       5.96
+      ],
+      "dV_error_mps": 2.12
+     },
+     "lowest_1km": {
+      "h0_m": 0.0,
+      "h1_m": 1000.0,
+      "z0_m": 658.0,
+      "z1_m": 1658.0,
+      "T0_K": 280.1,
+      "T1_K": 273.7,
+      "dtheta_v_K": 3.43,
+      "lapse_K_per_km": 6.3,
+      "N_per_s": 0.011,
+      "buoyancy_period_s": 572.2,
+      "shear_per_s": 0.0028,
+      "dV_mps": 2.8,
+      "Ri": 15.3,
+      "n_T_levels": 9,
+      "n_wind_levels": 9,
+      "Ri_16_84": [
+       3.84,
+       31.0
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layer_1_3km": {
+      "h0_m": 1000.0,
+      "h1_m": 3000.0,
+      "z0_m": 1658.0,
+      "z1_m": 3658.0,
+      "T0_K": 273.7,
+      "T1_K": 256.7,
+      "dtheta_v_K": 2.64,
+      "lapse_K_per_km": 8.53,
+      "N_per_s": 0.0066,
+      "buoyancy_period_s": 952.1,
+      "shear_per_s": 0.00354,
+      "dV_mps": 7.09,
+      "Ri": 3.47,
+      "n_T_levels": 13,
+      "n_wind_levels": 13,
+      "Ri_16_84": [
+       1.7,
+       6.69
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layers_with_Ri_below_1_500m_window": [
+      {
+       "z0_m": 1750.0,
+       "z1_m": 3000.0,
+       "min_Ri": 0.281,
+       "at_z_m": 2000.0,
+       "shear_there_per_s": 0.0025,
+       "N2_there_per_s2": 1.76e-06,
+       "neutral_within_error": true,
+       "Ri_16_84": [
+        -2.4,
+        2.06
+       ]
+      },
+      {
+       "z0_m": 3250.0,
+       "z1_m": 3750.0,
+       "min_Ri": 0.622,
+       "at_z_m": 3500.0,
+       "shear_there_per_s": 0.009,
+       "N2_there_per_s2": 5.03e-05,
+       "neutral_within_error": true,
+       "Ri_16_84": [
+        0.109,
+        1.59
+       ]
+      }
+     ],
+     "station": "Chifeng",
+     "release_utc": "about 11:15",
+     "n_levels": 156,
+     "n_T_levels": 156,
+     "n_wind_levels": 154,
+     "vertical_resolution": {
+      "0-1000 m": {
+       "T": {
+        "n": 9,
+        "median_spacing_m": 33.0,
+        "largest_gap_m": 338.0
+       },
+       "wind": {
+        "n": 9,
+        "median_spacing_m": 33.0,
+        "largest_gap_m": 338.0
+       }
+      },
+      "1000-5000 m": {
+       "T": {
+        "n": 29,
+        "median_spacing_m": 100.0,
+        "largest_gap_m": 473.0
+       },
+       "wind": {
+        "n": 29,
+        "median_spacing_m": 100.0,
+        "largest_gap_m": 473.0
+       }
+      },
+      "5000-12000 m": {
+       "T": {
+        "n": 35,
+        "median_spacing_m": 93.5,
+        "largest_gap_m": 842.0
+       },
+       "wind": {
+        "n": 35,
+        "median_spacing_m": 93.5,
+        "largest_gap_m": 842.0
+       }
+      },
+      "12000-20000 m": {
+       "T": {
+        "n": 44,
+        "median_spacing_m": 161.0,
+        "largest_gap_m": 485.0
+       },
+       "wind": {
+        "n": 44,
+        "median_spacing_m": 161.0,
+        "largest_gap_m": 485.0
+       }
+      }
+     },
+     "balloon_drift_km": {
+      "5 km": 5.82,
+      "10 km": 22.9,
+      "16 km": 50.6
+     },
+     "distance_to_site_km": 386.7,
+     "code": "BUFR (selected levels, wind once per minute)"
+    },
+    "54218_2024031400": {
+     "surface_height_m": 658.0,
+     "surface_inversion": {
+      "base_m": 658.0,
+      "top_m": 765.0,
+      "depth_m": 107.0,
+      "dT_K": 5.0,
+      "dtheta_K": 6.23,
+      "gradient_K_per_100m": 4.67,
+      "dV_mps": 4.12,
+      "dn": 6.04e-06,
+      "surface_based": true
+     },
+     "inversions_below_6km": [
+      {
+       "base_m": 658.0,
+       "top_m": 765.0,
+       "depth_m": 107.0,
+       "dT_K": 5.0,
+       "dtheta_K": 6.23,
+       "gradient_K_per_100m": 4.67,
+       "dV_mps": 4.12,
+       "dn": 6.04e-06,
+       "surface_based": true
+      },
+      {
+       "base_m": 777.0,
+       "top_m": 826.0,
+       "depth_m": 49.0,
+       "dT_K": 0.8,
+       "dtheta_K": 1.33,
+       "gradient_K_per_100m": 1.63,
+       "dV_mps": 2.5,
+       "dn": 1.24e-06,
+       "surface_based": false
+      },
+      {
+       "base_m": 883.0,
+       "top_m": 984.0,
+       "depth_m": 101.0,
+       "dT_K": 1.2,
+       "dtheta_K": 2.17,
+       "gradient_K_per_100m": 1.19,
+       "dV_mps": 0.759,
+       "dn": 1.99e-06,
+       "surface_based": false
+      },
+      {
+       "base_m": 1355.0,
+       "top_m": 1468.0,
+       "depth_m": 113.0,
+       "dT_K": 0.9,
+       "dtheta_K": 2.17,
+       "gradient_K_per_100m": 0.796,
+       "dV_mps": 1.38,
+       "dn": 1.85e-06,
+       "surface_based": false
+      }
+     ],
+     "tropopause": {
+      "z_m": 11304.0,
+      "p_hPa": 209.1,
+      "T_K": 210.2,
+      "theta_K": 328.8
+     },
+     "jet_5_16km": {
+      "z_m": 9501.0,
+      "p_hPa": 279.5,
+      "wspd_mps": 40.0,
+      "wdir_deg": 355.0
+     },
+     "strongest_wind_lowest_3km": {
+      "z_m": 3406.0,
+      "wspd_mps": 14.6,
+      "wdir_deg": 316.0
+     },
+     "lowest_100m": {
+      "h0_m": 0.0,
+      "h1_m": 100.0,
+      "z0_m": 658.0,
+      "z1_m": 758.0,
+      "T0_K": 270.2,
+      "T1_K": 275.0,
+      "dtheta_v_K": 6.01,
+      "lapse_K_per_km": -47.8,
+      "N_per_s": 0.0457,
+      "buoyancy_period_s": 137.3,
+      "shear_per_s": 0.0383,
+      "dV_mps": 3.83,
+      "Ri": 1.42,
+      "n_T_levels": 4,
+      "n_wind_levels": 4,
+      "Ri_16_84": [
+       0.543,
+       3.13
+      ],
+      "dV_error_mps": 2.12
+     },
+     "lowest_1km": {
+      "h0_m": 0.0,
+      "h1_m": 1000.0,
+      "z0_m": 658.0,
+      "z1_m": 1658.0,
+      "T0_K": 270.2,
+      "T1_K": 274.7,
+      "dtheta_v_K": 14.5,
+      "lapse_K_per_km": -4.4,
+      "N_per_s": 0.0226,
+      "buoyancy_period_s": 278.6,
+      "shear_per_s": 0.00785,
+      "dV_mps": 7.85,
+      "Ri": 8.25,
+      "n_T_levels": 18,
+      "n_wind_levels": 18,
+      "Ri_16_84": [
+       5.15,
+       14.6
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layer_1_3km": {
+      "h0_m": 1000.0,
+      "h1_m": 3000.0,
+      "z0_m": 1658.0,
+      "z1_m": 3658.0,
+      "T0_K": 274.7,
+      "T1_K": 262.1,
+      "dtheta_v_K": 7.27,
+      "lapse_K_per_km": 6.3,
+      "N_per_s": 0.0111,
+      "buoyancy_period_s": 566.0,
+      "shear_per_s": 0.00481,
+      "dV_mps": 9.62,
+      "Ri": 5.33,
+      "n_T_levels": 11,
+      "n_wind_levels": 11,
+      "Ri_16_84": [
+       3.4,
+       7.94
+      ],
+      "dV_error_mps": 2.12
+     },
+     "layers_with_Ri_below_1_500m_window": [
+      {
+       "z0_m": 2500.0,
+       "z1_m": 3000.0,
+       "min_Ri": 0.644,
+       "at_z_m": 2750.0,
+       "shear_there_per_s": 0.0157,
+       "N2_there_per_s2": 0.000159,
+       "neutral_within_error": false,
+       "Ri_16_84": [
+        0.316,
+        0.975
+       ]
+      },
+      {
+       "z0_m": 4750.0,
+       "z1_m": 5250.0,
+       "min_Ri": 0.381,
+       "at_z_m": 5000.0,
+       "shear_there_per_s": 0.011,
+       "N2_there_per_s2": 4.6e-05,
+       "neutral_within_error": true,
+       "Ri_16_84": [
+        0.0961,
+        1.07
+       ]
+      },
+      {
+       "z0_m": 6000.0,
+       "z1_m": 7500.0,
+       "min_Ri": 0.399,
+       "at_z_m": 6250.0,
+       "shear_there_per_s": 0.00509,
+       "N2_there_per_s2": 1.04e-05,
+       "neutral_within_error": true,
+       "Ri_16_84": [
+        -0.991,
+        1.28
+       ]
+      },
+      {
+       "z0_m": 7500.0,
+       "z1_m": 8000.0,
+       "min_Ri": 0.736,
+       "at_z_m": 7750.0,
+       "shear_there_per_s": 0.0077,
+       "N2_there_per_s2": 4.36e-05,
+       "neutral_within_error": true,
+       "Ri_16_84": [
+        0.0382,
+        1.54
+       ]
+      },
+      {
+       "z0_m": 8750.0,
+       "z1_m": 9250.0,
+       "min_Ri": 0.827,
+       "at_z_m": 9000.0,
+       "shear_there_per_s": 0.00918,
+       "N2_there_per_s2": 6.98e-05,
+       "neutral_within_error": false,
+       "Ri_16_84": [
+        0.265,
+        1.79
+       ]
+      },
+      {
+       "z0_m": 9750.0,
+       "z1_m": 11250.0,
+       "min_Ri": 0.334,
+       "at_z_m": 10750.0,
+       "shear_there_per_s": 0.0204,
+       "N2_there_per_s2": 0.000139,
+       "neutral_within_error": false,
+       "Ri_16_84": [
+        0.209,
+        0.559
+       ]
+      }
+     ],
+     "station": "Chifeng",
+     "release_utc": "about 23:15 on the previous day",
+     "n_levels": 193,
+     "n_T_levels": 193,
+     "n_wind_levels": 190,
+     "vertical_resolution": {
+      "0-1000 m": {
+       "T": {
+        "n": 18,
+        "median_spacing_m": 34.5,
+        "largest_gap_m": 191.0
+       },
+       "wind": {
+        "n": 18,
+        "median_spacing_m": 34.5,
+        "largest_gap_m": 191.0
+       }
+      },
+      "1000-5000 m": {
+       "T": {
+        "n": 26,
+        "median_spacing_m": 127.0,
+        "largest_gap_m": 471.0
+       },
+       "wind": {
+        "n": 26,
+        "median_spacing_m": 127.0,
+        "largest_gap_m": 471.0
+       }
+      },
+      "5000-12000 m": {
+       "T": {
+        "n": 53,
+        "median_spacing_m": 102.0,
+        "largest_gap_m": 617.0
+       },
+       "wind": {
+        "n": 53,
+        "median_spacing_m": 102.0,
+        "largest_gap_m": 617.0
+       }
+      },
+      "12000-20000 m": {
+       "T": {
+        "n": 47,
+        "median_spacing_m": 160.0,
+        "largest_gap_m": 405.0
+       },
+       "wind": {
+        "n": 47,
+        "median_spacing_m": 160.0,
+        "largest_gap_m": 405.0
+       }
+      }
+     },
+     "balloon_drift_km": {
+      "5 km": 8.28,
+      "10 km": 29.8,
+      "16 km": 52.6
+     },
+     "distance_to_site_km": 386.7,
+     "code": "BUFR (selected levels, wind once per minute)"
+    }
+   },
+   "era5_minus_observations": {
+    "sondes": {
+     "54511_2024031312": {
+      "0-3 km": {
+       "T_rms_K": 1.4,
+       "vector_wind_rms_mps": 1.8,
+       "wind_speed_mean_difference_mps": -0.8,
+       "n_T": 17,
+       "n_wind": 17
+      },
+      "3-16 km": {
+       "T_rms_K": 1.0,
+       "vector_wind_rms_mps": 2.1,
+       "wind_speed_mean_difference_mps": -1.1,
+       "n_T": 66,
+       "n_wind": 66
+      }
+     },
+     "54511_2024031400": {
+      "0-3 km": {
+       "T_rms_K": 0.9,
+       "vector_wind_rms_mps": 2.4,
+       "wind_speed_mean_difference_mps": -0.1,
+       "n_T": 26,
+       "n_wind": 26
+      },
+      "3-16 km": {
+       "T_rms_K": 1.4,
+       "vector_wind_rms_mps": 2.8,
+       "wind_speed_mean_difference_mps": -0.4,
+       "n_T": 70,
+       "n_wind": 70
+      }
+     },
+     "54218_2024031312": {
+      "0-3 km": {
+       "T_rms_K": 0.7,
+       "vector_wind_rms_mps": 2.1,
+       "wind_speed_mean_difference_mps": -0.6,
+       "n_T": 15,
+       "n_wind": 15
+      },
+      "3-16 km": {
+       "T_rms_K": 0.7,
+       "vector_wind_rms_mps": 1.7,
+       "wind_speed_mean_difference_mps": -0.5,
+       "n_T": 79,
+       "n_wind": 79
+      }
+     },
+     "54218_2024031400": {
+      "0-3 km": {
+       "T_rms_K": 2.2,
+       "vector_wind_rms_mps": 2.9,
+       "wind_speed_mean_difference_mps": 1.5,
+       "n_T": 26,
+       "n_wind": 26
+      },
+      "3-16 km": {
+       "T_rms_K": 1.2,
+       "vector_wind_rms_mps": 3.8,
+       "wind_speed_mean_difference_mps": -0.6,
+       "n_T": 90,
+       "n_wind": 90
+      }
+     }
+    },
+    "surface_stations": {
+     "n": 27,
+     "stations": [
+      "53593",
+      "54405",
+      "54511",
+      "ZBAA"
+     ],
+     "wind_10m_mean_difference_mps": 0.34,
+     "wind_10m_rms_mps": 0.95,
+     "T_2m_rms_K": 4.0,
+     "strongest_reported_mean_wind_mps": 4.0
+    },
+    "note": "The sondes and most of the station pressures were assimilated by ERA5, so the sonde comparison is not independent; 10 m winds over land are generally not used by ERA5."
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+1dx (elev 8.872): needs 22" semi-amplitude, horizontal
+   G=0.02 K/m: horizontal max 0.25" (x87 short; wavelength 119 m at 10018 m, dT 0.2 K, crests 4.4 deg off the view line), random direction 0.170"; vertical max 1.47"
+   G=0.1 K/m: horizontal max 1.27" (x17 short; wavelength 119 m at 10018 m, dT 0.9 K, crests 4.4 deg off the view line), random direction 0.852"; vertical max 7.34"
+   G=1.0 K/m: horizontal max 0.08" (x272 short; wavelength 1 m at 29 m, dT 0.1 K, crests 17.0 deg off the view line), random direction 0.040"; vertical max 0.49"
+spiral (elev 6.518): needs 30" semi-amplitude, horizontal
+   G=0.02 K/m: horizontal max 0.39" (x78 short; wavelength 130 m at 10018 m, dT 0.2 K, crests 3.1 deg off the view line), random direction 0.238"; vertical max 3.42"
+   G=0.1 K/m: horizontal max 1.95" (x16 short; wavelength 130 m at 10018 m, dT 0.9 K, crests 3.1 deg off the view line), random direction 1.191"; vertical max 16.85"
+   G=1.0 K/m: horizontal max 0.13" (x236 short; wavelength 1 m at 29 m, dT 0.1 K, crests 9.0 deg off the view line), random direction 0.072"; vertical max 1.14"
+6194 (elev 35.62): needs 23" semi-amplitude, horizontal
+   G=0.02 K/m: horizontal max 0.06" (x403 short; wavelength 97 m at 10018 m, dT 0.1 K, crests 19.0 deg off the view line), random direction 0.036"; vertical max 0.10"
+   G=0.1 K/m: horizontal max 0.28" (x81 short; wavelength 97 m at 10018 m, dT 0.7 K, crests 19.0 deg off the view line), random direction 0.179"; vertical max 0.51"
+   G=1.0 K/m: horizontal max 0.00" (x22740554083 short; wavelength 0 m at 5 m, dT 0.0 K, crests 90.0 deg off the view line), random direction 0.000"; vertical max 0.00"
+4861 (elev 40.84): needs 13" semi-amplitude, horizontal
+   G=0.02 K/m: horizontal max 0.01" (x1038 short; wavelength 24 m at 10018 m, dT 0.0 K, crests 22.0 deg off the view line), random direction 0.008"; vertical max 0.02"
+   G=0.1 K/m: horizontal max 0.06" (x208 short; wavelength 24 m at 10018 m, dT 0.2 K, crests 22.0 deg off the view line), random direction 0.041"; vertical max 0.11"
+   G=1.0 K/m: horizontal max 0.00" (x13464727327 short; wavelength 0 m at 5 m, dT 0.0 K, crests 90.0 deg off the view line), random direction 0.000"; vertical max 0.00"

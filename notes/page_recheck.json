@@ -1,0 +1,141 @@
+{
+ "numbers": {
+  "problems": [
+   {
+    "severity": "misleading",
+    "where": "A pattern at rest in the air would do that.",
+    "problem": "Test 3 says this about all four streaks, but test 5 says the opposite for A and B. There, an even pattern in a level layer would shrink by 43 and 50 % along the streak, so it would not keep a fixed length on the sky. The sentence also makes the 70 to 1 result sound like evidence for air, although the largest part of it comes from B, where test 5 rules out a level layer.",
+    "evidence": "~/atmosphere/twisted-meteor-research/sims/sim_K.json, change of wave length expected for a level layer: -43 % (A), -50 % (B), -18 % (C), -5 % (D). ~/atmosphere/twisted-meteor-research/notes/crosscheck_reports.json, reconciled, likelihood along the streaks: ln ratio -1.8 / -0.9 / +1.0 / -2.5 for C / D / A / B, sum -4.2. B contributes most, A leans the other way, and C and D alone give only about 15 to 1 (e^2.7).",
+    "fix": "In C and D a level pattern at rest in the air would do nearly that; in A and B it would not (test 5)."
+   },
+   {
+    "severity": "misleading",
+    "where": "The handbook of the International Meteor Organization describes one frame with a straight meteor and, about ten seconds later, a wavy one [11]. A short shake that caught only the second meteor would also explain it.",
+    "problem": "The page leaves out that the handbook concludes the opposite from this frame: it rules out camera vibration. The page then offers vibration as an explanation without saying that it disagrees with its source. A reader who opens [11] will notice.",
+    "evidence": "Handbook, section 5.7, p. 117, read in the saved text /private/tmp/claude-502/s/779143648897/scratchpad/lit_F2/ocr/imohandbook.txt: \"The meteors were just 10 seconds apart, so vibrations of the camera can be excluded as a reason for the non-linearity.\" The project's note says the same (literature/F1_photos.json, IMOHandbook2022).",
+    "fix": "The handbook of the International Meteor Organization describes one frame with a straight meteor and, about ten seconds later, a wavy one, and its authors therefore rule out camera vibration <a href=\"#s-imo\">[11]</a>. A short shake that caught only the second meteor would still explain it."
+   },
+   {
+    "severity": "minor",
+    "where": "For those two, only the size speaks against a layer.",
+    "problem": "Test 3 says that the equal beats within each camera also point away from a pattern at rest in the air, and C and D are one of the two pairs. Size is the only thing that excludes a layer there, but not the only thing that speaks against one.",
+    "evidence": "Page, test 3: \"the equal beats within each camera point the other way\". crosscheck_reports.json, reconciled: \"Equal frequency speaks against a pattern at rest in the air that the line of sight sweeps over\"; attack, atmosphere: \"For 6194 and 4861 free air is excluded by size only\".",
+    "fix": "For those two, only the size excludes a layer, although the equal beat in test 3 also speaks against one."
+   },
+   {
+    "severity": "minor",
+    "where": "middle: turbulence model 1 (HMNSP99) / middle: turbulence model 2 (Dewan) / right: standard winter profile, 2\u2033 seeing",
+    "problem": "New layout fault. On a phone the three charts of \"The air on the night\" stand one below the other, so there is no middle or right chart. Two legend entries are the same solid blue line, and only these words tell them apart.",
+    "evidence": "/private/tmp/claude-502/s/779143648897/scratchpad/v_phone.png shows the three charts stacked. In report/template.html the .three grid needs three columns of 280 px, so the third chart already wraps below a window width of about 940 px.",
+    "fix": "In report/page.js, section 7, legend: ['air', 'second chart: turbulence model 1 (HMNSP99)'], ['aird', 'second chart: turbulence model 2 (Dewan)'], ['air', 'third chart: standard winter profile, 2\u2033 seeing']"
+   },
+   {
+    "severity": "minor",
+    "where": "Phone width: the lens map after \"The map shows the wave that turbulence draws on a meteor streak.\", and the T1, T2, spectrum, MEO and GEO charts",
+    "problem": "These charts are 640 px wide in a 358 px column, and nothing says that they can be swiped. On the map a phone shows only the lenses from 14 to 135 mm. The lenses from 200 mm up, which are the ones that record air in normal seeing, are off the screen. In the T1 chart the label \"pushed, snaps back, then rings at 9.3 Hz\" and the second half of the trail are cut off.",
+    "evidence": "v_phone.png from this run. report/template.html, max-width:760px rule: min-width:640px with overflow-x:auto for #map, #sat-T1, #sat-T2, #psd, #sat-MEO and #sat-GEO. Neither page.js nor template.html contains a hint. I have not run the line proposed here.",
+    "fix": "In report/page.js, before the comment \"// ---- tables that become cards on a phone\", add: if (PH) for (const s of ['#map', '#sat-T1', '#psd', '#sat-MEO']) $(s).before(V.H('p', 'seglab', null, 'Swipe the charts sideways to see the rest.'));"
+   }
+  ],
+  "not_fixed": [
+   "page_review.json, referee, finding on test 3 (\"Along C and D the beat seems to speed up\"): fixed in part. The 70 to 1 result is now on the page, but the limit \"in C and D\" was dropped from the sentence about a pattern at rest in the air. It matters because the sentence now contradicts test 5 for A and B. The first problem above has the replacement text.",
+   "page_review.json, referee, finding on \"What earlier reports say\": fixed in part. The handbook case is now mentioned, but not that its authors rule out vibration. It matters because this is a printed expert view against the page's own main conclusion, and the reader is not told of it. The second problem above has the replacement text.",
+   "page_review.json, reader, finding on the phone width: fixed in part. The size chart, the frequency chart and the text tables now fit the screen. The lens map, the satellite charts and the spectrum still run off it without a hint, so a phone reader sees none of the lenses that can record air. The last problem above has the replacement text."
+  ],
+  "verdict": "Two sentences need a change: the one in test 3 about a pattern at rest in the air, and the one about the handbook. The other three points are minor.\n\nEarlier findings: of the 58 rated wrong or misleading, 55 are corrected and three only in part.\n\nNumbers: I compared the hand-typed numbers in body.html with the result files and found none that is wrong. The page is up to date: index.html equals a fresh build, and values.json equals a fresh run of make_values.py.\n\nReruns that support the text:\n- The browser simulator agrees with the full model within 6 %.\n- Beyond the stated focal lengths the wave is 0.15 to 0.26 of the streak width, so \"about a fifth\" is fair.\n- From a 5 mm to a 280 mm opening the wander falls by 1.5 to 2.9 times, depending on blur and height, so \"2 to 3\" is fair.\n- The four wave charts now bend the same way as the pictures above them.\n\nLayout: there is no sideways page overflow and no console error in the light, dark and phone runs. Apart from the two phone points listed, I saw only one cosmetic flaw. On the desktop the third chart of \"The air on the night\" sits one line lower than the other two, because its heading wraps.\n\nNot checked: the pixel measurements themselves, and tooltips on a real phone (I only read the code). For the sources I read the handbook, 1957 and 1958 passages in the saved scans and relied on the project's verified notes for the rest."
+ },
+ "physics": {
+  "problems": [
+   {
+    "severity": "misleading",
+    "where": "Test 3, last paragraph: \"A pattern at rest in the air would do that.\"",
+    "problem": "This contradicts test 5. The sentence covers all four streaks, but in A and B a level pattern at rest in the air would bunch up strongly. Test 5 uses the same constant wave length in A and B as evidence against a layer. Test 3 therefore counts for air what test 5 counts against it. The earlier referee fix said \"in C and D\"; those words were dropped.",
+    "evidence": "sims/sim_K.json, shrink_predicted for a level layer: A -43 %, B -50 %, C -18 %, D -5 %. notes/crosscheck_reports.json, reconciled, ln ratio along each streak: A +1.0, B -2.5, C -1.8, D -0.9, sum -4.2 (the 70 to 1). B gives the largest share, and B is where test 5 rules a level layer out. C and D alone give -2.7, about 15 to 1.",
+    "fix": "In C and D a level pattern at rest in the air would do nearly that. In A and B it would not, because there its waves would bunch up (test 5)."
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 1: \"Air cannot move an image by more than it blurs it, and that alone demands 12 to 27\u2033.\"",
+    "problem": "As a general statement this is false. Steady refraction lifts the whole picture without blurring it, and a regular layer at rest can also shift an image without blur. The limit holds for turbulence. The wording came from the earlier referee fix and was too general. A critic could use it to dismiss the page's strongest argument.",
+    "evidence": "The standard refraction formula gives a lift of about 6 arcminutes at 9\u00b0 height, with no blur. notes/crosscheck_reports.json, attack, atmosphere (c), states the limit as \"image motion cannot exceed the long-exposure blur of the same air\".",
+    "fix": "Turbulence cannot move an image by more than it blurs it in a long exposure, and that alone demands 12 to 27\u2033."
+   },
+   {
+    "severity": "misleading",
+    "where": "What earlier reports say: \"describes one frame with a straight meteor and, about ten seconds later, a wavy one [11]. A short shake that caught only the second meteor would also explain it.\"",
+    "problem": "The handbook's authors rule out camera vibration for this frame. The page gives only its own counter-explanation and does not say that the source disagrees. Vibration is the page's main conclusion, so the reader should be told. The earlier referee fix contained this clause and it was dropped.",
+    "evidence": "Handbook for Meteor Observers, section 5.7, p. 117, read in the project's text copy (/private/tmp/claude-502/s/779143648897/scratchpad/lit_F2/ocr/imoh_raw.txt, lines 10602 to 10604): \"The meteors were just 10 seconds apart, so vibrations of the camera can be excluded as a reason for the non-linearity.\"",
+    "fix": "describes one frame with a straight meteor and, about ten seconds later, a wavy one <a href=\"#s-imo\">[11]</a>, and its authors rule out camera vibration there. Still, a short shake that caught only the second meteor would also explain it."
+   },
+   {
+    "severity": "misleading",
+    "where": "Try it, chart under the strip (simui.js: \"th = a => Array.from(a).filter((_, i) => i % st === 0)\")",
+    "problem": "The numbers are now right, but the orange camera line can still show a false slow motion on slow trails. The chart plots only every st-th sample. With 8 samples per swing and st = 8, every plotted point falls on the same phase, so a fast swing is drawn as a nearly straight line.",
+    "evidence": "Live page, GNSS preset, swing 10\u2033 at 3.8 Hz: the strip shows a clear zigzag and the text says \"3.63\u2033 = 2.88 px rms from the camera: obvious\", but the orange line is an almost straight slope from about 3 to 4\u2033. By calculation this happens from about 3.6 to 4.0 Hz in this preset. Screenshot: /private/tmp/claude-502/s/779143648897/scratchpad/refC/live_gnss_3p8Hz.png",
+    "fix": "th = a => { if (st < 3) return Array.from(a).filter((_, i) => i % st === 0); const o = []; for (let i = 0; i < n; i += 2 * st) { let lo = i, hi = i; for (let j = i; j < Math.min(n, i + 2 * st); j++) { if (a[j] < a[lo]) lo = j; if (a[j] > a[hi]) hi = j; } o.push(a[Math.min(lo, hi)], a[Math.max(lo, hi)]); } return o; }   (draws the lowest and highest value of each block, so a fast swing appears as a full band; I have not run this code in the page)"
+   },
+   {
+    "severity": "misleading",
+    "where": "What is still open, the two 24 mm frames: \"The same 17 Hz twice, almost 4 hours apart, would then be a coincidence. Or glowing gas thrown off by a spinning meteoroid drew a real spiral, 7 to 15 m in radius.\"",
+    "problem": "The coincidence is held against warm air only. It counts just as much against the gas: two different meteoroids would have to spin at the same rate. As written, the last surviving form of the air idea looks weaker than its rival, for a reason that applies to both.",
+    "evidence": "notes/crosscheck_reports.json, reconciled: 17.2 and 16.7 Hz in two different meteors, 3.8 hours apart. Neither the page nor the project's notes give a reason why two meteoroids should share one spin rate.",
+    "fix": "Or glowing gas thrown off by a spinning meteoroid drew a real spiral, 7 to 15 m in radius. With either rival, the same 17 Hz twice, almost 4 hours apart, would be a coincidence."
+   },
+   {
+    "severity": "misleading",
+    "where": "What shadow bands add, \"No true spacing\": \"It is a warning: the eye finds a rhythm where the air has none.\"",
+    "problem": "This turns a result of the simulation into a statement about the real air and the human eye. Neither was tested. The simulation shows only that the spacing follows the size of the patch over which the light is averaged.",
+    "evidence": "sims/log_G_shadowbands.txt: spacing 2.7, 3.5, 5.8, 13.5 and 26.7 cm for patches of 0.5, 1, 2, 5 and 10 cm. literature/F5_shadowbands.json: Madhani 2020, one of the two papers under [5], reports a steady signal at about 4.5 Hz. It was read there as not atmospheric and has not been reproduced, so the observations do not settle the point.",
+    "fix": "It is a warning: a spacing read from the bands can come from the eye or the detector, not from the air."
+   },
+   {
+    "severity": "minor",
+    "where": "Heading of test 5: \"5. Direction and spacing: no regular layer above A and B\"",
+    "problem": "A and B are meteors, so a layer \"above\" them makes no sense. The heading also claims too much. Layers were there, and the page itself reports an inversion with strong shear. The test shows only that no such layer made these waves.",
+    "evidence": "Page, \"The air on the night\": strong shear between 1.5 and 3 km under a weak inversion. Test 5 excludes level layers by spacing and sloping ones only by size.",
+    "fix": "5. Direction and spacing: no regular air layer made the waves in A and B"
+   },
+   {
+    "severity": "minor",
+    "where": "Test 5: \"A wave of constant length that may grow or fade explains 92 % and 85 % of the motion in A and B\", against \"a steady beat 84 % and 47 %\" for C and D",
+    "problem": "The yardstick changes between the two paragraphs. A and B compare the layer with a wave of constant length, C and D compare it with a steady beat. With constant length in both, C and D would show no lean at all (86 against 86 %, 62 against 63 %). The steady beat is the camera's prediction, so it should be used in both places. The conclusion does not change.",
+    "evidence": "sims/sim_K.json, steady beat / constant length / level layer: A 93 / 92 / 62 %, B 84 / 85 / 32 %, C 84 / 86 / 86 %, D 47 / 62 / 63 %. The values bt_a and bt_b already exist in report/values.json.",
+    "fix": "A steady beat that may grow or fade explains {{bt_a}} % and {{bt_b}} % of the motion in A and B; a level-layer wave with the same freedom explains only {{fl_a}} % and {{fl_b}} %."
+   },
+   {
+    "severity": "minor",
+    "where": "What it takes: \"From a 5 mm to a 280 mm opening the wander falls by a factor of 2 to 3, while the pixel scale changes more than 200 times.\"",
+    "problem": "The map above gives other numbers for exactly these two openings (14 mm f/2.8 and 616 mm f/2.2): the wander falls by 1.1 to 2.0 times. The factor 2 to 3 holds only for equal lens blur, which the sentence does not say. The 200 times belongs to 14 mm against 2000 mm; between these two lenses the scale changes 70 times.",
+    "evidence": "sims/log_B_requirements.txt, 5 mm against 280 mm: 1.32 / 1.25\u2033 at 7\u00b0, 1.17 / 1.01\u2033 at 10\u00b0, 0.81 / 0.51\u2033 at 30\u00b0, 0.65 / 0.32\u2033 at 70\u00b0. Scales 88.4, 1.26 and 0.39\u2033 per pixel. The factor comes from an earlier run with equal streak and blur (1.9 to 2.7 times, page_review.json, numbers).",
+    "fix": "For the same lens blur, the wander falls only 2 to 3 times from a 5 mm to a 280 mm opening, while the pixel scale of the lenses in the map differs more than 200 times."
+   },
+   {
+    "severity": "minor",
+    "where": "How to settle it, item 4: \"Lens heater on and off, with the 24 mm set-up, to separate vibration from warm air at the lens.\"",
+    "problem": "With the heater off, the heat source named by the page is still there: the camera itself was about 11 K warmer than the air. If the wave stays with the heater off, the test has not separated the two causes.",
+    "evidence": "Page, \"The two 24 mm frames\": \"the camera itself was about 11 K warmer than the air, even without a lens heater\". notes/crosscheck_reports.json, attack, atmosphere: EXIF 0 and 2 \u00b0C against air at -11 and -10 \u00b0C; 2 to 3 W would be enough.",
+    "fix": "<li><b>Cold camera against warm camera,</b> with the 24 mm set-up: once switched on just before the exposure, so that it is as cold as the air, and once with the lens heater on. A wave that comes only with the warmth points to air at the lens; one that stays points to vibration.</li>"
+   },
+   {
+    "severity": "minor",
+    "where": "Try it, simui.js: \"peak = Math.max(2 * sc, ...ra.resid.map(Math.abs), ...rc.resid.map(Math.abs)) * 1.15\"",
+    "problem": "The fix for slow trails can now use very many samples. Above about 61,000 samples this line stops with an error in Chrome. The chart disappears and the text keeps the numbers of the previous setting.",
+    "evidence": "Live page, meteor A preset at 2000 mm, 0.5\u2033, 85\u00b0, 0.018\u00b0/s, 80 Hz: \"RangeError: Maximum call stack size exceeded\", no chart, and the text still says \"14.2\u2033 = 36.6 px rms from the camera: obvious\". The right value is 0.15\u2033. It needs three or more sliders near their ends: 630 single and 1,875 double slider moves from the presets gave no error. Screenshot: /private/tmp/claude-502/s/779143648897/scratchpad/refC/live_crash.png",
+    "fix": "peak = [ra.resid, rc.resid].reduce((m, a) => a.reduce((u, v) => Math.max(u, Math.abs(v)), m), 2 * sc) * 1.15   (not run in the page)"
+   },
+   {
+    "severity": "minor",
+    "where": "Try it, preset \"Meteor A as photographed\", focal length moved to 2000 mm: strip \"What the sensor records\"",
+    "problem": "The strip goes empty, as if nothing were recorded. The streak has swung out of the strip, which is only 64 pixels high. One move of one slider from the first preset is enough.",
+    "evidence": "Live page: \"14.2\u2033 = 36.7 px rms from the camera: obvious\" under an empty strip. The swing is 52 pixels to one side and the strip shows 32. By calculation this can start from about 1,250 mm. Screenshot: /private/tmp/claude-502/s/779143648897/scratchpad/refC/live_meteor_2000mm.png",
+    "fix": "In draw(), directly before `for (let c = 0; c < 500; c++)`, add: `const jm = Math.min(n - 1, Math.round((i0 + span / 2) / px * (n - 1))), m0 = air[jm] + cam[jm], mid = Math.abs(m0) / sc > 20 ? m0 : 0;` and replace `off = (air[j] + cam[j]) / sc` with `off = (air[j] + cam[j] - mid) / sc`. The strip then follows the streak. (Not run in the page.)"
+   }
+  ],
+  "not_fixed": [
+   "Referee 0 (wrong), fixed for the numbers but not for the chart: a fast swing on a slow trail can still be drawn as a slow line. It matters because a reader who raises the swing in the GNSS preset sees a chart that contradicts the strip and the text beside it. See the fourth problem.",
+   "Referee 10 (misleading), partly fixed: the 70 to 1 is now reported, but \"in C and D\" was dropped. It matters because test 3 now counts the constant wave length in A and B for air, while test 5 counts it against air. See the first problem.",
+   "Referee 15 (misleading), partly fixed: the handbook case is now mentioned, but not that its authors rule out vibration. It matters because this is the best-known published view against the page's main conclusion. See the third problem."
+  ],
+  "verdict": "The main conclusions now match the evidence. A and B are camera motion with high confidence, C and D are likely but not proven, and T1 and T2 are as the cross-checks left them. Of the 26 referee findings, 23 are answered fairly and 3 only in part.\n\nFairness to the air idea: good overall. The page says the twist is an apparent effect as proposed, shows where air really bends streaks, reports the results that lean towards air in C and D, and keeps warm air at the lens open for those two frames. Two places still tilt the balance: the 17 Hz coincidence is held against warm air only, and the sentence on the pattern at rest in the air contradicts test 5.\n\nStronger than the evidence: the general sentence that air cannot move an image by more than it blurs it, the heading of test 5, and the shadow-band sentence that the air has no rhythm. I found no conclusion that is now too weak. The rewritten parts of tests 1, 2, 3 and 5, the cause table and the open points otherwise agree with the newest results.\n\nSimulator: I ran the live page in headless Chrome. At 400 random and extreme settings, the camera read-out agreed with my own calculation within 6 % plus 0.05\u2033 in all but two; one of those is the crash. The GNSS preset with 10\u2033 at 9.3 Hz now correctly gives 0.13\u2033. The focal-length slider agrees with the map within 7 % up to 1000 mm and 16 % at 2000 mm. Three display faults remain at the ends of the sliders.\n\nNot checked: I did not repeat the pixel measurements, and I did not run the three code fixes, so test them once before publishing."
+ }
+}

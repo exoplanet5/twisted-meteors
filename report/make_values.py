@@ -1,0 +1,13 @@
+"""Numbers quoted in the text, all taken from data.json."""
+import json, os, numpy as np
+H = os.path.dirname(os.path.abspath(__file__)); D = json.load(open(H + "/data.json")); T, O, M, A = D["rec_table"], D["observed"], D["meteors"], D["air"]; K = ("1dx", "spiral", "6194", "4861"); r = lambda v, n=0: f"{round(v, n):.{max(n, 0)}f}"
+g = lambda v: f"{float(f'{v:.2g}'):g}"; short = [M[k]["rms"] / A[k]["hi"] for k in K] + [M[k]["rms"] / A[k]["typ"] for k in K]; w = D["D"]; acc = [T[k]["amp_arcsec"] / 206264.8 * T[k]["range_km"] * 1e3 * (2 * np.pi * T[k]["freq_hz"]) ** 2 for k in K]
+sci = lambda v: f"{v / 10 ** int(np.floor(np.log10(v))):.1f} × 10<sup>{int(np.floor(np.log10(v)))}</sup>"; c = D["C"]["1dx"]; G = D["G"]["cases"]; V = dict(air_min=r(min(A[k]["lo"] for k in K), 1), air_max=r(max(A[k]["hi"] for k in K)), rms_min=r(min(M[k]["rms"] for k in K)), rms_max=r(max(M[k]["rms"] for k in K)))
+for k in K: V.update({"f_" + k: r(T[k]["freq_hz"], 0), "alt_" + k: r(T[k]["elev_deg"], 0), "rng_" + k: r(T[k]["range_km"], -1)})
+V.update(short_min=r(min(M[k]["rms"] / A[k]["hi"] for k in K)), short_max=r(max(M[k]["rms"] / A[k]["hi"] for k in K)), need_min=r(min(A[k]["need"][0] for k in K)), need_max=r(max(A[k]["need"][1] for k in K)), speed_ratio=r(T["6194"]["omega_arcsec_s"] / T["4861"]["omega_arcsec_s"], 1), period_ratio=r(T["6194"]["period_arcmin"] / T["4861"]["period_arcmin"], 1),
+    pp_min=r(2 * min(T[k]["amp_arcsec"] for k in K)), pp_max=r(2 * max(T[k]["amp_arcsec"] for k in K)), badair=r(D["E"]["badair"]["zenith_seeing"]),
+    acc_lo=sci(min(acc)), acc_hi=sci(max(acc)), drift=r(50 / (T["1dx"]["range_km"] * 1e3) * 206264.8), h50m=g(c["h50"]), t1=r(D["F"]["T1_measured_rms"], 1), t2=r(D["F"]["T2_measured_rms"], 1), meo_px=r(D["F"]["cases"]["MEO"]["seeing"]["rms_px"], 1), meo_both=r(D["F"]["cases"]["MEO"]["both"]["rms_px"], 0),
+    sb_2=r(D["G"]["spacing_by_detector_cm"]["2.0"]), sb_5=r(D["G"]["spacing_by_detector_cm"]["5.0"]), sb_10=r(D["G"]["spacing_by_detector_cm"]["10.0"]), e_real=r(D["E"]["real"]["wiggle_rms_as"], 1), sb_c=f"{100 * G['60']['contrast_rms']:.1f} to {100 * G['5']['contrast_rms']:.1f}", sb_tilt=r(D["G"]["tilt_rms_D0.071"], 0), magn=r(max((92 / (2 * M[k]["half"])) / (580 / (720 * M[k]["omega"] / 1000)) for k in K)))
+L = D["K"]; V.update(shr_a=r(-100 * L["1dx"]["shrink_predicted"]), shr_b=r(-100 * L["spiral"]["shrink_predicted"]))
+for a, k in zip("abcd", K): V["ex_" + a] = r(100 * L[k]["explained"]["constant length on the sky"]); V["bt_" + a] = r(100 * L[k]["explained"]["constant beat in time"]); V["fl_" + a] = r(100 * L[k]["explained"]["wave in a flat air layer"])
+json.dump(V, open(H + "/values.json", "w"), indent=1, ensure_ascii=False); print({k: v for k, v in V.items() if len(str(v)) < 60})

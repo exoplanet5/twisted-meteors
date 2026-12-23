@@ -1,0 +1,830 @@
+{
+ "verdicts": [
+  {
+   "source_id": "APOD20050202",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Wording confirmed on NASA's page. The date 1986 Jan 1 and the Halley target are NOT on the APOD page; they come from SpaceCom2005 and IMOHandbook2022. Re-measured by me: 6.65 arcsec/px, 2.3-2.4 arcmin period, 3-6 arcsec amplitude depending on the section, stars 1.6:1 at about 44 deg. The wave is weak or absent in the left quarter of the trail."
+  },
+  {
+   "source_id": "APOD20100602",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Wording and EXIF confirmed (EOS 20D, ISO 1600, 59 s, 2010:05:19 04:06:43). Re-measured: spacing about 20 px (0.9 deg), amplitude about 5.6 falling below 1 arcmin. Missing point that bears on H1: the nearly straight end is the one CLOSER to the horizon and the large waves are higher up (IMOHandbook2022 says so), the opposite of what low-elevation seeing suggests; the span is only about 7 deg."
+  },
+  {
+   "source_id": "APOD20160905",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Text confirmed. Re-measured core: 5.0 arcsec rms over 1.6 deg, no dominant period. Caveat: the photographer discarded about two thirds of the frames as too blurred and this frame was kept, so 'straight in terrible seeing' overstates the test."
+  },
+  {
+   "source_id": "APOD20080107",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Text confirmed; kinks near the end of one streak confirmed by eye. Bright stars in the same picture also look multiple or jittered."
+  },
+  {
+   "source_id": "APOD19981127",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20000428",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20011122",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20011130",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20081108",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20151116",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20160819",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20180817",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20181219",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20230724",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20250816",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20260803",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "APOD20111122",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "APOD says the insets follow 'by several minutes'; the handbook (Fig. 5.13) says 1 and 2 minutes after the fireball."
+  },
+  {
+   "source_id": "APOD20190430",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Repeat on 2024 July 14 confirmed."
+  },
+  {
+   "source_id": "SpaceCom2005",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Slashdot2005",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "partly",
+   "problems": "Quotes confirmed. 'Only explicit statement of the seeing idea' is not right: the list itself has a second one, t_wade's withdrawn first guess in DPReview2023. The comment count (43) was not checked."
+  },
+  {
+   "source_id": "Asterisk2005",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed on the archived copy."
+  },
+  {
+   "source_id": "Asterisk2010",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "partly",
+   "problems": "Thread exists (pages 5-7 are in the search index) but I could not open it: the live site refuses automated reading, and my attempt to read a university mirror was blocked by this session's permission system, so I stopped. Search extracts support only Peterson's count (about 75,000 trails, none wiggling). They also give a statement the finder omits: he wrote that the consensus among meteor specialists was that the camera had been jarred, by wind or an animal. Rendtel's remarks, the 10 Hz figure and the 2010 April 30 trail could not be checked. The null has little power: at 180 deg on about 480 px a video all-sky pixel is about 20 arcmin (my estimate), larger than almost all published waves."
+  },
+  {
+   "source_id": "Asterisk2016",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed on the archived copy."
+  },
+  {
+   "source_id": "BAA2017",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "partly",
+   "problems": "Quotes confirmed, but James's 'more than 40 times the drag' does not follow from his own inputs: 600 m x (2 pi 7)^2 = 1.16e6 m/s2 against 6e4 m/s2 (60 km/s lost in 1 s) is a ratio of 19. Do not reuse '40'. Real drag is far smaller than he assumes, so his conclusion is not weakened. Re-measured on the full-size image: period 0.66 deg, amplitude growing along the direction of motion, which does not look like a decaying mirror or shutter shock."
+  },
+  {
+   "source_id": "SPA2017",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "IMOHandbook2022",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Rendtel J. & Ward W., 2022, ch. 5, sect. 5.7 'Unusual meteor trails', in Rendtel J. (ed.), Handbook for Meteor Observers, International Meteor Organization, Potsdam, pp. 115-117, ISBN 978-2-87355-034-9",
+   "facts": "confirmed",
+   "problems": "Everything quoted is there, and the '6-12 ms' error is real (0.5-1 s with 5-8 waves gives about 60-200 ms). Omitted: (1) some wavy cases are said to be near the horizon, at about 300 km; (2) in Rendtel's frame the near-linear part is the one closer to the horizon; (3) Westlake 'saw the rather slow meteor', which matters for the vibration frequency."
+  },
+  {
+   "source_id": "DPReview2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "partly",
+   "problems": "Only the first post could be opened. Search extracts confirm the loose ball head and camera plate, wind 15-20 mph with gusts to 30 mph, Pane's remark on star elongation and the withdrawn 'differing densities aloft'. They also mention the poster checking his '20mm lens images' and finding more such trails, so 'lens not stated' is doubtful. The sentence that no other camera showed the effect was not seen by me."
+  },
+  {
+   "source_id": "Vetter2024",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Vetter D. et al., 2024, 'Verglühender Himmelskörper mit Bewegung', Forum Astronomie.de, thread 370246, 2024 October 20",
+   "facts": "confirmed",
+   "problems": "Confirmed, including the quote. The straight and the snaking line are in the same frame."
+  },
+  {
+   "source_id": "Qadrdan2020",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Page confirmed; picture seen only in the first researcher's copy: one of nine streaks is wavy, in its later part."
+  },
+  {
+   "source_id": "Clark2016",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed, including the 15 mm and 24 mm cameras (archived copy of the forum thread). Same caveat as APOD20160905: the meteor frame passed a selection against blurred frames."
+  },
+  {
+   "source_id": "Clark2018",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "CloudyNights2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "partly",
+   "problems": "Mostly confirmed (both pages read). Omitted: wolfman12473 wrote that he had no star tracker and a long exposure, 'so that's why the stars look elongated'. The star elongation in that picture is therefore not evidence for vibration."
+  },
+  {
+   "source_id": "Oates1989",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Shigeno1998",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "All numbers confirmed on the scanned pages. The 3.1e8 m/s2 uses a path radius of (461-185)/2 = 138 m, not half the 461 m diameter."
+  },
+  {
+   "source_id": "WuZhang2005",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Wu G.-J. & Zhang Z.-S., 2005, 'Unusual Phenomena in Photographic Observations of Meteor Shower' (in Chinese), Astronomical Research & Technology 2(1), 60-66, doi:10.14005/j.cnki.issn1672-7673.2005.01.008 (ADS: 2005PNAOC...2...60W)",
+   "facts": "confirmed",
+   "problems": "All table values and the quote confirmed from the full Chinese text; no mention of camera vibration. The two frames also hold 13 and 17 other meteors, not described as wavy: a useful same-frame control."
+  },
+  {
+   "source_id": "WuZhang2006",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Wu G.-J. & Zhang Z.-S., 2006, New Astronomy 12(2), 104-110, doi:10.1016/j.newast.2006.07.001",
+   "facts": "confirmed",
+   "problems": "The wind explanation is confirmed by the text of Wu2007. Abstract seen only as search extracts, which add a left-hand screw form, a 29.6 m/s drift and expansion at about 79 m/s."
+  },
+  {
+   "source_id": "Wu2007",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed in full text. Missing caution: the screw path needs a charge-to-mass ratio of about 1.3e3 to 2.3e6 C/kg, justified only with an impact-plasma formula. That is 1.3 C or more per gram, not a credible net charge."
+  },
+  {
+   "source_id": "WuZhang2003",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Wu G.-J. & Zhang Z.-S., 2003, Chinese Astronomy and Astrophysics 27(4), 435-446, doi:10.1016/S0275-1062(03)90067-1",
+   "facts": "confirmed",
+   "problems": "Link from both APOD captions confirmed; abstract wording seen only through a search extract. The paper is a translation of Acta Astronomica Sinica 44(2), 156-165 (2003)."
+  },
+  {
+   "source_id": "Beech1988",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "All numbers and both criticisms confirmed (he breaks off the Olmsted quotation before her vibration alternative)."
+  },
+  {
+   "source_id": "Olmsted1932",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed on the scanned pages."
+  },
+  {
+   "source_id": "SkyTel1989",
+   "exists": "could_not_check",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "could_not_check",
+   "problems": "Not opened by anyone. The reference string matches the list in Shigeno1998; the URL given is that citing paper."
+  },
+  {
+   "source_id": "Astropix2017",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed. Re-measured: 1.90 arcsec/px, about 9.5 Hz, 6-8 arcsec peak to peak at the start, about 0.5 arcsec rms in the second half. The frequency assumes the trail spans the full 2 s."
+  },
+  {
+   "source_id": "Rachith2026",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed. The paper sets the wobble amplitude equal to the seeing FWHM; it reports no measured wobble. Expected one-axis image motion for a 2.6 m aperture at 0.72 arcsec seeing is only about 0.2 arcsec rms (my calculation), so 0.72-1.3 arcsec is an overestimate of centroid wobble."
+  },
+  {
+   "source_id": "DegenhardtGural2009",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed, including five straight parallel tracks in Fig. 2. One station's track was plotted with an averaged scale."
+  },
+  {
+   "source_id": "Vida2021",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed."
+  },
+  {
+   "source_id": "BetrunkeneSat2022",
+   "exists": "yes",
+   "citation_correct": false,
+   "corrected_citation": "FrankFeustel, DerOndre et al., 2023, 'Betrunkene Satelliten?', Forum Astronomie.de, thread 343101, started 2023 April 23, https://forum.astronomie.de/threads/betrunkene-satelliten.343101/",
+   "facts": "wrong",
+   "problems": "MAJOR ERROR: the case was solved, and the year is 2023. In the same thread the owner first revised 1-10 Hz to about 60-130 Hz, matching a 40 mm fan (50-130 Hz), then took alternate 10 s star frames with the camera's cooling fan on and off, called the result clear, replaced the fan and reported the vibration gone. The test was made on star shapes; the thread does not show a later satellite trail. It is still strong H2 evidence for SATELLITE trails, and it matters here because the project's satellite frame comes from a QHY camera (check whether its fan was running). The early quote about seeing is real but was superseded. Sister thread 304999 (2021 April 5) exists."
+  },
+  {
+   "source_id": "CloudyNights2014",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "partly",
+   "problems": "Numbers confirmed. Omitted: two repliers and then the owner thought the two parallel, equal-rate trails were probably an aircraft, not satellites; a later aircraft trail with another telescope and no guiding looked smooth. The part of the thread I could read ends without a cause."
+  },
+  {
+   "source_id": "EvilMad2007",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Adobe2022",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Rendtel2013",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Rendtel J., 2013, 'Moderne Möglichkeiten der Meteorfotografie', VdS-Journal 45 (II/2013), 10-13",
+   "facts": "confirmed",
+   "problems": "Confirmed."
+  },
+  {
+   "source_id": "Cordonnier2024",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Cordonnier L. E. et al., 2024, JGR Space Physics 129(7), e2024JA032643, doi:10.1029/2024JA032643",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "LiveScience2025",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "AMS2016",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Stokan2014",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed from the abstract as reproduced in search extracts; the Icarus page was not opened."
+  },
+  {
+   "source_id": "Drolshagen2019",
+   "exists": "yes",
+   "citation_correct": false,
+   "corrected_citation": "Drolshagen E., Ott T., Koschny D., Drolshagen G., Schmidt A. K., Poppe B., 2020, Planetary and Space Science 184, 104869, doi:10.1016/j.pss.2020.104869 (arXiv:2011.07775)",
+   "facts": "confirmed",
+   "problems": "Facts confirmed; the citation should be the journal version."
+  },
+  {
+   "source_id": "Codona1986",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Equations 9, 10, 16, 20-22 and 28, the figure readings and the quote confirmed on the scan. The misprint in Eq. 13 is real: for eps=0.05, tau=0.01 it gives 0.0063 against a true 0.0025 (factor 2.5), and Fig. 5 follows the corrected form."
+  },
+  {
+   "source_id": "Codona1991",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed on the summary page; the article itself was not opened."
+  },
+  {
+   "source_id": "Marschall1984",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Quann1971",
+   "exists": "yes",
+   "citation_correct": false,
+   "corrected_citation": "Quann J. J. & Daly C. J., 1971, 'The shadow band phenomenon', NASA TM X-65545 (GSFC X-626-71-189); journal version J. Atmos. Terr. Phys. 34(4), 577-583, 1972, doi:10.1016/0021-9169(72)90144-4",
+   "facts": "confirmed",
+   "problems": "All numbers confirmed. The report number is mixed up: X-626-71-189 is the Goddard number, the NASA TM number is X-65545."
+  },
+  {
+   "source_id": "Hults1971",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "partly",
+   "problems": "The quoted sentence describes earlier work by Feldman, not a result of this paper. The second-hand numbers match the papers named."
+  },
+  {
+   "source_id": "Hults1973",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed. The entry gives no volume number and I did not verify one."
+  },
+  {
+   "source_id": "Jones1994",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Jones B. W. & Jones C. A. L., 1994, J. Atmos. Terr. Phys. 56(12), 1535-1543, doi:10.1016/0021-9169(94)90082-5",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Jones1996",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed from abstract extracts only."
+  },
+  {
+   "source_id": "Jones1999",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed from abstract extracts only, including the quote."
+  },
+  {
+   "source_id": "Gladysz2005",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Gladysz S., Redfern M., Jones B. W., 2005, JASTP 67(10), 899-906, doi:10.1016/j.jastp.2005.02.012; open companion: 2004, ASP Conf. Ser. 314, 513-516",
+   "facts": "partly",
+   "problems": "Omitted condition: the open conference version calls these bands 'highly atypical', 'weak and disorganized', resembling 'the surface of boiling water rather than linear patterns'. So the good match to Codona's spectrum was obtained for bands that were NOT regular lines. JASTP abstract seen as extracts only."
+  },
+  {
+   "source_id": "Strickling2001",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed. The page also gives a measured contrast of 2-4 %."
+  },
+  {
+   "source_id": "Firneis2006",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Zhan2021",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Abstract confirmed."
+  },
+  {
+   "source_id": "Schmiegelow2022",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed. The tenfold rise rests mainly on one cloud-free detector, and the authors attribute the difference in slopes between detectors to hardware."
+  },
+  {
+   "source_id": "Madhani2020",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Deskevich2026",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Conti2026",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Sretenovic2026",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed, including the inferred 5 mm at 1 min and 1.7 mm at 3 min."
+  },
+  {
+   "source_id": "Rotch1908",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Ryves1927",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Feldman1938",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Gaviola1948",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Gaviola1949",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Gaviola E., 1949, AJ 54, 155-160, doi:10.1086/106237",
+   "facts": "confirmed",
+   "problems": "Confirmed, including 0.36-0.47 deg/s."
+  },
+  {
+   "source_id": "BBC2008",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Jones1999b",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Jones B. W., 1999, JASTP 61(14), 1017-1024, doi:10.1016/S1364-6826(99)00073-5",
+   "facts": "partly",
+   "problems": "Main claim confirmed from abstract extracts. The 1992 paper has three authors: Jones, Miseldine and Lambourne, J. Atmos. Terr. Phys. 54(2), 113-115; and Jones later stated caution about that detection."
+  },
+  {
+   "source_id": "Georgobiani1995",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Confirmed, including the values read from Fig. 2."
+  },
+  {
+   "source_id": "Beckers1993",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Equations confirmed. Important for reuse: 0.35 in Eq. 4 is the TWO-axis (total) image-motion variance; one axis is about 0.17-0.18. See own_inference."
+  },
+  {
+   "source_id": "Beckers2001",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Beckers J. M., 2001, Experimental Astronomy 12(1), 1-20, doi:10.1023/A:1015712720291",
+   "facts": "confirmed",
+   "problems": "Confirmed from abstract extracts. The wording is 'a six element linear array of solar scintillometers' plus a solar differential image motion monitor."
+  },
+  {
+   "source_id": "SocasNavarro2005",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Socas-Navarro H. et al., 2005, PASP 117, 1296-1305, doi:10.1086/496939",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Tokovinin2006",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Tokovinin2007",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Tokovinin A., 2007, RevMexAA (Serie de Conferencias) 31, 61-70 (ADS: 2007RMxAC..31...61T)",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Hickson2020",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Hickson P. et al., 2020, MNRAS 494(4), 5992-6000, doi:10.1093/mnras/staa1101",
+   "facts": "confirmed",
+   "problems": "Equations and quote confirmed."
+  },
+  {
+   "source_id": "Young1969",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Abstract and quote confirmed."
+  },
+  {
+   "source_id": "Young1970",
+   "exists": "could_not_check",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "could_not_check",
+   "problems": "Not opened by anyone. Reference and content agree with what Codona1986 says."
+  },
+  {
+   "source_id": "Burgess1969",
+   "exists": "could_not_check",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "could_not_check",
+   "problems": "Not opened by anyone. Reference agrees with Quann1971."
+  },
+  {
+   "source_id": "Dravins1997",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Dravins D., Lindegren L., Mezey E., Young A. T., 1997, PASP 109, 173-207, doi:10.1086/133872",
+   "facts": "confirmed",
+   "problems": "Confirmed. Sect. 11.5 gives the dips at 10-20 ms for the smallest apertures; 'near 10 ms' is the value of an earlier section."
+  },
+  {
+   "source_id": "Hosfeld1955",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Osborn2015",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Tokovinin2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Conan1995",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "Abstract confirmed."
+  },
+  {
+   "source_id": "Land1954",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Land G., 1954, AJ 59, 19-26, doi:10.1086/106942",
+   "facts": "confirmed",
+   "problems": "All values confirmed in Tables I-III. The range 20-56 deg refers to group means; single trails span 10-65 deg. Omitted and useful for testing H1: Land reports Hudson's result that two cameras side by side gave nearly identical trails of a star, while two cameras 60 m apart had little or nothing in common."
+  },
+  {
+   "source_id": "Schlesinger1927",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Schlesinger F., 1927, MNRAS 87(7), 506-523, doi:10.1093/mnras/87.7.506",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "Lambeck1968",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Lambeck K., 1968, SAO Special Report 269 (NASA CR-95809)",
+   "facts": "confirmed",
+   "problems": "Values and quote confirmed. Omitted: the same page gives a competing formula by Brown (1960) with much smaller motion, about 0.1 arcsec (Baker-Nunn) and 0.3 arcsec (200 mm), and Lambeck asks for controlled experiments. Treat 0.7 and 1.2 arcsec as the high end."
+  },
+  {
+   "source_id": "Taylor2013",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "What is stated is right, but the paper's main result is missing: the motion is NOT consistent with atmospheric gravity waves; its source is metre-scale, slowly evolving, quasi-coherent structures in the boundary layer below 60 m. This bears directly on coherent-wave versions of H1 and on long satellite exposures."
+  },
+  {
+   "source_id": "Telepun2019",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Telepun G., Gallagher D., Adams M., Stahl H. P., 2019, ASP Conf. Ser. 516, 437, https://www.aspbooks.org/publications/516/437.pdf",
+   "facts": "confirmed",
+   "problems": "Now opened in full (15 pages, open access) and confirmed: three sites within 176 miles, band rows moved differently, attributed to the atmosphere."
+  },
+  {
+   "source_id": "CNN2026",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "confirmed",
+   "problems": "none"
+  },
+  {
+   "source_id": "own_inference",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "",
+   "facts": "partly",
+   "problems": "(1) WRONG LABEL: the angle-of-arrival values use 0.35, the two-axis variance, but are called 'one axis'. A numerical integral gives 0.17 per axis. One-axis (transverse) rms at r0 = 10, 5, 2, 1 cm: 0.47, 0.83, 1.8, 3.2 arcsec (71 mm) and 0.66, 1.2, 2.5, 4.5 arcsec (8.6 mm). One pixel rms then needs r0 of about 1.3 mm and 0.5 mm (star images about 77 and 200 arcsec), so H1 by ordinary seeing is weaker than stated. (2) Reproduced independently: chance of a sinusoidal look 4.9 %, 1.0 %, 0.05 % for 8, 12, 20 cycles; shadow-band dip -0.14 to -0.25 with no later maximum; flux rule 2 pi A/(p sin b cos b), 24 % minimum (re-derived); layer scales and the 2-21 arcsec figure."
+  }
+ ],
+ "extra_sources": [
+  "GünterD, nemausa, Stathis et al., 2023-2024, 'taumelnde Bahn - was könnte die Ursache sein?', Astrotreff forum, https://astrotreff.de/forum/index.php?thread/285832-taumelnde-bahn-was-k%C3%B6nnte-die-ursache-sein/ (all 3 pages opened). Close analogue of the project's trail T2: single 181 s frame, f = 1000 mm, EQ6 mount; a satellite trail with about 50-60 decaying waves starts abruptly inside the frame while a second satellite trail is straight. Direction fits a Starlink, about 1.6 s crossing, hence roughly 50 Hz. Agreed cause: mount vibration at the start of the exposure; the poster cites U. Bastian in Sterne und Weltraum 2/2024 for the same conclusion (magazine not opened).",
+  "vyger and others, 2023, 'ASI6200/2600 fan vibration discussion', Cloudy Nights topic 754253, page 13 (2023 July 6), https://www.cloudynights.com/forums/topic/754253-asi62002600-fan-vibration-discussion/page/13/ (extract opened). After replacing the camera fan on an 11-inch telescope the owner no longer records wavy satellite trails or egg-shaped stars.",
+  "abprie and others, 2026, 'Satellit als Schlängellinie', Forum Astronomie.de thread 394528 (2026 April 9-10), https://forum.astronomie.de/threads/satellit-als-schlaengellinie.394528/ (opened). Counter-example: regular waves on almost all satellite or aircraft trails of one night, but fan on/off made no visible difference in 10 s star frames; cause left open, mount vibration suspected.",
+  "Newtonuser and others, 2021, 'Satellitenbahn im \"Zick-Zack\" ?', Forum Astronomie.de thread 304999 (from 2021 April 5), https://forum.astronomie.de/threads/satellitenbahn-im-zick-zack.304999/ (pages 1-2 opened). Decaying zigzag on a trail in an 80 s frame with round stars; debate between mount vibration and a balloon or aircraft.",
+  "VMC_Andre and others, 2024, 'Perseidenspur geschraubt !!!', Forum Astronomie.de thread 366724 (2024 August 9-12), https://forum.astronomie.de/threads/perseidenspur-geschraubt.366724/ (opened). Another screw-like Perseid streak (EOS 200Da). Most replies say vibration; two argue for an image-interpolation artefact, because the same pattern appears on other fast trails (H5).",
+  "Zhilyaev B. E., Petukhov V. N., Reshetnyk V. N., Vid'machenko A. P., 2021, 'Meteor colorimetry with CMOS cameras', arXiv:2106.07403, https://arxiv.org/abs/2106.07403 (full text opened). The only paper I found that measures a transverse wobble of a photographed meteor trail (about 3 Hz, amplitude quoted as 2 %, assuming a 1 s duration) and models it as meteoroid motion (Magnus effect, H3). Camera vibration is not tested, and the fitted 36.5 km/s does not fit the 'Leonid' label.",
+  "Gladysz S., Redfern M., Jones B. W., 2004, 'Shadow Bands Observed During the Total Solar Eclipse of 4 December 2002, by High-Resolution Imaging', ASP Conf. Ser. 314, 513-516, https://www.aspbooks.org/publications/314/513.pdf (full text opened). Open companion to Gladysz2005: 1 ms exposures at 25 frames/s; frame-to-frame correlation found no moving pattern; the bands were disorganised, not linear."
+ ],
+ "overall": "101 listed sources checked plus the finder's own inferences. No source is invented: 98 exist and three old Sky & Telescope items are known only through citing papers. Most quotes and numbers are accurate, often to the digit. Corrections that change conclusions: (1) BetrunkeneSat2022 is not unresolved and not from 2022. The owner traced the vibration to his camera's cooling fan with a fan on/off comparison of star images and replaced the fan. With the two similar cases in extra_sources (one owner reports no more wavy satellite trails after a fan change), H2 is the best documented cause of wavy SATELLITE trails; one 2026 counter-example stays open. (2) The angle-of-arrival numbers called 'one axis' are two-axis values; the transverse ones are 1.4 times smaller, so ordinary seeing falls further short of one pixel. (3) James's 'more than 40 times the drag' does not follow from his own inputs, which give 19. (4) Taylor2013 rules out gravity waves for anomalous refraction and places the source below 60 m; this was left out. (5) In Rendtel's frame the waves are larger away from the horizon, which does not favour a low-elevation effect. (6) Lambeck1968 also quotes estimates 4-7 times smaller than those listed. Evidence against a simple H2 also stands: Bader's straight and wavy meteors 10 s apart in one frame, and waves that grow along the motion (Ward's image 1, measured; Qadrdan's, by eye), unlike a decaying shutter shock. No source shows a wavy streak recorded by two independent mounts, and none attributes one to seeing on measured grounds. Not verified: the 2010 APOD forum thread (Asterisk2010). It refuses automated reading, and the permission system blocked my attempt to read a mirror, so I did not pursue it; its statements remain search extracts. DPReview2023 beyond the first post, Stokan2014, Beckers2001, WuZhang2003, WuZhang2006, Jones 1996/1999/1999b and Gladysz2005 rest on search extracts or on citing papers. I re-measured five of the finder's web images (Westlake, Rendtel, Ward, Clark, Astropix): scales and periods agree, amplitudes agree to about 40 % except the start of Ward's trail, which I find smaller. The DPReview and Cloudy Nights measurements were not repeated."
+}

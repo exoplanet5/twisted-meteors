@@ -1,0 +1,1423 @@
+{
+ "task": "X2 adversarial check of the satellite frame",
+ "script": "~/atmosphere/twisted-meteor-research/analysis/attack_satellite.py",
+ "data": "linear FITS frame, no tone curve involved; own calibration, plate solution (1018 Gaia stars, 0.12/0.08 arcsec rms), SGP4 geometry, extraction and turbulence model",
+ "items": [
+  {
+   "id": "a1",
+   "claim": "DATE-OBS marks the end of the exposure; shutter opened 20:57:58.3 UTC",
+   "verdict": "confirmed",
+   "right_value": "opened 20:57:58.5 UTC (scatter 0.4 s, extreme element sets -301.3 to -299.6 s from DATE-OBS)",
+   "evidence": "Two independent lines. (1) Header alone, no orbits: the average air mass 1.41669 agrees with the 300 s before DATE-OBS (1.4171), not with the 300 s after it (1.4401); solved for the window start it gives -305 s. The target was setting, so any average over a later window would exceed the 1.428 of the header altitude. (2) Own SGP4 run. The control STARLINK-6268, due only in the header window, is absent (strongest 41 ADU/px, T1 has about 8400). STARLINK-30385 would enter the top edge at -0.7 to 0.2 s (mean -0.1) and left no trail, so the shutter had closed by about then."
+  },
+  {
+   "id": "a2",
+   "claim": "T1 = STARLINK-6278, T2 = STARLINK-30387",
+   "verdict": "confirmed",
+   "right_value": "same; offsets across the trail -17 to 103 arcsec (T1) and 53 to 113 arcsec (T2), direction within 0.012 and 0.024 deg",
+   "evidence": "Blind search of 22770 objects over +-3 h, ten times wider than the original. Within 700 arcsec and 2 deg: T1 has 1 candidate, T2 has 2. The second one for T2, STARLINK-30385, starts at DATE-OBS (0.5 s) but misses by 464 to 597 arcsec and 0.88 deg.",
+   "chance": "Accidental match as good as the claimed one in the original 2100 s search: 3e-04 (T1), 3e-04 (T2); with a loose 1 deg direction limit 0.005 and 0.006."
+  },
+  {
+   "id": "a3",
+   "claim": "NAVSTAR 29 is not in the frame",
+   "verdict": "confirmed",
+   "right_value": "at the true end it is at about x 2256, y -324 px, above the top edge",
+   "evidence": "own propagation; no trail along the path for the header window (4.2 sigma at best)"
+  },
+  {
+   "id": "b1",
+   "claim": "T1 1617 arcsec/s (1587 to 1648), 3.85 s; T2 1663 arcsec/s, 1.89 s",
+   "verdict": "confirmed",
+   "right_value": "T1 1618 (1587 to 1648) arcsec/s, 3.849 s, entering 198.3 s after opening; T2 1662 arcsec/s, 1.883 s",
+   "evidence": "own SGP4 run over 9 and 10 element sets; speed scatter below 0.2 %"
+  },
+  {
+   "id": "b2",
+   "claim": "the shared 72 Hz line confirms the two speeds independently, to 0.1 %",
+   "verdict": "corrected",
+   "right_value": "it confirms the ratio of the speeds and the change of speed along T1, not the absolute speeds",
+   "evidence": "Line at 72.023 +- 0.007 Hz (T1) and 71.968 +- 0.012 Hz (T2), ratio 1.00076 +- 0.00020. The remaining 0.08 % is within the scatter of the element sets. A common scale error of both speeds would leave the ratio unchanged. Speed change along T1: 4.3 % from the line, 3.8 % from SGP4."
+  },
+  {
+   "id": "c1",
+   "claim": "T1 rings at 9.26 Hz, amplitude 1.67 arcsec, decay 1.3 s (0.7 to 2.4 s)",
+   "verdict": "confirmed, amplitude at the upper end",
+   "right_value": "9.18 to 9.29 Hz; decay time 0.8 to 2.5 s (2 sigma, the signal shapes that fit best); amplitude 1.3 to 1.6 arcsec across the trail",
+   "evidence": "Damped sines with correlated noise fitted to my own offsets (rms 1.20 arcsec, peak to peak 9.3). Log-likelihood gain 83 to 145 over no oscillation. The decay time depends on whether steps are fitted too."
+  },
+  {
+   "id": "c2",
+   "claim": "the ringing starts after a sudden 2.4 arcsec step",
+   "verdict": "corrected",
+   "right_value": "the disturbance starts about 0.07 s before that step, with a 3.4 arcsec movement the other way",
+   "evidence": "The image moves from 0.2 to 3.6 arcsec between 1.447 and 1.517 s; the step follows at 1.520 s. The phase of the ringing after 1.95 s, extrapolated back, puts a crest at 1.513 s, and one is observed at 1.512 s. That fits a push followed by a release (the step), or a swing already under way; the frame cannot tell which. Both steps are real on raw pixels (about 2.6 arcsec in 8 ms)."
+  },
+  {
+   "id": "c3",
+   "claim": "turbulence cannot make the 9.26 Hz ringing",
+   "verdict": "confirmed",
+   "right_value": "0 of 3360 simulated trails, at any centre frequency from 6 to 40 Hz",
+   "evidence": "Own layered model, 190 and 279 mm, three height profiles, two winds, ground wind up to 10 m/s, seeing 3 and 4 arcsec. Observed 9 Hz rms over 1.1 s 0.86 arcsec; simulated maximum 0.55, or 0.77 at any other frequency. Independent of strength: one damped sine explains 76 % of the 5-15 Hz variance, turbulence at most 61 % (2000 trails). A refractive wave would need a temperature amplitude of 3 to 15 K."
+  },
+  {
+   "id": "c4",
+   "claim": "(not in the report) the event is mechanical: new evidence",
+   "verdict": "new",
+   "right_value": "the two jolts, 0.351 s apart, repeat the same waveform, and other frequencies were excited too",
+   "evidence": "Correlation of the 15-200 Hz motion around the two steps 0.90, highest elsewhere in T1 0.61. Simulated trails with the same spectrum and two identical steps reach that with p = 0.0010; with the step itself left out r = 0.79, p = 0.0015. Power at 42-55 Hz rises 6 times during the event, at 90-110 Hz 5 times, and falls back afterwards. The waveform test was devised after seeing the data."
+  },
+  {
+   "id": "c5",
+   "claim": "the random remainder of T1 is somewhat larger than turbulence; ground wind or wind shake would fit",
+   "verdict": "corrected",
+   "right_value": "turbulence that fits T2 and the first 0.7 s of T1 supplies 12 to 23 % of the variance of T1 (report: 14 to 44 %); ground wind up to 10 m/s does not supply the rest, which leaves movement of the mount",
+   "evidence": "The largest movement in T1 is not the ringing but a 8.8 arcsec swing within 0.2 s at 3.6 to 3.8 s, which the report does not discuss. Turbulence reached at most 7.2 arcsec, also with 10 m/s ground wind (0 of 3360). With the 8-11 Hz band left out, T1 still fails the test that T2 passes (best chi2 12.7 for 5 bands, p = 0.03)."
+  },
+  {
+   "id": "c6",
+   "claim": "no simulated trail reaches the sudden steps for apertures of 155 mm or more",
+   "verdict": "confirmed for any atmosphere that T2 allows",
+   "right_value": "0 of 1680 trails at 3 arcsec seeing; 0.8 % at 4 arcsec, nearly all with most of the turbulence at high altitude, which T2 excludes",
+   "evidence": "Observed step 2.6 arcsec in 8 ms. Largest simulated: HV, seeing 3 arcsec 1.7; HV, seeing 4 arcsec 2.3; ground, seeing 3 arcsec 1.4; ground, seeing 4 arcsec 1.7; high, seeing 3 arcsec 2.5; high, seeing 4 arcsec 3.2."
+  },
+  {
+   "id": "d1",
+   "claim": "both trails carry a real 72 Hz vibration of 0.19 and 0.21 arcsec",
+   "verdict": "confirmed",
+   "right_value": "72.02 Hz, 0.195 arcsec (T1); 71.97 Hz, 0.209 arcsec (T2)",
+   "evidence": "Not sampling: straight simulated trails give at most 0.005 arcsec at any frequency (T1) and 0.012 at 72 Hz (T2). Not pixels or readout: T1 loses the line when plotted against distance (0.08 arcsec) or row number (0.09), and the two trails have different periods in rows (0.0662 and 0.0652 cycles per row) and columns. On the SGP4 time axis the phase stays within 58 deg along T1; a constant-speed axis is wrong by up to 469 deg of phase. Row centroids on the uncalibrated frame give 72.03 and 71.97 Hz. It is the strongest line in both trails; lines above 3.3 times the background in both: 72.0 Hz."
+  },
+  {
+   "id": "d2",
+   "claim": "the 72 Hz motion has the same axis in both trails, 54 to 56 deg from the trail",
+   "verdict": "confirmed, and it has a meaning",
+   "right_value": "position angle 93 deg (T1) and 86 deg (T2) on the sky, that is east-west",
+   "evidence": "Injected motions at 90 and 150 deg come back at 89 and 148 deg. East-west is the direction of the right-ascension drive, but also of the camera x axis (aligned to about 1 deg), so a drive motor and a fan both remain possible. The ringing gives 82 deg (76 to 89), but turbulence with a cross wind links brightness and motion in the same sense (ratio 0.6 to 0.7, observed 0.8), so that direction proves nothing about its cause."
+  },
+  {
+   "id": "e1",
+   "claim": "turbulence explains the rest of T2, with 279 mm and 3.1 arcsec seeing",
+   "verdict": "partly confirmed: a real test of the spectrum, not a measurement of the seeing",
+   "right_value": "any seeing from 1.5 to 4.0 arcsec is accepted; what T2 fixes is the turbulence above 500 m, 1.1 arcsec (0.7 to 1.4)",
+   "evidence": "The band rms of the report are reproduced (0.38, 0.13, 0.07, 0.10, 0.14, 0.05 arcsec). 18 % of 504 assumption sets pass. The test can fail: whole T1 passes in 0 % of sets, and in 0 % with 8-11 Hz left out. Untuned standard profile, 279 mm: seeing 2 arcsec p = 0.69, seeing 3 arcsec p = 0.005. One trail scatters by about 20 % per band.",
+   "bands_Hz": [
+    [
+     0.6,
+     5
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     15
+    ],
+    [
+     15,
+     70
+    ],
+    [
+     80,
+     200
+    ]
+   ],
+   "T2_observed": [
+    0.38,
+    0.132,
+    0.074,
+    0.101,
+    0.139,
+    0.053
+   ],
+   "T2_untuned": {
+    "seeing 2": {
+     "predicted": [
+      0.308,
+      0.112,
+      0.08,
+      0.075,
+      0.139,
+      0.037
+     ],
+     "observed_over_predicted": [
+      1.24,
+      1.19,
+      0.93,
+      1.35,
+      1.0,
+      1.42
+     ],
+     "chi2": 3.890588296018879,
+     "p": 0.6914799367904076
+    },
+    "seeing 3": {
+     "predicted": [
+      0.431,
+      0.156,
+      0.112,
+      0.105,
+      0.195,
+      0.056
+     ],
+     "observed_over_predicted": [
+      0.88,
+      0.85,
+      0.66,
+      0.96,
+      0.71,
+      0.94
+     ],
+     "chi2": 18.66904780055002,
+     "p": 0.004760648858105409
+    }
+   }
+  },
+  {
+   "id": "e2",
+   "claim": "the same model also reproduces the brightness fluctuations of T2",
+   "verdict": "partly confirmed",
+   "right_value": "total 5.6 % observed, 4.5 to 5.5 % predicted; single bands off by factors of 0.6 to 1.8",
+   "evidence": "Agreement needs the angular size of the satellite (8.7 arcsec bar). For a point source the prediction would be 6.4 to 7.9 %. The observed fluctuation is weaker than predicted at 76-150 Hz and stronger below 20 Hz."
+  },
+  {
+   "id": "e3",
+   "claim": "seeing during T1 2.5 to 3.0 arcsec, +-0.3",
+   "verdict": "corrected",
+   "right_value": "an upper limit of about 3 arcsec",
+   "evidence": "The local width of T1 (2.37 px = 3.0 arcsec) also contains the optics, focus and the satellite itself (11 m = 3.0 arcsec at 766 km). T2 with a standard profile prefers 2 arcsec."
+  },
+  {
+   "id": "f1",
+   "claim": "aperture at least about 190 mm (210 mm with obstruction); 155 mm needs 150 % throughput",
+   "verdict": "confirmed",
+   "right_value": "at least 185 to 196 mm without, 203 to 215 mm with a 0.41 obstruction; 155 mm would need 143 to 160 %",
+   "evidence": "Own gain 0.34 e/ADU from the sky (0.30 from the flats), zero point V = 21.80, colour term -0.03 from 379 stars. An unfiltered camera would relax the limit, but its colour term would be 0.28. 279 mm needs 59 % optics throughput, which is plausible; it stays an inference."
+  },
+  {
+   "id": "g1",
+   "claim": "the stars allow 1.2 to 1.4 arcsec rms image motion; FWHM 3.33 px, 3.22 px for T1-like and 2.67 px for T2-like motion",
+   "verdict": "confirmed",
+   "right_value": "1.21 arcsec rms; 3.36, 3.20 and 2.61 px",
+   "evidence": "line profiles of 835 stars. The long axis (position angle 55 deg) lies 15 deg from the direction to the zenith (70 deg)."
+  },
+  {
+   "id": "g2",
+   "claim": "T1 is therefore typical in amplitude for this exposure, T2 quieter than average",
+   "verdict": "cannot tell",
+   "right_value": "an upper limit only",
+   "evidence": "Slow drift, which a 4 s crossing cannot show, widens the stars in the same way. With drift allowed, any share of the exposure from 0 to 100 % with T1-like motion fits the star profile (misfit 0.0061 to 0.0084 of the peak)."
+  },
+  {
+   "id": "h1",
+   "claim": "in MEO and GEO trails the 9.3 Hz ringing would shrink to below 0.005 arcsec",
+   "verdict": "corrected",
+   "right_value": "MEO 0.11 to 0.13 arcsec, GEO up to 0.006 arcsec",
+   "evidence": "Transfer of the measured short-exposure profile. The 0.016 to 0.019 arcsec that the 300 s star profile gives for MEO is not the right blur. Still invisible by eye in either case."
+  },
+  {
+   "id": "h2",
+   "claim": "slow trails would show an irregular wander of 0.4 to 0.8 arcsec rms",
+   "verdict": "confirmed for turbulence alone",
+   "right_value": "0.44 / 0.62 / 0.79 arcsec (MEO) for seeing 2 / 3 / 4",
+   "evidence": "Mount motion like that in T1 would add to it: painted into a MEO trail it leaves 0.86 arcsec rms and 5.9 arcsec peak to peak within 122 arcsec, because its slow part survives."
+  }
+ ],
+ "alternatives": [
+  {
+   "idea": "T2 starts because the satellite leaves the Earth shadow, not because the shutter opens",
+   "status": "excluded",
+   "why": "It left the penumbra only 8 s before the trail starts, so this had to be checked. The penumbra takes 8 s; the trail starts within 1.3 ms."
+  },
+  {
+   "idea": "glints moving across the satellite shift the light centre of T1",
+   "status": "excluded",
+   "why": "The satellite spans at most 3 arcsec; T1 moves by 9.3 arcsec, and its width stays between 2.2 and 2.5 px through both jolts."
+  },
+  {
+   "idea": "a coherent atmospheric wave or billow makes the 9 Hz oscillation",
+   "status": "excluded",
+   "why": "It would need 3 to 15 K amplitude at wavelengths of 0.3 to 12 m. The strongest inversion reported for that night (4 to 9 K over 30 to 50 m, task M6) gives about 0.01 K over such a wave before it breaks. It would also have to start suddenly."
+  },
+  {
+   "idea": "the 72 Hz line is a step rate of the right-ascension motor or a torsion of the polar axis instead of a fan",
+   "status": "open",
+   "why": "The motion is east-west. The camera x axis points the same way, so the frame cannot decide."
+  },
+  {
+   "idea": "part of the background of T2 is small wind shake of the mount",
+   "status": "open",
+   "why": "The turbulence test accepts T2 but does not exclude another source with a similar smooth spectrum."
+  }
+ ],
+ "not_checked": [
+  "the resolved shape of T2 (31.8 m bar): only its width and shoulders were seen, no body model was fitted",
+  "the radiosonde and ERA5 winds themselves (task M6)",
+  "the sensor efficiency curve and extinction, which are approximate here too",
+  "the source of the jolts: there is no mount, guider or wind log",
+  "the row-by-row start of a CMOS exposure, which could shift the absolute times by up to the frame read-out time (a few tenths of a second)",
+  "the 11 m span assumed for the T1 satellite, taken from memory"
+ ],
+ "numbers": {
+  "a": {
+   "plate": {
+    "stars": 1018,
+    "rms_arcsec": [
+     0.118,
+     0.084
+    ]
+   },
+   "header": {
+    "airmass_header": 1.41668634249748,
+    "altitude_header": 44.4484507757217,
+    "airmass_if_exposure_before_DATEOBS": 1.417094155310123,
+    "airmass_if_after": 1.4400989361011787,
+    "window_start_from_airmass_s": -305.4407384959407,
+    "altitude_matches_at_s": -4.093746060410654
+   },
+   "search": {
+    "objects": 22770,
+    "element_sets": 97737,
+    "starlinks": 5553,
+    "window_h": 3,
+    "T1": {
+     "crossings": 1168,
+     "within_700arcsec_2deg": [
+      {
+       "id": 56412,
+       "name": "STARLINK-6278",
+       "t_s": -100.68,
+       "cross_arcsec": 62.1,
+       "direction_deg": 0.009
+      }
+     ],
+     "near_misses_4deg_2deg": 14,
+     "accidental_matches_in_2100s": 0.0002646604938271605,
+     "accidental_matches_direction_1deg_2100s": 0.00529320987654321
+    },
+    "T2": {
+     "crossings": 1161,
+     "within_700arcsec_2deg": [
+      {
+       "id": 57778,
+       "name": "STARLINK-30385",
+       "t_s": -0.06,
+       "cross_arcsec": -559.4,
+       "direction_deg": 0.842
+      },
+      {
+       "id": 57788,
+       "name": "STARLINK-30387",
+       "t_s": -300.72,
+       "cross_arcsec": 68.1,
+       "direction_deg": -0.009
+      }
+     ],
+     "near_misses_4deg_2deg": 16,
+     "accidental_matches_in_2100s": 0.0003024691358024692,
+     "accidental_matches_direction_1deg_2100s": 0.006049382716049384
+    }
+   },
+   "sets_56412": {
+    "n": 9,
+    "t_start_s_mean24h": -102.16045379903596,
+    "t_start_sd24h": 0.26998452215205293,
+    "t_start_range": [
+     -103.18,
+     -101.77
+    ],
+    "duration_s": 3.8486982564273213,
+    "cross_arcsec_range": [
+     -16.8,
+     103.3
+    ],
+    "direction_deg_range": [
+     -0.009,
+     0.012
+    ],
+    "speed_start_mid_end": [
+     1587.2,
+     1617.6,
+     1648.5
+    ],
+    "speed_mid_range": [
+     1615.9,
+     1619.0
+    ],
+    "range_km": 765.8962551100171
+   },
+   "sets_57788": {
+    "n": 10,
+    "t_start_s_mean24h": -300.50671694633513,
+    "t_start_sd24h": 0.4446300374779909,
+    "t_start_range": [
+     -301.28,
+     -299.58
+    ],
+    "duration_s": 1.8833892340808576,
+    "cross_arcsec_range": [
+     53.4,
+     112.8
+    ],
+    "direction_deg_range": [
+     0.004,
+     0.024
+    ],
+    "speed_start_mid_end": [
+     1647.1,
+     1662.5,
+     1678.2
+    ],
+    "speed_mid_range": [
+     1662.1,
+     1663.0
+    ],
+    "range_km": 751.928366246899
+   },
+   "sets_57778": {
+    "n": 11,
+    "t_start_s_mean24h": 0.45661100359915247,
+    "t_start_sd24h": 0.2997209000370607,
+    "t_start_range": [
+     -5.69,
+     1.2
+    ],
+    "duration_s": 1.9173944502315494,
+    "cross_arcsec_range": [
+     -596.6,
+     -464.4
+    ],
+    "direction_deg_range": [
+     0.865,
+     0.899
+    ],
+    "speed_start_mid_end": [
+     1617.7,
+     1633.3,
+     1648.9
+    ],
+    "speed_mid_range": [
+     1632.3,
+     1635.7
+    ],
+    "range_km": 760.6293608671655
+   },
+   "T1_entry_after_shutter_opening_s": 198.34626314729917,
+   "controls": {
+    "STARLINK-6268 (header window only)": {
+     "length_px": 2849,
+     "strongest_ADU_per_px": 41.490020379424095,
+     "noise_ADU_per_px": 9.08160350368023,
+     "sigma": 4.568578705578886
+    },
+    "NAVSTAR 29 (header window path)": {
+     "length_px": 2855,
+     "strongest_ADU_per_px": 71.13249695301056,
+     "noise_ADU_per_px": 16.74122987076044,
+     "sigma": 4.248940938159372
+    },
+    "NAVSTAR 29 closest approach at the true end (x,y)": [
+     2256.0,
+     -324.0,
+     false
+    ]
+   },
+   "STARLINK-30385 enters top edge at s": [
+    -0.65,
+    -0.12,
+    0.18
+   ],
+   "T2_penumbra_exit": {
+    "from_s": -316.5,
+    "to_s": -308.5
+   }
+  },
+  "c": {
+   "T1": {
+    "rms_arcsec": 1.202697491889526,
+    "pp_arcsec": 9.311998255974668,
+    "error_per_step": 0.059327305537690805,
+    "local_fwhm_px": 2.3697368231208222
+   },
+   "T2": {
+    "rms_arcsec": 0.5481549278533876,
+    "error_per_step": 0.2303941581246553,
+    "rms_noise_subtracted": 0.49569425855796834,
+    "local_fwhm_px": 5.269390904969172
+   },
+   "ringing_fits": {
+    "one kick": {
+     "dlogL": 83.14583888064146,
+     "f_Hz": 9.18364760684885,
+     "f_err": 0.03699094031173389,
+     "tau_s": 3.5,
+     "tau_2sigma": [
+      2.0,
+      10.0
+     ],
+     "amplitudes": [
+      1.04
+     ]
+    },
+    "two kicks": {
+     "dlogL": 95.33141751574783,
+     "f_Hz": 9.197247746172083,
+     "f_err": 0.017024385965452415,
+     "tau_s": 1.0,
+     "tau_2sigma": [
+      0.8,
+      1.7
+     ],
+     "amplitudes": [
+      0.75,
+      1.19
+     ]
+    },
+    "one kick + two steps": {
+     "dlogL": 140.93106815443969,
+     "f_Hz": 9.200855445579837,
+     "f_err": 0.009215730409464511,
+     "tau_s": 1.7,
+     "tau_2sigma": [
+      1.2,
+      2.5
+     ],
+     "amplitudes": [
+      1.46
+     ]
+    },
+    "two kicks + two steps": {
+     "dlogL": 144.90129045175593,
+     "f_Hz": 9.292703488723738,
+     "f_err": 0.027913166538478962,
+     "tau_s": 1.2,
+     "tau_2sigma": [
+      0.8,
+      1.7
+     ],
+     "amplitudes": [
+      1.34,
+      0.8
+     ]
+    }
+   },
+   "phase": {
+    "fit_window_s": [
+     1.95,
+     3.35
+    ],
+    "f_Hz": 9.219999999999994,
+    "amplitude_at_1p95s": 1.6220576787722867,
+    "crests_extrapolated_s": [
+     1.405,
+     1.513,
+     1.622,
+     1.73
+    ],
+    "crests_observed_s": [
+     1.403,
+     1.512,
+     1.616,
+     1.723
+    ],
+    "first_step_s": 1.52,
+    "offset_1p447s": 0.24122490516456316,
+    "offset_1p517s": 3.616704856836556
+   },
+   "psd_arcsec2_per_Hz": {
+    "42-55 Hz": {
+     "before": 0.000570196265780707,
+     "event": 0.0033430212187079956,
+     "after": 0.0003775053405630833
+    },
+    "90-110 Hz": {
+     "before": 0.00012421920941026835,
+     "event": 0.0005812010571632318,
+     "after": 6.591657011322425e-05
+    }
+   },
+   "repeated_waveform": {
+    "separation_s": 0.351,
+    "-10..+90 ms": {
+     "correlation": 0.8988831776366903,
+     "surrogate_median": 0.6310489207843286,
+     "surrogate_99pct": 0.8643748079540523,
+     "p": 0.001,
+     "surrogates": 4000
+    },
+    "+12..+112 ms (step excluded)": {
+     "correlation": 0.792175724169817,
+     "surrogate_median": 0.3939195167226335,
+     "surrogate_99pct": 0.7112408145602063,
+     "p": 0.0015,
+     "surrogates": 4000
+    },
+    "highest correlation elsewhere in T1": 0.6121660566098369
+   },
+   "turbulence_MC": {
+    "observed": {
+     "rms_9Hz_window": 0.8558249793482853,
+     "step_7p8ms": 2.5983221734364186,
+     "swing_0p2s": 8.84441461759662
+    },
+    "seeing 3": {
+     "trails": 1680,
+     "rms_9Hz_max": 0.44657457807665746,
+     "rms_any_band_above_6Hz_max": 0.54120660035901,
+     "fraction_ringing": 0.0,
+     "step_max": 2.4992849324978312,
+     "fraction_step": 0.0,
+     "swing_max": 4.845112759329396,
+     "fraction_swing": 0.0
+    },
+    "seeing 4": {
+     "trails": 1680,
+     "rms_9Hz_max": 0.5528137272523954,
+     "rms_any_band_above_6Hz_max": 0.7709690604272058,
+     "fraction_ringing": 0.0,
+     "step_max": 3.1705803101252314,
+     "fraction_step": 0.008333333333333333,
+     "swing_max": 7.239628874269385,
+     "fraction_swing": 0.0
+    },
+    "step by height profile": {
+     "HV, seeing 3": {
+      "max": 1.7160521555301749,
+      "fraction": 0.0
+     },
+     "HV, seeing 4": {
+      "max": 2.3382223650229683,
+      "fraction": 0.0
+     },
+     "ground, seeing 3": {
+      "max": 1.3887557672241326,
+      "fraction": 0.0
+     },
+     "ground, seeing 4": {
+      "max": 1.6685335922087254,
+      "fraction": 0.0
+     },
+     "high, seeing 3": {
+      "max": 2.4992849324978312,
+      "fraction": 0.0
+     },
+     "high, seeing 4": {
+      "max": 3.1705803101252314,
+      "fraction": 0.025
+     }
+    }
+   },
+   "tone_purity": {
+    "observed": 0.761065617277388,
+    "turbulence_median": 0.2994508892340359,
+    "turbulence_max": 0.6074621297470031,
+    "trails": 2000
+   },
+   "wave_temperature_amplitude_K": {
+    "50 m": {
+     "wavelength_m": 0.3298321254876121,
+     "thin_billow": 7.2167000884386034,
+     "deep_wave": 3.238847425857075
+    },
+    "1000 m": {
+     "wavelength_m": 1.243531957549535,
+     "thin_billow": 7.775469042413689,
+     "deep_wave": 3.489622345980244
+    },
+    "5000 m": {
+     "wavelength_m": 6.011224735427228,
+     "thin_billow": 10.522017667091385,
+     "deep_wave": 4.722270486268044
+    },
+    "10000 m": {
+     "wavelength_m": 12.009318568395264,
+     "thin_billow": 14.88780269894629,
+     "deep_wave": 6.681630226729137
+    }
+   },
+   "brightness_rms_after_steps": {
+    "0.10-1.35 s": 0.10561015151406455,
+    "1.52-1.62 s": 0.1624546494518703,
+    "1.87-1.97 s": 0.1800872541818684,
+    "2.60-3.40 s": 0.09416650680390187
+   },
+   "T1_local_fwhm_px": {
+    "0.10-1.30 s": 2.447501083703158,
+    "1.48-1.52 s": 2.4131619392830794,
+    "1.53-1.56 s": 2.194474159299495,
+    "1.83-1.87 s": 2.549030201030816,
+    "1.88-1.91 s": 2.2076286086955434,
+    "2.60-3.40 s": 2.3072082116691535
+   }
+  },
+  "d": {
+   "T1": {
+    "time": {
+     "peak_equivalent_Hz": 72.0230000000006,
+     "peak_cycles_per_unit": 72.02291405781966,
+     "amplitude_arcsec": 0.19523710023248278,
+     "next_highest_arcsec": 0.08251220455826826
+    },
+    "distance along trail": {
+     "peak_equivalent_Hz": 71.63600000000058,
+     "peak_cycles_per_unit": 0.05568666820079328,
+     "amplitude_arcsec": 0.08022658377406366,
+     "next_highest_arcsec": 0.06868348567410987
+    },
+    "row number": {
+     "peak_equivalent_Hz": 71.6840000000006,
+     "peak_cycles_per_unit": 0.06622916863343893,
+     "amplitude_arcsec": 0.08625771048038147,
+     "next_highest_arcsec": 0.06927620294523527
+    },
+    "column number": {
+     "peak_equivalent_Hz": 71.8830000000006,
+     "peak_cycles_per_unit": 0.10339436259037114,
+     "amplitude_arcsec": 0.07468359467185659,
+     "next_highest_arcsec": 0.06528190138127521
+    },
+    "frequency_error_Hz": 0.007237312914670201,
+    "phase_error_of_constant_speed_axis_deg": 469.430766530594,
+    "phase_along_trail_deg": {
+     "SGP4_speed": [
+      0.0,
+      -12.0,
+      -20.0,
+      -46.0,
+      -39.0,
+      -24.0,
+      -32.0,
+      12.0
+     ],
+     "constant_speed": [
+      0.0,
+      178.0,
+      58.0,
+      -28.0,
+      -20.0,
+      54.0,
+      168.0,
+      37.0
+     ]
+    },
+    "axis": {
+     "offset_amp": 0.196537268069734,
+     "brightness_amp": 0.031352839149528036,
+     "brightness_noise": 0.0031083333975799434,
+     "phase_difference_deg": 108.18348378497214,
+     "along_over_cross": 0.5415552525104143,
+     "PA_deg": 92.95682244198129,
+     "PA_range": [
+      91.0,
+      96.0
+     ]
+    },
+    "raw_frame_row_centroids": {
+     "strongest_line_Hz": 72.03000000000159,
+     "amplitude_arcsec": 0.1968724469185803
+    }
+   },
+   "T1_speed_change": {
+    "SGP4_percent": 3.836435754374956,
+    "from_72Hz_line_percent": 4.296808044899951
+   },
+   "T2": {
+    "time": {
+     "peak_equivalent_Hz": 71.96800000000059,
+     "peak_cycles_per_unit": 71.96790736893713,
+     "amplitude_arcsec": 0.20927529288059682,
+     "next_highest_arcsec": 0.0489931221547076
+    },
+    "distance along trail": {
+     "peak_equivalent_Hz": 71.99500000000059,
+     "peak_cycles_per_unit": 0.054448320880332565,
+     "amplitude_arcsec": 0.19075621214781385,
+     "next_highest_arcsec": 0.0502024600591955
+    },
+    "row number": {
+     "peak_equivalent_Hz": 71.9970000000006,
+     "peak_cycles_per_unit": 0.06519163209241696,
+     "amplitude_arcsec": 0.1869336762029018,
+     "next_highest_arcsec": 0.04926855149948415
+    },
+    "column number": {
+     "peak_equivalent_Hz": 71.9910000000006,
+     "peak_cycles_per_unit": 0.09900858346559278,
+     "amplitude_arcsec": 0.18883251877376683,
+     "next_highest_arcsec": 0.05229470704880803
+    },
+    "frequency_error_Hz": 0.012039383105546985,
+    "phase_error_of_constant_speed_axis_deg": 109.30941858125438,
+    "phase_along_trail_deg": {
+     "SGP4_speed": [
+      0.0,
+      13.0,
+      9.0,
+      7.0,
+      2.0
+     ],
+     "constant_speed": [
+      0.0,
+      -38.0,
+      -58.0,
+      -44.0,
+      1.0
+     ]
+    },
+    "axis": {
+     "offset_amp": 0.209156233030879,
+     "brightness_amp": 0.04182168938512962,
+     "brightness_noise": 0.0030022975459985304,
+     "phase_difference_deg": 101.74924903592344,
+     "along_over_cross": 0.7195810831923485,
+     "PA_deg": 86.33793383295796,
+     "PA_range": [
+      84.0,
+      88.0
+     ]
+    },
+    "raw_frame_row_centroids": {
+     "strongest_line_Hz": 71.97000000000159,
+     "amplitude_arcsec": 0.18898186321494018
+    }
+   },
+   "lines_in_both_trails_Hz": [
+    71.95000000000081
+   ],
+   "turbulence_only_along_over_cross": {
+    "00Z": [
+     0.71,
+     0.48
+    ],
+    "12Z": [
+     0.56,
+     0.52
+    ],
+    "era5": [
+     0.65,
+     0.5
+    ]
+   },
+   "frequency_ratio_T1_T2": 1.0007643224722451,
+   "frequency_ratio_error": 0.00019510079886604225,
+   "ringing_axis": {
+    "offset_amp": 0.9789609009549273,
+    "brightness_amp": 0.031326317247774,
+    "brightness_noise": 0.006720679427205825,
+    "phase_difference_deg": 67.32823494311324,
+    "along_over_cross": 0.8300053383499066,
+    "PA_deg": 81.70416496556365,
+    "PA_range": [
+     76.0,
+     89.0
+    ]
+   },
+   "injections": {
+    "T1 straight": {
+     "rms": 0.05539885461385008,
+     "largest_line_20_600Hz": 0.004512608115896846,
+     "at_72Hz": 0.0011827295943009583
+    },
+    "T2 straight": {
+     "rms": 0.21937769878757127,
+     "largest_line_20_600Hz": 0.02969882546825489,
+     "at_72Hz": 0.012337137250217012
+    },
+    "wobble along PA 90": {
+     "recovered_PA_72Hz": 89.02155605631461,
+     "recovered_PA_9Hz": 88.10485100191624
+    },
+    "wobble along PA 150": {
+     "recovered_PA_72Hz": 148.17436169877527,
+     "recovered_PA_9Hz": 148.71765318194872
+    }
+   }
+  },
+  "e": {
+   "T2_leading_edge": {
+    "sigma_px": 1.7124835748148846,
+    "err": 0.42670498661770445,
+    "start_px": -8.208346093541078,
+    "sigma_ms": 1.3064768468496681
+   },
+   "band_rms_arcsec": {
+    "T2 whole": [
+     0.38,
+     0.132,
+     0.074,
+     0.101,
+     0.139,
+     0.053
+    ],
+    "T1 0.02-0.70 s": [
+     0.229,
+     0.158,
+     0.164,
+     0.124,
+     0.181,
+     0.073
+    ],
+    "T1 0.02-1.35 s": [
+     0.67,
+     0.186,
+     0.218,
+     0.087,
+     0.203,
+     0.083
+    ],
+    "T1 1.45-2.60 s": [
+     0.358,
+     0.392,
+     0.826,
+     0.323,
+     0.298,
+     0.132
+    ],
+    "T1 2.60-3.45 s": [
+     0.457,
+     0.312,
+     0.399,
+     0.138,
+     0.172,
+     0.072
+    ],
+    "T1 whole": [
+     0.764,
+     0.287,
+     0.588,
+     0.176,
+     0.234,
+     0.101
+    ]
+   },
+   "noise_floor": {
+    "T2 whole": 9.711830308749647e-05,
+    "T1 0.02-0.70 s": 1.03951220031262e-05,
+    "T1 0.02-1.35 s": 1.0478608170258418e-05,
+    "T1 1.45-2.60 s": 1.053437167502063e-05,
+    "T1 2.60-3.45 s": 8.3024138116546e-06,
+    "T1 whole": 9.998970700148125e-06
+   },
+   "grid": {
+    "T2 whole": {
+     "models": 504,
+     "acceptable_percent": 18.253968253968253,
+     "acceptable_seeing": [
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0
+     ],
+     "best_chi2_6bands": 3.4692537204655873,
+     "acceptable_percent_without_8_11Hz": 20.436507936507937,
+     "best_chi2_without_8_11Hz": 2.6915744830282664
+    },
+    "T1 0.02-0.70 s": {
+     "models": 168,
+     "acceptable_percent": 24.404761904761905,
+     "acceptable_seeing": [
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0
+     ],
+     "best_chi2_6bands": 1.872929166727043,
+     "acceptable_percent_without_8_11Hz": 23.809523809523807,
+     "best_chi2_without_8_11Hz": 1.0915433081114594
+    },
+    "T1 0.02-1.35 s": {
+     "models": 168,
+     "acceptable_percent": 0.5952380952380952,
+     "acceptable_seeing": [
+      3.5
+     ],
+     "best_chi2_6bands": 8.83446751924321,
+     "acceptable_percent_without_8_11Hz": 6.547619047619048,
+     "best_chi2_without_8_11Hz": 5.446762376511393
+    },
+    "T1 1.45-2.60 s": {
+     "models": 168,
+     "acceptable_percent": 0.0,
+     "acceptable_seeing": [],
+     "best_chi2_6bands": 34.07726603792607,
+     "acceptable_percent_without_8_11Hz": 0.0,
+     "best_chi2_without_8_11Hz": 13.615224949670138
+    },
+    "T1 2.60-3.45 s": {
+     "models": 168,
+     "acceptable_percent": 0.0,
+     "acceptable_seeing": [],
+     "best_chi2_6bands": 20.006106812170867,
+     "acceptable_percent_without_8_11Hz": 4.761904761904762,
+     "best_chi2_without_8_11Hz": 2.930690835999547
+    },
+    "T1 whole": {
+     "models": 96,
+     "acceptable_percent": 0.0,
+     "acceptable_seeing": [],
+     "best_chi2_6bands": 63.72680048206712,
+     "acceptable_percent_without_8_11Hz": 0.0,
+     "best_chi2_without_8_11Hz": 12.71798984581654
+    }
+   },
+   "T2_free_atmosphere_seeing_above_500m": {
+    "median": 1.0892663751338776,
+    "p5_p95": [
+     0.72,
+     1.36
+    ]
+   },
+   "T2_scatter_of_one_trail_ln": [
+    0.2,
+    0.2,
+    0.21,
+    0.19,
+    0.08,
+    0.38
+   ],
+   "T2_predicted_range_5_95pct": {
+    "seeing 2.0": [
+     [
+      0.21,
+      0.37
+     ],
+     [
+      0.07,
+      0.19
+     ],
+     [
+      0.05,
+      0.15
+     ],
+     [
+      0.05,
+      0.13
+     ],
+     [
+      0.08,
+      0.22
+     ],
+     [
+      0.02,
+      0.07
+     ]
+    ],
+    "seeing 3.0": [
+     [
+      0.3,
+      0.52
+     ],
+     [
+      0.1,
+      0.27
+     ],
+     [
+      0.07,
+      0.2
+     ],
+     [
+      0.07,
+      0.18
+     ],
+     [
+      0.11,
+      0.31
+     ],
+     [
+      0.03,
+      0.1
+     ]
+    ]
+   },
+   "T2_untuned_HV_279mm": {
+    "seeing 2": {
+     "predicted": [
+      0.308,
+      0.112,
+      0.08,
+      0.075,
+      0.139,
+      0.037
+     ],
+     "observed_over_predicted": [
+      1.24,
+      1.19,
+      0.93,
+      1.35,
+      1.0,
+      1.42
+     ],
+     "chi2": 3.890588296018879,
+     "p": 0.6914799367904076
+    },
+    "seeing 3": {
+     "predicted": [
+      0.431,
+      0.156,
+      0.112,
+      0.105,
+      0.195,
+      0.056
+     ],
+     "observed_over_predicted": [
+      0.88,
+      0.85,
+      0.66,
+      0.96,
+      0.71,
+      0.94
+     ],
+     "chi2": 18.66904780055002,
+     "p": 0.004760648858105409
+    }
+   },
+   "joint_T2_quiet_T1": {
+    "models": 168,
+    "acceptable": 17,
+    "best_chi2_12bands": 9.859009600392863,
+    "T1 0.02-1.35 s": {
+     "observed_over_predicted": [
+      2.3,
+      1.5,
+      2.2,
+      1.0,
+      1.2,
+      1.2
+     ],
+     "variance_share_percent": [
+      20.0,
+      33.0
+     ]
+    },
+    "T1 1.45-2.60 s": {
+     "observed_over_predicted": [
+      1.3,
+      3.1,
+      8.9,
+      3.5,
+      1.7,
+      1.9
+     ],
+     "variance_share_percent": [
+      9.0,
+      16.0
+     ]
+    },
+    "T1 2.60-3.45 s": {
+     "observed_over_predicted": [
+      1.9,
+      2.4,
+      4.3,
+      1.5,
+      1.0,
+      1.0
+     ],
+     "variance_share_percent": [
+      18.0,
+      30.0
+     ]
+    },
+    "T1 whole": {
+     "observed_over_predicted": [
+      2.2,
+      2.2,
+      5.8,
+      1.9,
+      1.3,
+      1.5
+     ],
+     "variance_share_percent": [
+      12.0,
+      23.0
+     ]
+    }
+   },
+   "brightness": {
+    "T2": {
+     "observed_percent": [
+      2.1,
+      2.75,
+      3.03,
+      2.37,
+      1.92,
+      1.09
+     ],
+     "total": 5.625978688451335,
+     "HV, seeing 2": {
+      "total": 5.497584872991992,
+      "observed_over_predicted": [
+       1.6,
+       1.4,
+       1.01,
+       1.15,
+       0.62,
+       0.84
+      ],
+      "total_for_point_source": 7.92704476458041
+     },
+     "ground, seeing 3": {
+      "total": 4.493805697028922,
+      "observed_over_predicted": [
+       1.83,
+       1.68,
+       1.24,
+       1.42,
+       0.76,
+       1.04
+      ],
+      "total_for_point_source": 6.448183727188442
+     }
+    },
+    "T1": {
+     "observed_percent": [
+      2.64,
+      4.43,
+      4.43,
+      3.01,
+      3.59,
+      2.61
+     ],
+     "total": 8.65947185119964,
+     "HV, seeing 2": {
+      "total": 8.891982020229714,
+      "observed_over_predicted": [
+       1.5,
+       1.67,
+       1.07,
+       1.02,
+       0.67,
+       0.69
+      ],
+      "total_for_point_source": 9.842962067796417
+     },
+     "ground, seeing 3": {
+      "total": 7.226518717173833,
+      "observed_over_predicted": [
+       1.77,
+       2.03,
+       1.32,
+       1.26,
+       0.83,
+       0.85
+      ],
+      "total_for_point_source": 7.99361781100589
+     }
+    }
+   }
+  },
+  "f": {
+   "gain_e_per_ADU": {
+    "sky": 0.3411526985446047,
+    "flats_header_noise": 0.30095476011386113
+   },
+   "zero_point_V_1e_per_s": 21.80376764245739,
+   "colour_term": -0.03385519471054658,
+   "stars": 379,
+   "luminance 400-700 nm": {
+    "sensor and atmosphere kV 0.20": {
+     "minimum_diameter_mm": 196.1005780272209,
+     "with_0p41_obstruction_mm": 215.00240189258784,
+     "optics_throughput_needed_155mm": 1.600642526643503,
+     "optics_throughput_needed_279mm": 0.5938519908477776
+    },
+    "sensor and atmosphere kV 0.12": {
+     "minimum_diameter_mm": 185.36644446467682,
+     "with_0p41_obstruction_mm": 203.23362221126297,
+     "optics_throughput_needed_155mm": 1.4302068151290783,
+     "optics_throughput_needed_279mm": 0.5306188923203755
+    },
+    "nothing lost at all": {
+     "minimum_diameter_mm": 153.54991163474557,
+     "with_0p41_obstruction_mm": 168.35034421613113,
+     "optics_throughput_needed_155mm": 0.9813767060577804,
+     "optics_throughput_needed_279mm": 0.36409910455530925
+    },
+    "expected_colour_term": 0.03772843515961282
+   },
+   "no filter": {
+    "sensor and atmosphere kV 0.20": {
+     "minimum_diameter_mm": 159.2781124870322,
+     "with_0p41_obstruction_mm": 174.63067726845816,
+     "optics_throughput_needed_155mm": 1.0559632515060013,
+     "optics_throughput_needed_279mm": 0.39177134727509133
+    },
+    "sensor and atmosphere kV 0.12": {
+     "minimum_diameter_mm": 151.36448857788213,
+     "with_0p41_obstruction_mm": 165.95427169506053,
+     "optics_throughput_needed_155mm": 0.9536403081142063,
+     "optics_throughput_needed_279mm": 0.35380866502020736
+    },
+    "nothing lost at all": {
+     "minimum_diameter_mm": 100.36152450990302,
+     "with_0p41_obstruction_mm": 110.03521276839744,
+     "optics_throughput_needed_155mm": 0.41924809997718476,
+     "optics_throughput_needed_279mm": 0.15554461079619342
+    },
+    "expected_colour_term": 0.2800263406270952
+   },
+   "V_of_trails": {
+    "T1": 5.383326632957701,
+    "T2": 5.821735962789175
+   }
+  },
+  "g": {
+   "stars": 835,
+   "star_fwhm_across_T1_px": 3.3628820854667882,
+   "star_shape": {
+    "major_fwhm_px": 3.847514718380895,
+    "minor_fwhm_px": 3.235727355019834,
+    "long_axis_PA": 54.73762865190334,
+    "zenith_PA": 69.56109657333471
+   },
+   "one_axis_motion_allowed_arcsec": 1.2103457490144136,
+   "fwhm_if_T1_motion_throughout_px": 3.1981795281506233,
+   "fwhm_if_T2_motion_throughout_px": 2.614518274221748,
+   "misfit_against_share_of_T1_like_motion": {
+    "0%": {
+     "misfit_fraction_of_peak": 0.00842067558679636,
+     "other_motion_px": 0.0,
+     "slow_drift_px": 0.98
+    },
+    "10%": {
+     "misfit_fraction_of_peak": 0.007779155730477404,
+     "other_motion_px": 0.1,
+     "slow_drift_px": 0.9199999999999999
+    },
+    "25%": {
+     "misfit_fraction_of_peak": 0.0069266777080681605,
+     "other_motion_px": 0.1,
+     "slow_drift_px": 0.86
+    },
+    "50%": {
+     "misfit_fraction_of_peak": 0.006106560775790993,
+     "other_motion_px": 0.2,
+     "slow_drift_px": 0.74
+    },
+    "75%": {
+     "misfit_fraction_of_peak": 0.006072887763259153,
+     "other_motion_px": 0.1,
+     "slow_drift_px": 0.62
+    },
+    "100%": {
+     "misfit_fraction_of_peak": 0.007342800704971142,
+     "other_motion_px": 0.0,
+     "slow_drift_px": 0.38
+    }
+   }
+  },
+  "h": {
+   "MEO 31.9 arcsec/s": {
+    "ringing_left_arcsec": {
+     "short-exposure profile": [
+      0.1099,
+      0.1265
+     ],
+     "300 s star profile": [
+      0.0163,
+      0.0188
+     ]
+    },
+    "whole_T1_motion_in_such_a_trail": {
+     "rms": 0.8590893076766497,
+     "pp": 5.927871310706321,
+     "over_arcsec": 121.91929999999999
+    },
+    "turbulence_rms_arcsec": {
+     "seeing 2": 0.44304859413668574,
+     "seeing 3": 0.6211465518633782,
+     "seeing 4": 0.7894228491805055
+    }
+   },
+   "GEO 15.04 arcsec/s": {
+    "ringing_left_arcsec": {
+     "short-exposure profile": [
+      0.0052,
+      0.006
+     ],
+     "300 s star profile": [
+      0.0002,
+      0.0002
+     ]
+    },
+    "whole_T1_motion_in_such_a_trail": {
+     "rms": 0.6501566180345318,
+     "pp": 3.422521480709454,
+     "over_arcsec": 57.18895
+    },
+    "turbulence_rms_arcsec": {
+     "seeing 2": 0.3944581413964666,
+     "seeing 3": 0.5530235681263931,
+     "seeing 4": 0.7028445050602656
+    }
+   }
+  }
+ },
+ "element_sets": {
+  "T1": [
+   "STARLINK-6278",
+   "1 56412U 23061AQ  24073.72922031  .00002222  00000-0  17950-3 0  9995",
+   "2 56412  43.0019 168.9356 0001041 270.3781  89.6942 15.02543793 47995"
+  ],
+  "T2": [
+   "STARLINK-30387",
+   "1 57788U 23134T   24073.52756334  .00003712  00000-0  28962-3 0  9992",
+   "2 57788  43.0016 169.9352 0001206 292.0839  67.9875 15.02548923 30394"
+  ],
+  "T2 rejected": [
+   "STARLINK-30385",
+   "1 57778U 23134H   24073.73043820  .00016273  00000-0  12160-2 0  9991",
+   "2 57778  43.0011 169.6992 0001124 309.2419  50.8324 15.02564123 30254"
+  ]
+ },
+ "plate_coefficients": [
+  [
+   -74.43237902721066,
+   -55.82285068542379
+  ],
+  [
+   -87.99404946488542,
+   3927.5518477579762
+  ],
+  [
+   -0.04529604211707472,
+   -0.24003459747300354
+  ],
+  [
+   -0.25988122742748265,
+   1.509550422623102
+  ],
+  [
+   -3928.1770018317616,
+   -88.7654636337045
+  ],
+  [
+   0.08973145730293144,
+   -0.02342584517480817
+  ],
+  [
+   -1.7363286828557447,
+   0.16675566140156256
+  ],
+  [
+   0.15374754325319773,
+   -0.0825191624437019
+  ],
+  [
+   -0.11788329523260711,
+   1.6761355336625352
+  ],
+  [
+   -1.7647845066588408,
+   0.005820203914613735
+  ]
+ ]
+}

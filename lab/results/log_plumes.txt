@@ -1,0 +1,39 @@
+Q0=0.241 K m/s w*=0.65 m/s turnover 46 s, cell 0.29 m
+t=11.3 dt=0.0282 umax=3.55 wmax=0.28 th 261.81..269.13 wall 17s
+t=22.6 dt=0.0282 umax=3.56 wmax=0.84 th 261.90..272.08 wall 32s
+t=33.2 dt=0.0228 umax=3.59 wmax=1.23 th 261.95..271.96 wall 49s
+t=42.3 dt=0.0228 umax=3.62 wmax=1.30 th 261.97..271.55 wall 64s
+t=50.9 dt=0.0215 umax=3.71 wmax=1.30 th 261.98..272.38 wall 80s
+t=59.3 dt=0.0214 umax=3.84 wmax=1.59 th 261.99..272.53 wall 96s
+t=67.3 dt=0.0192 umax=3.88 wmax=1.57 th 261.99..272.34 wall 112s
+t=75.0 dt=0.0192 umax=4.11 wmax=1.60 th 262.00..272.57 wall 127s
+t=82.3 dt=0.0182 umax=4.10 wmax=1.73 th 262.00..272.65 wall 143s
+t=89.5 dt=0.0181 umax=4.13 wmax=2.09 th 262.00..272.64 wall 159s
+t=96.4 dt=0.0162 umax=4.25 wmax=2.16 th 262.00..272.78 wall 177s
+t=102.7 dt=0.0163 umax=4.53 wmax=1.85 th 262.00..272.73 wall 195s
+t=109.2 dt=0.0163 umax=4.63 wmax=1.90 th 262.00..272.24 wall 210s
+t=115.7 dt=0.0163 umax=4.61 wmax=2.02 th 262.00..272.49 wall 226s
+t=122.1 dt=0.0161 umax=4.90 wmax=2.22 th 262.00..272.54 wall 244s
+t=128.6 dt=0.0161 umax=4.85 wmax=2.14 th 262.00..272.33 wall 261s
+t=134.9 dt=0.0153 umax=4.85 wmax=2.22 th 262.00..272.24 wall 277s
+t=141.0 dt=0.0145 umax=4.99 wmax=2.84 th 262.00..272.11 wall 293s
+t=146.6 dt=0.0146 umax=5.42 wmax=2.27 th 262.00..271.63 wall 309s
+t=152.2 dt=0.0137 umax=5.80 wmax=2.07 th 262.01..272.12 wall 325s
+t=157.9 dt=0.0145 umax=5.80 wmax=2.34 th 262.01..272.43 wall 341s
+t=163.6 dt=0.0137 umax=5.36 wmax=2.24 th 262.01..272.72 wall 358s
+t=169.1 dt=0.0137 umax=5.52 wmax=2.14 th 262.02..272.51 wall 373s
+t=174.7 dt=0.0142 umax=5.41 wmax=2.37 th 262.05..272.95 wall 389s
+t=180.2 dt=0.0133 umax=5.47 wmax=2.60 th 262.10..273.08 wall 406s
+t=185.8 dt=0.0140 umax=5.20 wmax=2.47 th 262.16..272.14 wall 423s
+t=191.3 dt=0.0141 umax=5.38 wmax=2.19 th 262.23..271.63 wall 440s
+t=197.0 dt=0.0140 umax=5.22 wmax=2.23 th 262.27..272.33 wall 456s
+t=202.4 dt=0.0139 umax=5.50 wmax=2.40 th 262.33..272.87 wall 473s
+t=208.1 dt=0.0145 umax=5.17 wmax=2.13 th 262.36..272.71 wall 490s
+t=214.0 dt=0.0153 umax=5.51 wmax=2.01 th 262.40..273.05 wall 507s
+t=220.0 dt=0.0154 umax=5.01 wmax=2.43 th 262.43..273.23 wall 523s
+t=225.9 dt=0.0152 umax=5.23 wmax=2.38 th 262.54..272.54 wall 540s
+z= 1 m: sigma_T 1.38 K (free convection 1.34 (Q^2 T/gz)^1/3 = 1.55), skewness +1.33, CT2 at 4 cells 1.65 (similarity 2.83) K2 m^-2/3
+z= 2 m: sigma_T 0.99 K (free convection 1.34 (Q^2 T/gz)^1/3 = 1.23), skewness +1.77, CT2 at 4 cells 0.57 (similarity 1.26) K2 m^-2/3
+z= 4 m: sigma_T 0.71 K (free convection 1.34 (Q^2 T/gz)^1/3 = 0.98), skewness +1.82, CT2 at 4 cells 0.25 (similarity 0.53) K2 m^-2/3
+z= 8 m: sigma_T 0.58 K (free convection 1.34 (Q^2 T/gz)^1/3 = 0.78), skewness +1.57, CT2 at 4 cells 0.08 (similarity 0.22) K2 m^-2/3
+z=16 m: sigma_T 0.40 K (free convection 1.34 (Q^2 T/gz)^1/3 = 0.62), skewness +1.94, CT2 at 4 cells 0.03 (similarity 0.08) K2 m^-2/3

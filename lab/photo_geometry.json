@@ -1,0 +1,86 @@
+{
+ "A": {
+  "key": "1dx",
+  "elev": 9.02,
+  "pa": 183.9,
+  "xi": 70.5,
+  "height_km": 86.9,
+  "path_km": 24.1,
+  "speed_kms": 35.43,
+  "range_km": 453.2,
+  "swing": 20.11,
+  "wave_deg": 0.2092,
+  "waves": 11.9,
+  "alt_begin_end": [
+   10.46,
+   7.59
+  ],
+  "az_begin_end": [
+   93.1,
+   92.9
+  ]
+ },
+ "B": {
+  "key": "spiral",
+  "elev": 6.55,
+  "pa": 177.2,
+  "xi": 68.1,
+  "height_km": 86.7,
+  "path_km": 25.1,
+  "speed_kms": 35.42,
+  "range_km": 552.0,
+  "swing": 27.9,
+  "wave_deg": 0.175,
+  "waves": 12.79,
+  "alt_begin_end": [
+   7.76,
+   5.35
+  ],
+  "az_begin_end": [
+   79.41,
+   79.53
+  ]
+ },
+ "C": {
+  "key": "6194",
+  "elev": 36.07,
+  "pa": 175.0,
+  "xi": 45.0,
+  "height_km": 87.1,
+  "path_km": 19.3,
+  "speed_kms": 35.58,
+  "range_km": 145.1,
+  "swing": 20.76,
+  "wave_deg": 0.5768,
+  "waves": 7.091,
+  "alt_begin_end": [
+   38.73,
+   33.38
+  ],
+  "az_begin_end": [
+   239.2,
+   239.78
+  ]
+ },
+ "D": {
+  "key": "4861",
+  "elev": 40.83,
+  "pa": 177.7,
+  "xi": 10.1,
+  "height_km": 88.5,
+  "path_km": 19.8,
+  "speed_kms": 35.82,
+  "range_km": 133.3,
+  "swing": 10.55,
+  "wave_deg": 0.1596,
+  "waves": 8.127,
+  "alt_begin_end": [
+   41.58,
+   40.09
+  ],
+  "az_begin_end": [
+   87.04,
+   87.12
+  ]
+ }
+}

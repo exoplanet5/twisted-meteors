@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp.npz
+# originals stay on the owner's disk (photos with camera metadata, 3 x 52 MB FITS frames)
+twisted_meteors_images/
+satellite_trails_fits/

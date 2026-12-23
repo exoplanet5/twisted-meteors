@@ -1,0 +1,6 @@
+falls     stage 52: 3-D / 2-D gain, median 0.30; regularity 2-D 0.85 -> 3-D 0.30; best 3-D gain by elevation 3 deg 1.3, 5 deg 1.0, 9 deg 0.6, 16 deg 0.4
+falls     stage 62: 3-D / 2-D gain, median 0.20; regularity 2-D 0.62 -> 3-D 0.38; best 3-D gain by elevation 3 deg 1.9, 5 deg 1.1, 9 deg 0.6, 16 deg 0.4
+falls     stage 75: 3-D / 2-D gain, median 0.21; regularity 2-D 0.62 -> 3-D 0.42; best 3-D gain by elevation 3 deg 2.1, 5 deg 1.2, 9 deg 0.7, 16 deg 0.4
+sideways  stage 52: 3-D / 2-D gain, median 0.24; regularity 2-D 0.87 -> 3-D 0.26; best 3-D gain by elevation 3 deg 3.4, 5 deg 2.2, 9 deg 1.3, 16 deg 0.6
+sideways  stage 62: 3-D / 2-D gain, median 0.23; regularity 2-D 0.63 -> 3-D 0.53; best 3-D gain by elevation 3 deg 5.9, 5 deg 3.2, 9 deg 1.9, 16 deg 0.7
+sideways  stage 75: 3-D / 2-D gain, median 0.24; regularity 2-D 0.63 -> 3-D 0.43; best 3-D gain by elevation 3 deg 7.8, 5 deg 4.7, 9 deg 2.1, 16 deg 0.7

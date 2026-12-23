@@ -1,0 +1,987 @@
+{
+ "verdicts": [
+  {
+   "source_id": "Martin1987",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Martin, H. M. (1987). Image motion as a measure of seeing quality. PASP 99, 1360-1370. doi:10.1086/132126",
+   "facts": "confirmed",
+   "problems": "Read in full. Eqs 5-10 and the quote match. My own integration gives 0.1696 for the 0.170 coefficient. The spectral knee near 0.2 w/d is stated here."
+  },
+  {
+   "source_id": "SarazinRoddier1990",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Sarazin, M., Roddier, F. (1990). The ESO differential image motion monitor. A&A 227, 294-300.",
+   "facts": "confirmed",
+   "problems": "Read as page images. Eqs 11, 13, 14 and 15 and the quote match."
+  },
+  {
+   "source_id": "Tokovinin2002",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Tokovinin, A. (2002). From Differential Image Motion to Seeing. PASP 114, 1156-1166. doi:10.1086/342683",
+   "facts": "confirmed",
+   "problems": "Read in full. The coefficients 0.340 and 0.364, the 40 cm in 10 ms example and the 20 m outer scale match."
+  },
+  {
+   "source_id": "Tokovinin2007",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Tokovinin, A., Sarazin, M., Smette, A. (2007). Testing turbulence model at metric scales with mid-infrared VISIR images at the VLT. MNRAS 378, 701-708. doi:10.1111/j.1365-2966.2007.11803.x (arXiv:0704.0470)",
+   "facts": "confirmed",
+   "problems": "The warning about eq. C2 is right: my integration is 5.1 times the printed fit at L0/D = 100 and 38 times at 300. Left out: the paper itself says the fit is good to 1% for L0/D < 300, so the printed formula probably contains a misprint."
+  },
+  {
+   "source_id": "Hickson2019",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Hickson, P., Ma, B., Shang, Z., Xue, S. (2019). Multistar turbulence monitor: a new technique to measure optical turbulence profiles. MNRAS 485, 2532-2545. doi:10.1093/mnras/stz568 (arXiv:1910.04307)",
+   "facts": "partly",
+   "problems": "All facts quoted from the paper are right. Two entries in the numbers list that cite it are not. (1) WRONG: \"lens tilt decorrelates at about 4 arcsec (D = 7.1 cm) and 0.5 arcsec (D = 0.86 cm)\". Those values come from using the small-angle formula far outside its range (angle x height << D). With the definition stated there and the same HV5/7 profile I get about 510 and 62 arcsec (240 and 41 arcsec with a 20 m outer scale), because 85% of the turbulence in that profile lies below 1 km. For layers above 1 km alone: 6-12 and 1.1-1.5 arcsec. (2) The knee \"near 0.2 V/D\" is from Martin1987; this paper puts the break at omega = 2v/D, i.e. 0.32 v/D."
+  },
+  {
+   "source_id": "Aristidi2019",
+   "exists": "yes",
+   "citation_correct": false,
+   "corrected_citation": "Aristidi, E., Ziad, A., Chabe, J., Fantei-Caujolle, Y., Renaud, C., Giordano, C. (2019). A generalized differential image motion monitor. MNRAS 486, 915-925. doi:10.1093/mnras/stz854 (arXiv:1904.07093)",
+   "facts": "confirmed",
+   "problems": "The listed title is the one on the arXiv PDF; the journal title differs. Eq. 27 and the quote match. I find the formula good to 0.1% for L0/D from 100 to 2300. The rms values computed from it for the 85 mm, 24 mm and satellite cases all reproduce."
+  },
+  {
+   "source_id": "KornilovSafonov2011",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Kornilov, V., Safonov, B. (2011). Differential image motion in the short-exposure regime. MNRAS 418, 1878-1888. doi:10.1111/j.1365-2966.2011.19604.x (arXiv:1108.5681)",
+   "facts": "confirmed",
+   "problems": "Eqs 1-5 and 13 and the quote match."
+  },
+  {
+   "source_id": "Tyler1994",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Tyler, G. A. (1994). Bandwidth considerations for tracking through turbulence. J. Opt. Soc. Am. A 11(1), 358-367. doi:10.1364/JOSAA.11.000358",
+   "facts": "confirmed",
+   "problems": "Checked against the abstract only, which contains every quoted number."
+  },
+  {
+   "source_id": "Conan1995",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Conan, J.-M., Rousset, G., Madec, P.-Y. (1995). Wave-front temporal spectra in high-resolution imaging through turbulence. J. Opt. Soc. Am. A 12(7), 1559-1570. doi:10.1364/JOSAA.12.001559",
+   "facts": "confirmed",
+   "problems": "Abstract only."
+  },
+  {
+   "source_id": "Conan2000",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Conan, R., Borgnino, J., Ziad, A., Martin, F. (2000). Analytical solution for the covariance and for the decorrelation time of the angle of arrival of a wave front corrugated by atmospheric turbulence. J. Opt. Soc. Am. A 17(10), 1807-1818. doi:10.1364/JOSAA.17.001807",
+   "facts": "confirmed",
+   "problems": "Abstract only."
+  },
+  {
+   "source_id": "Ziad2000",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Ziad, A., Conan, R., Tokovinin, A., Martin, F., Borgnino, J. (2000). From the grating scale monitor to the generalized seeing monitor. Applied Optics 39(30), 5415-5425. doi:10.1364/AO.39.005415",
+   "facts": "confirmed",
+   "problems": "Abstract only."
+  },
+  {
+   "source_id": "MartinF2000",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Martin, F., Conan, R., Tokovinin, A., Ziad, A., Trinquet, H., Borgnino, J., Agabi, A., Sarazin, M. (2000). Optical parameters relevant for High Angular Resolution at Paranal from GSM instrument and surface layer contribution. A&AS 144, 39-44. doi:10.1051/aas:2000197",
+   "facts": "confirmed",
+   "problems": "Outer-scale values, 12.5% in the first 21 m and the quote match. It also states that the GSM uses 10 cm telescopes."
+  },
+  {
+   "source_id": "Zunino2014",
+   "exists": "yes",
+   "citation_correct": false,
+   "corrected_citation": "Zunino, L., Gulich, D., Funes, G., Ziad, A. (2014). Experimental confirmation of long-memory correlations in star-wander data. Optics Letters 39(13), 3718-3721. doi:10.1364/OL.39.003718 (arXiv:1406.7706)",
+   "facts": "confirmed",
+   "problems": "The venue was given only as an unnamed OSA letter. Fig. 1 read directly: mostly within +-1 arcsec, extremes 2-2.5 arcsec, knee near 20 Hz, narrow lines blamed on vibration. The 10 cm aperture is not stated in this letter."
+  },
+  {
+   "source_id": "vanDam2006",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "van Dam, M. A., Bouchez, A. H., Le Mignant, D., Johansson, E. M., Wizinowich, P. L., et al. (2006). The W. M. Keck Observatory Laser Guide Star Adaptive Optics System: Performance Characterization. PASP 118, 310-318. doi:10.1086/499498",
+   "facts": "confirmed",
+   "problems": "Eq. 15 does lack the wavenumber-squared factor as printed. With it added, HV5/7 gives 29.7 arcsec, as claimed."
+  },
+  {
+   "source_id": "Sinn2022",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Sinn, A., Schwaer, C., Kremsner, P., Schitter, G. (2022). High-bandwidth tip-tilt compensation for small telescope systems. Proc. SPIE 12185, 1218584. doi:10.1117/12.2627831",
+   "facts": "confirmed",
+   "problems": "Read in full; numbers, slopes and quote match."
+  },
+  {
+   "source_id": "Gruneisen2021",
+   "exists": "yes",
+   "citation_correct": false,
+   "corrected_citation": "Gruneisen, M. T., Eickhoff, M. L., Newey, S. C., et al. (2021). Adaptive-Optics-Enabled Quantum Communication: A Technique for Daytime Space-To-Earth Links. Physical Review Applied 16, 014067. doi:10.1103/PhysRevApplied.16.014067 (arXiv:2006.07745)",
+   "facts": "confirmed",
+   "problems": "Published in a journal; only the preprint was cited. Eqs B2-B4 and the zenith maximum match."
+  },
+  {
+   "source_id": "Quatresooz2025",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Quatresooz, F., Oestges, C. (2025). Cn2 Modeling for Free-Space Optical Communications: A Review. IEEE Access 13, 21279-21305. doi:10.1109/ACCESS.2025.3535093",
+   "facts": "partly",
+   "problems": "WRONG transcription of the Greenwood profile. In the paper the exponential multiplies the whole bracket: good seeing [2.2e-13 (h+10)^(-1.3) + 4.3e-17] exp(-h/4000); poor seeing [2.2e-12 (h+10)^(-1.3) + 7e-16] exp(-h/2000). The correct seeing is 0.79 and 2.94 arcsec, not 0.84 and 3.2. The HV5/7, SLC, CLEAR I, Bufton, Abahamid, Dewan and HMNSP99 entries are transcribed correctly, and r0 = 5.0 cm (HV5/7) and 8.9 cm (SLC) reproduce."
+  },
+  {
+   "source_id": "Masciadri1999",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Masciadri, E., Vernin, J., Bougeault, P. (1999). 3D mapping of optical turbulence using an atmospheric numerical model. I. A useful tool for the ground-based astronomy. A&AS 137, 185-202. doi:10.1051/aas:1999474",
+   "facts": "confirmed",
+   "problems": "Eqs 9, 10, 17, 18 and the quote match. The quoted sentence reports what other authors had noticed, not a result of this paper."
+  },
+  {
+   "source_id": "Abahamid2004a",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Abahamid, A., Jabiri, A., Vernin, J., Benkhaldoun, Z., Azouit, M., Agabi, A. (2004). Optical turbulence modeling in the boundary layer and free atmosphere using instrumented meteorological balloons. A&A 416, 1193-1200. doi:10.1051/0004-6361:20031390",
+   "facts": "confirmed",
+   "problems": "Abstract only. The two power-law fits were checked in Quatresooz2025."
+  },
+  {
+   "source_id": "Abahamid2004b",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Abahamid, A., Vernin, J., Benkhaldoun, Z., Jabiri, A., Azouit, M., Agabi, A. (2004). Seeing, outer scale of optical turbulence, and coherence outer scale at different astronomical sites using instruments on meteorological balloons. A&A 422, 1123-1127. doi:10.1051/0004-6361:20040215",
+   "facts": "confirmed",
+   "problems": "Abstract only."
+  },
+  {
+   "source_id": "Basu2015",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Basu, S. (2015). A simple approach for estimating the refractive index structure parameter (Cn2) profile in the atmosphere. Optics Letters 40(17), 4130-4133. doi:10.1364/OL.40.004130",
+   "facts": "confirmed",
+   "problems": "Abstract only."
+  },
+  {
+   "source_id": "Wyngaard1971",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Wyngaard, J. C., Izumi, Y., Collins, S. A. (1971). Behavior of the refractive-index-structure parameter near the ground. J. Opt. Soc. Am. 61(12), 1646-1650. doi:10.1364/JOSA.61.001646",
+   "facts": "confirmed",
+   "problems": "Abstract only."
+  },
+  {
+   "source_id": "Qian2022",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Qian, X., Yao, Y., Zou, L., Wang, H., Li, J. (2022). Optical turbulence in the atmospheric surface layer at the Ali Observatory, Tibet. MNRAS 510(4), 5179-5186. doi:10.1093/mnras/stab3811",
+   "facts": "confirmed",
+   "problems": "Abstract only."
+  },
+  {
+   "source_id": "Azimov2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Azimov, A., Tillayev, Y., Ehgamberdiev, S., Rajabov, Y., Ilyasov, S., Sarazin, M. (2023). Surface Layer Turbulence at the Maidanak Observatory. Atmosphere 14(12), 1779. doi:10.3390/atmos14121779",
+   "facts": "confirmed",
+   "problems": "Table 1 matches. Its caption calls the Cn2 integrals \"average values\", but they agree with the median seeing."
+  },
+  {
+   "source_id": "Zhang2016",
+   "exists": "yes",
+   "citation_correct": false,
+   "corrected_citation": "Zhang, J.-C., Ge, L., Lu, X.-M., Cao, Z.-H., Chen, X., Mao, Y.-N., Jiang, X.-J. (2015). Astronomical Observing Conditions at Xinglong Observatory from 2007 to 2014. PASP 127, 1292-1306. doi:10.1086/684369 (arXiv:1601.08114)",
+   "facts": "confirmed",
+   "problems": "Journal year is 2015 (December issue); 2016 is only the arXiv posting. Table 5 and all other numbers match."
+  },
+  {
+   "source_id": "Liu2015",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Liu, L.-Y., Giordano, C., Yao, Y.-Q., Vernin, J., Chadid, M., Wang, H.-S., Yin, J., Wang, Y.-P. (2015). Optical turbulence characterization at LAMOST site: observations and models. MNRAS 451(3), 3299-3308. doi:10.1093/mnras/stv1165 (arXiv:1505.05436)",
+   "facts": "confirmed",
+   "problems": "Numbers match. Limits not stressed: the DIMM data cover only 18-19 April and 22-26 September 2011, so no winter nights. Table 2 also lists older winter values for the site: 3.9 arcsec image width (1995-2001, includes the telescope and dome) and 1.4 arcsec DIMM (4 nights, December 1994)."
+  },
+  {
+   "source_id": "Xu2021",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Xu, T., Liu, B., Zhang, M., Song, Y., Kang, L., Wang, T., Liu, M., Cai, X., Zhang, H., Zhu, T. (2021). Temperature inversions in China derived from sounding data from 1976 to 2015. Tellus B 73(1), 1898906. doi:10.1080/16000889.2021.1898906",
+   "facts": "confirmed",
+   "problems": "All values match. Left out: another 38% of Beijing winter soundings have a surface and an elevated inversion together, so a surface inversion is present in about 62% of winter soundings, not 24%."
+  },
+  {
+   "source_id": "UWyo54511",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "University of Wyoming, Department of Atmospheric Science. Soundings for station 54511 Beijing: 2013-12-13 12 UTC, 2013-12-14 00 UTC, 2024-03-13 12 UTC, 2024-03-14 00 UTC. https://weather.uwyo.edu/upperair/sounding.shtml",
+   "facts": "confirmed",
+   "problems": "I downloaded all four soundings again; every quoted value matches. Left out: a surface inversion of +1.6 K between 55 and 452 m on 14 December 2013 00 UTC, and +1.6 K in the lowest 44 m on 13 March 2024 12 UTC."
+  },
+  {
+   "source_id": "Taylor2013",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Taylor, M. S., McGraw, J. T., Zimmer, P. C., Pier, J. R. (2013). On the source of astrometric anomalous refraction. AJ 145, 82. doi:10.1088/0004-6256/145/3/82",
+   "facts": "confirmed",
+   "problems": "Read in full. The warnings about eq. 1 (0.489) and the 0.97 arcsec citation are right. My derivation gives 0.8044 for the two-sided, direction-averaged spectrum, so the one-sided value 1.61 is right. Left out: the authors also rule out ordinary turbulent seeing as the cause, because the motion is shared over a degree or more."
+  },
+  {
+   "source_id": "Stone1996",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Stone, R. C., Monet, D. G., Monet, A. K. B., Walker, R. L., Ables, H. D., Bird, A. R., Harris, F. H. (1996). The Flagstaff Astrometric Scanning Transit Telescope (FASTT) and star positions determined in the extragalactic reference frame. AJ 111, 1721-1742. doi:10.1086/117913",
+   "facts": "confirmed",
+   "problems": "Table 7, Fig. 17 and eq. 31 read directly; all match."
+  },
+  {
+   "source_id": "Pier2003",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Pier, J. R., Munn, J. A., Hindsley, R. B., Hennessy, G. S., Kent, S. M., Lupton, R. H., Ivezic, Z. (2003). Astrometric Calibration of the Sloan Digital Sky Survey. AJ 125, 1559-1579. doi:10.1086/346138 (arXiv:astro-ph/0211375)",
+   "facts": "confirmed",
+   "problems": "Matches. The authors assign the effect to the atmosphere \"with some caution\" and say wind-induced telescope motion remains possible."
+  },
+  {
+   "source_id": "Hirt2006",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Hirt, C. (2006). Monitoring and analysis of anomalous refraction using a digital zenith camera system. A&A 459, 283-290. doi:10.1051/0004-6361:20065485",
+   "facts": "confirmed",
+   "problems": "Abstract only."
+  },
+  {
+   "source_id": "Guseva1995",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Guseva, I. S. (1995). The Atmospheric Limitation on the Precision of Ground-Based Astrometry. IAU Symposium 166, 371. doi:10.1017/S0074180900228544",
+   "facts": "confirmed",
+   "problems": "One-page abstract read in full. She attributes the waves to the middle and upper atmosphere, which conflicts with Taylor2013 (source below 60 m). The 2-5 arcsec at low altitude is the finder's inference, correctly labelled."
+  },
+  {
+   "source_id": "Young2004",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Young, A. T. (2004). Sunset Science. IV. Low-Altitude Refraction. AJ 127, 3622-3637. doi:10.1086/420806",
+   "facts": "confirmed",
+   "problems": "Read in full. The statement holds for horizontally layered air only, as the finder says; it does not exclude tilted or wavy layers."
+  },
+  {
+   "source_id": "YoungBibliography",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Young, A. T. Annotated bibliography of atmospheric refraction, mirages, green flashes, atmospheric refraction, etc. San Diego State University. https://aty.sdsu.edu/bibliog/bibliog.html",
+   "facts": "confirmed",
+   "problems": "All three annotations match. Left out: Young adds that Biot (1836) called Delambre's values at zenith distance 75 deg impossible, although Brinkley (1815) saw similar irregularities. Treat the 6-7 arcsec at 15 deg altitude as disputed."
+  },
+  {
+   "source_id": "SchaeferLiller1990",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Schaefer, B. E., Liller, W. (1990). Refraction near the horizon. PASP 102, 796-805. doi:10.1086/132705",
+   "facts": "confirmed",
+   "problems": "Matches."
+  },
+  {
+   "source_id": "Vasilenko1974",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Vasilenko, N. A. (1974). Determination of astronomical refraction near the horizon in different seasons of the year. Astrometrics and Astrophysics No. 17, NASA-TT-F-15768. https://ntrs.nasa.gov/citations/19750013098",
+   "facts": "confirmed",
+   "problems": "NASA record and abstract only; no document file is offered there."
+  },
+  {
+   "source_id": "Blumen2001",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Blumen, W., Banta, R., Burns, S. P., Fritts, D. C., Newsom, R., Poulos, G. S., Sun, J. (2001). Turbulence statistics of a Kelvin-Helmholtz billow event observed in the night-time boundary layer during the Cooperative Atmosphere-Surface Exchange Study field program. Dyn. Atmos. Oceans 34, 189-204. doi:10.1016/S0377-0265(01)00067-7",
+   "facts": "confirmed",
+   "problems": "Matches, including the 56 m height. A free full text exists: https://www2.mmm.ucar.edu/people/burns/files/dynatmos01v34_blumen_cases_kh.pdf. My independent ray trace reproduces the ripple estimates listed under this source (0.4-2.9 arcsec at 30-60 deg elevation, up to 9.7 arcsec along the wave at 10 deg; the 12.5 arcsec sideways case I only re-ran with the finder's script)."
+  },
+  {
+   "source_id": "NewsomBanta2003",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Newsom, R. K., Banta, R. M. (2003). Shear-Flow Instability in the Stable Nocturnal Boundary Layer as Observed by Doppler Lidar during CASES-99. J. Atmos. Sci. 60(1), 16-33. doi:10.1175/1520-0469(2003)060<0016:SFIITS>2.0.CO;2",
+   "facts": "confirmed",
+   "problems": "Matches. The 320 m is the wavelength seen in the lidar scan plane, so the true wavelength may be shorter."
+  },
+  {
+   "source_id": "Mayor2017",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Mayor, S. D. (2017). Observations of microscale internal gravity waves in very stable atmospheric boundary layers over an orchard canopy. Agric. For. Meteorol. 244-245, 136-150. doi:10.1016/j.agrformet.2017.05.014",
+   "facts": "confirmed",
+   "problems": "Table 1 read in full; all ranges match."
+  },
+  {
+   "source_id": "Lehn1994",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Lehn, W. H., Silvester, W. K., Fraser, D. M. (1994). Mirages with atmospheric gravity waves. Applied Optics 33(21), 4639-4643. doi:10.1364/AO.33.004639",
+   "facts": "confirmed",
+   "problems": "Abstract read at the publisher; the wave numbers (4530 m, 26 min, 2-14 arcmin) were checked in the finder's saved scan."
+  },
+  {
+   "source_id": "Hirt2010",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Hirt, C., Guillaume, S., Wisbar, A., Buerki, B., Sternberg, H. (2010). Monitoring of the refraction coefficient in the lower atmosphere using a controlled setup of simultaneous reciprocal vertical angle measurements. J. Geophys. Res. 115, D21102. doi:10.1029/2010JD014067",
+   "facts": "confirmed",
+   "problems": "Abstract only."
+  },
+  {
+   "source_id": "Muschinski2010",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Muschinski, A., Hu, K., Root, L. M., Tichkule, S., Wijesundara, S. N. (2010). Angle-of-arrival fluctuations of light propagating through the intermittent nocturnal atmospheric surface layer. AGU Fall Meeting 2010, abstract H21J-06.",
+   "facts": "partly",
+   "problems": "Confirmed: existence, authors, site (Boulder Atmospheric Observatory), night of 15/16 June 2010, and intermittent turbulence and gravity waves. Not verified: the 14-inch telescope, LED sources, 182 m path and 1.7 m height, because the abstract page no longer loads for me. A closely related refereed paper is in the extra sources."
+  },
+  {
+   "source_id": "Crane1976",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Crane, R. K. (1976). Low elevation angle measurement limitations imposed by the troposphere: an analysis of scintillation observations made at Haystack and Millstone. MIT Lincoln Laboratory Technical Report 518.",
+   "facts": "confirmed",
+   "problems": "Abstract matches. Radio only, as stated."
+  },
+  {
+   "source_id": "DownesAltenhoff1990",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Downes, D., Altenhoff, W. J. (1990). Anomalous refraction at radio wavelengths. In: Radio Astronomical Seeing (URSI/IAU Symposium), p. 31. ADS 1990ursi.symp...31D",
+   "facts": "confirmed",
+   "problems": "The finder had only a search summary; I read the abstract in an archived ADS copy and it says the same. Water vapour is the cause, so it does not carry over to visible light."
+  },
+  {
+   "source_id": "Lambeck1968",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Lambeck, K. (1968). Effect of random atmospheric refraction on optical satellite observations. Smithsonian Astrophysical Observatory Special Report 269.",
+   "facts": "confirmed",
+   "problems": "Tables 1-3, the empirical law and the satellite-trail numbers were read as page images; all match."
+  },
+  {
+   "source_id": "Schmid1974",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Schmid, H. H. (1974). Three-Dimensional Triangulation with Satellites. NOAA Professional Paper 7.",
+   "facts": "confirmed",
+   "problems": "2.86 and 2.58 um, 1.31 and 1.18 arcsec, exposure ranges, camera data and quote match."
+  },
+  {
+   "source_id": "Pearlman1974",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Pearlman, M. R., Bufton, J. L., Hogan, D., Kurtenbach, D., Goodwin, K. (1974). SAO/NASA joint investigation of astronomical viewing quality at Mt. Hopkins Observatory: 1969-1971. SAO Special Report 357.",
+   "facts": "confirmed",
+   "problems": "Table 1, the 0.52 exponent and the frequency statement match. Clear, calm nights only, as noted."
+  },
+  {
+   "source_id": "MeyerArendt1965",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Meyer-Arendt, J. R., Emmanuel, C. B. (1965). Optical scintillation; a survey of the literature. NBS Technical Note 225.",
+   "facts": "confirmed",
+   "problems": "Both statements (pages 29 and 32) read directly. They do contradict each other, and no measurement is cited for the 20 arcsec value, so the outlier label is justified."
+  },
+  {
+   "source_id": "Tian2016",
+   "exists": "yes",
+   "citation_correct": false,
+   "corrected_citation": "Tian, J. F., Deng, L. C., Zhang, X. B., Lu, X. M., Sun, J. J., et al. (2016). Optical Observing Conditions at Delingha Station. PASP 128, 105003. doi:10.1088/1538-3873/128/968/105003 (arXiv:1602.00838)",
+   "facts": "confirmed",
+   "problems": "Published in a journal; only the preprint was cited. The paper asserts the jitter explanation without testing it, and does not say the two monitors ran at the same time."
+  },
+  {
+   "source_id": "Nir2018",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Nir, G., Zackay, B., Ofek, E. O. (2018). Optimal and Efficient Streak Detection in Astronomical Images. AJ 156, 229. doi:10.3847/1538-3881/aaddff (arXiv:1806.04204)",
+   "facts": "confirmed",
+   "problems": "Matches. The cause is asserted (\"likely\"), not tested: a time scale of about 10 ms is assumed and found consistent with the speed."
+  },
+  {
+   "source_id": "TrailSeer2026",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "von Schubert, B. (2026). TrailSeer: atmospheric turbulence from satellite streaks (repository README, December 2026). https://github.com/Benedict-vs/trailseer",
+   "facts": "confirmed",
+   "problems": "Matches; unrefereed and one month old. The README gives 5-50 Hz as the band of the signal-to-noise comparison, not clearly as the band of the 0.26 arcsec. It adds that no frozen-flow model tried reproduces all the statistics at once."
+  },
+  {
+   "source_id": "Zacharias1996",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Zacharias, N. (1996). Measuring the Atmospheric Influence on Differential Astrometry: A Simple Method Applied to Wide Field CCD Frames. PASP 108, 1135-1138. doi:10.1086/133847 (arXiv:astro-ph/9609143)",
+   "facts": "confirmed",
+   "problems": "Matches."
+  },
+  {
+   "source_id": "Wu2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Wu, X.-Q., Yang, Q.-K., Huang, H.-H., Qing, C., Hu, X.-D., Wang, Y.-J. (2023). Study of Cn2 profile model by atmospheric optical turbulence model (in Chinese). Acta Physica Sinica 72(6), 069201. doi:10.7498/aps.72.20221985",
+   "facts": "confirmed",
+   "problems": "Abstract read at the publisher; the CLEAR I mismatch, the quote and the Xinglong reference were read in the finder's saved PDF. I also find a mismatch: the listed CLEAR I coefficients integrate to r0 = 11.1 cm and 8.5 microrad, not 5.8 cm and 6.7 microrad."
+  },
+  {
+   "source_id": "Harlan1965",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Harlan, E. A., Walker, M. F. (1965). A Star-Trail Telescope for Astronomical Site-Testing. PASP 77, 246. doi:10.1086/128210",
+   "facts": "confirmed",
+   "problems": "Page 250 read as an image: trail widths slightly over 1, about 2 and 3.5 arcsec. The quote matches."
+  },
+  {
+   "source_id": "Walker1970",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Walker, M. F. (1970). The California Site Survey. PASP 82, 672-698. doi:10.1086/128945",
+   "facts": "confirmed",
+   "problems": "Quote and method match. On weighted frames, used at the other sites, the limit was about 40 miles/hour."
+  },
+  {
+   "source_id": "Shang2020",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Shang, Z. (2020). Astronomy from Dome A in Antarctica. Research in Astronomy and Astrophysics 20(10), 168. doi:10.1088/1674-4527/20/10/168 (arXiv:2010.04972)",
+   "facts": "confirmed",
+   "problems": "The passage and the quote match."
+  },
+  {
+   "source_id": "Ma2016",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Ma, B., Shang, Z., Hu, Y., Hu, K., Pei, C., Yuan, X. (2016). Atmospheric seeing measurement from bright star trails with frame transfer CCDs. Proc. SPIE 9906, 99060A. doi:10.1117/12.2231928",
+   "facts": "confirmed",
+   "problems": "The finder had only a search summary; I read the abstract. It adds: the trail is a series of about 1 ms exposures, the results are preliminary, and the telescope was being tested in China."
+  },
+  {
+   "source_id": "Augusto2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Augusto, P., Andrade, I., Lagani, P., Conaci, A. (2023). New pixel-level low-cost Polar Star tracking technique and device for the instantaneous evaluation of atmospheric turbulence (seeing). Research Square preprint. doi:10.21203/rs.3.rs-3759585/v1",
+   "facts": "confirmed",
+   "problems": "Abstract only; not peer reviewed."
+  },
+  {
+   "source_id": "Onken2024",
+   "exists": "yes",
+   "citation_correct": false,
+   "corrected_citation": "Onken, C. A., Wolf, C., Bessell, M. S., Chang, S.-W., Luvaul, L. C., Tonry, J. L., White, M. C., Da Costa, G. S. (2024). SkyMapper Southern Survey: Data release 4. PASA 41, e061. doi:10.1017/pasa.2024.53 (arXiv:2402.02015)",
+   "facts": "confirmed",
+   "problems": "Published in a journal; only the preprint was cited. The 8 arcsec seeing came from the primary mirror, while the ripple in the trails is assigned to the secondary mirror. I repeated the measurement on Figure 4: 0.58 arcsec rms and a main wavelength of 28.8 arcsec, in agreement."
+  },
+  {
+   "source_id": "Krantz2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Krantz, H., Pearce, E. C., Block, A. (2023). The Steward Observatory LEO Satellite Photometric Survey. PASP 135, 095003. doi:10.1088/1538-3873/acf40c",
+   "facts": "confirmed",
+   "problems": "Matches. No amplitude or frequency is given."
+  },
+  {
+   "source_id": "Stoppa2024",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Stoppa, F., Groot, P. J., Stuik, R., Vreeswijk, P., Bloemen, S., Pieterse, D. L. A., Woudt, P. A. (2024). Automated detection of satellite trails in ground-based observations using U-Net and Hough transform. A&A 692, A199. doi:10.1051/0004-6361/202451663 (arXiv:2407.19461)",
+   "facts": "confirmed",
+   "problems": "Matches. Vibration is not mentioned in the paper."
+  },
+  {
+   "source_id": "Rachith2026",
+   "exists": "yes",
+   "citation_correct": false,
+   "corrected_citation": "Rachith, E., Hellmich, S., Fiszbin, V., Irureta-Goyena, B. Y., Price, A., Kneib, J.-P. (2026). Streak detection in the VST/OmegaCAM archive using deep learning. A&A 712, A39. doi:10.1051/0004-6361/202658947 (arXiv:2606.30286)",
+   "facts": "confirmed",
+   "problems": "Now published (August 2026). The amplitude and the 78 ms period are assumptions, exactly as the finder says; vibration is never mentioned. This is weak support for the atmosphere: the cause is stated, not shown."
+  },
+  {
+   "source_id": "Hellmich2025",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Hellmich, S., Rachith, E., Kneib, J.-P. (2025). Detecting Space Objects in the ESO VST Astronomical Data Archive and Extracting their Astrometry and Photometry. 11th EUCASS, paper 538. doi:10.13009/EUCASS2025-538",
+   "facts": "confirmed",
+   "problems": "Matches. The DOI record carries a different title (Detecting and Characterizing Space Objects in the ESO VST astronomical Data Archive)."
+  },
+  {
+   "source_id": "Lage2024",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Lage, C. S. (2024). TMA tracking jitter and settling time analysis. Rubin Observatory technote SITCOMTN-112 (draft, 19 May 2024). https://sitcomtn-112.lsst.io/",
+   "facts": "confirmed",
+   "problems": "0.22, 0.16 and 0.06 arcsec and the frame times match. One trail only, and the seeing of that exposure is not given, just the typical range."
+  },
+  {
+   "source_id": "Lage2022",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Lage, C. S. (2022). AuxTel mount jitter studies with data from accelerometers and anemometer. Rubin Observatory technote SITCOMTN-051 (6 October 2022). https://sitcomtn-051.lsst.io/",
+   "facts": "confirmed",
+   "problems": "Matches."
+  },
+  {
+   "source_id": "RubinDP1",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Vera C. Rubin Observatory Team (2026). The Vera C. Rubin Observatory Data Preview 1. arXiv:2603.23786. doi:10.71929/rubin/2570536",
+   "facts": "confirmed",
+   "problems": "0.004 arcsec matches. My text search also finds nothing on wavy trails."
+  },
+  {
+   "source_id": "Tokovinin2026",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Tokovinin, A. (2026). Study of Vibrations at SOAR. arXiv:2608.25045.",
+   "facts": "partly",
+   "problems": "50 Hz, 20-30 mas, 0.5-2.5 Hz, 0.27 arcsec and the resonances match. WRONG cause for the 2 arcsec worst case: the paper traces that azimuth jitter (26-27 February 2024) to a wrongly connected motor tachometer, not to encoder errors. Useful and left out: the 14.4 Hz resonance dies away with an e-folding time of 6-10 s."
+  },
+  {
+   "source_id": "Morgan2012",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Morgan, J. S., Kaiser, N., Moreau, V., Anderson, D., Burgett, W. (2012). Design differences between the Pan-STARRS PS1 and PS2 telescopes. Proc. SPIE 8444, 84440H. doi:10.1117/12.926646 (arXiv:1207.2513)",
+   "facts": "confirmed",
+   "problems": "Matches."
+  },
+  {
+   "source_id": "Arranz2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Arranz, F., Abad, J., Ramos, P., Bielsa, S., Yanes-Diaz, A., Palacios-Navarro, G. (2023). On Identifying Natural Frequencies in the JAST80 Telescope and Validation With a Simplified 3-D Model. IEEE Trans. Instrum. Meas. 72, 1-13. doi:10.1109/TIM.2023.3246530",
+   "facts": "confirmed",
+   "problems": "Mode frequencies match. The quoted 7 Hz sentence is the authors' summary of an earlier study (their ref. 11), not a result of this one. They also report that normal right-ascension moves do not excite these modes."
+  },
+  {
+   "source_id": "DFM",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "DFM Engineering (undated; PDF created March 2012). Satellite Tracking Telescopes. https://www.dfmengineering.com/news/satellitetrackingtelescopes.pdf",
+   "facts": "confirmed",
+   "problems": "Matches; a manufacturer's rule of thumb without data."
+  },
+  {
+   "source_id": "Tyson2020",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Tyson, J. A., Ivezic, Z., Bradshaw, A., Rawls, M. L., Xin, B., et al. (2020). Mitigation of LEO Satellite Brightness and Trail Effects on the Rubin Observatory LSST. AJ 160, 226. doi:10.3847/1538-3881/abba3e",
+   "facts": "confirmed",
+   "problems": "Eq. 1, 2.6 and 0.7 arcsec match. The text says about 3 m, but the five sizes in Table 2 run from 2.3 to 5.6 m (mean 3.9 m)."
+  },
+  {
+   "source_id": "Bektesevic2018",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Bektesevic, D., Vinkovic, D., Rasmussen, A., Ivezic, Z. (2018). Linear feature detection algorithm for astronomical surveys - II. Defocusing effects on meteor tracks. MNRAS 474(4), 4837-4854. doi:10.1093/mnras/stx3085 (arXiv:1707.07223)",
+   "facts": "confirmed",
+   "problems": "4.63 and 15.84 arcsec and the quote match (read in the preprint). The 0.1-0.2 arcsec for a 7 cm lens is right: 0.07 m / 100 km = 0.14 arcsec."
+  },
+  {
+   "source_id": "Mallama2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Mallama, A., Cole, R. E., Harrington, S., Hornig, A., Respler, J., Worley, A., Lee, R. (2023). Starlink Generation 2 Mini Satellites: Photometric Characterization. arXiv:2306.06657.",
+   "facts": "confirmed",
+   "problems": "Matches."
+  },
+  {
+   "source_id": "Ralph2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Ralph, E. (2023, 26 February). SpaceX unveils next-gen Starlink V2 Mini satellites ahead of Monday launch. Teslarati.",
+   "facts": "confirmed",
+   "problems": "Quote matches. News report of company figures."
+  },
+  {
+   "source_id": "Shao2014",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Shao, M., Nemati, B., Zhai, C., Turyshev, S. G., Sandhu, J., Hallinan, G., Harding, L. K. (2014). Finding Very Small Near-Earth Asteroids using Synthetic Tracking. ApJ 782, 1. doi:10.1088/0004-637X/782/1/1 (arXiv:1309.3248)",
+   "facts": "confirmed",
+   "problems": "Matches (read in the preprint). The 80 mas is an average over 1 min of data, not a wobble amplitude along the streak."
+  },
+  {
+   "source_id": "Dugan2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Dugan, O. M. (2023). Methods and apparatus for removing satellite trails from images and/or fitting trail wobble. US Patent 11,756,304 B2 (12 September 2023).",
+   "facts": "confirmed",
+   "problems": "Matches. My search of the text finds no use of seeing, turbulence or vibration."
+  },
+  {
+   "source_id": "Lodriguss2017",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Lodriguss, J. (2017, 17 July). Mirror Slap and Shutter Shock. AstroPix. https://www.astropix.com/wp/mirror-slap-and-shutter-shock/",
+   "facts": "confirmed",
+   "problems": "I measured the published image independently: 9.5 Hz, 5.2 arcsec amplitude, 0.27 s decay, then 0.56 arcsec rms, in agreement. Star elongation lies along the zig-zag direction, as the author says. The late wander is called seeing by the author; that is not proven."
+  },
+  {
+   "source_id": "BAA2017",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Ward, B., James, N., Leadbeater, R., et al. (2017, December). The curious case of the corkscrew meteors. British Astronomical Association forum.",
+   "facts": "confirmed",
+   "problems": "Matches. Left out, and it favours camera motion: Ward says night 1 was too windy to use the cameras, the peak night still had short gusty spells, and he ends by accepting that \"this could all be a mechanical resonance\"."
+  },
+  {
+   "source_id": "VorderBruegge2005",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Vorder Bruegge, R. W., Goldie, P. (2005). Analysis of an Image Anomaly in the Space Shuttle Columbia Accident, Part 2: Determining the Source. American Academy of Forensic Sciences annual meeting 2005, General Section, abstract D31.",
+   "facts": "partly",
+   "problems": "Camera, tripod, 8 s, gusts, 70 km, sinusoidal pattern and quote match. \"One of five frames\" is not in this abstract, which says only \"one of these photos\". Neither frequency nor amplitude is given, so it cannot be compared numerically with the project images."
+  },
+  {
+   "source_id": "CAIB2003",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "STS-107 Image Analysis Team (2003, 30 June). STS-107 Image Analysis Team Final Report, NSTS-37384, section 6.4.3. In: Columbia Accident Investigation Board Report, Vol. III (October 2003), Appendix E.2.",
+   "facts": "confirmed",
+   "problems": "Quote matches. It refers the image to a separate upper-atmosphere team as well."
+  },
+  {
+   "source_id": "Wade2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "t_wade and others (2023, October). The Very Zigzaggy Meteor. DPReview forum. https://www.dpreview.com/forums/threads/the-very-zigzaggy-meteor.4732852/page-2",
+   "facts": "confirmed",
+   "problems": "The quote is on page 2 of the thread. He names two causes: a slightly loose ball head and a quick-release plate not tightened enough."
+  },
+  {
+   "source_id": "MetList2010",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Matson, R. D., Paulson, M., Warner, E. (2010, 2-3 June). A Twisted Meteor Trail Over Tenerife: camera bump. Meteorite-list e-mail archive.",
+   "facts": "confirmed",
+   "problems": "All three positions match. Matson also notes the meteor was low in the sky and at least 300 km away."
+  },
+  {
+   "source_id": "APOD2010",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Nemiroff, R., Bonnell, J.; image J. Rendtel (2010, 2 June). A Twisted Meteor Trail Over Tenerife. Astronomy Picture of the Day.",
+   "facts": "confirmed",
+   "problems": "Quote matches. The old address now redirects to science.nasa.gov."
+  },
+  {
+   "source_id": "Asterisk2010",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Starship Asterisk forum (2010, June). APOD: A Twisted Meteor Trail Over Tenerife (2010 Jun 02), discussion, topic 19638.",
+   "facts": "could_not_check",
+   "problems": "I could read only the first page of the thread (an archived copy from September 2010). It has posts blaming a jarred camera and a \"dampening vibration\", with blur marks beside the stars. The cited later page, with the 10 Hz resonance, mirror lock-up and lens-cap advice, was not opened: the site refuses automated access and my attempt to load further archived pages was blocked."
+  },
+  {
+   "source_id": "Slashdot2005",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Slashdot (2005, 7 January). The Corkscrew Meteor (story on J. Westlake's photograph of 1 January 1986).",
+   "facts": "partly",
+   "problems": "Story, 8-inch telescope and 25 twists confirmed; the two-minute exposure is confirmed by the original SPACE.com article, which the finder reported as not found (see extra sources). The quoted reader comment about random seeing could not be opened."
+  },
+  {
+   "source_id": "CN904160",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "t-ara-fan, freestar8n and others (2023-2024). What makes a spiral meteor? Cloudy Nights forum, topic 904160.",
+   "facts": "partly",
+   "problems": "The quote (freestar8n, 21 January 2024) is confirmed. The 105 mm lens and 16 pixel width were not seen; the site refused access to the rest. The conversion to 2.1 arcmin is right if those inputs are."
+  },
+  {
+   "source_id": "CN614085",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Mike_kelly, fmeschia and others (2018, April). UFO's on my first time photographing? Cloudy Nights forum, topic 614085.",
+   "facts": "partly",
+   "problems": "Quote and argument confirmed. Camera model, 300 mm lens and fixed tripod were not seen. The photographer himself doubted the vibration explanation in the thread."
+  },
+  {
+   "source_id": "CN773952",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Invator, Bjagastro, freestar8n and others (2021, June). Wobble in satellite trail. Cloudy Nights forum, topic 773952.",
+   "facts": "partly",
+   "problems": "Confirmed in an archived copy: wavy trails on CGEMII and CEM70 mounts, stars stretched along the oscillation, stepper-driver explanation. Not found there: the 160-220 Hz estimate, its quote, and the 5-20 s and 80 Hz statements; they may be in later posts, and the live site refused access. Treat the 160-220 Hz entry as unverified."
+  },
+  {
+   "source_id": "CN900860",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Covington, M., and others (2023, November). Fan vibration? Cloudy Nights forum, topic 900860.",
+   "facts": "confirmed",
+   "problems": "Both users' statements and the 100 and 700 Hz peaks match. The best on/off evidence in the set, but two amateur reports only."
+  },
+  {
+   "source_id": "CN765657",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "freestar8n and others (2021, April). Another ASI fan vibration and replacement thread. Cloudy Nights forum, topic 765657.",
+   "facts": "partly",
+   "problems": "83 Hz, +-0.25 arcsec and right-ascension direction confirmed. The quoted sentence, the 300 frames/s and the cooler-off test were not seen."
+  },
+  {
+   "source_id": "AstroBin2023",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Carande, R., and others. Comet shaped stars / stars with tails. AstroBin forum, post 150546.",
+   "facts": "partly",
+   "problems": "The quote is confirmed only through a search index; the site refused access. The 1960 mm versus 650 mm comparison was not seen."
+  },
+  {
+   "source_id": "INDI2021",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Glen and others (2021, July). Who knows, what is this oscillating line/satellite trail? INDI forum.",
+   "facts": "confirmed",
+   "problems": "Numbers and quote match, but the direction should be \"mixed\": the poster also argues against his mount, because a second trail in the frame is straight and most stars do not look double. About 200 cycles in under 300 s only gives a period below 1.5 s."
+  },
+  {
+   "source_id": "Sposetti1999",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Sposetti, S. (1999, 24 September). Cosmos1275r.jpg. AIDA image archive (image of 16 August 1999).",
+   "facts": "confirmed",
+   "problems": "My own measurement of the image gives 46.0 cycles and 0.90 arcsec amplitude, in agreement. The frequency rests on \"roughly 1 second\"."
+  },
+  {
+   "source_id": "SeeSat1999",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Tobias, L., Thomson, A., Tilgner, B. (1999, September). RE: Sat track photo. SeeSat-L mailing list.",
+   "facts": "confirmed",
+   "problems": "Quote matches. Left out: Tobias suggests that the way the CCD is read out might cause the pattern, and calls it a zigzag rather than a smooth sine. That is a detector explanation (H5)."
+  },
+  {
+   "source_id": "LowellSquiggle",
+   "exists": "could_not_check",
+   "citation_correct": false,
+   "corrected_citation": "None that can be verified: the page (Lowell Observatory staff area, K. von Braun, squiggle.html) is no longer online.",
+   "facts": "could_not_check",
+   "problems": "The page and its parent folders return 404. Do not use it as evidence."
+  },
+  {
+   "source_id": "QHY268",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "QHYCCD (undated). QHY268M Pro product page. https://www.qhyccd.com/scientific-camera-qhy268m-pro/",
+   "facts": "confirmed",
+   "problems": "Quote matches. It comes from the paragraph that promotes water cooling, so it is a sales argument. No numbers are given."
+  },
+  {
+   "source_id": "diCicco2012",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "di Cicco, D. (about 2012). Two German Equatorials from iOptron (test report). Sky & Telescope.",
+   "facts": "confirmed",
+   "problems": "Matches: 4-inch refractor, almost 4 s, more than 50% shorter with pads. The date is inferred."
+  },
+  {
+   "source_id": "Kasson2014a",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Kasson, J. (2014, 25 January). D800E shutter & mirror slap testing with an oscilloscope. The Last Word.",
+   "facts": "confirmed",
+   "problems": "Matches. The angles converted by the finder are right (1 pixel = 7.46 arcsec at 135 mm)."
+  },
+  {
+   "source_id": "Kasson2014b",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Kasson, J. (2014, January). D800E shutter & mirror slap testing with an oscilloscope, part 2. The Last Word.",
+   "facts": "confirmed",
+   "problems": "Matches."
+  },
+  {
+   "source_id": "Kasson2013a",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Kasson, J. (2013, 23 November). Sharpness testing, part 17. The Last Word.",
+   "facts": "confirmed",
+   "problems": "Matches."
+  },
+  {
+   "source_id": "Kasson2013b",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Kasson, J. (2013, 24 November). Sharpness testing, part 18. The Last Word.",
+   "facts": "confirmed",
+   "problems": "11 pixels and the 2-3 s time constant match."
+  },
+  {
+   "source_id": "Kasson2013c",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Kasson, J. (2013, 24 November). Sharpness testing, part 19. The Last Word.",
+   "facts": "confirmed",
+   "problems": "Matches."
+  },
+  {
+   "source_id": "Kasson2013d",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Kasson, J. (2013, 19 November). Sharpness testing, part 11. The Last Word.",
+   "facts": "confirmed",
+   "problems": "Matches. Left out: the camera sat on a StackShot focusing rail on top of the ball head, so the set-up was probably less stiff than a camera mounted directly."
+  },
+  {
+   "source_id": "Nishi2017",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Nishi, K., Matsuda, Y. (2017). Camera vibration measurement using blinking light-emitting diode array. Optics Express 25(2), 1084-1105. doi:10.1364/OE.25.001084",
+   "facts": "confirmed",
+   "problems": "20, 18, 25 and 26 Hz, 200 and 210 mm, 3 kg tripod at 1.5 m, 0.5 s and the electronic-shutter result match."
+  },
+  {
+   "source_id": "Dietz2020",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Dietz, H., Davis, W., Eberhart, P. (2020). Characterization of camera shake. Electronic Imaging 32(7), 228-1 to 228-7. doi:10.2352/ISSN.2470-1173.2020.7.ISS-228",
+   "facts": "partly",
+   "problems": "Quote and scope confirmed in the abstract. I could not open the full text, so \"no tripod amplitudes\" is unchecked."
+  },
+  {
+   "source_id": "Sanyal2015",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Sanyal, R. (2015). In Fine Detail: Canon EOS 5DS / 5DS R In-Depth Review, page 9. DPReview.",
+   "facts": "confirmed",
+   "problems": "Matches. The 1/4 s comes from image sharpness, not from a measured motion."
+  },
+  {
+   "source_id": "Buil5D",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Buil, C. (undated). Test Canon EOS 5D, section 16: Bouge d'obturation. https://buil.astrosurf.com/5d/test2.htm",
+   "facts": "confirmed",
+   "problems": "Matches. The optics were a 400 mm lens with a 2x extender. He adds that the effect also shows on a good photo tripod with lenses longer than 300 mm."
+  },
+  {
+   "source_id": "Morofuji2001",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Morofuji, T., Fujiwara, A. (Canon) (2001). Image-shake correcting device for detecting vibration frequency and for changing vibration characteristics. US Patent 6,208,377 B1 (27 March 2001).",
+   "facts": "confirmed",
+   "problems": "Quote matches. It is in the description of an embodiment, not the background section."
+  },
+  {
+   "source_id": "Canon6Dmanual",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Canon (2012). EOS 6D Instruction Manual, p. 165, Mirror Lockup.",
+   "facts": "confirmed",
+   "problems": "Quote and page match."
+  },
+  {
+   "source_id": "LMscope2013",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Micro Tech Lab (2013, June). Testing report: Canon EOS 6D. lmscope.com",
+   "facts": "confirmed",
+   "problems": "Quote matches. A maker of microscope adapters; no measurement. The EOS-1D X remark was not checked."
+  },
+  {
+   "source_id": "Canon2013",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Canon (2013, 11 October). Approx. 12fps While Tracking AF/AE. The EOS-1D X Steps into the Frontier of Imagery, Part 1. Canon SNAPSHOT.",
+   "facts": "confirmed",
+   "problems": "Quote matches. Marketing text, no numbers."
+  },
+  {
+   "source_id": "Traumflieger2016",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Traumflieger.de (2016, 18 February). Der ultimative Stativ-Test, parts 1-3.",
+   "facts": "confirmed",
+   "problems": "My count of the tables agrees: median 2.0 s with the centre column down (98 values, most between 0.7 and 5 s). Left out: with the column fully raised the median is 3.1 s and values reach 15 s."
+  },
+  {
+   "source_id": "Berryrieser2018a",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Berryrieser, D. (2018, 18 January). Measuring the Stiffness and Damping of a Tripod. The Center Column.",
+   "facts": "confirmed",
+   "problems": "Matches; stiffness and damping follow from 8.39 Hz, 2.04 s and 0.234 kg m2."
+  },
+  {
+   "source_id": "Berryrieser2018b",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Berryrieser, D. (2018, 22 October). Calculating the Stiffness of a Complete Tripod + Head. The Center Column.",
+   "facts": "confirmed",
+   "problems": "Table read in full; all ranges match. The wind estimate built on it uses only the stiffest head for the aluminium tripod (384 Nm/rad). With the weakest head measured (154 Nm/rad) the same wind gives 27-67 arcsec on average and 188 arcsec at peak, not 11-27 and 75."
+  },
+  {
+   "source_id": "Berryrieser2018c",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Berryrieser, D. (2018). MT055XPRO3 Test Results. The Center Column.",
+   "facts": "confirmed",
+   "problems": "Matches. The page adds that damping is weaker at small amplitudes, so vibration fades more slowly at the end."
+  },
+  {
+   "source_id": "Berryrieser2019a",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Berryrieser, D. (2019, 19 October). Camera + Lens Moment of Inertia. The Center Column.",
+   "facts": "confirmed",
+   "problems": "Table read as an image; values match. The quoted input ranges (150-1300 Nm/rad, 0.0045-0.039 kg m2) allow 10-85 Hz and decay times of 0.03-0.5 s, wider than the 14-50 Hz and 0.1-0.5 s given as estimates for the project cameras."
+  },
+  {
+   "source_id": "Berryrieser2019b",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Berryrieser, D. (2019, 19 August). Tripod Moment of Inertia. The Center Column.",
+   "facts": "confirmed",
+   "problems": "Table read as an image; 11 tripods, 0.0030-0.0325 kg m2."
+  },
+  {
+   "source_id": "Berryrieser2019c",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Berryrieser, D. (2019, 11 May). Wind Induced Torque on Fuji GFX System. The Center Column.",
+   "facts": "confirmed",
+   "problems": "Wind, 2, 5 and 14 N cm and 15 N cm mean match; the 30 N cm peak was not seen."
+  },
+  {
+   "source_id": "Berryrieser2019d",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Berryrieser, D. (2019, 5 July). Lab Test on Wind Induced Torque. The Center Column.",
+   "facts": "confirmed",
+   "problems": "Matches. The values are averages of the maxima. The 10 Hz vortex figure is his own estimate, not a measurement."
+  },
+  {
+   "source_id": "DPReviewVR2020",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "JaXImagea, nighthiker, Ferguson and others (2020, October). MIRROR SLAP? DPReview forum.",
+   "facts": "confirmed",
+   "problems": "Read in an archived copy. One user adds that stabilisation timed out during long exposures and then made one big jump."
+  },
+  {
+   "source_id": "Clark2016",
+   "exists": "yes",
+   "citation_correct": true,
+   "corrected_citation": "Clark, R. N. (2016). A Spiral Meteor Spears the Heart. ClarkVision (APOD, 5 September 2016).",
+   "facts": "confirmed",
+   "problems": "Matches. The page shows the image at 10.8 arcsec per pixel."
+  }
+ ],
+ "extra_sources": [
+  "Tichkule, S., Muschinski, A. (2014). Effects of wind-driven telescope vibrations on measurements of turbulent angle-of-arrival fluctuations. Applied Optics 53(21), 4651-4660. https://doi.org/10.1364/AO.53.004651 - Abstract read. Two small telescopes were deliberately exposed to wind on a 174 m path: vibration shows up as several resonance peaks in the image-motion spectrum, at frequencies that do not depend on wind speed, and the main mode's variance grows with the fourth power of wind speed. Directly useful for telling H1 from H2, and it corrects the F4 remark that nobody separates the two by spectrum.",
+  "Fukao, S., Luce, H., Mega, T., Yamamoto, M. K. (2011). Extensive studies of large-amplitude Kelvin-Helmholtz billows in the lower atmosphere with VHF middle and upper atmosphere radar. Q. J. R. Meteorol. Soc. 137, 1019-1041. https://doi.org/10.1002/qj.807 - Abstract read. About 600 h of radar data over Japan (1.3-20 km height): large billows are present less than 0.6% of the time and height, typically 600 m deep with a 2600 m wavelength. Fills a gap that F3 lists as not found.",
+  "Britt, R. R. (2005, 7 January). Corkscrew Meteor Mystery. SPACE.com Image of the Day; photograph by J. Westlake, 1 January 1986. http://web.archive.org/web/20051228090403/http://www.space.com/imageoftheday/image_of_day_050107.html (photograph: http://web.archive.org/web/20051118010237/http://a52.g.akamaitech.net/f/52/827/1d/www.space.com/images/050107_iod_westlake_A_04.jpg) - Page and photograph opened. This is the original story F4 reported as not found: homemade 8-inch reflector, exposure stopped at two minutes, at least 25 twists. On the archived 500 x 689 pixel image I measure one narrow-band wave with a period of about 14.9 pixels (27-29 cycles), and stars stretched obliquely (axis ratio 1.4).",
+  "Greiner, R. A. (undated). Oscillations of a Typical Fork Mounted Telescope. Doc G's Info Site. https://www.astro.louisville.edu/software/xmtel/archive/xmtel-indi-6.0/xmtel-6.0l/support/lx200/lx200osc.html - Page read. Geophone and tap tests on 10- and 12-inch Meade LX200 telescopes on equatorial wedges: main resonances at 8-18 Hz, weaker ones at 25-40 Hz, taking 8-10 s to die away. Fills the F4 gap on measured resonances of small amateur mounts."
+ ],
+ "overall": "Of 122 sources, 108 are confirmed, 12 are partly confirmed and 2 could not be checked. No source is invented and none says the opposite of what is claimed. TWO NUMBERS MUST NOT BE USED. (1) F3, 'lens tilt decorrelates at about 4 arcsec (85 mm lens) and 0.5 arcsec (24 mm lens)' is too small by a factor of about 60-125; with the same definition and profile I get about 240-510 and 41-62 arcsec, because most of the image motion comes from air near the ground. (2) F3, the Greenwood turbulence profile is copied without its bracket; the exponential multiplies both terms, and the seeing values are 0.79 and 2.94 arcsec, not 0.84 and 3.2. SMALLER ERRORS: the 2 arcsec worst case at SOAR came from a wrongly connected tachometer, not encoders; the F4 wind estimate for an aluminium tripod assumes the stiffest head (up to 67 arcsec mean and 188 arcsec peak with the weakest); 'one of five frames' is not in the Columbia abstract; the 160-220 Hz mount ripple is unverified. CITATIONS TO FIX: Zhang2016 is 2015, Aristidi2019 has another journal title, and Zunino2014, Gruneisen2021, Tian2016, Onken2024 and Rachith2026 now have journal references. Volume and page numbers are added for the rest. WHAT HOLDS UP: I reproduced the image-motion formulas and the predicted 0.7-3.5 arcsec rms for the project lenses, the wavy-inversion ripple (0.4-2.9 arcsec at 30-60 deg elevation), the four Beijing soundings, and the finder's own measurements of the Lodriguss, Sposetti and SkyMapper trails. No source in either list measures a short-term displacement of tens of arcseconds in visible light; the larger values quoted are day-to-day refraction close to the horizon, radio data affected by water vapour, or an unsupported survey statement. HOW STRONG THE ATTRIBUTIONS ARE: papers that blame seeing for wavy streaks (Nir2018, Rachith2026, Hellmich2025) state the cause without testing it. Evidence for vibration is better controlled where it exists (oscilloscope and LED tests, fan on/off), but much of it is amateur reports, and none measures the project's camera and lens combinations (one tripod test used a Canon 6D, with a 70-200 mm lens). Three omissions change the reading: the BAA thread author reports gusty wind and ends by accepting mechanical resonance; the INDI poster also argues against his mount; a surface inversion is present in about 62% of Beijing winter soundings, not 24%. LIMITS OF THIS CHECK: only the abstract was read for Tyler1994, Conan1995, Conan2000, Ziad2000, Abahamid2004a, Abahamid2004b, Basu2015, Wyngaard1971, Qian2022, Hirt2006, Hirt2010, Vasilenko1974, DownesAltenhoff1990, Ma2016, Augusto2023 and Dietz2020. Full-text details of Lehn1994 and Wu2023 were read in the finder's saved copies. Several forum sites refuse automated access. The permission system blocked two of my requests (later pages of the archived Starship Asterisk thread, and a repeat read of two Cloudy Nights threads); I did not work around it, so those details stay unverified."
+}

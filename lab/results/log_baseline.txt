@@ -1,0 +1,8 @@
+nature: 2625 nights without billows; share passing the twist test by chance
+  24 mm: 0.00 % (with billows 0.04 %); by height 2-4 / 4-8 / 8-15 / 15-45 deg: 0.0 (0.2) / 0.0 (0.0) / 0.0 (0.0) / 0.0 (0.0)
+  85 mm: 0.00 % (with billows 0.53 %); by height 2-4 / 4-8 / 8-15 / 15-45 deg: 0.0 (1.5) / 0.0 (0.7) / 0.0 (0.2) / 0.0 (0.0)
+  200 mm: 0.00 % (with billows 2.86 %); by height 2-4 / 4-8 / 8-15 / 15-45 deg: 0.0 (4.8) / 0.0 (5.5) / 0.0 (1.3) / 0.0 (0.9)
+strong: 946 nights without billows; share passing the twist test by chance
+  24 mm: 0.00 % (with billows 1.06 %); by height 2-4 / 4-8 / 8-15 / 15-45 deg: 0.0 (2.5) / 0.0 (0.0) / 0.0 (0.0) / -
+  85 mm: 0.00 % (with billows 9.83 %); by height 2-4 / 4-8 / 8-15 / 15-45 deg: 0.0 (14.8) / 0.0 (7.8) / 0.0 (2.0) / -
+  200 mm: 0.00 % (with billows 15.22 %); by height 2-4 / 4-8 / 8-15 / 15-45 deg: 0.0 (20.2) / 0.0 (13.9) / 0.0 (5.4) / -

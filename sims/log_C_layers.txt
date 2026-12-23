@@ -1,0 +1,4 @@
+1dx: total tilt 1.62" -> recorded 1.36" after the lens blur; half of it from below 63 m, 90% below 236 m; per-octave peak at the observed period needs a layer 284.8 m away (43.9 m up)
+spiral: total tilt 1.90" -> recorded 1.55" after the lens blur; half of it from below 60 m, 90% below 221 m; per-octave peak at the observed period needs a layer 340.4 m away (38.6 m up)
+6194: total tilt 1.22" -> recorded 0.87" after the lens blur; half of it from below 55 m, 90% below 219 m; per-octave peak at the observed period needs a layer 12.5 m away (7.3 m up)
+4861: total tilt 1.15" -> recorded 0.65" after the lens blur; half of it from below 67 m, 90% below 262 m; per-octave peak at the observed period needs a layer 45.4 m away (29.7 m up)

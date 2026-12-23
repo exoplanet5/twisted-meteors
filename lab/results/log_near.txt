@@ -1,0 +1,26 @@
+eddies shed by an upright obstacle 0.5 m in front of the lens, core excess 1 K
+  size    2 cm, 24 mm: swing  0.297" per K (regularity 0.99), beat  84.0 Hz at 4 m/s; for 20" need      67 K; wind for a 20 Hz beat 1.0 m/s
+  size    2 cm, 85 mm: swing  0.057" per K (regularity 1.00), beat  84.0 Hz at 4 m/s; for 20" need     349 K; wind for a 20 Hz beat 1.0 m/s
+  size    5 cm, 24 mm: swing  0.311" per K (regularity 0.99), beat  33.6 Hz at 4 m/s; for 20" need      64 K; wind for a 20 Hz beat 2.4 m/s
+  size    5 cm, 85 mm: swing  0.159" per K (regularity 1.00), beat  33.6 Hz at 4 m/s; for 20" need     126 K; wind for a 20 Hz beat 2.4 m/s
+  size   10 cm, 24 mm: swing  0.314" per K (regularity 0.99), beat  16.8 Hz at 4 m/s; for 20" need      64 K; wind for a 20 Hz beat 4.8 m/s
+  size   10 cm, 85 mm: swing  0.269" per K (regularity 1.00), beat  16.8 Hz at 4 m/s; for 20" need      74 K; wind for a 20 Hz beat 4.8 m/s
+  size   20 cm, 24 mm: swing  0.314" per K (regularity 0.99), beat   8.4 Hz at 4 m/s; for 20" need      64 K; wind for a 20 Hz beat 9.5 m/s
+  size   20 cm, 85 mm: swing  0.303" per K (regularity 0.99), beat   8.4 Hz at 4 m/s; for 20" need      66 K; wind for a 20 Hz beat 9.5 m/s
+  size   50 cm, 24 mm: swing  0.288" per K (regularity 0.98), beat   3.4 Hz at 4 m/s; for 20" need      70 K; wind for a 20 Hz beat 23.8 m/s
+  size   50 cm, 85 mm: swing  0.286" per K (regularity 0.98), beat   3.4 Hz at 4 m/s; for 20" need      70 K; wind for a 20 Hz beat 23.8 m/s
+
+glow time: share of the wiggle left when each point glows for tau (85 mm, 9 deg)
+  clear night, windy           0-10     m: 0.01s  95%  0.03s  82%  0.1s  63%  0.3s  47%  1s  30%  3s  16%  10s   6%
+  clear night, windy          10-100    m: 0.01s  91%  0.03s  77%  0.1s  60%  0.3s  47%  1s  33%  3s  22%  10s  10%
+  clear night, windy         100-1000   m: 0.01s  85%  0.03s  69%  0.1s  52%  0.3s  38%  1s  26%  3s  16%  10s   8%
+  clear night, windy        1000-20000  m: 0.01s  81%  0.03s  61%  0.1s  39%  0.3s  21%  1s   7%  3s   2%  10s   1%
+  clear night, windy           0-20000  m: 0.01s  87%  0.03s  71%  0.1s  54%  0.3s  39%  1s  26%  3s  16%  10s   8%
+  warm lake, freezing air      0-10     m: 0.01s  96%  0.03s  83%  0.1s  64%  0.3s  46%  1s  28%  3s  14%  10s   5%
+  warm lake, freezing air     10-100    m: 0.01s  96%  0.03s  84%  0.1s  67%  0.3s  53%  1s  39%  3s  27%  10s  15%
+  warm lake, freezing air    100-1000   m: 0.01s  95%  0.03s  83%  0.1s  67%  0.3s  54%  1s  42%  3s  32%  10s  22%
+  warm lake, freezing air   1000-20000  m: 0.01s  89%  0.03s  72%  0.1s  51%  0.3s  33%  1s  17%  3s   8%  10s   3%
+  warm lake, freezing air      0-20000  m: 0.01s  95%  0.03s  83%  0.1s  65%  0.3s  49%  1s  34%  3s  22%  10s  13%
+  billows 20 m long drifting at 1.0 m/s: 0.01s 100%  0.03s 100%  0.1s 100%  0.3s 100%  1s 100%  3s  96%  10s  64%
+  billows 60 m long drifting at 1.5 m/s: 0.01s 100%  0.03s 100%  0.1s 100%  0.3s 100%  1s 100%  3s  99%  10s  90%
+  billows 300 m long drifting at 3.0 m/s: 0.01s 100%  0.03s 100%  0.1s 100%  0.3s 100%  1s 100%  3s 100%  10s  98%

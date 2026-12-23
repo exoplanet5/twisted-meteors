@@ -1,0 +1,2 @@
+const S = require('./sim.js'), t = require('./tilt_table.json'); S.init(t); const c = JSON.parse(process.argv[2]); const o = {};
+for (const k in c) { const p = c[k]; let v = 0; const N = 60; for (let s = 0; s < N; s++) { const n = 900, y = S.smooth(S.atmosphere(p, n, p.L / p.omega, 100 + s), p.psf / p.L * (n - 1)); v += S.rms(y).rms ** 2; } o[k] = Math.sqrt(v / N); } console.log(JSON.stringify(o));

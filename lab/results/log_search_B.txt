@@ -1,0 +1,4 @@
+B: 844 clean cases of 1200 in 222 s; 2 set aside (0 with a caustic, 2 not converged to 1 arcsec); in the rest the layer would not fit above the ground
+photo B (spiral, 85 mm): measured swing 27.9", 12.8 waves at 6.5 deg, falling
+  regular waves found (bunching allowed): 43 of 844; largest regular swings [arcsec] [6.7 5.9 5.8 4.3 4.1]; with at least 6 waves [6.7 4.3 3.5]
+  largest motion of any shape (half of the full range): 47.6"; 99th percentile 21.5"; cases reaching the measured swing with a regular wave: 0; with any shape: 3

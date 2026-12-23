@@ -1,0 +1,603 @@
+{
+ "meta": {
+  "conventions": "heights are geopotential metres above sea level; wind direction is where the wind blows from; times UTC; local time is UTC+8",
+  "sources": {
+   "sondes": "NOAA NCEI Integrated Global Radiosonde Archive v2.2, stations CHM00054511 and CHM00054218, https://www.ncei.noaa.gov/data/integrated-global-radiosonde-archive/ ; decoded values checked against the University of Wyoming archive (all common levels agree within 0.1 K, 13 m and 1.1 m/s)",
+   "era5_surface": "ERA5 hourly through the Open-Meteo archive API (models=era5, elevation correction off); skin temperature, fluxes, boundary-layer height, gusts and neighbour ranges from the ARCO-ERA5 bucket gcp-public-data-arco-era5",
+   "era5_profiles": "ARCO-ERA5: raw/date-variable-pressure_level (37 levels) and ar/model-level-1h-0p25deg.zarr-v1 (137 levels, levels 60-137 used)",
+   "surface_reports": "SYNOP from Ogimet and NOAA Integrated Surface Database; METAR of ZBAA from the Iowa Environmental Mesonet"
+  },
+  "not_available": [
+   "Zhangjiakou 54401: no ascents in IGRA between 2003 and 2014 or after 2020, and none at Wyoming for either night",
+   "one-second (unthinned) sonde data for either night: not in an open archive",
+   "no sonde was released between 11:15 and 23:15 UTC: the exposures lie 3.7 h (4861), 4.5 h (6194), 2.6 h (1dx) and 2.1 h (satellite) from the nearest release, and Beijing lies about 117 km from the Great Wall site and 61 km from Baihuashan",
+   "wind, temperature or turbulence measured at either site"
+  ],
+  "position_note": "station 54511 is placed at its WMO-listed coordinates 39.93 N 116.28 E; its surface height in the 2013 files follows from the reported pressures and the 1000 hPa height (32 m, WMO lists a barometer height of 32.5 m)",
+  "error_note": "Ri_16_84 comes from adding independent errors of 0.5 K and 1.5 m/s per wind component (assumed, not measured) to the reported levels; because noise adds shear, the interval leans low. ERA5 blocks carry no such interval: see era5_minus_observations",
+  "field_notes": "dn: refractive-index step 79e-6 p dtheta/(T theta) that a displaced layer carries (visible light, dry air); lowest_100m, lowest_1km and layer_1_3km count height from the lowest level of the profile (32-34 m Beijing, 658-673 m Chifeng, 639 m ERA5 at Jinshanling, 794 m ERA5 at Baihuashan); inversion_from_2m starts at the ERA5 2 m temperature; obukhov_length_m uses the ERA5 friction velocity, which leaves out the drag of unresolved hills; with_orographic_drag uses the total surface stress; stability uses temperature and height, not pressure, because the 2024 files hold pressures that disagree with the heights by 4-23 m rms (up to about 100 m); surface inversions of the sondes join a shelter thermometer to a sensor released seconds earlier, so strengths over the first 30-70 m are uncertain by 1-2 K (estimate); neutral_within_error: N2 is smaller than its assumed error, so Ri has no meaning there",
+  "resolution_note": "2013: 3-6 temperature and 5-6 wind levels in the lowest km, gaps of 1.4-2.4 km between 1 and 5 km. 2024: 9-18 levels in the lowest km, 90-190 m median spacing above; winds are one value per minute of ascent joined by straight lines (rms misfit 0.07-0.3 m/s to that model), i.e. one independent wind per 350-380 m. ERA5: 20 m apart at the ground, about 100 m at 1 km, 270-300 m near the jet, 0.25 deg (about 25 km) horizontally",
+  "gust_note": "gust_10m is the largest gust of the hour as parametrised in ERA5. SYNOP gust_mps is the largest gust of the preceding hours (the reports imply about 12 h), not a gust at the time of the exposure",
+  "rank_note": "rank_in_beijing_record: percentile of the value among Beijing ascents of the same month and nominal hour (December 2006-2020, March 2017-2026)",
+  "wmo_rule": "FM-35 significant levels only guarantee that straight lines between levels stay within 1 K (2 K above the tropopause), 10 deg and 5 m/s of the ascent; inversions thinner than 20 hPa (about 150-170 m near the ground) and weaker than 2.5 K need not be reported (WMO-No. 306, Vol. I.1, 32.3.1.1 and 35.3.1.2-3)"
+ },
+ "line_of_sight": {
+  "6194": {
+   "alt_deg": 35.9,
+   "az_deg": 239.45,
+   "alt_start_end_deg": [
+    38.141,
+    33.662
+   ]
+  },
+  "4861": {
+   "alt_deg": 40.91,
+   "az_deg": 87.24,
+   "alt_start_end_deg": [
+    41.631,
+    40.181
+   ]
+  },
+  "1dx": {
+   "alt_deg": 9.3,
+   "az_deg": 93.18,
+   "alt_start_end_deg": [
+    10.782,
+    7.809
+   ]
+  },
+  "satellite": {
+   "alt_deg": 44.09,
+   "az_deg": 290.16,
+   "alt_start_end_deg": [
+    43.398,
+    44.774
+   ]
+  },
+  "satellite_T2": {
+   "alt_deg": 44.74,
+   "az_deg": 289.73,
+   "alt_start_end_deg": [
+    44.386,
+    45.084
+   ]
+  }
+ },
+ "rank_in_beijing_record": {
+  "2013121312": {
+   "wind 925 hPa [m/s]": {
+    "value": 5.0,
+    "percentile": 31.1,
+    "median": 7.0,
+    "p10_p90": [
+     3.0,
+     14.0
+    ],
+    "n": 452
+   },
+   "wind 850 hPa [m/s]": {
+    "value": 7.0,
+    "percentile": 27.3,
+    "median": 10.0,
+    "p10_p90": [
+     4.0,
+     17.0
+    ],
+    "n": 455
+   },
+   "wind 700 hPa [m/s]": {
+    "value": 27.0,
+    "percentile": 98.1,
+    "median": 14.0,
+    "p10_p90": [
+     7.0,
+     22.0
+    ],
+    "n": 453
+   },
+   "wind 500 hPa [m/s]": {
+    "value": 31.0,
+    "percentile": 80.6,
+    "median": 23.0,
+    "p10_p90": [
+     13.0,
+     35.0
+    ],
+    "n": 433
+   },
+   "wind 300 hPa [m/s]": {
+    "value": 38.0,
+    "percentile": 57.1,
+    "median": 36.0,
+    "p10_p90": [
+     19.0,
+     53.0
+    ],
+    "n": 429
+   },
+   "wind 200 hPa [m/s]": {
+    "value": 36.0,
+    "percentile": 34.7,
+    "median": 40.0,
+    "p10_p90": [
+     26.0,
+     57.0
+    ],
+    "n": 426
+   },
+   "strongest wind 500-100 hPa [m/s]": {
+    "value": 39.0,
+    "percentile": 27.3,
+    "median": 45.0,
+    "p10_p90": [
+     32.0,
+     61.0
+    ],
+    "n": 451
+   },
+   "surface inversion strength [K]": {
+    "value": 1.1,
+    "percentile": 56.7,
+    "median": 0.2,
+    "p10_p90": [
+     0.0,
+     3.6
+    ],
+    "n": 447
+   },
+   "surface inversion depth [m]": {
+    "value": 39.4,
+    "percentile": 56.3,
+    "median": 16.1,
+    "p10_p90": [
+     0.0,
+     175.6
+    ],
+    "n": 447
+   }
+  },
+  "2013121400": {
+   "wind 925 hPa [m/s]": {
+    "value": 16.0,
+    "percentile": 90.5,
+    "median": 9.0,
+    "p10_p90": [
+     3.0,
+     16.0
+    ],
+    "n": 447
+   },
+   "wind 850 hPa [m/s]": {
+    "value": 19.0,
+    "percentile": 93.2,
+    "median": 11.0,
+    "p10_p90": [
+     4.0,
+     18.0
+    ],
+    "n": 449
+   },
+   "wind 700 hPa [m/s]": {
+    "value": 19.0,
+    "percentile": 82.3,
+    "median": 13.0,
+    "p10_p90": [
+     8.0,
+     21.0
+    ],
+    "n": 449
+   },
+   "wind 500 hPa [m/s]": {
+    "value": 19.0,
+    "percentile": 32.4,
+    "median": 23.0,
+    "p10_p90": [
+     12.0,
+     35.7
+    ],
+    "n": 434
+   },
+   "wind 300 hPa [m/s]": {
+    "value": 28.0,
+    "percentile": 28.0,
+    "median": 35.0,
+    "p10_p90": [
+     20.0,
+     54.0
+    ],
+    "n": 431
+   },
+   "wind 200 hPa [m/s]": {
+    "value": 39.0,
+    "percentile": 47.3,
+    "median": 40.0,
+    "p10_p90": [
+     26.0,
+     57.0
+    ],
+    "n": 430
+   },
+   "strongest wind 500-100 hPa [m/s]": {
+    "value": 45.0,
+    "percentile": 50.3,
+    "median": 45.0,
+    "p10_p90": [
+     33.0,
+     62.5
+    ],
+    "n": 446
+   },
+   "surface inversion strength [K]": {
+    "value": 1.6,
+    "percentile": 49.5,
+    "median": 1.7,
+    "p10_p90": [
+     0.0,
+     6.5
+    ],
+    "n": 444
+   },
+   "surface inversion depth [m]": {
+    "value": 420.6,
+    "percentile": 90.9,
+    "median": 69.5,
+    "p10_p90": [
+     0.0,
+     404.2
+    ],
+    "n": 444
+   }
+  },
+  "2024031312": {
+   "wind 925 hPa [m/s]": {
+    "value": 6.2,
+    "percentile": 38.5,
+    "median": 8.0,
+    "p10_p90": [
+     3.2,
+     13.0
+    ],
+    "n": 282
+   },
+   "wind 850 hPa [m/s]": {
+    "value": 7.4,
+    "percentile": 44.0,
+    "median": 8.2,
+    "p10_p90": [
+     3.8,
+     14.9
+    ],
+    "n": 282
+   },
+   "wind 700 hPa [m/s]": {
+    "value": 8.8,
+    "percentile": 23.3,
+    "median": 12.0,
+    "p10_p90": [
+     6.0,
+     20.0
+    ],
+    "n": 275
+   },
+   "wind 500 hPa [m/s]": {
+    "value": 18.0,
+    "percentile": 44.6,
+    "median": 19.0,
+    "p10_p90": [
+     9.4,
+     31.9
+    ],
+    "n": 241
+   },
+   "wind 300 hPa [m/s]": {
+    "value": 22.5,
+    "percentile": 24.2,
+    "median": 34.0,
+    "p10_p90": [
+     16.0,
+     51.2
+    ],
+    "n": 246
+   },
+   "wind 200 hPa [m/s]": {
+    "value": 30.0,
+    "percentile": 28.0,
+    "median": 37.0,
+    "p10_p90": [
+     22.3,
+     51.2
+    ],
+    "n": 243
+   },
+   "strongest wind 500-100 hPa [m/s]": {
+    "value": 35.9,
+    "percentile": 29.7,
+    "median": 42.3,
+    "p10_p90": [
+     28.0,
+     58.9
+    ],
+    "n": 281
+   },
+   "surface inversion strength [K]": {
+    "value": 1.6,
+    "percentile": 86.3,
+    "median": 0.2,
+    "p10_p90": [
+     0.0,
+     2.1
+    ],
+    "n": 233
+   },
+   "surface inversion depth [m]": {
+    "value": 41.9,
+    "percentile": 68.9,
+    "median": 10.9,
+    "p10_p90": [
+     0.0,
+     76.7
+    ],
+    "n": 233
+   }
+  },
+  "2024031400": {
+   "wind 925 hPa [m/s]": {
+    "value": 1.2,
+    "percentile": 1.2,
+    "median": 7.6,
+    "p10_p90": [
+     3.0,
+     13.0
+    ],
+    "n": 281
+   },
+   "wind 850 hPa [m/s]": {
+    "value": 5.3,
+    "percentile": 23.0,
+    "median": 9.0,
+    "p10_p90": [
+     3.6,
+     15.3
+    ],
+    "n": 285
+   },
+   "wind 700 hPa [m/s]": {
+    "value": 11.0,
+    "percentile": 50.2,
+    "median": 11.0,
+    "p10_p90": [
+     6.0,
+     19.1
+    ],
+    "n": 279
+   },
+   "wind 500 hPa [m/s]": {
+    "value": 11.9,
+    "percentile": 14.1,
+    "median": 18.6,
+    "p10_p90": [
+     10.0,
+     32.5
+    ],
+    "n": 241
+   },
+   "wind 300 hPa [m/s]": {
+    "value": 21.0,
+    "percentile": 19.3,
+    "median": 33.9,
+    "p10_p90": [
+     15.0,
+     52.9
+    ],
+    "n": 243
+   },
+   "wind 200 hPa [m/s]": {
+    "value": 27.3,
+    "percentile": 20.2,
+    "median": 36.1,
+    "p10_p90": [
+     22.0,
+     52.9
+    ],
+    "n": 245
+   },
+   "strongest wind 500-100 hPa [m/s]": {
+    "value": 35.2,
+    "percentile": 24.5,
+    "median": 42.8,
+    "p10_p90": [
+     28.9,
+     60.1
+    ],
+    "n": 284
+   },
+   "surface inversion strength [K]": {
+    "value": 4.1,
+    "percentile": 81.2,
+    "median": 1.0,
+    "p10_p90": [
+     0.0,
+     6.6
+    ],
+    "n": 239
+   },
+   "surface inversion depth [m]": {
+    "value": 34.8,
+    "percentile": 49.2,
+    "median": 35.3,
+    "p10_p90": [
+     0.0,
+     253.0
+    ],
+    "n": 239
+   }
+  }
+ },
+ "era5_minus_observations": {
+  "20131213": {
+   "sondes": {
+    "54511_2013121312": {
+     "0-3 km": {
+      "T_rms_K": 1.4,
+      "vector_wind_rms_mps": 2.3,
+      "wind_speed_mean_difference_mps": -1.7,
+      "n_T": 9,
+      "n_wind": 10
+     },
+     "3-16 km": {
+      "T_rms_K": 1.2,
+      "vector_wind_rms_mps": 3.5,
+      "wind_speed_mean_difference_mps": -1.2,
+      "n_T": 15,
+      "n_wind": 12
+     }
+    },
+    "54511_2013121400": {
+     "0-3 km": {
+      "T_rms_K": 1.6,
+      "vector_wind_rms_mps": 5.2,
+      "wind_speed_mean_difference_mps": -4.4,
+      "n_T": 6,
+      "n_wind": 8
+     },
+     "3-16 km": {
+      "T_rms_K": 1.4,
+      "vector_wind_rms_mps": 2.9,
+      "wind_speed_mean_difference_mps": -0.9,
+      "n_T": 18,
+      "n_wind": 19
+     }
+    },
+    "54218_2013121312": {
+     "0-3 km": {
+      "T_rms_K": 1.0,
+      "vector_wind_rms_mps": 2.6,
+      "wind_speed_mean_difference_mps": -0.9,
+      "n_T": 6,
+      "n_wind": 8
+     },
+     "3-16 km": {
+      "T_rms_K": 2.0,
+      "vector_wind_rms_mps": 4.8,
+      "wind_speed_mean_difference_mps": 0.1,
+      "n_T": 13,
+      "n_wind": 14
+     }
+    },
+    "54218_2013121400": {
+     "0-3 km": {
+      "T_rms_K": 1.2,
+      "vector_wind_rms_mps": 3.2,
+      "wind_speed_mean_difference_mps": -2.0,
+      "n_T": 6,
+      "n_wind": 9
+     },
+     "3-16 km": {
+      "T_rms_K": 1.5,
+      "vector_wind_rms_mps": 4.0,
+      "wind_speed_mean_difference_mps": -1.5,
+      "n_T": 19,
+      "n_wind": 19
+     }
+    }
+   },
+   "surface_stations": {
+    "n": 32,
+    "stations": [
+     "54308",
+     "54311",
+     "54423",
+     "54511",
+     "ZBAA"
+    ],
+    "wind_10m_mean_difference_mps": -0.17,
+    "wind_10m_rms_mps": 1.33,
+    "T_2m_rms_K": 2.1,
+    "strongest_reported_mean_wind_mps": 5.0
+   },
+   "note": "The sondes and most of the station pressures were assimilated by ERA5, so the sonde comparison is not independent; 10 m winds over land are generally not used by ERA5."
+  },
+  "20240313": {
+   "sondes": {
+    "54511_2024031312": {
+     "0-3 km": {
+      "T_rms_K": 1.4,
+      "vector_wind_rms_mps": 1.8,
+      "wind_speed_mean_difference_mps": -0.8,
+      "n_T": 17,
+      "n_wind": 17
+     },
+     "3-16 km": {
+      "T_rms_K": 1.0,
+      "vector_wind_rms_mps": 2.1,
+      "wind_speed_mean_difference_mps": -1.1,
+      "n_T": 66,
+      "n_wind": 66
+     }
+    },
+    "54511_2024031400": {
+     "0-3 km": {
+      "T_rms_K": 0.9,
+      "vector_wind_rms_mps": 2.4,
+      "wind_speed_mean_difference_mps": -0.1,
+      "n_T": 26,
+      "n_wind": 26
+     },
+     "3-16 km": {
+      "T_rms_K": 1.4,
+      "vector_wind_rms_mps": 2.8,
+      "wind_speed_mean_difference_mps": -0.4,
+      "n_T": 70,
+      "n_wind": 70
+     }
+    },
+    "54218_2024031312": {
+     "0-3 km": {
+      "T_rms_K": 0.7,
+      "vector_wind_rms_mps": 2.1,
+      "wind_speed_mean_difference_mps": -0.6,
+      "n_T": 15,
+      "n_wind": 15
+     },
+     "3-16 km": {
+      "T_rms_K": 0.7,
+      "vector_wind_rms_mps": 1.7,
+      "wind_speed_mean_difference_mps": -0.5,
+      "n_T": 79,
+      "n_wind": 79
+     }
+    },
+    "54218_2024031400": {
+     "0-3 km": {
+      "T_rms_K": 2.2,
+      "vector_wind_rms_mps": 2.9,
+      "wind_speed_mean_difference_mps": 1.5,
+      "n_T": 26,
+      "n_wind": 26
+     },
+     "3-16 km": {
+      "T_rms_K": 1.2,
+      "vector_wind_rms_mps": 3.8,
+      "wind_speed_mean_difference_mps": -0.6,
+      "n_T": 90,
+      "n_wind": 90
+     }
+    }
+   },
+   "surface_stations": {
+    "n": 27,
+    "stations": [
+     "53593",
+     "54405",
+     "54511",
+     "ZBAA"
+    ],
+    "wind_10m_mean_difference_mps": 0.34,
+    "wind_10m_rms_mps": 0.95,
+    "T_2m_rms_K": 4.0,
+    "strongest_reported_mean_wind_mps": 4.0
+   },
+   "note": "The sondes and most of the station pressures were assimilated by ERA5, so the sonde comparison is not independent; 10 m winds over land are generally not used by ERA5."
+  }
+ }
+}

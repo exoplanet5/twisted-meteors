@@ -1,0 +1,25 @@
+{
+ "rms": 2.6205457883048333,
+ "pp": 3.940854998135739,
+ "period_deg": 1.297336474048174,
+ "R2": 0.22806682706278583,
+ "cycles": 2.1677652799342657,
+ "chirp": -0.45,
+ "half_range": 6.552185579333215,
+ "regular": false,
+ "twist": false,
+ "obvious": false,
+ "clean": true,
+ "residual_as": 0.0,
+ "caustic": false,
+ "scale_as_px": 16.86518121667435,
+ "omega_deg_s": 3.94382238808103,
+ "length_deg": 2.81701599148645,
+ "seeing_zenith": 4.142543583530769,
+ "seeing_los": 12.585957053643344,
+ "blur_as": 7.870626295524208,
+ "star_rms_right_up": [
+  3.3089027247033087,
+  3.4543407510379374
+ ]
+}

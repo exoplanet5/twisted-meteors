@@ -1,0 +1,1650 @@
+{
+ "topic": "F4: fast streaks as recorders of image motion, and mechanical vibration of cameras and mounts",
+ "synthesis": "1. A fast streak turns angle into time, but it does not say what moved. Star trails were used to study mount vibration and turbulence alike [Harlan1965], and the modern star-trail seeing method is described as 'coupled with telescope vibration' [Shang2020]. Surveys report wavy satellite trails and blame vibration [Onken2024, Krantz2023], seeing [Rachith2026, Hellmich2025] or both [Stoppa2024]. The attributions are assertions: no paper I found separates the two with a spectrum.\n\n2. Atmospheric wander along streaks is reported at the arcsecond level. A star trailed with the mount braked wandered 0.22 arcsec RMS in 1.2-1.5 arcsec seeing [Lage2024]. A 16.5 cm telescope gave trails 3.5 arcsec wide in 4-6 arcsec seeing [Harlan1965]. The VST wobble is put at 0.7-1.3 arcsec, an estimate rather than a fit [Rachith2026]. No opened source reports tens of arcseconds. That supports H1 for subtle satellite ripples, not so far for arcminute meteor waves. Very low elevations and coherent refractive waves were outside this search.\n\n3. One published trail shows both effects. In a 2 s exposure at 420 mm, a satellite trail zig-zags at the start, settles in about 1 s, then shows 'normal seeing variations', while stars are barely elongated [Lodriguss2017]. I measured the JPEG: 9.3 Hz, 5 arcsec amplitude, e-folding 0.27 s, then irregular 0.5 arcsec RMS wander.\n\n4. Measured mirror-slap vibration is a damped sinusoid: 18-25 Hz with 100-200 mm lenses, 10 Hz at 400 mm [Kasson2014a, Kasson2013a, Kasson2013d, Nishi2017]. Converted to angle, peak-to-peak motion is 37-60 arcsec at 135 mm on a very stiff tripod [Kasson2014a, Kasson2014b]. Decay constants reach 2-3 s at 400 mm [Kasson2013b, Kasson2013c]. With a Canon 6D and a 70-200 mm zoom or a lighter kit, a tap stays visible for about 2 s [Traumflieger2016]. Wind of 17 mph puts 2-5 N cm on a camera, 14 N cm at peak [Berryrieser2019c]. I found no measurement for a 6D or 1D X with 24 or 85 mm lenses.\n\nENGINEERING ESTIMATE (mine): resonance 20-50 Hz for the 6D with 24 mm and 14-40 Hz for the 1D X with 85 mm; e-folding 0.1-0.5 s. Mirror slap on an ordinary tripod: +/-20-90 arcsec, or 1-5 pixels at 17 arcsec/pixel but only 0.4-1.6 pixels at 55 arcsec/pixel. Wind on a light tripod: 0.4-4.6 arcmin, at any time in the exposure.\n\n5. Stars can hide this. A 0.3-1 s shake moves 4-13% of the light in an 8 s exposure, 2-4 mag below the star, so only bright stars show it. This is stated for satellites, meteors and bright stars [Lodriguss2017, BAA2017, CN614085]. In an on/off test, sinuous satellite trails became straight when the camera fan stopped; another user saw trail ripple vanish with no visible change in stars [CN900860].\n\n6. The closest precedent is a photograph of Columbia's re-entry: 8 s exposure, light tripod, gusts to 20 km/h. The FBI found a sinusoidal anomaly, attributed it to camera vibration and recreated its main features in the laboratory [VorderBruegge2005, CAIB2003]. Another photographer traced many wavy meteors to one loose ball head in wind; his other cameras showed none [Wade2023].\n\n7. Evidence against vibration is mostly opinion. Rendtel rejected mount motion for the 2010 Tenerife meteor [APOD2010], and Warner saw no shake in the buildings [MetList2010]. Ward recorded at least ten wavy meteors in 27-43 s exposures and thought it unlikely that all fell in the first seconds [BAA2017]. That argues against mirror slap, not against wind.\n\n8. Tests I infer. Mirror slap: damped, regular, only near shutter opening, so rare. Wind or fan: any time, stars elongated along the wave. Turbulence: irregular, every star broadened by the same amplitude. In the QHY frame, 100 Hz fan ripple would show as 8-16 pixel waves in a LEO trail but be unresolved in a MEO trail, where 1 Hz gives 24 pixels.",
+ "sources": [
+  {
+   "id": "Harlan1965",
+   "authors": "Harlan, E. A.; Walker, M. F.",
+   "year": "1965",
+   "title": "A star-trail telescope for astronomical site-testing",
+   "venue": "PASP 77, 246",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1965PASP...77..246H",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Fixed 6.5-inch (16.5 cm) refractor recording Polaris trails; the trail appearance correlates with image size at the Lick 120-inch.",
+    "Trail width slightly over 1 arcsec for seeing up to 1 arcsec, about 2 arcsec for 2 arcsec seeing, only about 3.5 arcsec for 4-6 arcsec seeing.",
+    "Notes that star trails had been used earlier for telescope-mount vibration, drive errors and turbulence alike."
+   ],
+   "quote": "Star trails have, in the past, been used by various investigators to study microseisms and the vibration of telescope mountings, errors in telescope drives, and the nature of the disturbances producing the atmospheric turbulence.",
+   "bears_on": [
+    "H1",
+    "H2",
+    "background"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Walker1970",
+   "authors": "Walker, M. F.",
+   "year": "1970",
+   "title": "The California site survey",
+   "venue": "PASP 82, 672",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1970PASP...82..672W",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Seeing survey with calibrated Polaris-trail telescopes (six-inch refractors, about 15.5 arcsec/mm); only the seeing section was read closely.",
+    "Trails were compared by eye with standard trails, not reduced to a wander amplitude."
+   ],
+   "quote": "Mounted on the block pier, the trail telescope could be used for observations in wind velocities up to at least 53 miles/hour without difficulty due to telescope vibration.",
+   "bears_on": [
+    "H1",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Shang2020",
+   "authors": "Shang, Z.",
+   "year": "2020",
+   "title": "Astronomy from Dome A in Antarctica",
+   "venue": "Research in Astronomy and Astrophysics 20, 168",
+   "url": "https://arxiv.org/abs/2010.04972",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Describes the AST3 method: a frame-transfer star trail is a series of about 1 ms exposures whose centroid jitter gives seeing (one passage read).",
+    "States that the result was mixed with telescope vibration from wind or tracking."
+   ],
+   "quote": "it was coupled with telescope vibration due to wind or tracking, etc., further investigation are yet to be realized",
+   "bears_on": [
+    "H1",
+    "H2"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Ma2016",
+   "authors": "Ma, B.; Shang, Z.; Hu, Y.; et al.",
+   "year": "2016",
+   "title": "Atmospheric seeing measurement from bright star trails with frame transfer CCDs",
+   "venue": "Proc. SPIE 9906, 99060A",
+   "url": "https://doi.org/10.1117/12.2231928",
+   "kind": "paper",
+   "opened": "snippet_only",
+   "key_facts": [
+    "Search summary only: trail seeing agrees moderately with simultaneous DIMM seeing. Numbers were not seen."
+   ],
+   "quote": "",
+   "bears_on": [
+    "H1"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Augusto2023",
+   "authors": "Augusto, P.; Andrade, I.; Lagani, P.; Conaci, A.",
+   "year": "2023",
+   "title": "New pixel-level low-cost Polar Star tracking technique and device for the instantaneous evaluation of atmospheric turbulence (seeing)",
+   "venue": "Research Square preprint rs-3759585",
+   "url": "https://www.researchsquare.com/article/rs-3759585/v1",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "Revives the Walker method: five-minute Pole Star exposures used to compute seeing. Not peer reviewed."
+   ],
+   "quote": "We recovered the 60-yrs old 'Walker method' to expose the Pole Star for five minutes and calculate the seeing using a new technique and device",
+   "bears_on": [
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Onken2024",
+   "authors": "Onken, C. A.; Wolf, C.; Bessell, M. S.; et al.",
+   "year": "2024",
+   "title": "SkyMapper Southern Survey: Data Release 4",
+   "venue": "arXiv:2402.02015 (journal version not checked)",
+   "url": "https://arxiv.org/abs/2402.02015",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Figure 4 shows a wavy satellite trail in a 100 s u-band frame and attributes it to residual telescope vibration.",
+    "Vibration is driven by the closed-cycle helium coldheads of the camera; effective seeing had been as bad as 8 arcsec before the 2013 mirror clamps.",
+    "Stars show only a floor of about 1 arcsec in the seeing statistics."
+   ],
+   "quote": "Residual vibrations in the secondary mirror can be seen in the satellite trails present in some DR4 images (Figure 4), and sets a floor in the seeing statistics of ∼ 1 arcsec.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Krantz2023",
+   "authors": "Krantz, H.; Pearce, E. C.; Block, A.",
+   "year": "2023",
+   "title": "The Steward Observatory LEO Satellite Photometric Survey",
+   "venue": "PASP 135, 095003",
+   "url": "https://doi.org/10.1088/1538-3873/acf40c",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Over 16,000 satellite measurements in 3 s exposures.",
+    "Squiggly trails in high wind defeat straight-line detection algorithms. No amplitude or frequency is given."
+   ],
+   "quote": "During high winds, vibration in the telescope during image exposure results in a squiggly but otherwise measurable satellite trail.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Stoppa2024",
+   "authors": "Stoppa, F.; Groot, P. J.; Stuik, R.; et al.",
+   "year": "2024",
+   "title": "Automated detection of satellite trails in ground-based observations using U-Net and Hough transform",
+   "venue": "A&A 692, A199",
+   "url": "https://doi.org/10.1051/0004-6361/202451663",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "MeerLICHT: 65 cm aperture, about 0.56 arcsec/pixel, 60 s exposures.",
+    "Trails deviate visibly from straight lines; blamed on seeing and tracking together, with no separation of the two."
+   ],
+   "quote": "MeerLICHT's spatial resolution is high enough that seeing- and tracking-variations during the integration can be seen as a 'wavy' nature of the trail, making them significantly deviate from just a straight line.",
+   "bears_on": [
+    "H1",
+    "H2"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Rachith2026",
+   "authors": "Rachith, E.; Hellmich, S.; Fiszbin, V.; et al.",
+   "year": "2026",
+   "title": "Streak detection in the VST/OmegaCAM archive using deep learning",
+   "venue": "A&A, accepted (arXiv:2606.30286)",
+   "url": "https://arxiv.org/abs/2606.30286",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Attributes a visible wobble of satellite streaks to seeing.",
+    "Amplitude 3.5-6.5 pixels is the site seeing FWHM (0.72-1.3 arcsec) converted to pixels, not a fit to streaks.",
+    "Period of about 78 ms is an assumed 20 times the coherence time of 3.9 ms.",
+    "Telescope vibration is not discussed as an alternative in the passages read."
+   ],
+   "quote": "Although the seeing effect produces a visible wobble in OmegaCAM streaks, we do not account for it explicitly during refinement, as fitting a straight line through the Moffat-profile centres effectively averages out these deviations.",
+   "bears_on": [
+    "H1"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Hellmich2025",
+   "authors": "Hellmich, S.; Rachith, E.; Kneib, J.-P.",
+   "year": "2025",
+   "title": "Detecting Space Objects in the ESO VST Astronomical Data Archive and Extracting their Astrometry and Photometry",
+   "venue": "11th EUCASS, paper 538",
+   "url": "https://doi.org/10.13009/EUCASS2025-538",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Streak excursions from a straight line can reach several pixels at 0.21 arcsec/pixel.",
+    "Tried to infer angular speed from the seeing wobble with neural networks; performance on real data was limited."
+   ],
+   "quote": "The seeing effect introduces disturbance that results in the streaks deviating from a straight line.",
+   "bears_on": [
+    "H1"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Lage2024",
+   "authors": "Lage, C. S.",
+   "year": "2024",
+   "title": "SITCOMTN-112: TMA tracking jitter and settling time analysis",
+   "venue": "Rubin Observatory technote (draft)",
+   "url": "https://sitcomtn-112.lsst.io/",
+   "kind": "report",
+   "opened": "page",
+   "key_facts": [
+    "A star trailed after a mount fault, with the brakes on, wandered 0.22 arcsec RMS about a straight line in the Auxiliary Telescope; its seeing is typically 1.2-1.5 arcsec.",
+    "GalSim atmosphere: 0.16 arcsec RMS for the StarTracker fast camera (11 ms frames), 0.06 arcsec RMS for LSSTCam guider frames (0.11 s)."
+   ],
+   "quote": "The deviation from the linear motion has an RMS of about 0.22 arcseconds.",
+   "bears_on": [
+    "H1"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Lage2022",
+   "authors": "Lage, C. S.",
+   "year": "2022",
+   "title": "SITCOMTN-051: AuxTel mount jitter studies with data from accelerometers and anemometer",
+   "venue": "Rubin Observatory technote",
+   "url": "https://sitcomtn-051.lsst.io/",
+   "kind": "report",
+   "opened": "page",
+   "key_facts": [
+    "Jitter rose with fan speed only when the dome slit was open, so moving air and not building vibration caused it.",
+    "Power of the elevation errors was all below 10 Hz; accelerometer peaks near 10 and 70 Hz."
+   ],
+   "quote": "The conclusion is that the mount jitter is caused by turbulent wind buffeting the mount.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "RubinDP1",
+   "authors": "Vera C. Rubin Observatory Team",
+   "year": "2026",
+   "title": "The Vera C. Rubin Observatory Data Preview 1",
+   "venue": "arXiv:2603.23786",
+   "url": "https://arxiv.org/abs/2603.23786",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Median mount-jitter contribution of 0.004 arcsec in LSSTComCam images. No statement on wavy satellite trails was found by text search."
+   ],
+   "quote": "Mount encoder data were used to measure the mount jitter in every image, with a measured median contribution of 0.004 arcseconds to image degradation.",
+   "bears_on": [
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Tokovinin2026",
+   "authors": "Tokovinin, A.",
+   "year": "2026",
+   "title": "Study of Vibrations at SOAR",
+   "venue": "arXiv:2608.25045",
+   "url": "https://arxiv.org/abs/2608.25045",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "50 Hz vibration of the optical axis with 20-30 mas amplitude, driven from outside and amplified by the fast tip-tilt mirror.",
+    "Encoder errors give quasi-periodic tracking oscillation at 0.5-2.5 Hz; 0.27 arcsec RMS in one example, 2 arcsec amplitude in the worst cases.",
+    "Structural resonances at 14.4-16, 20 and 65 Hz."
+   ],
+   "quote": "The non-stationary vibration of the SOAR optical axis with a frequency of 50 Hz and an amplitude reaching 20–30 mas has been detected by the AO system",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Morgan2012",
+   "authors": "Morgan, J. S.; Kaiser, N.; Moreau, V.; et al.",
+   "year": "2012",
+   "title": "Design Differences between the Pan-STARRS PS1 and PS2 Telescopes",
+   "venue": "Proc. SPIE 8444",
+   "url": "https://doi.org/10.1117/12.926646",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "PS1 secondary support was wind-shake prone: usable only below about 5 m/s at first, close to 10 m/s after new flexures.",
+    "No statement about satellite trails."
+   ],
+   "quote": "It has a first resonant frequency of ~40 Hz, compared to the modified PS1 design which has its first resonant frequency at ~10 Hz.",
+   "bears_on": [
+    "H2",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Arranz2023",
+   "authors": "Arranz, F.; Abad, J.; Ramos, P.; et al.",
+   "year": "2023",
+   "title": "On Identifying Natural Frequencies in the JAST80 Telescope and Validation With a Simplified 3-D Model",
+   "venue": "IEEE Trans. Instrumentation and Measurement 72",
+   "url": "https://doi.org/10.1109/TIM.2023.3246530",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Measured modes of an 80 cm telescope on a German equatorial mount: 6.36, 9.13, 14.3, 17.7, 30.8 and 40.3 Hz (free vibration after an emergency stop).",
+    "Closest measured equatorial-mount resonance found; the mount is far larger than amateur ones."
+   ],
+   "quote": "the maximum displacements of the CCD occurred for frequencies around 7 Hz, coinciding with the first natural frequency of the structure",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "DFM",
+   "authors": "DFM Engineering",
+   "year": "undated",
+   "title": "Satellite Tracking Telescopes",
+   "venue": "Vendor note",
+   "url": "https://www.dfmengineering.com/news/satellitetrackingtelescopes.pdf",
+   "kind": "report",
+   "opened": "page",
+   "key_facts": [
+    "Rule of thumb: a modern satellite-tracking telescope should resonate above 5 Hz; many large 1960s telescopes were at 1-2 Hz."
+   ],
+   "quote": "For a given drive stiffness, the GEM will have a natural resonant frequency of about 50% to perhaps 70% compared to a symmetrical mount.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Tyson2020",
+   "authors": "Tyson, J. A.; Ivezic, Z.; Bradshaw, A.; et al.",
+   "year": "2020",
+   "title": "Mitigation of LEO Satellite Brightness and Trail Effects on the Rubin Observatory LSST",
+   "venue": "AJ 160, 226",
+   "url": "https://doi.org/10.3847/1538-3881/abba3e",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Trail width squared = seeing squared + (satellite size squared + mirror diameter squared) / range squared.",
+    "Simulated trail FWHM about 2.6 arcsec for a 2 m satellite at 550 km height and 40 deg zenith angle; star 0.7 arcsec.",
+    "DECam trails give satellite sizes of about 3 m at 550 km for early Starlinks."
+   ],
+   "quote": "the full width at half maximum of the trail is about 3″ as the result of an out-of-focus effect",
+   "bears_on": [
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Bektesevic2018",
+   "authors": "Bektesevic, D.; Vinkovic, D.; Rasmussen, A.; Ivezic, Z.",
+   "year": "2018",
+   "title": "Linear feature detection algorithm for astronomical surveys - II. Defocusing effects on meteor tracks",
+   "venue": "MNRAS (arXiv:1707.07223)",
+   "url": "https://doi.org/10.1093/mnras/stx3085",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Origin of the width formula; a point meteor at 100 km has a defocus FWHM of 4.6 arcsec in SDSS (2.5 m) and 15.8 arcsec in LSST (8.4 m).",
+    "Scaling to a 7 cm lens gives only about 0.1-0.2 arcsec, negligible here (own scaling)."
+   ],
+   "quote": "The FWHM of satellites tracks is distinctly narrower than meteor values, which enables removal of a possible confusion between satellites and meteors.",
+   "bears_on": [
+    "H5",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Mallama2023",
+   "authors": "Mallama, A.; Cole, R. E.; Harrington, S.; et al.",
+   "year": "2023",
+   "title": "Starlink Generation 2 Mini Satellites: Photometric Characterization",
+   "venue": "arXiv:2306.06657",
+   "url": "https://arxiv.org/abs/2306.06657",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Total area 116.03 m2, about four times a Gen 1 Starlink.",
+    "On station the solar arrays are held edge-on to the Earth's limb, so observers usually do not see their lit parts."
+   ],
+   "quote": "The area of the Mini spacecraft antenna panel is 11.07 m2 while the two solar arrays add another 104.96 m2.",
+   "bears_on": [
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Ralph2023",
+   "authors": "Ralph, E.",
+   "year": "2023",
+   "title": "SpaceX unveils next-gen Starlink V2 Mini satellites ahead of Monday launch",
+   "venue": "Teslarati",
+   "url": "https://www.teslarati.com/spacex-unveils-next-gen-starlink-v2-mini-satellites-ahead-of-monday-launch/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Secondary report of SpaceX figures; the FCC filing itself was not opened."
+   ],
+   "quote": "Each Starlink V2 Mini satellite will have two massive 52.5-square-meter (565 sq ft) solar arrays and a 'wingspan' of around 30 meters (~100 ft).",
+   "bears_on": [
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Shao2014",
+   "authors": "Shao, M.; Nemati, B.; Zhai, C.; et al.",
+   "year": "2014",
+   "title": "Finding Very Small Near-Earth Asteroids using Synthetic Tracking",
+   "venue": "ApJ 782, 1",
+   "url": "https://doi.org/10.1088/0004-637X/782/1/1",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Turbulence moves a star by about 200 mas or more; the motion no longer cancels against reference stars for a streaked source.",
+    "Asteroid 2013 FQ10 at the Palomar 200-inch: 80 mas residuals streaked, 9 mas with synthetic tracking."
+   ],
+   "quote": "It is well known that atmospheric turbulence can cause motion of the star by ∼200 mas or more.",
+   "bears_on": [
+    "H1"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Dugan2023",
+   "authors": "Dugan, O. M.",
+   "year": "2023",
+   "title": "Methods and apparatus for removing satellite trails from images and/or fitting trail wobble",
+   "venue": "US patent 11,756,304 B2",
+   "url": "https://patents.google.com/patent/US11756304B2/en",
+   "kind": "report",
+   "opened": "page",
+   "key_facts": [
+    "Treats trail wobble as common enough to need an FFT fit. No physical cause was found in the text searched."
+   ],
+   "quote": "This wobble can be fit by a function f computed using Fast Fourier Transforms (FFTs)",
+   "bears_on": [
+    "H1",
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Lodriguss2017",
+   "authors": "Lodriguss, J.",
+   "year": "2017",
+   "title": "Mirror Slap and Shutter Shock",
+   "venue": "AstroPix blog",
+   "url": "https://www.astropix.com/wp/mirror-slap-and-shutter-shock/",
+   "kind": "photo_page",
+   "opened": "page",
+   "key_facts": [
+    "2 s exposure at 420 mm, f/6.5, on a solid equatorial mount (GM8 named in the text): a satellite trail is zig-zagged at its start while stars show only slight elongation.",
+    "Says long exposures hide the effect because the settled star overwhelms the initial shake.",
+    "Measured in this review from the published JPEG (scale from Mizar-Alcor, trail ends inside the frame): 9.3 +/- 0.5 Hz, 5 arcsec initial amplitude, 0.27 s e-folding, then irregular 0.5 arcsec RMS wander.",
+    "Remedies listed: mirror lock-up, electronic first curtain, solid tripod, remote release."
+   ],
+   "quote": "The vibration takes about 1 second to die down completely, then you can see normal seeing variations in the rest of the trail.",
+   "bears_on": [
+    "H1",
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "BAA2017",
+   "authors": "Ward, B.; James, N.; Leadbeater, R.; et al.",
+   "year": "2017",
+   "title": "The curious case of the corkscrew meteors",
+   "venue": "British Astronomical Association forum",
+   "url": "https://britastro.org/forums/topic/the-curious-case-of-the-corkscrew-meteors",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "James: wind vibration hides in star images but shows on meteors; he has seen it in his own images.",
+    "Ward: at least ten wavy meteors in one Tenerife trip (Canon 1000D, 30 mm f/1.4, 27 and 43 s exposures); mirror or shutter slap would need all of them to fall in the first seconds. His rig was low and sheltered.",
+    "James estimates the lateral force needed for a real corkscrew at more than 40 times the drag, so he rejects real motion.",
+    "Leadbeater: mirror vibration was very obvious at 300 mm without lock-up."
+   ],
+   "quote": "This can have a negligible effect on the star images since they are integrated over minutes but show up very clearly on meteors which are only present for a fraction of a second.",
+   "bears_on": [
+    "H2",
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "VorderBruegge2005",
+   "authors": "Vorder Bruegge, R. W.; Goldie, P.",
+   "year": "2005",
+   "title": "Analysis of an Image Anomaly in the Space Shuttle Columbia Accident, Part 2: Determining the Source",
+   "venue": "American Academy of Forensic Sciences, abstract D31",
+   "url": "https://www.aafs.org/sites/default/files/media/documents/AAFS-2005-D31.pdf",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "Nikon Coolpix 880 on a lightweight professional tripod, 8 s exposures, occasional gusts up to 20 km/h.",
+    "Fast bright point source plus fading plume at about 70 km; one of five frames shows a sinusoidal anomaly.",
+    "FBI analysis: no outside source needed; laboratory tests recreated the primary features. Frequency and amplitude are not in the abstract."
+   ],
+   "quote": "The simplest explanation for the anomaly was that it represented the product of camera vibration. Limited tests conducted in the laboratory demonstrated that primary features of the anomaly could be recreated.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "CAIB2003",
+   "authors": "NASA STS-107 Image Analysis Team",
+   "year": "2003",
+   "title": "STS-107 Image Analysis Team Final Report, section 6.4.3",
+   "venue": "Columbia Accident Investigation Board Report, Vol. III, Appendix E.2",
+   "url": "https://govinfo.library.unt.edu/caib/news/report/pdf/vol3/part02.pdf",
+   "kind": "report",
+   "opened": "full_text",
+   "key_facts": [
+    "Official statement on the same photograph; no supporting numbers are given in this section."
+   ],
+   "quote": "Our analysis suggested that the pattern was due to camera vibrations during a long-exposure.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Wade2023",
+   "authors": "t_wade (forum user) and others",
+   "year": "2023",
+   "title": "The Very Zigzaggy Meteor",
+   "venue": "DPReview forum",
+   "url": "https://www.dpreview.com/forums/threads/the-very-zigzaggy-meteor.4732852/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Several wavy meteors in one night on one camera (20 mm lens mentioned); the photographer's other cameras showed none.",
+    "Traced to a loose ball head and plate in wind; stars were elongated along the wave direction.",
+    "Satellites and planes earlier in the night, when it was calmer, were generally straight."
+   ],
+   "quote": "First, the ball head had become ever so slightly loose. Likely just enough to cause issues in the 15-20 mph wind with gusts to 30 mph.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "MetList2010",
+   "authors": "Matson, R.; Paulson, M.; Warner, E.",
+   "year": "2010",
+   "title": "A Twisted Meteor Trail Over Tenerife: camera bump",
+   "venue": "Meteorite-list e-mail, 2-3 June 2010 (Internet Archive copy)",
+   "url": "http://web.archive.org/web/20251231124727/https://pairlist2.pair.net/pipermail/meteorite-list/2010-June/065381.html",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Matson: no doubt a camera bump during the 1-minute exposure; stars in the inset are blurred along the oscillation direction.",
+    "Paulson: a second meteor in the frame is also wiggly.",
+    "Warner disagrees: buildings and stars show no shake."
+   ],
+   "quote": "If the camera had shaken, the buildings and everything else would also exhibit that and they don't.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "APOD2010",
+   "authors": "Nemiroff, R.; Bonnell, J. (image: J. Rendtel)",
+   "year": "2010",
+   "title": "A Twisted Meteor Trail Over Tenerife",
+   "venue": "Astronomy Picture of the Day, 2010 June 2",
+   "url": "https://apod.nasa.gov/apod/ap100602.html",
+   "kind": "apod",
+   "opened": "page",
+   "key_facts": [
+    "Waviness of several arcminutes; the photographer rejected both train drift and mount motion.",
+    "APOD calls the interpretation controversial."
+   ],
+   "quote": "appears to swagger as much as several minutes of arc, which the experienced astrophotographer did not think could be attributed to drifting of the resulting train or motion of the camera mount",
+   "bears_on": [
+    "H2",
+    "H4"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "Asterisk2010",
+   "authors": "Starship Asterisk forum users",
+   "year": "2010",
+   "title": "APOD: A Twisted Meteor Trail Over Tenerife (2010 Jun 02), discussion",
+   "venue": "Starship Asterisk forum",
+   "url": "https://asterisk.apod.com/viewtopic.php?t=19638&start=100",
+   "kind": "web_page",
+   "opened": "snippet_only",
+   "key_facts": [
+    "Search summary only (site refused automated access): commenters argue for a damped camera oscillation with resonances near 10 Hz and suggest mirror lock-up or capping the lens for two seconds; others object that stars show no corkscrew."
+   ],
+   "quote": "",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Slashdot2005",
+   "authors": "Slashdot users (on J. Westlake's 1986 photograph)",
+   "year": "2005",
+   "title": "The Corkscrew Meteor",
+   "venue": "Slashdot",
+   "url": "https://science.slashdot.org/story/05/01/07/2226253/the-corkscrew-meteor",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Second-hand report: meteor through an 8-inch telescope during a two-minute exposure of Halley's comet, no fewer than 25 twists.",
+    "Commenters note star blur parallel to the wave direction; one self-described astronomer rejects seeing because the wave is regular."
+   ],
+   "quote": "However, seeing (turbulence) is random. The \"corkscrew\" is clearly not--it appears sinusoidal. A much more likely explaination is that the telescope mount is vibrating",
+   "bears_on": [
+    "H1",
+    "H2"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "CN904160",
+   "authors": "t-ara-fan; freestar8n; and others",
+   "year": "2023",
+   "title": "What makes a spiral meteor?",
+   "venue": "Cloudy Nights forum",
+   "url": "https://www.cloudynights.com/forums/topic/904160-what-makes-a-spiral-meteor/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "A Perseid at 105 mm on a Canon 7D Mark II shows a spiral 16 pixels wide (4.09 um pixels).",
+    "Replies split between wind-blown train, spinning meteoroid and vibration."
+   ],
+   "quote": "In the first case you are likely seeing atmospheric turbulence perturb the trail in different ways, and in the second you are seeing vibrations or tracking errors making the meteor path appear to wobble.",
+   "bears_on": [
+    "H2",
+    "H3",
+    "H4"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "CN614085",
+   "authors": "Mike_kelly; fmeschia; and others",
+   "year": "2018",
+   "title": "UFO's on my first time photographing?",
+   "venue": "Cloudy Nights forum",
+   "url": "https://www.cloudynights.com/forums/topic/614085-ufos-on-my-first-time-photographing/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Sony A7R (mirrorless, so not mirror slap) with a 300 mm lens on a fixed tripod, 30 s: the same squiggle appears only on the brightest star trails.",
+    "Explained as a short shake whose light is too faint to record for ordinary stars."
+   ],
+   "quote": "Given the vibration is likely much shorter than the 30 seconds of your exposure, most stars produce a wiggle that's too faint to be recorded.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "CN773952",
+   "authors": "Invator; barnold84; freestar8n; and others",
+   "year": "2021",
+   "title": "Wobble in satellite trail",
+   "venue": "Cloudy Nights forum",
+   "url": "https://www.cloudynights.com/forums/topic/773952-wobble-in-satellite-trail/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Wavy satellite trails on Celestron CGEMII and iOptron CEM40/CEM70 mounts, with stars elongated along the oscillation.",
+    "One user dates the ripple at 160-220 Hz from an identified satellite (68 cycles in about 0.3 s) and links it to stepper drive steps.",
+    "freestar8n: gear trains give 5-20 s wiggles of 0.2-2 arcsec; his ASI1600 fan vibrated at 80 Hz."
+   ],
+   "quote": "In my case, I was able to determine which satellite crossed my image and from its orbital parameters, I could calculate the frequency of the wobbles which is around 160Hz.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "CN900860",
+   "authors": "Covington, M.; pejorde; Lucy, A.; and others",
+   "year": "2023",
+   "title": "Fan vibration?",
+   "venue": "Cloudy Nights forum",
+   "url": "https://cloudynights.com/topic/900860-fan-vibration",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "On/off test: sinuous satellite trails (RASA 11, Touptek camera) become straight with the fan off; peaks at 100 and 700 Hz.",
+    "Second user (ASI2600MC, 0.37 arcsec/pixel): ripple in satellite trails vanished with a new fan, but star shape and size did not visibly improve."
+   ],
+   "quote": "I can hear my RASA11 hum and satellite trails are sinuous shaped. They return to straight lines with the fan turned off.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "CN765657",
+   "authors": "freestar8n; and others",
+   "year": "2021",
+   "title": "Another ASI fan vibration and replacement thread",
+   "venue": "Cloudy Nights forum",
+   "url": "https://www.cloudynights.com/forums/topic/765657-another-asi-fan-vibration-and-replacement-thread/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "300 fps star video (about 1 ms exposures) on an 11-inch f/10 telescope: 83 Hz, about +/-0.25 arcsec, mainly in right ascension; gone with the cooler off."
+   ],
+   "quote": "If you just looked at this plot you might think it was seeing - but it isn't.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "AstroBin2023",
+   "authors": "Carande, R.; jewzaam; and others",
+   "year": "2023",
+   "title": "Comet shaped stars / stars with tails",
+   "venue": "AstroBin forum",
+   "url": "https://www.astrobin.com/forum/post/150546/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Ripple in satellite trails seen at 1960 mm focal length but not at 650 mm with the same camera."
+   ],
+   "quote": "You can see significant camera fan vibration issues by looking at satellite trails in your existing data. They will show wiggles instead of being straight.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "INDI2021",
+   "authors": "Glen; and others",
+   "year": "2021",
+   "title": "Who knows, what is this oscillating line/satellite trail?",
+   "venue": "INDI forum",
+   "url": "https://indilib.org/forum/gallery/10074-who-knows-what-is-this-oscillating-line-satellite-trail.html",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "About 200 cycles in one trail on an iOptron CEM60, 5 min exposure; a second, differently oriented trail in the same frame is straight."
+   ],
+   "quote": "The star eccentricity is roughly orthogonal to trail, and by eyeball the magnitude of the eccentricity is 'in the ballpark' of the trail peak to trough amplitude.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Sposetti1999",
+   "authors": "Sposetti, S.",
+   "year": "1999",
+   "title": "Cosmos1275r.jpg",
+   "venue": "AIDA image archive (Internet Archive copy)",
+   "url": "http://web.archive.org/web/20031224012159/http://aida.astroinfo.org:80/sposetti/Cosmos1275r.jpg.html",
+   "kind": "photo_page",
+   "opened": "page",
+   "key_facts": [
+    "40 cm f/4 Newtonian with CCD, 20 x 20 arcmin field, identified rocket stage crossing in about 1 s.",
+    "Measured in this review from the image: 45.8 cycles across the field, sinusoid amplitude about 0.9 arcsec."
+   ],
+   "quote": "This image shows the interesting sinusoidal path of the Cosmos1275r rocket upper stage. The rocket crossed suddenly the 20x20 arcminutes field of view in roughly 1 second time!",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "SeeSat1999",
+   "authors": "Tobias, L.; Thomson, A.; Tilgner, B.",
+   "year": "1999",
+   "title": "RE: Sat track photo",
+   "venue": "SeeSat-L mailing list",
+   "url": "https://satobs.org/seesat/Sep-1999/0347.html",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Discussion of Sposetti's image: about 46 oscillations in about 1 s; Thomson notes stars elongated perpendicular to the track and suspects the drive. No confirmed cause."
+   ],
+   "quote": "I counted about 46 oscillations in the track, making the frequency suspiciously close to 50Hz.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "LowellSquiggle",
+   "authors": "Lowell Observatory staff page (K. von Braun site)",
+   "year": "undated",
+   "title": "squiggle.html (observing mishaps)",
+   "venue": "Lowell Observatory web page, now 404",
+   "url": "https://ftp.lowell.edu/www_users/kaspar/obs_mishaps/images/squiggle.html",
+   "kind": "web_page",
+   "opened": "snippet_only",
+   "key_facts": [
+    "Search summary only: a satellite squiggle is ascribed to a high-frequency oscillation of the telescope."
+   ],
+   "quote": "",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "QHY268",
+   "authors": "QHYCCD",
+   "year": "undated",
+   "title": "QHY268M Pro product page",
+   "venue": "QHYCCD",
+   "url": "https://www.qhyccd.com/scientific-camera-qhy268m-pro/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Pixel size and sensor format match the project's satellite frame. The maker says fans may induce small vibrations, worse at long focal length. No frequency given."
+   ],
+   "quote": "Even the highest quality fan cannot avoid some effect on the FWHM (full width at half maximum) of stellar images on certain telescopes.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "diCicco2012",
+   "authors": "di Cicco, D.",
+   "year": "2012",
+   "title": "Two German Equatorials from iOptron (S&T Test Report)",
+   "venue": "Sky & Telescope",
+   "url": "https://www.skyandtelescope.com/wp-content/uploads/documents/IOPTRONMOUNTS.pdf",
+   "kind": "report",
+   "opened": "page",
+   "key_facts": [
+    "Anti-vibration pads cut the damping time by more than half. Year inferred from the text."
+   ],
+   "quote": "When I was viewing with a hefty 4-inch refractor, vibrations took almost 4 seconds to dampen.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Kasson2014a",
+   "authors": "Kasson, J.",
+   "year": "2014",
+   "title": "D800E shutter & mirror slap testing with an oscilloscope",
+   "venue": "The Last Word blog",
+   "url": "https://blog.kasson.com/the-last-word/d800e-shutter-mirror-slap-testing-with-an-oscilloscope",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Nikon D800E, 135 mm f/2, very stiff RRS TVC-44 tripod with Arca Cube, landscape orientation, moving oscilloscope spot 55 ft away.",
+    "Mirror released just before exposure: about 5 pixels peak to peak at 25 Hz. Mirror up for 5 s: about 1-2 pixels at 50-100 Hz, quickly damped."
+   ],
+   "quote": "About a 5 pixel peak to peak vibration is visible with about a 40 millisecond period, or 25 Hz.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Kasson2014b",
+   "authors": "Kasson, J.",
+   "year": "2014",
+   "title": "D800E shutter & mirror slap testing with an oscilloscope, part 2",
+   "venue": "The Last Word blog",
+   "url": "https://blog.kasson.com/the-last-word/d800e-shutter-mirror-slap-testing-with-an-oscilloscope-part-2",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Same rig in portrait orientation: larger motion. With the mirror up, 3-4 pixels peak to peak at about 40 Hz remain."
+   ],
+   "quote": "We see a 7 or 8 pixel peak to peak oscillation at about 25 Hz, with a 100 Hz smaller oscillation that damps out after three or four cycles.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Kasson2013a",
+   "authors": "Kasson, J.",
+   "year": "2013",
+   "title": "Sharpness testing, part 17",
+   "venue": "The Last Word blog",
+   "url": "https://blog.kasson.com/the-last-word/sharpness-testing-part-17/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "D800E with a 400 mm lens, remote release, no mirror delay, 0.5 s exposure: vertical motion near 20 pixels, horizontal 4-5 pixels, both at 10 Hz.",
+    "Tripod not restated on this page."
+   ],
+   "quote": "The vertical 10 Hz vibration is close to 20 pixels (remember, these are D800E pixels, closer together than the M240 pixels) peak to peak, and showing no sign of damping out in the half-second exposure.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Kasson2013b",
+   "authors": "Kasson, J.",
+   "year": "2013",
+   "title": "Sharpness testing, part 18",
+   "venue": "The Last Word blog",
+   "url": "https://blog.kasson.com/the-last-word/sharpness-testing-part-18",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Nikon D4 + 400 mm f/2.8: 11 pixels peak to peak at the start, exponentially damped sinusoid."
+   ],
+   "quote": "My eyeballs say that the time constant of this trace is about 2 seconds (it could be 3).",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Kasson2013c",
+   "authors": "Kasson, J.",
+   "year": "2013",
+   "title": "Sharpness testing, part 19",
+   "venue": "The Last Word blog",
+   "url": "https://blog.kasson.com/the-last-word/sharpness-testing-part-19",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "D800E + 400 mm f/2.8: time constant nearer 3 s; changing the head made no difference."
+   ],
+   "quote": "The initial amplitude is about 18 pixels peak-to-peak (PP). To get it to one pixel PP, we need three time constants, or 9 seconds.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Kasson2013d",
+   "authors": "Kasson, J.",
+   "year": "2013",
+   "title": "Sharpness testing, part 11",
+   "venue": "The Last Word blog",
+   "url": "https://blog.kasson.com/the-last-word/sharpness-testing-part-10-2/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "D800E + 100 mm f/2 on RRS TVC-34L and BH-55, 0.5 s exposures: 20 Hz after hand release, still 2-3 pixels peak to peak at the end.",
+    "With mirror pre-release about 1-3 pixels at 20-50 Hz remain, possibly partly the test setup."
+   ],
+   "quote": "In the horizontal orientation, there is a damped sinusoidal oscillation at about 20 Hz, superimposed on an exponential.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Nishi2017",
+   "authors": "Nishi, K.; Matsuda, Y.",
+   "year": "2017",
+   "title": "Camera vibration measurement using blinking light-emitting diode array",
+   "venue": "Optics Express 25, 1084",
+   "url": "https://doi.org/10.1364/OE.25.001084",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Peer-reviewed image-based measurement, 0.1 pixel sensitivity. SLR with 200 mm lens on a 3 kg tripod 1.5 m high, 0.5 s exposure.",
+    "Mirror slap: about 20 Hz vertical, 18 and 25 Hz horizontal. Mirrorless shutter shock at 210 mm: 26 Hz. No vibration detected with an electronic shutter.",
+    "Amplitudes are only in figures that were not readable here."
+   ],
+   "quote": "The vertical component exhibits a typical damped vibration such as that observed in the simple harmonic motion of a spring. The vibration frequency is about 20 Hz",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Dietz2020",
+   "authors": "Dietz, H.; Davis, W.; Eberhart, P.",
+   "year": "2020",
+   "title": "Characterization of camera shake",
+   "venue": "Electronic Imaging 2020, ISS-228",
+   "url": "https://doi.org/10.2352/issn.2470-1173.2020.7.iss-228",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Open-source inertial logger for hand-held shake; no tripod amplitudes. Confirms that data are scarce."
+   ],
+   "quote": "there is surprisingly little published on the characterization of camera shake itself",
+   "bears_on": [
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Sanyal2015",
+   "authors": "Sanyal, R.",
+   "year": "2015",
+   "title": "Canon EOS 5DS / 5DS R In-Depth Review, page 9: Mirror and Shutter Shock",
+   "venue": "DPReview",
+   "url": "https://www.dpreview.com/reviews/canon-eos-5ds-sr/9",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "70-200 mm at 200 mm: worst blur at 1/60-1/50 s; mirror shock dominates over shutter shock.",
+    "A 1/4 s mirror pre-delay removes most of it, a shorter decay than Kasson's 400 mm rigs."
+   ],
+   "quote": "most of the mirror vibrations are dampened by 1/4s, with any residual sharpness cost coming from the mechanical shutter itself",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Buil5D",
+   "authors": "Buil, C.",
+   "year": "undated",
+   "title": "Test Canon EOS 5D, section 16: Bougé d'obturation",
+   "venue": "astrosurf.com/buil",
+   "url": "https://buil.astrosurf.com/5d/test2.htm",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "800 mm effective focal length on a very robust Takahashi NJP mount, Moon as target, mirror raised: shutter curtain alone blurs the EOS 5D; the smaller EOS 350D hardly shakes."
+   ],
+   "quote": "Les vibrations causées par l'obturateur à rideau vertical du 5D deviennent sensibles à partir d'une vitesse d'obturation de 1/320 s, et considérables à 1/100 s (même avec le miroir reflex relevé).",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Morofuji2001",
+   "authors": "Morofuji, T.; Fujiwara, A. (Canon)",
+   "year": "2001",
+   "title": "Image-shake correcting device for detecting vibration frequency and for changing vibration characteristics",
+   "venue": "US patent 6,208,377 B1",
+   "url": "https://patents.google.com/patent/US6208377B1/en",
+   "kind": "report",
+   "opened": "page",
+   "key_facts": [
+    "Canon's own description of the frequency range of tripod vibration."
+   ],
+   "quote": "In the case of photography using a tripod, a vibration of high frequency tends to distinctly appear and the components of the vibration are distributed up to 20 Hz to 30 Hz or more.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Canon6Dmanual",
+   "authors": "Canon",
+   "year": "2012",
+   "title": "EOS 6D Instruction Manual, p. 165, Mirror Lockup",
+   "venue": "ManualsLib copy",
+   "url": "https://www.manualslib.com/manual/429347/Canon-Eos-6d.html?page=165",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Lock-up needs two shutter presses and allows one shot at a time, which is awkward for interval sequences (see BAA2017).",
+    "Canon recommends it for super-telephoto and close-up work, not wide angle. Year assumed from the camera's release."
+   ],
+   "quote": "using mirror lockup to prevent camera vibrations (mirror shock) can also help when you use a super telephoto lens or shoot close ups",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "LMscope2013",
+   "authors": "Micro Tech Lab",
+   "year": "2013",
+   "title": "Testing report: Canon EOS 6D",
+   "venue": "lmscope.com",
+   "url": "https://www.lmscope.com/en/Canon_EOS_6D_en.html",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Only camera-specific remark found for the 6D: qualitative, on a microscope. Still recommends lock-up against mirror slap.",
+    "The companion EOS-1D X report says it shoots with fewer vibrations with the mirror up."
+   ],
+   "quote": "As the shutter is very quiet anyway, only minimal vibration occurs.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Canon2013",
+   "authors": "Canon (developer interview)",
+   "year": "2013",
+   "title": "Approx. 12fps While Tracking AF/AE. The EOS-1D X Steps into the Frontier of Imagery, Part 1",
+   "venue": "Canon SNAPSHOT",
+   "url": "https://snapshot.asia.canon/en/article/part-1-approx-12fps-while-tracking-af-ae-the-eos-1d-x-steps-into-the-frontier-of-imagery",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "EOS-1D X has a dedicated mirror stopper against mirror bounce. No image-motion number is given."
+   ],
+   "quote": "The EOS-1D X is equipped with a \"Quad Active mirror stopper\" mechanism, which helps to ensure speedy, accurate, and stable mirror drive.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Traumflieger2016",
+   "authors": "Traumflieger.de",
+   "year": "2016",
+   "title": "Der ultimative Stativ-Test (parts 1-3)",
+   "venue": "Traumflieger.de",
+   "url": "https://www.traumflieger.de/reports/DSLR-Zubehoer/Stativ-Tipps/Der-Stativ-Test::1097.html",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Time until a finger-tap shake is no longer visible in 10x live view; loads are a Canon 6D with 70-200 mm f/2.8 (2.4 kg) and a 1 kg mirrorless kit.",
+    "Compiled in this review for 37 tripods with the centre column down: median about 2 s, range 0.7-5.0 s for both loads together.",
+    "Hanging extra weight hardly changed the times. This is a visibility time, not an e-folding time."
+   ],
+   "quote": "Die Nachschwingzeit sollte im Idealfall unterhalb von 2 Sekunden liegen",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Berryrieser2018a",
+   "authors": "Berryrieser, D.",
+   "year": "2018",
+   "title": "Measuring the Stiffness and Damping of a Tripod",
+   "venue": "The Center Column",
+   "url": "https://thecentercolumn.com/2018/01/18/measuring-the-stiffness-and-damping-of-a-tripod/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Tripod behaves as a lightly damped torsion spring; fit of an accelerometer record gives 655.5 Nm/rad and 0.230 kg m2/s with a test inertia of 0.234 kg m2.",
+    "Decay time = 2 I / C, so a real, much lighter camera rings faster and for a shorter time."
+   ],
+   "quote": "The frequency of the oscillation in the above fit is 8.39 hz. The 1/e decay time was 2.04 seconds.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Berryrieser2018b",
+   "authors": "Berryrieser, D.",
+   "year": "2018",
+   "title": "Calculating the Stiffness of a Complete Tripod + Head",
+   "venue": "The Center Column",
+   "url": "https://thecentercolumn.com/2018/10/22/calculating-the-stiffness-of-a-complete-tripod-head/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Measured yaw/pitch stiffness in Nm/rad: Manfrotto 190X + ball heads 154-384 / 285-996; Befree Advanced 105-185 / 194-395; RRS TVC-33 196-1303 / 294-2145.",
+    "Legs and head add like springs in series."
+   ],
+   "quote": "I measured the yaw and pitch stiffness for four tripod legs and four heads, for a total of 16 different combinations.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Berryrieser2018c",
+   "authors": "Berryrieser, D.",
+   "year": "2018",
+   "title": "MT055XPRO3 Test Results",
+   "venue": "The Center Column",
+   "url": "https://thecentercolumn.com/manfrotto/mt055xpro3-test-results/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Common aluminium tripod: yaw 576 +/- 8 Nm/rad and 0.147 +/- 0.015 J s/rad; pitch 1844 +/- 6 Nm/rad and 0.313 +/- 0.031 J s/rad."
+   ],
+   "quote": "As we can see, the oscillations are relatively low frequency and damp at a fairly slow rate.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Berryrieser2019a",
+   "authors": "Berryrieser, D.",
+   "year": "2019",
+   "title": "Camera + Lens Moment of Inertia",
+   "venue": "The Center Column",
+   "url": "https://thecentercolumn.com/2019/10/19/camera-lens-moment-of-inertia/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Measured (kg m2): X-H1 + 85 mm f/1.8 0.0026; GFX 50S + 23 mm 0.0092, + 45 mm 0.0072, + 110 mm 0.0187; 400-800 mm lenses 0.03-0.32.",
+    "No Canon body was tested. Values for the smallest kits scatter by up to a factor of about two between posts."
+   ],
+   "quote": "MOI = 1/8 Weight × Length²",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Berryrieser2019b",
+   "authors": "Berryrieser, D.",
+   "year": "2019",
+   "title": "Tripod Moment of Inertia",
+   "venue": "The Center Column",
+   "url": "https://thecentercolumn.com/2019/08/19/tripod-moment-of-inertia/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Effective yaw inertia of 11 tripods: 0.003-0.033 kg m2, usually larger than that of the camera."
+   ],
+   "quote": "So the MOI of the tripod will almost always exceed that of most normal sized camera and lens combinations.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Berryrieser2019c",
+   "authors": "Berryrieser, D.",
+   "year": "2019",
+   "title": "Wind Induced Torque on Fuji GFX System",
+   "venue": "The Center Column",
+   "url": "https://thecentercolumn.com/2019/05/11/wind-induced-torque-on-fuji-gfx-system/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Outdoor wind averaging 17 mph (7.6 m/s), gusts 20.5 mph. Yaw torque: 45 mm about 2 N cm; 110 mm 5 N cm mean, 14 N cm peak; 250 mm 15 mean, 30 peak."
+   ],
+   "quote": "It was apparent while taking the data that the wind pressure would induce vibrations that would not die down quickly.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Berryrieser2019d",
+   "authors": "Berryrieser, D.",
+   "year": "2019",
+   "title": "Lab Test on Wind Induced Torque",
+   "venue": "The Center Column",
+   "url": "https://thecentercolumn.com/2019/07/05/lab-test-on-wind-induced-torque/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Leaf blower at 20 mph: maximum yaw torque 4.5 N cm with a 23 mm lens, 5.5 N cm with 110 mm (GFX 50S)."
+   ],
+   "quote": "There could also be some induced vibrations from vortex shedding, which I estimate would occur at about 10hz for this system.",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "DPReviewVR2020",
+   "authors": "JaXImagea; nighthiker; Ferguson; and others",
+   "year": "2020",
+   "title": "MIRROR SLAP?",
+   "venue": "DPReview forum",
+   "url": "https://www.dpreview.com/forums/thread/4524266",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Squiggles on bright stars at 500 mm were blamed on lens stabilisation left on, because the motion was in several directions.",
+    "Suggests a check for the project: whether the 24 mm f/2.8 lens is the stabilised version. Not checked here."
+   ],
+   "quote": "they make a terrific little seismograph to see how steady things are, just lock down the tripod and let them move across the field",
+   "bears_on": [
+    "H2"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Clark2016",
+   "authors": "Clark, R. N.",
+   "year": "2016",
+   "title": "A Spiral Meteor Spears the Heart",
+   "venue": "ClarkVision gallery",
+   "url": "https://clarkvision.com/galleries/gallery.astrophoto-1/web/heart-nebula+meteor-300mm.rnclark.av18.c08.12.2016.0J6A0119-64.g-1400s.html",
+   "kind": "photo_page",
+   "opened": "page",
+   "key_facts": [
+    "Spiral Perseid at 300 mm f/2.8, 1-minute exposures on an AstroTrac; 2.8 arcsec/pixel at full size.",
+    "The author ascribes the spiral to gas from one side of the meteoroid, yet rejected about two thirds of that night's frames as blurred by turbulence. Vibration is not discussed."
+   ],
+   "quote": "Seeing was terrible during the early morning hours of August 12, and while I took about an hour's worth of data, I threw out about 2/3's of the frames because they were too blurred from the turbulence.",
+   "bears_on": [
+    "H1",
+    "H2",
+    "H3"
+   ],
+   "direction": "mixed"
+  }
+ ],
+ "numbers": [
+  {
+   "quantity": "Wander of a real star trail about a straight line",
+   "value": "0.22 arcsec RMS",
+   "conditions": "Rubin Auxiliary Telescope, mount faulted with brakes on; seeing typically 1.2-1.5 arcsec",
+   "source_id": "Lage2024"
+  },
+  {
+   "quantity": "Simulated atmospheric image motion",
+   "value": "0.16 arcsec RMS (StarTracker fast camera, 11 ms frames); 0.06 arcsec RMS (LSSTCam guider, 0.11 s frames)",
+   "conditions": "GalSim atmosphere, 100 frames each, good seeing (about 0.7 arcsec)",
+   "source_id": "Lage2024"
+  },
+  {
+   "quantity": "Satellite-streak wobble ascribed to seeing",
+   "value": "3.5-6.5 pixels (0.72-1.3 arcsec), period about 78 ms",
+   "conditions": "VST/OmegaCAM, Paranal; amplitude set equal to seeing FWHM and period to 20 times the coherence time, not fitted",
+   "source_id": "Rachith2026"
+  },
+  {
+   "quantity": "Star-trail width versus seeing",
+   "value": "about 1, 2 and 3.5 arcsec for seeing of 1, 2 and 4-6 arcsec",
+   "conditions": "16.5 cm refractor, Polaris drifting, seeing judged at the 120-inch",
+   "source_id": "Harlan1965"
+  },
+  {
+   "quantity": "Residuals of a streaked asteroid",
+   "value": "80 mas streaked, 9 mas with synthetic tracking",
+   "conditions": "Palomar 200-inch, 2013 FQ10, 1 min blocks of 2 fps data",
+   "source_id": "Shao2014"
+  },
+  {
+   "quantity": "Trail width law",
+   "value": "width^2 = seeing^2 + (D_satellite^2 + D_mirror^2) / range^2",
+   "conditions": "angles in radians; telescope focused at infinity",
+   "source_id": "Tyson2020"
+  },
+  {
+   "quantity": "LEO trail FWHM on Rubin",
+   "value": "about 2.6 arcsec (star 0.7 arcsec)",
+   "conditions": "simulated 2 m satellite, 550 km height, 40 deg zenith angle, 8.4 m mirror",
+   "source_id": "Tyson2020"
+  },
+  {
+   "quantity": "Starlink V2 Mini area",
+   "value": "11.07 m2 antenna panel + 104.96 m2 solar arrays = 116.03 m2",
+   "conditions": "arrays normally edge-on to the limb on station",
+   "source_id": "Mallama2023"
+  },
+  {
+   "quantity": "Starlink V2 Mini wingspan",
+   "value": "about 30 m",
+   "conditions": "secondary report of SpaceX figures",
+   "source_id": "Ralph2023"
+  },
+  {
+   "quantity": "Angular size of a V2 Mini (derived here)",
+   "value": "30 m span: 11.3 arcsec at 550 km, 8.3 arcsec at 750 km range; defocus of a 0.1 m aperture 0.03-0.04 arcsec",
+   "conditions": "geometry only; how much of the span is lit is unknown",
+   "source_id": "Ralph2023"
+  },
+  {
+   "quantity": "Seeing floor from telescope vibration",
+   "value": "about 1 arcsec; up to 8 arcsec before the 2013 fix",
+   "conditions": "SkyMapper, cryocooler-driven mirror vibration",
+   "source_id": "Onken2024"
+  },
+  {
+   "quantity": "Trail wander in SkyMapper Figure 4 (measured here)",
+   "value": "0.5 arcsec RMS including noise; main wavelengths about 28-30 arcsec",
+   "conditions": "from the figure in the PDF, 0.83 arcsec per figure pixel; satellite speed unknown, so no frequency",
+   "source_id": "Onken2024"
+  },
+  {
+   "quantity": "SOAR optical-axis vibration",
+   "value": "50 Hz, 20-30 mas; tracking oscillation 0.5-2.5 Hz, 0.27 arcsec RMS example, 2 arcsec worst",
+   "conditions": "4.1 m telescope, AO and speckle data",
+   "source_id": "Tokovinin2026"
+  },
+  {
+   "quantity": "First resonance of Pan-STARRS secondary support",
+   "value": "about 10 Hz (PS1 modified), about 40 Hz (PS2)",
+   "conditions": "design values; PS1 limited to winds of about 5 then 10 m/s",
+   "source_id": "Morgan2012"
+  },
+  {
+   "quantity": "Measured modes of a German equatorial mount",
+   "value": "6.36, 9.13, 14.3, 17.7, 30.8, 40.3 Hz",
+   "conditions": "JAST80, 80 cm telescope, accelerometers after an emergency stop",
+   "source_id": "Arranz2023"
+  },
+  {
+   "quantity": "Wind-driven mount jitter band",
+   "value": "all power below 10 Hz; structural peaks near 10 and 70 Hz",
+   "conditions": "Rubin Auxiliary Telescope, dome slit open, fan-driven air",
+   "source_id": "Lage2022"
+  },
+  {
+   "quantity": "Start-of-exposure vibration in a satellite trail (author)",
+   "value": "about 1 s to die down completely",
+   "conditions": "Canon 700D or Nikon D5300 class body, 420 mm f/6.5 refractor, equatorial mount, 2 s exposure",
+   "source_id": "Lodriguss2017"
+  },
+  {
+   "quantity": "Same trail, damped sinusoid (measured here)",
+   "value": "9.3 +/- 0.5 Hz; amplitude 4.8 +/- 0.5 arcsec (first swing about 10 arcsec peak to peak); e-folding 0.27 +/- 0.05 s",
+   "conditions": "published 736 x 455 JPEG, 1.90 arcsec/pixel from Mizar-Alcor = 11.81 arcmin; assumes the satellite was in frame for the full 2.0 s; uncertainties widened by judgement",
+   "source_id": "Lodriguss2017"
+  },
+  {
+   "quantity": "Same trail, wander after 1 s (measured here)",
+   "value": "0.5 arcsec RMS, about 2 arcsec peak to peak, irregular",
+   "conditions": "same JPEG; ascribed to seeing by the photographer",
+   "source_id": "Lodriguss2017"
+  },
+  {
+   "quantity": "Sinusoidal rocket-stage trail (measured here)",
+   "value": "45.8 cycles in about 1 s, so about 46 Hz; amplitude about 0.9 arcsec",
+   "conditions": "40 cm f/4 Newtonian, 20 arcmin field, 2.34 arcsec/pixel; crossing time only 'roughly 1 second'",
+   "source_id": "Sposetti1999"
+  },
+  {
+   "quantity": "Cooled-camera fan vibration",
+   "value": "83 Hz, about +/-0.25 arcsec",
+   "conditions": "ASI1600MM Pro on 11-inch f/10, 300 fps video",
+   "source_id": "CN765657"
+  },
+  {
+   "quantity": "Cooled-camera fan vibration",
+   "value": "peaks at 100 and 700 Hz",
+   "conditions": "Touptek camera on RASA 11; satellite trails sinuous with fan on, straight with fan off",
+   "source_id": "CN900860"
+  },
+  {
+   "quantity": "Mount drive ripple in a satellite trail",
+   "value": "about 160-220 Hz",
+   "conditions": "iOptron CEM40, 2000 mm; two rough estimates from one Starlink-like trail",
+   "source_id": "CN773952"
+  },
+  {
+   "quantity": "Gear-train wiggles",
+   "value": "periods 5-20 s, 0.2-2 arcsec",
+   "conditions": "amateur geared mounts, forum statement",
+   "source_id": "CN773952"
+  },
+  {
+   "quantity": "Settling time of a light equatorial mount",
+   "value": "almost 4 s; more than 50% shorter on anti-vibration pads",
+   "conditions": "iOptron iEQ30 with 4-inch refractor, visual",
+   "source_id": "diCicco2012"
+  },
+  {
+   "quantity": "Mirror-slap motion, 135 mm lens, landscape",
+   "value": "5 pixels = 37 arcsec peak to peak at 25 Hz",
+   "conditions": "D800E (4.88 um), RRS TVC-44, mirror released at exposure start; angle converted here",
+   "source_id": "Kasson2014a"
+  },
+  {
+   "quantity": "Mirror-slap motion, 135 mm lens, portrait",
+   "value": "7-8 pixels = 52-60 arcsec peak to peak at 25 Hz",
+   "conditions": "same rig on L-bracket; angle converted here",
+   "source_id": "Kasson2014b"
+  },
+  {
+   "quantity": "Residual motion with mirror locked up",
+   "value": "about 1-2 pixels = 7-15 arcsec (landscape); 3-4 pixels = 22-30 arcsec at 40 Hz (portrait), peak to peak",
+   "conditions": "135 mm, 5 s after mirror up; landscape value from Kasson2014a; angle converted here",
+   "source_id": "Kasson2014b"
+  },
+  {
+   "quantity": "Mirror-slap motion, 400 mm lens",
+   "value": "18-20 pixels = 45-50 arcsec peak to peak at 10 Hz",
+   "conditions": "D800E, remote release, no delay; the 18 pixel value is from Kasson2013c; angle converted here",
+   "source_id": "Kasson2013a"
+  },
+  {
+   "quantity": "Decay time constant, 400 mm lens",
+   "value": "about 2 s, possibly 3 s (D4); about 3 s (D800E)",
+   "conditions": "400 mm f/2.8, read by eye from traces; D800E value from Kasson2013c",
+   "source_id": "Kasson2013b"
+  },
+  {
+   "quantity": "Vibration after hand release, 100 mm lens",
+   "value": "20 Hz; still 2-3 pixels = 20-30 arcsec peak to peak after 0.5 s",
+   "conditions": "D800E, RRS TVC-34L and BH-55; angle converted here",
+   "source_id": "Kasson2013d"
+  },
+  {
+   "quantity": "Mirror-slap frequency, peer reviewed",
+   "value": "about 20 Hz vertical; 18 and 25 Hz horizontal",
+   "conditions": "SLR, 200 mm lens, 3 kg tripod at 1.5 m, 0.5 s exposure",
+   "source_id": "Nishi2017"
+  },
+  {
+   "quantity": "Shutter-shock frequency",
+   "value": "about 26 Hz",
+   "conditions": "mirrorless camera, 210 mm lens, same tripod",
+   "source_id": "Nishi2017"
+  },
+  {
+   "quantity": "Time for mirror vibration to be mostly damped",
+   "value": "about 0.25 s",
+   "conditions": "Canon 5DS R, 70-200 mm at 200 mm, inferred from sharpness versus mirror pre-delay",
+   "source_id": "Sanyal2015"
+  },
+  {
+   "quantity": "Shutter-curtain blur with mirror up",
+   "value": "noticeable below 1/320 s, considerable at 1/100 s",
+   "conditions": "Canon 5D, 800 mm effective, Takahashi NJP mount",
+   "source_id": "Buil5D"
+  },
+  {
+   "quantity": "Tripod vibration band stated by Canon",
+   "value": "up to 20-30 Hz or more",
+   "conditions": "patent background text",
+   "source_id": "Morofuji2001"
+  },
+  {
+   "quantity": "Time until a finger tap is no longer visible",
+   "value": "median about 2 s, range 0.7-5.0 s",
+   "conditions": "37 tripods, centre column down, Canon 6D + 70-200 mm (2.4 kg) and a 1 kg kit, 10x live view; statistics compiled here",
+   "source_id": "Traumflieger2016"
+  },
+  {
+   "quantity": "Tripod test-rig resonance and decay",
+   "value": "8.39 Hz, 1/e time 2.04 s",
+   "conditions": "test inertia 0.234 kg m2, far above a normal camera",
+   "source_id": "Berryrieser2018a"
+  },
+  {
+   "quantity": "Tripod plus head yaw stiffness",
+   "value": "105-185 Nm/rad (light travel), 154-384 (aluminium 190X), up to 1303 (RRS TVC-33)",
+   "conditions": "measured with various heads; pitch 1.05-2.6 times the yaw value",
+   "source_id": "Berryrieser2018b"
+  },
+  {
+   "quantity": "Tripod damping constant",
+   "value": "0.147 J s/rad yaw, 0.313 J s/rad pitch",
+   "conditions": "Manfrotto MT055XPRO3, 10% error",
+   "source_id": "Berryrieser2018c"
+  },
+  {
+   "quantity": "Camera and lens moment of inertia",
+   "value": "0.0026 kg m2 (X-H1 + 85 mm f/1.8, 1.17 kg); 0.0092 (GFX 50S + 23 mm, 1.92 kg); rule: weight x length^2 / 8",
+   "conditions": "yaw, about the tripod axis",
+   "source_id": "Berryrieser2019a"
+  },
+  {
+   "quantity": "Effective tripod moment of inertia",
+   "value": "0.003-0.033 kg m2",
+   "conditions": "yaw, 11 tripods of 0.7-2.2 kg",
+   "source_id": "Berryrieser2019b"
+  },
+  {
+   "quantity": "Wind torque on a camera",
+   "value": "45 mm lens about 2 N cm; 110 mm lens 5 N cm mean, 14 N cm peak",
+   "conditions": "GFX 50S, 17 mph average outdoor wind",
+   "source_id": "Berryrieser2019c"
+  },
+  {
+   "quantity": "Conditions of the Columbia photograph",
+   "value": "8 s exposure, gusts up to 20 km/h, source at about 70 km altitude",
+   "conditions": "Nikon Coolpix 880, lightweight tripod; one of five frames affected",
+   "source_id": "VorderBruegge2005"
+  },
+  {
+   "quantity": "Wind during a night of many wavy meteors",
+   "value": "15-20 mph, gusts 30 mph",
+   "conditions": "one camera with loose ball head and plate affected, others not",
+   "source_id": "Wade2023"
+  },
+  {
+   "quantity": "Waviness of the 2010 Tenerife meteor",
+   "value": "several arcminutes",
+   "conditions": "APOD text; about 1 min exposure per the mailing list",
+   "source_id": "APOD2010"
+  },
+  {
+   "quantity": "Wavy meteors recorded in one trip",
+   "value": "at least 10; about 7 cycles, amplitude about 1/50 of trail length",
+   "conditions": "Canon 1000D, 30 mm f/1.4, 27 and 43 s exposures",
+   "source_id": "BAA2017"
+  },
+  {
+   "quantity": "Width of a spiral Perseid",
+   "value": "16 pixels = about 2.1 arcmin",
+   "conditions": "Canon 7D Mark II, 105 mm lens, 4.09 um pixels; angle converted here",
+   "source_id": "CN904160"
+  },
+  {
+   "quantity": "ENGINEERING ESTIMATE: resonance of the project's cameras on a tripod",
+   "value": "6D + 24 mm about 20-50 Hz; 1D X + 85 mm f/1.2 about 14-40 Hz",
+   "conditions": "f = sqrt(K/I)/2pi with K 150-1300 Nm/rad and I 0.0045-0.039 kg m2 (camera plus tripod); actual tripod unknown",
+   "source_id": "ESTIMATE from Berryrieser2018b, Berryrieser2019a, Berryrieser2019b"
+  },
+  {
+   "quantity": "ENGINEERING ESTIMATE: decay of that vibration",
+   "value": "e-folding about 0.1-0.5 s",
+   "conditions": "2I/C with C 0.15-0.31 J s/rad gives 0.05-0.43 s; real non-linear damping can be slower",
+   "source_id": "ESTIMATE from Berryrieser2018a, Berryrieser2018c"
+  },
+  {
+   "quantity": "ENGINEERING ESTIMATE: mirror-slap amplitude on an ordinary tripod",
+   "value": "+/-20 to 90 arcsec, i.e. 1-5 pixels at 17 arcsec/pixel, 0.4-1.6 pixels at 55 arcsec/pixel",
+   "conditions": "Kasson's 135 mm result scaled by 1/sqrt(stiffness), factor 1-3; Canon mirrors may be gentler",
+   "source_id": "ESTIMATE from Kasson2014a, Kasson2014b, Berryrieser2018b"
+  },
+  {
+   "quantity": "ENGINEERING ESTIMATE: wind deflection",
+   "value": "light travel tripod 0.4-1.6 arcmin mean, 2.6-4.6 arcmin peak; aluminium tripod 11-27 arcsec mean, 75 arcsec peak",
+   "conditions": "torque/stiffness for 2-5 N cm mean and 14 N cm peak; ignores resonance gain and loose joints",
+   "source_id": "ESTIMATE from Berryrieser2019c, Berryrieser2018b"
+  },
+  {
+   "quantity": "ENGINEERING ESTIMATE: starlight displaced by a start-of-exposure shake",
+   "value": "4-13% of the light in 8 s, 2.3-3.6 mag below the star",
+   "conditions": "shake lasting 0.3-1.0 s",
+   "source_id": "ESTIMATE (this review)"
+  },
+  {
+   "quantity": "ENGINEERING ESTIMATE: ripple wavelength in the project's satellite frame",
+   "value": "100 Hz: 8-16 pixels at 1000-2000 arcsec/s, 0.24 pixel at 30 arcsec/s; 1 Hz: 24 pixels at 30 arcsec/s",
+   "conditions": "1.2566 arcsec/pixel",
+   "source_id": "ESTIMATE (this review)"
+  }
+ ],
+ "not_found": [
+  "No measurement of mirror or shutter vibration (arcsec, pixels or Hz) for the Canon 6D or EOS-1D X; only qualitative remarks [LMscope2013, Canon2013].",
+  "No measured image motion after mirror-up with 24 mm or 85 mm lenses; the nearest are 100-135 mm on Nikon D800E.",
+  "No measured moment of inertia for Canon bodies with 24 or 85 mm lenses; nearest are Fuji X-H1 and GFX kits plus a weight x length^2 / 8 rule.",
+  "No peer-reviewed decay times for DSLRs on tripods. The amplitudes in Figures 18-19 of Nishi2017 could not be read (figures not accessible).",
+  "No peer-reviewed study that uses meteors, satellites or lightning to measure DSLR vibration; the FBI conference abstract is the closest, and it gives no frequency or amplitude.",
+  "No source showing camera vibration revealed by lightning.",
+  "No published description of wavy satellite trails for DECam, Pan-STARRS, Hyper Suprime-Cam, ZTF, ATLAS, TESS or LSSTCam. Absence from these searches is not evidence that they are absent.",
+  "No study that measures seeing quantitatively from satellite or aircraft streaks, or separates seeing from vibration in a streak by its spectrum.",
+  "No measured resonance frequency of a small amateur equatorial mount; only settling times and the 80 cm JAST80 mount.",
+  "No measured camera angular jitter versus wind speed; only torque data, from which deflection is estimated.",
+  "No measured width of a Starlink V2 Mini trail in a small telescope; its 4.1 x 2.7 m bus size was seen only in a search summary, and the FCC filing was not opened.",
+  "The APOD discussion forum (Starship Asterisk) refused automated access, so its arguments, including Rendtel's own posts, are known only from search summaries.",
+  "The original 2005 Space.com story on Westlake's 1986 photograph was not found; only the Slashdot thread quoting it was read.",
+  "The Lowell 'squiggle' page returns 404 and has no archived copy; known only from a search summary.",
+  "The full text of Ma2016 was not accessible; its method is taken from Shang2020.",
+  "The cause of the 46-50 Hz wave in Sposetti's 1999 image was never confirmed; mains-related drive vibration is a guess by list members.",
+  "Not checked: whether the project's 24 mm f/2.8 lens is the image-stabilised version, which tripod was used, the wind that night, or whether mirror lock-up was on.",
+  "Numbers marked 'measured here' come from compressed web images or PDF figures, not original data."
+ ]
+}

@@ -1,0 +1,6 @@
+t=31 s: theta variance in crest-direction / total = 0.779, w max 0.98
+t=38 s: theta variance in crest-direction / total = 0.797, w max 0.88
+t=44 s: theta variance in crest-direction / total = 0.743, w max 0.75
+t=52 s: theta variance in crest-direction / total = 0.628, w max 0.73
+t=62 s: theta variance in crest-direction / total = 0.485, w max 0.55
+t=75 s: theta variance in crest-direction / total = 0.332, w max 0.60

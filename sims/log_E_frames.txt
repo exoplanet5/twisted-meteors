@@ -1,0 +1,5 @@
+real    photograph       wiggle 17.6" rms, regularity 0.75, period 12.5', streak FWHM 50", stars horizontal/vertical 2.05/2.01 px, rows 0.84
+calm    zenith seeing 2" wiggle 3.1" rms, regularity 0.06, period 53.9', streak FWHM 50", stars horizontal/vertical 1.54/1.84 px, rows 0.93
+badair  zenith seeing 38" wiggle 18.2" rms, regularity 0.20, period 38.8', streak FWHM 115", stars horizontal/vertical 3.21/3.07 px, rows 0.62
+shake   zenith seeing 2" wiggle 14.7" rms, regularity 0.93, period 12.4', streak FWHM 50", stars horizontal/vertical 1.69/1.81 px, rows 0.94
+234 stars, 171 used for shapes, peak percentiles [0.394 0.544 0.657] noise 0.0597 9.1s

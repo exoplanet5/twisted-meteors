@@ -1,0 +1,1015 @@
+{
+  "topic": "F3 - Atmospheric theory and measurements needed to predict how far a star or meteor image is displaced (angle-of-arrival theory, Cn2 profiles, seeing near Beijing, coherent wave refraction and anomalous refraction, small-aperture image motion)",
+  "synthesis": "Turbulent tilt. The one-axis image-motion variance of a small aperture is sigma^2 = K lambda^2 r0^(-5/3) D^(-1/3) sec z, with K = 0.170 for the centroid (G-tilt) [Martin1987] and 0.182 for the best-fit plane (Z-tilt) [Tokovinin2002]. An outer scale L0 changes D^(-1/3) to D^(-1/3) - 1.525 L0^(-1/3) [Aristidi2019]; GSM site medians are 22-31 m [MartinF2000]. I re-integrated these forms numerically and they hold. Motion is achromatic, grows only as D^(-1/6) for smaller lenses, and rises as (sec z)^0.5; the measured exponent is 0.52 [Pearlman1974].\n\nExpected size here. Xinglong, about 43 km from the assumed Jinshanling site, had a median seeing of 2.05 arcsec in December 2014 [Zhang2016], close to HV5/7. My calculation gives one-axis rms motion of 0.7 arcsec (85 mm f/1.2) and 1.1 arcsec (24 mm f/2.8) at the zenith, 1.0 and 1.5 arcsec at 30 deg elevation, and 1.7 and 2.6 arcsec at 10 deg. With 17 and 55 arcsec pixels this is about 0.1 pixel or less.\n\nMeasurements agree in order of magnitude. Apertures of 7.6-20 cm gave 0.4-1.8 arcsec rms [Lambeck1968]; a 15 cm telescope stayed below 1.0 arcsec in 94% of runs [Pearlman1974]. BC-4 cameras recorded satellite trails scattered by about 1.3 arcsec, normally distributed, reaching 'several seconds of arc' in poor conditions [Schmid1974]. One 1965 survey quotes larger values, 10 arcsec or more in exceptionally poor seeing [MeyerArendt1965], without method details.\n\nFast sources. A slewing line of sight adds a pseudo-wind omega*h [Gruneisen2021]. LEO tracking showed the predicted -2/3 and -11/3 slopes with the corner raised to about 40 Hz [Sinn2022]. For a meteor the air is effectively frozen, so the streak samples a spatial cut with a power-law spectrum and no preferred period. By my calculation, one octave around 1-10 m carries only 0.2-0.3 arcsec rms. Atmospheric wobble of satellite streaks is reported [Nir2018], about 0.26 arcsec rms at 1.2 m aperture in an unrefereed analysis that leaves its origin partly open [TrailSeer2026].\n\nCoherent waves. Quasi-periodic structures do occur at night: a 320 m billow train in a 30 m layer lasting about 30 min [Blumen2001], and canopy waves of 30-100 m with 0.3-2.2 K amplitude, always in inversions [Mayor2017]. Beijing has the ingredients: winter surface inversions average 3.5 K over 250 m [Xu2021], and on 13 December 2013 the 12 UTC sounding shows +3.2 K between 2.7 and 3.0 km with 23-27 m/s wind [UWyo54511]. But air refracts only about 0.2 arcsec per kelvin. My first-order path integrals through rippled 3-5 K inversions give 0.4-3 arcsec peak-to-peak at 30-60 deg elevation and at most about 13 arcsec at 5-10 deg.\n\nObserved slow wander ('anomalous refraction') is 0.1-1 arcsec over 1-10 min, coherent over about 2 deg; its best study places the source below 60 m and rejects gravity waves [Taylor2013]. It scales as 0.088 sec z arcsec [Stone1996]. Above about 3 deg altitude, refraction is practically unaffected by layering above the observer [Young2004], so mirage-type distortion needs rays much closer to the horizon [Lehn1994].\n\nBearing on hypotheses. I found no optical report of quasi-periodic displacement above a few arcsec at 30-45 deg elevation, and no measurement at 5-10 deg on sub-second scales. If the measured meteor wiggles are tens of arcsec or more, H1 would need conditions outside these records, or very low elevation. That does not by itself support H2-H5. For the satellite frame (1.26 arcsec/pixel, elevation 44 deg), wander of 0.7-0.8 arcsec rms is expected, so an atmospheric contribution there is plausible and testable. Star-trail and angle-of-arrival data are also contaminated by instrument vibration [Tian2016][Zunino2014], which must be excluded first.",
+  "sources": [
+    {
+      "id": "Martin1987",
+      "authors": "H. M. Martin",
+      "year": "1987",
+      "title": "Image motion as a measure of seeing quality",
+      "venue": "Publications of the Astronomical Society of the Pacific 99, 1360-1370",
+      "url": "https://iopscience.iop.org/article/10.1086/132126",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "One-axis centroid (G-tilt) variance, instantaneous exposure, Kolmogorov, infinite outer scale: sigma^2 = 0.170 lambda^2 r0^(-5/3) d^(-1/3); sigma = 0.0425 (lambda/0.5 um)(r0/1 m)^(-5/6)(d/1 m)^(-1/6) arcsec (eqs 7-8).",
+        "Filter form: F(u,v) = (lambda/2pi)^2 [2pi(u cos t + v sin t)]^2 [2 J1(pi d q)/(pi d q)]^2 x 0.0229 r0^(-5/3) q^(-11/3), q = |(u,v)| in cycles/m (eqs 5-6).",
+        "Temporal spectrum by frozen flow at wind w: low-frequency slope nu^(-2/3), turnover near 0.2 w/d; exposure tau multiplies the spectrum by sinc^2(nu tau).",
+        "Scales from about 2d to 2000d carry 80% of the mean-square motion, so a finite outer scale lowers absolute motion."
+      ],
+      "quote": "about 10% of the mean square motion comes from wavelengths longer than 2000d, and about 10% comes from wavelengths shorter than 2d",
+      "bears_on": ["H1", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "SarazinRoddier1990",
+      "authors": "M. Sarazin, F. Roddier",
+      "year": "1990",
+      "title": "The ESO differential image motion monitor",
+      "venue": "Astronomy and Astrophysics 227, 294-300",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1990A%26A...227..294S",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "One-axis variance written as 0.179 lambda^2 r0^(-5/3) D^(-1/3) (eq 11); the two-axis total is 0.358.",
+        "Differential motion for separation d >= 2D: longitudinal 2 lambda^2 r0^(-5/3) [0.179 D^(-1/3) - 0.0968 d^(-1/3)]; transverse the same with 0.145 (eqs 13-14).",
+        "Absolute image motion is sensitive to tracking errors and to the outer scale; differential motion is not."
+      ],
+      "quote": "The transverse covariance is exactly 1.5 times larger than the longitudinal covariance and both decrease as the − 1/3 power of the separation.",
+      "bears_on": ["H1", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Tokovinin2002",
+      "authors": "A. Tokovinin",
+      "year": "2002",
+      "title": "From differential image motion to seeing",
+      "venue": "Publications of the Astronomical Society of the Pacific 114, 1156-1166",
+      "url": "https://iopscience.iop.org/article/10.1086/342683",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Differential coefficients tend to 0.340 (G-tilt) and 0.364 (Z-tilt), i.e. twice 0.170 and twice 0.182 for a single aperture and axis.",
+        "Thresholded or windowed centroids follow Z-tilt, not the true centroid.",
+        "Image motion is fully achromatic; FWHM seeing = 0.98 lambda/r0.",
+        "At 40 m/s a layer moves 40 cm in 10 ms, so finite exposure strongly averages the motion of 10 cm apertures.",
+        "Typical outer scale is about 20 m, with scatter from about 10 m to a few hundred metres."
+      ],
+      "quote": "any DIMM measures Zernike tilts, not image centroids as generally assumed",
+      "bears_on": ["H1", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Tokovinin2007",
+      "authors": "A. Tokovinin, M. Sarazin, A. Smette",
+      "year": "2007",
+      "title": "Testing turbulence model at metric scales with mid-infrared VISIR images at the VLT",
+      "venue": "Monthly Notices of the Royal Astronomical Society (arXiv:0704.0470)",
+      "url": "https://arxiv.org/abs/0704.0470",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Restates sigma_alpha^2 = K (lambda/D)^2 (D/r0)^(5/3) per coordinate with K = 0.170, citing Sasiela 1994.",
+        "Images at an 8 m aperture fit a von Karman model with an outer scale of order 30 m.",
+        "CAUTION from my check: the printed fit log10 K = -2.672 + 2.308x - 0.898x^2, x = log10(L0/D), agrees with direct integration within about 6% for L0/D between 1.5 and 15 but is 5 times too low at L0/D = 100 and 39 times too low at 300. Do not use it for camera lenses."
+      ],
+      "quote": "The image motion is achromatic because the right hand of Eq. C1 does not depend on λ.",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Hickson2019",
+      "authors": "P. Hickson, B. Ma, Z. Shang, S. Xue",
+      "year": "2019",
+      "title": "Multi-star Turbulence Monitor: a new technique to measure optical turbulence profiles",
+      "venue": "Monthly Notices of the Royal Astronomical Society (arXiv:1910.04307)",
+      "url": "https://arxiv.org/abs/1910.04307",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Two-axis differential G-tilt between widely separated stars tends to 11.35 J D^(-1/3), J = integral of Cn2 dz; one star and one axis is therefore 2.84 J D^(-1/3).",
+        "Small separations alpha: longitudinal variance 6.501 alpha^2 D^(-7/3) x integral(Cn2 z^2 dz); transverse is one third of that. Growth slows once alpha exceeds about D/z.",
+        "Tilt spectrum slopes are omega^(-2/3) below and omega^(-11/3) above 2v/D for G-tilt; Z-tilt falls faster by omega^2; an outer scale flattens it below 2 pi v/L0.",
+        "r0^(-5/3) = 16.70 lambda^(-2) J; FWHM = 0.976 lambda/r0."
+      ],
+      "quote": "For small angles the variances increase quadratically with α.",
+      "bears_on": ["H1", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Aristidi2019",
+      "authors": "E. Aristidi, A. Ziad, J. Chabe, Y. Fantei-Caujolle, C. Renaud, C. Giordano",
+      "year": "2019",
+      "title": "The Generalised Differential Image Motion Monitor",
+      "venue": "Monthly Notices of the Royal Astronomical Society 486, 915 (arXiv:1904.07093)",
+      "url": "https://arxiv.org/abs/1904.07093",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Absolute one-axis variance with outer scale: sigma^2 = 0.17 lambda^2 r0^(-5/3) (D^(-1/3) - 1.525 L0^(-1/3)) (eq 27).",
+        "Absolute variances from a small telescope are contaminated by vibration; only the declination axis was used."
+      ],
+      "quote": "Because of telescope vibrations, direct estimation of L0 from absolute variances using Eq. 27 is not reliable.",
+      "bears_on": ["H1", "H2", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "KornilovSafonov2011",
+      "authors": "V. Kornilov, B. Safonov",
+      "year": "2011",
+      "title": "Differential image motion in the short exposure regime",
+      "venue": "Monthly Notices of the Royal Astronomical Society (arXiv:1108.5681)",
+      "url": "https://arxiv.org/abs/1108.5681",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Aperture filters: G-tilt [2 J1(pi D f)/(pi D f)]^2; Z-tilt [8 J2(pi D f)/(pi D f)^2]^2.",
+        "Phase spectrum 0.0229 r0^(-5/3) f^(-11/3) = 0.0097 (2pi/lambda)^2 Cn2 dh f^(-11/3).",
+        "Wind smoothing acts as sinc^2 of (shift during exposure / D) along the wind direction, strongest for motion parallel to the wind."
+      ],
+      "quote": "after substitution of (1) and (2), the spectral density will not depend on wavelength λ of incoming light",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Tyler1994",
+      "authors": "G. A. Tyler",
+      "year": "1994",
+      "title": "Bandwidth considerations for tracking through turbulence",
+      "venue": "Journal of the Optical Society of America A 11, 358-367",
+      "url": "https://doi.org/10.1364/josaa.11.000358",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Tracking frequencies: fTG = 0.331 D^(-1/6) lambda^(-1) [integral Cn2 V^2 dz]^(1/2) and fTZ = 0.368 with the same form.",
+        "Residual one-axis jitter with a single-pole servo is (fT/f3dB)(lambda/D).",
+        "The tilt frequency is about one ninth of the Greenwood frequency for typical models."
+      ],
+      "quote": "the bandwidth that is necessary to control the turbulence-induced tilt is significantly less than the bandwidth that is necessary to control the turbulence-induced higher-order wave-front distortion",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Conan1995",
+      "authors": "J.-M. Conan, G. Rousset, P.-Y. Madec",
+      "year": "1995",
+      "title": "Wave-front temporal spectra in high-resolution imaging through turbulence",
+      "venue": "Journal of the Optical Society of America A 12, 1559-1570",
+      "url": "https://doi.org/10.1364/JOSAA.12.001559",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Gives general temporal spectra, power laws and cutoff frequencies for wavefront slope, Zernike modes and differential angle of arrival, including wind direction and multilayer cases.",
+        "Zernike cutoff frequency rises with radial degree. Exponents themselves are not in the abstract."
+      ],
+      "quote": "These temporal power spectra and their asymptotic power laws and cutoff frequencies are presented for various quantities of interest",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Conan2000",
+      "authors": "R. Conan, J. Borgnino, A. Ziad, F. Martin",
+      "year": "2000",
+      "title": "Analytical solution for the covariance and for the decorrelation time of the angle of arrival of a wave front corrugated by atmospheric turbulence",
+      "venue": "Journal of the Optical Society of America A 17, 1807",
+      "url": "https://doi.org/10.1364/JOSAA.17.001807",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Series expansions for the 2-D angle-of-arrival covariance; the covariance is anisotropic.",
+        "Frozen flow converts it to a spatiotemporal correlation; a simple decorrelation-time approximation agrees with experiment."
+      ],
+      "quote": "The 2D covariance is a nonradial function.",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Ziad2000",
+      "authors": "A. Ziad, R. Conan, A. Tokovinin, F. Martin, J. Borgnino",
+      "year": "2000",
+      "title": "From the grating scale monitor to the generalized seeing monitor",
+      "venue": "Applied Optics 39, 5415",
+      "url": "https://doi.org/10.1364/AO.39.005415",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "GSM measures angle of arrival at four points on the wavefront with 5 ms resolution and derives seeing, outer scale and wavefront speed.",
+        "Campaigns at La Silla, Oukaimeden, Maidanak, Cerro Pachon and Paranal."
+      ],
+      "quote": "The AA is detected with a 5-ms time resolution by modulation of the stellar image in a small telescope with a grating.",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "MartinF2000",
+      "authors": "F. Martin, R. Conan, A. Tokovinin, A. Ziad, H. Trinquet, J. Borgnino, A. Agabi, M. Sarazin",
+      "year": "2000",
+      "title": "Optical parameters relevant for High Angular Resolution at Paranal from GSM instrument and surface layer contribution",
+      "venue": "Astronomy and Astrophysics Supplement Series 144, 39-44",
+      "url": "https://aas.aanda.org/articles/aas/full/2000/10/ds1836/node3.html",
+      "kind": "paper",
+      "opened": "page",
+      "key_facts": [
+        "Outer scale is log-normal with a dispersion of log L0 of about 0.23; medians 24-31 m at earlier sites, 22.0 m at Paranal.",
+        "The first 21 m above ground held 12.5% of the total turbulent energy at Paranal."
+      ],
+      "quote": "is smaller than at other sites studied",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Zunino2014",
+      "authors": "L. Zunino, D. Gulich, G. Funes, A. Ziad",
+      "year": "2014",
+      "title": "Experimental confirmation of long-memory correlations in star-wander data",
+      "venue": "Letter, Optical Society of America (arXiv:1406.7706)",
+      "url": "https://arxiv.org/abs/1406.7706",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "GSM (10 cm class) star data at Paranal, 16 December 2007, 5 ms sampling over 1 min: the example trace stays mostly within +-1 arcsec with extremes of about +-2 to 2.5 arcsec (read from Fig 1).",
+        "The measured spectrum follows f^(-2/3) up to a knee near 20 Hz, i.e. a broad power law without an atmospheric line.",
+        "The narrow spectral lines present were attributed to instrument vibration."
+      ],
+      "quote": "Peaks observed at high frequencies are due to vibrations in the experimental arrangement.",
+      "bears_on": ["H1", "H2"],
+      "direction": "mixed"
+    },
+    {
+      "id": "vanDam2006",
+      "authors": "M. A. van Dam et al.",
+      "year": "2006",
+      "title": "The W. M. Keck Observatory Laser Guide Star Adaptive Optics System: Performance Characterization",
+      "venue": "Publications of the Astronomical Society of the Pacific 118, 310-318",
+      "url": "https://iopscience.iop.org/article/10.1086/499498",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Isokinetic angle theta_TA defined by tilt error sigma^2 = (theta/theta_TA)^2; quoted from Hardy (1998) eq 7.62 as [0.668 D^(-1/3) (sec z)^3 integral(Cn2 z^2 dz)]^(-1/2).",
+        "CAUTION: as printed the expression lacks the factor (2pi/lambda)^2 needed for a phase variance. With it inserted, HV5/7 gives about 30 arcsec at 2.2 um for D = 10 m, near the 37-51 arcsec they quote.",
+        "Measured zenith values: 64, 73 and 95 arcsec on three nights (10 m aperture)."
+      ],
+      "quote": "The average isokinetic angle at zenith was found to be 64″, 73″, and 95″ on three different nights.",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Sinn2022",
+      "authors": "A. Sinn, C. Schwaer, P. Kremsner, G. Schitter",
+      "year": "2022",
+      "title": "High-bandwidth tip-tilt compensation for small telescope systems",
+      "venue": "Proc. SPIE 12185, 1218584 (doi 10.1117/12.2627831)",
+      "url": "https://www.acin.tuwien.ac.at/file/publications/iat/pre_post_print/2022_Sinn_SPIE1.pdf",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "80 cm telescope tracking the LEO object COSMOS 2315 (orbit height about 1000 km, slew up to 1.2 deg/s): uncompensated tip and tilt 9.5 and 7.8 microrad rms (2.0 and 1.6 arcsec), including tracking error and vibration.",
+        "Spectrum slopes -2/3 then -11/3 as Tyler predicts, with the corner near 40 Hz, higher than for sidereal targets because of the slew."
+      ],
+      "quote": "This is caused by fast slewing of the field of view of the telescope when tracking a LEO object, resulting in an increased velocity relative to the atmosphere.",
+      "bears_on": ["H1", "background"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Gruneisen2021",
+      "authors": "M. T. Gruneisen et al.",
+      "year": "2021",
+      "title": "Adaptive-optics-enabled quantum communication: a technique for daytime space-to-Earth links",
+      "venue": "arXiv:2006.07745 (v4, June 2021)",
+      "url": "https://arxiv.org/abs/2006.07745",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Slew adds an apparent wind: v(h) = omega_s h + v_g + 30 exp{-[(h - 9400)/4800]^2} m/s, omega_s = slew rate in rad/s, h in m, v_g = 5 m/s.",
+        "With slewing, the Greenwood frequency peaks at the zenith, where the slew rate is highest."
+      ],
+      "quote": "The effect of slewing is to introduce an altitude-dependent contribution to the wind speed",
+      "bears_on": ["H1", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Quatresooz2025",
+      "authors": "F. Quatresooz, C. Oestges",
+      "year": "2025",
+      "title": "Cn2 Modeling for Free-Space Optical Communications: A Review",
+      "venue": "IEEE Access 13, 21279 (doi 10.1109/ACCESS.2025.3535093)",
+      "url": "https://doi.org/10.1109/ACCESS.2025.3535093",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Collects equations for SLC, AFGL AMOS, CLEAR I, Greenwood, Hufnagel-Valley, Bufton wind, Dewan, HMNSP99, Coulman, Abahamid, Thorpe-scale, Trinquet-Vernin, PAMELA, Kaimal and similarity models. I checked that the HV5/7 transcription gives r0 = 5.0 cm and theta0 = 6.9 microrad.",
+        "Surface layer: Cn2 falls as z^(-4/3) in unstable daytime air and about z^(-2/3) in stable night air; the night law is uncertain, with measured slopes from z^(-0.5) to z^(-2).",
+        "PAMELA is a surface-layer similarity model driven by location, time, cloud cover and roughness.",
+        "Average models cannot represent the thin layers that hold most of the turbulence."
+      ],
+      "quote": "They are therefore not suited for depicting localized OT layers, which are expected to induce most of OT and vary with time",
+      "bears_on": ["H1", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Masciadri1999",
+      "authors": "E. Masciadri, J. Vernin, P. Bougeault",
+      "year": "1999",
+      "title": "3D mapping of optical turbulence using an atmospheric numerical model. I. A useful tool for the ground-based astronomy",
+      "venue": "Astronomy and Astrophysics Supplement Series 137, 185-202",
+      "url": "https://aas.aanda.org/articles/aas/abs/1999/10/ds7850/ds7850.html",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "CT2 = 0.58 phi3 L^(4/3) (d theta/dz)^2 and Cn2 = (80e-6 P/T^2)^2 CT2, P in hPa, T in K, theta potential temperature (eqs 17-18).",
+        "In very stable air L tends to sqrt(2e / [(g/theta_v) d theta_v/dz]), e = turbulent kinetic energy, and phi3 to 0.78."
+      ],
+      "quote": "most of the optical turbulence is concentrated in the boundary layer (the first kilometer)",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Abahamid2004a",
+      "authors": "A. Abahamid, A. Jabiri, J. Vernin, Z. Benkhaldoun, M. Azouit, A. Agabi",
+      "year": "2004",
+      "title": "Optical turbulence modeling in the boundary layer and free atmosphere using instrumented meteorological balloons",
+      "venue": "Astronomy and Astrophysics 416, 1193",
+      "url": "https://www.aanda.org/articles/aa/abs/2004/12/aa3974/aa3974.html",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "168 night balloons at 9 sites; statistical Cn2 and outer-scale models from the ground to 30 km.",
+        "The boundary-layer fit coefficients used here were read in Quatresooz2025, not in this abstract."
+      ],
+      "quote": "The data measurements were carried out with 168 balloons launched from 9 sites.",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Abahamid2004b",
+      "authors": "A. Abahamid, J. Vernin, Z. Benkhaldoun, A. Jabiri, M. Azouit, A. Agabi",
+      "year": "2004",
+      "title": "Seeing, outer scale of optical turbulence, and coherence outer scale at different astronomical sites using instruments on meteorological balloons",
+      "venue": "Astronomy and Astrophysics 422, 1123-1127",
+      "url": "https://www.aanda.org/articles/aa/abs/2004/30/aa0215-04/aa0215-04.html",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Site-to-site differences come mainly from the boundary layer (0-1 km) and surface layer (0-50 m); the free atmosphere is nearly the same everywhere."
+      ],
+      "quote": "The free atmosphere contribution seems almost the same for each site.",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Basu2015",
+      "authors": "S. Basu",
+      "year": "2015",
+      "title": "A simple approach for estimating the refractive index structure parameter (Cn2) profile in the atmosphere",
+      "venue": "Optics Letters 40, 4130-4133",
+      "url": "https://www.pubmed.gov/26368729/",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Uses the Thorpe scale of a routine sounding as the outer scale to obtain Cn2; validated against observations over Mauna Kea."
+      ],
+      "quote": "This approach only requires coarse-resolution temperature profiles (a.k.a., soundings) as input, yet it has the intrinsic ability to capture layers of high optical turbulence.",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Wyngaard1971",
+      "authors": "J. C. Wyngaard, Y. Izumi, S. A. Collins",
+      "year": "1971",
+      "title": "Behavior of the refractive-index-structure parameter near the ground",
+      "venue": "Journal of the Optical Society of America 61, 1646-1650",
+      "url": "https://doi.org/10.1364/JOSA.61.001646",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Relates Cn2 in the lowest tens of metres to wind and temperature gradients and stability; z^(-4/3) decrease in unstable air."
+      ],
+      "quote": "the predicted z−4/3 profile under unstable conditions agrees with recent data in the free atmosphere at heights up to 500 m",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Qian2022",
+      "authors": "X. Qian, Y. Yao, L. Zou, H. Wang, J. Li",
+      "year": "2022",
+      "title": "Optical turbulence in the atmospheric surface layer at the Ali Observatory, Tibet",
+      "venue": "Monthly Notices of the Royal Astronomical Society 510, 5179-5186",
+      "url": "https://academic.oup.com/mnras/article/510/4/5179/6511959",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Sonic anemometers at 6, 12 and 18 m: Cn2 mainly 1e-15 to 1e-13 m^(-2/3) through the day, down to 1e-17 at night; height dependence about h^(-1.1)."
+      ],
+      "quote": "the power series mainly between 10−15 and 10−13 throughout the day, and, especially, as low as 10−17 at night",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Azimov2023",
+      "authors": "A. Azimov, Y. Tillayev, S. Ehgamberdiev, Y. Rajabov, S. Ilyasov, M. Sarazin",
+      "year": "2023",
+      "title": "Surface Layer Turbulence at the Maidanak Observatory",
+      "venue": "Atmosphere 14, 1779",
+      "url": "https://doi.org/10.3390/atmos14121779",
+      "kind": "paper",
+      "opened": "page",
+      "key_facts": [
+        "Median night Cn2 integrals from the ground: 3.9e-14 m^(1/3) to 4 m, 7.2e-14 to 16 m, 1.7e-13 to 256 m; whole atmosphere 4.1e-13 (DIMM seeing 0.74 arcsec)."
+      ],
+      "quote": "the seeing in the surface layer up to 256 m equals 0.44 arcseconds",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Zhang2016",
+      "authors": "J.-C. Zhang, L. Ge, X.-M. Lu, Z.-H. Cao, X. Chen, Y.-N. Mao, X.-J. Jiang",
+      "year": "2016",
+      "title": "Astronomical Observing Conditions at Xinglong Observatory from 2007 to 2014",
+      "venue": "Publications of the Astronomical Society of the Pacific (arXiv:1601.08114, doi 10.1086/684369)",
+      "url": "https://arxiv.org/abs/1601.08114",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "DIMM seeing over 2014 (117.578 E, 40.391 N, about 900 m): median 1.74, mean 1.94 arcsec; 80% of nights below 2.6 arcsec.",
+        "December 2014: median 2.05, mean 2.31, standard deviation 0.98 arcsec (25068 values). Winter is worse than summer.",
+        "DIMM apertures 50 mm, exposure 5 ms, stars near zenith; mounted on the 8th floor of the LAMOST building, so a ground observer may see more turbulence.",
+        "Median ground wind 1.0-3.5 m/s; winds of 15 m/s or more occur mainly in winter and spring."
+      ],
+      "quote": "Mean and median value of seeing over one year are around 1.9′′ and 1.7′′ , respectively.",
+      "bears_on": ["H1", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Liu2015",
+      "authors": "L.-Y. Liu, C. Giordano, Y.-Q. Yao, J. Vernin, M. Chadid, H.-S. Wang, J. Yin, Y.-P. Wang",
+      "year": "2015",
+      "title": "Optical Turbulence Characterization at LAMOST Site: Observations and Models",
+      "venue": "Monthly Notices of the Royal Astronomical Society (doi 10.1093/mnras/stv1165, arXiv:1505.05436)",
+      "url": "https://arxiv.org/abs/1505.05436",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Xinglong, April-September 2011: median seeing 1.01 (DIMM) and 1.17 arcsec (single star SCIDAR); median isoplanatic angle 2.01 arcsec, coherence time 1.83 ms, scintillation index 0.25.",
+        "Cn2 is about 1e-15 m^(-2/3) in the first kilometre most of the time and weak above.",
+        "Wind rises from 10 m/s at the ground to 24 m/s at 2 km in SCIDAR profiles."
+      ],
+      "quote": "Almost all the optical turbulence is concentrated within the boundary layer, and the rest being scattered through the free atmosphere.",
+      "bears_on": ["H1", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Xu2021",
+      "authors": "T. Xu, B. Liu, M. Zhang, Y. Song, L. Kang, T. Wang, M. Liu, X. Cai, H. Zhang, T. Zhu",
+      "year": "2021",
+      "title": "Temperature inversions in China derived from sounding data from 1976 to 2015",
+      "venue": "Tellus B: Chemical and Physical Meteorology 73",
+      "url": "https://doi.org/10.1080/16000889.2021.1898906",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Beijing winter means: surface inversion 3.5 K over about 250 m; elevated inversion 2.6 K over about 360 m.",
+        "Some inversion is present in 90% of winter soundings; a surface inversion alone in 24%.",
+        "16% of Beijing surface inversions are strong (5 K or more); 82% of those fall in autumn and winter."
+      ],
+      "quote": "the strongest surface-based inversion was found in winter with respective mean values of 3.5 and 3.6 °C",
+      "bears_on": ["H1", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "UWyo54511",
+      "authors": "University of Wyoming, Department of Atmospheric Science",
+      "year": "2013, 2024",
+      "title": "Radiosonde listings for station 54511 Beijing (39.93 N 116.28 E), 2013-12-13 12 UTC, 2013-12-14 00 UTC, 2024-03-13 12 UTC, 2024-03-14 00 UTC",
+      "venue": "Wyoming Weather Web",
+      "url": "https://weather.uwyo.edu/wsgi/sounding?datetime=2013-12-13%2012:00:00&id=54511&src=FM35&type=TEXT:LIST",
+      "kind": "web_page",
+      "opened": "page",
+      "key_facts": [
+        "2013-12-13 12 UTC: elevated inversion from -16.1 C at 2676 m to -12.9 C at 3028 m (+3.2 K in 352 m) with wind 23-27 m/s; weaker inversions of +1.1 K in the lowest 33 m and +1.8 K at 827-999 m. Maximum tropopause-level wind 39 m/s at 9.2 km.",
+        "2013-12-14 00 UTC: wind 16-19 m/s from 0.85 to 5.7 km, 44 m/s at 10.7-11.0 km, 45 m/s at 12.5 km; inversion of +2.2 K at 2851-3024 m; surface wind up to 10 m/s at 227 m.",
+        "2024-03-13/14: surface inversion +4.1 K in the lowest 31 m at 00 UTC; upper wind maxima 36 m/s at 12.3 km (12 UTC) and 35 m/s at 14.4 km (00 UTC).",
+        "Raw listings saved in /private/tmp/claude-502/s/779143648897/scratchpad/F3/snd. The station is a plains site, not the mountain sites of the photographs."
+      ],
+      "quote": "Observations for Station 54511 at 12 UTC 13 Dec 2013",
+      "bears_on": ["H1", "H2", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Taylor2013",
+      "authors": "M. S. Taylor, J. T. McGraw, P. C. Zimmer, J. R. Pier",
+      "year": "2013",
+      "title": "On the source of astrometric anomalous refraction",
+      "venue": "The Astronomical Journal 145, 82",
+      "url": "https://doi.org/10.1088/0004-6256/145/3/82",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Quasi-periodic wander of about 0.1-1 arcsec on 1-10 min time scales on every night and telescope tested, coherent over about 2 deg of sky.",
+        "Two 0.25 m telescopes 2.25 m apart saw uncorrelated wander, so kilometre-scale gravity waves are ruled out as the usual cause.",
+        "Kelvin-Helmholtz billows were judged able to reach the observed amplitudes in models but too transient and too fast.",
+        "CAUTION: eq 1 prints a tilt-variance coefficient of 0.489, about 6 times below 2.84-3.04; do not reuse it. Its text also cites 0.97 arcsec at 75 deg zenith angle from Stone1996, whose table gives 0.23-0.27 arcsec at 70 deg."
+      ],
+      "quote": "The source of anomalous refraction is found to be meter-scale, slowly evolving quasi-coherent dynamical structures in the boundary layer below 60 m above ground level.",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Stone1996",
+      "authors": "R. C. Stone, D. G. Monet, A. K. B. Monet, R. L. Walker, H. D. Ables, A. R. Bird, F. H. Harris",
+      "year": "1996",
+      "title": "The Flagstaff Astrometric Scanning Transit Telescope (FASTT) and star positions determined in the extragalactic reference frame",
+      "venue": "The Astronomical Journal 111, 1721",
+      "url": "https://articles.adsabs.harvard.edu/pdf/1996AJ....111.1721S",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Atmospheric error per axis (81 s bins): 0.09 arcsec at the zenith, 0.09-0.10 at zenith distance 45 deg, 0.17-0.19 at 60 deg, 0.23-0.27 at 70 deg; peaks of about +-0.6 arcsec at 70 deg.",
+        "Quasi-periods from 3 to 40 min; shorter ones are smoothed by the integration time.",
+        "Quotes Hog (1968): sigma = 0.33 (T + 0.65)^(-0.25) arcsec, T = integration time in s, from many meridian telescopes."
+      ],
+      "quote": "Overall, this error in both coordinates can be represented by ±0.088 sec ZD arcsec.",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Pier2003",
+      "authors": "J. R. Pier, J. A. Munn, R. B. Hindsley, G. S. Hennessy, S. M. Kent, R. H. Lupton, Z. Ivezic",
+      "year": "2003",
+      "title": "Astrometric Calibration of the Sloan Digital Sky Survey",
+      "venue": "The Astronomical Journal (arXiv:astro-ph/0211375)",
+      "url": "https://arxiv.org/abs/astro-ph/0211375",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Drift scans with 11 s exposures show peak-to-peak excursions of 100-300 mas on time scales of about 18 s.",
+        "Slower residuals have periods of a few to a few tens of minutes and are coherent across the 2.3 deg focal plane, also with all drives switched off."
+      ],
+      "quote": "Anomalous refraction is shown to contain components correlated over two or more degrees on the sky.",
+      "bears_on": ["H1", "H2"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Hirt2006",
+      "authors": "C. Hirt",
+      "year": "2006",
+      "title": "Monitoring and analysis of anomalous refraction using a digital zenith camera system",
+      "venue": "Astronomy and Astrophysics 459, 283-290",
+      "url": "https://www.aanda.org/articles/aa/abs/2006/43/aa5485-06/aa5485-06.html",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "About 70 h at the zenith over 6 nights, 2 observations per minute: anomalous refraction of 0.05 to about 0.2 arcsec, varying over hours."
+      ],
+      "quote": "Wave-like and bump-like variations appear as well as slowly-changing, drift-like structures.",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Guseva1995",
+      "authors": "I. S. Guseva",
+      "year": "1995",
+      "title": "The Atmospheric Limitation on the Precision of Ground-Based Astrometry",
+      "venue": "IAU Symposium 166, 371",
+      "url": "https://cambridge.org/core/journals/symposium-international-astronomical-union/article/atmospheric-limitation-on-the-precision-of-groundbased-astrometry/2517FB3490758DCC772FB53022632AFF",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Re-analysis of Fuss's 1867-1869 Pulkovo star observations at zenith distances 80-90 deg: quasi-periods of 7-8, 11-14, 18-22 and 36-44 min, 0.3-0.5 arcsec when reduced to the zenith.",
+        "If the reduction was by air mass, the apparent amplitude at 80-85 deg would be about 2-5 arcsec (my inference)."
+      ],
+      "quote": "Very powerful quasi-periodical processes with periods of 7-8, 11-14, 18-22, 36-44 minutes and with amplitudes of 0.3 to 0.5 arcsec in the zenith were found",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Young2004",
+      "authors": "A. T. Young",
+      "year": "2004",
+      "title": "Sunset Science. IV. Low-Altitude Refraction",
+      "venue": "The Astronomical Journal 127, 3622-3637",
+      "url": "https://iopscience.iop.org/article/10.1086/420806",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "For a horizontally layered atmosphere, refraction above about 3 deg altitude hardly depends on the structure above the observer, inversions included. Only tilted or horizontally varying layers can move a star there.",
+        "Quotes Delambre (1814): near the horizon refraction varied by 15-20 arcsec from day to day in apparently identical conditions."
+      ],
+      "quote": "the refraction above 3° altitude is practically unaffected by structure above the observer, even at sea level",
+      "bears_on": ["H1"],
+      "direction": "contradicts"
+    },
+    {
+      "id": "YoungBibliography",
+      "authors": "A. T. Young",
+      "year": "undated web page, read 2026",
+      "title": "Annotated bibliography of atmospheric refraction, mirages, green flashes, atmospheric refraction, etc.",
+      "venue": "San Diego State University web page",
+      "url": "https://aty.sdsu.edu/bibliog/bibliog.html",
+      "kind": "web_page",
+      "opened": "page",
+      "key_facts": [
+        "Hudson (1929): quasi-periodic motion of stars at zenith distance about 41 deg, about 1 arcsec peak-to-peak, periods of a few minutes.",
+        "Delambre (1814), range of observed refraction: 6-7 arcsec at zenith distance 75 deg, 10-11 at 77, 15 at 79, over 30 from 82 to 86, 35 at 88, 45 at 89. These are day-to-day ranges and include early-19th-century observing error.",
+        "Hughes (1979): layer tilts up to 0.5 deg near the ground give a few hundredths of an arcsec near the zenith, about six times more at zenith distance 60-70 deg.",
+        "Second-hand annotations; the original papers were not opened."
+      ],
+      "quote": "Finds quasi-periodic motions of equatorial stars (Z.D. about 41°)",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "SchaeferLiller1990",
+      "authors": "B. E. Schaefer, W. Liller",
+      "year": "1990",
+      "title": "Refraction near the horizon",
+      "venue": "Publications of the Astronomical Society of the Pacific 102, 796-805",
+      "url": "https://iopscience.iop.org/article/10.1086/132705",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "144 measurements at the horizon itself: rms scatter 0.16 deg, range 0.234-1.678 deg between occasions. Not applicable at 5 deg altitude or above."
+      ],
+      "quote": "the total refraction should vary over a range of 0°.64",
+      "bears_on": ["H1", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Vasilenko1974",
+      "authors": "N. A. Vasilenko",
+      "year": "1974",
+      "title": "Determination of astronomical refraction near the horizon in different seasons of the year",
+      "venue": "Astrometrics and Astrophysics No. 17 (NASA-TT-F-15768)",
+      "url": "https://ntrs.nasa.gov/citations/19750013098",
+      "kind": "report",
+      "opened": "abstract",
+      "key_facts": [
+        "Star refraction at zenith distances 80-90 deg shows seasonal departures from the Pulkovo tables, tied to temperature gradients in the lowest kilometre. The abstract gives no arcsecond values."
+      ],
+      "quote": "The great departures in observed refraction from that calculated with the Pulkovo tables were ascribed to temperature gradient changes within the ground kilometer layer of atmosphere.",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Blumen2001",
+      "authors": "W. Blumen, R. Banta, S. P. Burns, D. C. Fritts, R. Newsom, G. S. Poulos, J. Sun",
+      "year": "2001",
+      "title": "Turbulence statistics of a Kelvin-Helmholtz billow event observed in the night-time boundary layer during the Cooperative Atmosphere-Surface Exchange Study field program",
+      "venue": "Dynamics of Atmospheres and Oceans 34, 189-204",
+      "url": "https://doi.org/10.1016/S0377-0265(01)00067-7",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Night billow train, Kansas, 6 October 1999: wavelength about 320 m, layer depth about 30 m, maximum amplitude at 56 m height, minimum Richardson number about 0.13, passage about 30 min."
+      ],
+      "quote": "The billows, which translated over the site for approximately 30 min, were approximately L ~ 320 m in length",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "NewsomBanta2003",
+      "authors": "R. K. Newsom, R. M. Banta",
+      "year": "2003",
+      "title": "Shear-Flow Instability in the Stable Nocturnal Boundary Layer as Observed by Doppler Lidar during CASES-99",
+      "venue": "Journal of the Atmospheric Sciences 60, 16-33",
+      "url": "https://breeze.colorado.edu/ftp/RSWE/Robert_Banta1.pdf",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Same event: apparent wavelength 320 m, wave period about 60 s (0.017 Hz), clearest in temperature near 40 m height; formed between the surface and a low-level jet maximum."
+      ],
+      "quote": "Temperature fluctuations from the thermocouple array exhibited the clearest signature of coherent oscillations.",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Mayor2017",
+      "authors": "S. D. Mayor",
+      "year": "2017",
+      "title": "Observations of microscale internal gravity waves in very stable atmospheric boundary layers over an orchard canopy",
+      "venue": "Agricultural and Forest Meteorology 244-245, 136-150",
+      "url": "https://lidar.csuchico.edu/publications/Mayor_Ag_For_Meteor_2017.pdf",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "53 episodes in about three months: wavelength 30-100 m, period 20-100 s, temperature amplitude 0.3-2.2 K in the table (up to 3 K at one level in the strongest case), duration about 2 min to over 1 h.",
+        "Phase speed 0.5-2.0 m/s; waves sit within tens of metres of the ground above a 10 m canopy."
+      ],
+      "quote": "All of the episodes occurred at night in the presence of temperature inversions and light winds.",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Lehn1994",
+      "authors": "W. H. Lehn, W. K. Silvester, D. M. Fraser",
+      "year": "1994",
+      "title": "Mirages with atmospheric gravity waves",
+      "venue": "Applied Optics 33, 4639-4643",
+      "url": "https://opg.optica.org/ao/abstract.cfm?uri=ao-33-21-4639",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Waves on an inversion (amplitude a few metres, wavelength 4.5 km, period 26 min) modulate superior mirages of a hill 20 km away and add jagged fine structure.",
+        "The affected rays leave the eye within about 2-14 arcmin of the horizon, over a 20 km near-ground path. This is not the geometry of a meteor tens of degrees up."
+      ],
+      "quote": "The temperature inversions that produce superior mirages are capable of supporting gravity (buoyancy) waves of very low frequency and long wavelength.",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Hirt2010",
+      "authors": "C. Hirt, S. Guillaume, A. Wisbar, B. Burki, H. Sternberg",
+      "year": "2010",
+      "title": "Monitoring of the refraction coefficient in the lower atmosphere using a controlled setup of simultaneous reciprocal vertical angle measurements",
+      "venue": "Journal of Geophysical Research 115, D21102",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010JGRD..11521102H",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "Horizontal paths 1.8 m above grass: refraction coefficient k fluctuates wave-like by 1-1.5 over 10-30 min; range -4 to +16 on sunny days; vertical gradients 1-2 K/m shortly after sunset."
+      ],
+      "quote": "we found wave-like and sawtooth-like fluctuations of the refraction coefficient with amplitudes of 1-1.5 at time scales of 10-30 min",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Muschinski2010",
+      "authors": "A. Muschinski et al.",
+      "year": "2010",
+      "title": "Angle-of-Arrival Fluctuations of Light Propagating through the Intermittent Nocturnal Atmospheric Surface Layer",
+      "venue": "AGU Fall Meeting Abstracts H21J-06M",
+      "url": "https://ui.adsabs.harvard.edu/abs/2010AGUFM.H21J..06M/abstract",
+      "kind": "paper",
+      "opened": "abstract",
+      "key_facts": [
+        "14-inch telescope viewing LEDs over 182 m at 1.7 m height, night of 15/16 June 2010: angle of arrival tracked intermittent turbulence and gravity-wave events. No amplitudes in the abstract."
+      ],
+      "quote": "the ASL was characterized by intermittent turbulence and intermittent gravity-wave events",
+      "bears_on": ["H1", "background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Crane1976",
+      "authors": "R. K. Crane",
+      "year": "1976",
+      "title": "Low elevation angle measurement limitations imposed by the troposphere: an analysis of scintillation observations made at Haystack and Millstone",
+      "venue": "MIT Lincoln Laboratory Technical Report 518",
+      "url": "https://www.ll.mit.edu/sites/default/files/publication/doc/low-elevation-angle-measurement-limitations-crane-tr-518.pdf",
+      "kind": "report",
+      "opened": "abstract",
+      "key_facts": [
+        "RADIO (7.3 GHz), 458 h: elevation-angle fluctuation 1-100 mdeg rms below 2 deg elevation, under 5 mdeg (18 arcsec) at 10 deg.",
+        "Radio refractivity responds strongly to water vapour; optical refractivity barely does, so this is not an optical estimate."
+      ],
+      "quote": "The elevation angle fluctuations ranged from 1 to 100 mdeg at elevation angles below 2° to less than 5 mdeg at a 10° elevation angle.",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "DownesAltenhoff1990",
+      "authors": "D. Downes, W. J. Altenhoff",
+      "year": "1990",
+      "title": "Anomalous refraction at radio wavelengths",
+      "venue": "URSI/IAU Symposium on Radio Astronomical Seeing",
+      "url": "https://ui.adsabs.harvard.edu/abs/1990ursi.symp...31D/abstract",
+      "kind": "paper",
+      "opened": "snippet_only",
+      "key_facts": [
+        "Search snippet only: at millimetre wavelengths the IRAM 30 m typically sees displacements of about 3 arcsec for a few seconds, rarely 40 arcsec for 30 s, from moist-air gradients. Radio, not optical."
+      ],
+      "quote": "",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Lambeck1968",
+      "authors": "K. Lambeck",
+      "year": "1968",
+      "title": "Effect of random atmospheric refraction on optical satellite observations",
+      "venue": "Smithsonian Astrophysical Observatory Special Report 269",
+      "url": "https://ntrs.nasa.gov/api/citations/19680020234/downloads/19680020234.pdf",
+      "kind": "report",
+      "opened": "full_text",
+      "key_facts": [
+        "Compiles measured one-axis image motion at night for apertures 7.6-54 cm, exposures 1/10 to 1/1000 s and zenith distances 0-65 deg: 0.2 to 1.8 arcsec.",
+        "Empirical law: sigma (arcsec) = 4.5 (1 - 0.38 log10 t) (sec z)^(1/2) / D^(1/2), t in ms, D in cm; coefficient scatter 1.3. Not supported below D = 7.6 cm.",
+        "Satellite trails, 300 mm lens, 10 cm aperture: about 1.3 arcsec across and 1.8 arcsec along track after removing measuring error.",
+        "Slow wandering of about 0.3 arcsec with 1 min period, similar for stars up to 1 deg apart but uncorrelated between stations 55 m apart.",
+        "Notes that wander during a fast pass displaces the satellite trail but not the time-averaged stars."
+      ],
+      "quote": "displacements in the satellite image - both along track and across track - may occur because of the much faster velocity of this object",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Schmid1974",
+      "authors": "H. H. Schmid",
+      "year": "1974",
+      "title": "Three-Dimensional Triangulation with Satellites",
+      "venue": "NOAA Professional Paper 7",
+      "url": "https://geodesy.noaa.gov/library/pdfs/NOAA_PP_0007.pdf",
+      "kind": "report",
+      "opened": "full_text",
+      "key_facts": [
+        "Wide-field BC-4 cameras (450 mm focal length, 132 mm aperture, about 20 deg field), 500 plates with about 300 satellite images each: atmospheric scatter 2.86 um on satellite trails (exposures 1/15-1/30 s) and 2.58 um on stars (0.2-3.2 s), i.e. 1.3 and 1.2 arcsec.",
+        "Scatter rises with latitude and is attributed to be largest in cold continental air.",
+        "Residuals along the trail are treated as random and Gaussian; no periodic wave is reported."
+      ],
+      "quote": "Regardless of its amplitude which, depending on local meteorological conditions, can attain several seconds of arc, scintillation is always characterized by a nearly ideal normal distribution",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Pearlman1974",
+      "authors": "M. R. Pearlman, J. L. Bufton, D. Hogan, D. Kurtenbach, K. Goodwin",
+      "year": "1974",
+      "title": "SAO/NASA joint investigation of astronomical viewing quality at Mt. Hopkins Observatory: 1969-1971",
+      "venue": "Smithsonian Astrophysical Observatory Special Report 357",
+      "url": "https://ntrs.nasa.gov/citations/19740013319",
+      "kind": "report",
+      "opened": "full_text",
+      "key_facts": [
+        "15.2 cm refractor, one-axis rms reduced to zenith: monthly means 0.49-0.73 arcsec in phase 1 (94% of values below 1.0, maximum 1.40) and 0.7-0.9 arcsec in phase 2.",
+        "More than 1000 measurements over 17 nights give rms proportional to (sec z)^0.52.",
+        "Most motion lies below 5 Hz, less than 1% above 20 Hz; attributed to turbulence near the ground.",
+        "Data were taken only on clear nights with low surface wind."
+      ],
+      "quote": "for a 15-cm-diameter telescope, image motion is typically 1 arcsec or less",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "MeyerArendt1965",
+      "authors": "J. R. Meyer-Arendt, C. B. Emmanuel",
+      "year": "1965",
+      "title": "Optical scintillation; a survey of the literature",
+      "venue": "National Bureau of Standards Technical Note 225",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote225.pdf",
+      "kind": "report",
+      "opened": "full_text",
+      "key_facts": [
+        "States dancing amplitudes from 1 arcsec in average seeing to 10 arcsec or more in exceptionally poor seeing; best seen in apertures below 10 cm.",
+        "Page 32 also gives, without a measurement description, 10 arcsec at the zenith and about 1e-4 rad (20 arcsec) at 30 deg elevation for average seeing. This is about ten times the measured rms values in Lambeck1968 and Pearlman1974 and is inconsistent with page 29 of the same report.",
+        "Slow wandering: period about 1 min, one to a few arcsec."
+      ],
+      "quote": "has an amplitude which ranges from 1, for average seeing conditions, to 10 seconds of arc or more at times of exceptionally poor seeing",
+      "bears_on": ["H1"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Tian2016",
+      "authors": "J. F. Tian et al.",
+      "year": "2016",
+      "title": "Optical Observing Conditions at Delingha Station",
+      "venue": "arXiv:1602.00838",
+      "url": "https://arxiv.org/abs/1602.00838",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "A camera-lens-sized monitor (2.8 cm, f/5.3, 5 ms, Polaris trail) gave a median seeing of 2.20 arcsec against 1.58 arcsec from the DIMM at the same site.",
+        "The excess is attributed to equipment jitter, i.e. apparent star motion in small cameras is partly instrumental."
+      ],
+      "quote": "the SBIG seeing monitor uses a star trail method which can be easily affected by equipment jitter",
+      "bears_on": ["H1", "H2"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Nir2018",
+      "authors": "G. Nir, B. Zackay, E. O. Ofek",
+      "year": "2018",
+      "title": "Optimal and Efficient Streak Detection in Astronomical Images",
+      "venue": "The Astronomical Journal (arXiv:1806.04204)",
+      "url": "https://arxiv.org/abs/1806.04204",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "A LEO streak (788 arcsec/s, 40 cm telescope, 1 s exposure) visibly wobbles, with a length scale of about 10 arcsec along the streak, i.e. about 13 ms.",
+        "Attributed mainly to the atmosphere and partly to tracking error; the wobble amplitude is not stated."
+      ],
+      "quote": "The wobbles in the streak are likely caused by tracking errors and more importantly by the turbulent atmosphere (astrometric scintillation). The wobble length scale is about 10 arcseconds.",
+      "bears_on": ["H1", "H2"],
+      "direction": "supports"
+    },
+    {
+      "id": "TrailSeer2026",
+      "authors": "Benedict von Schubert",
+      "year": "2026",
+      "title": "TrailSeer - atmospheric turbulence from satellite streaks (repository README)",
+      "venue": "GitHub (unrefereed)",
+      "url": "https://github.com/Benedict-vs/trailseer",
+      "kind": "web_page",
+      "opened": "page",
+      "key_facts": [
+        "Archival ZTF images (1.2 m Schmidt): cross-track wobble of about 0.26 arcsec rms at 5-50 Hz, repeatable between passes, growing with air mass roughly as Kolmogorov turbulence predicts.",
+        "The wobble spectra are described as a featureless power law, not a periodic line.",
+        "A pre-registered test did not confirm that the satellite's sweep sets the spectrum; an instrumental contribution is not excluded."
+      ],
+      "quote": "ZTF streaks give ~0.26″ rms cross-track wobble, 150–8000× above the method floor at 5–50 Hz",
+      "bears_on": ["H1", "H2"],
+      "direction": "mixed"
+    },
+    {
+      "id": "Zacharias1996",
+      "authors": "N. Zacharias",
+      "year": "1996",
+      "title": "Measuring the Atmospheric Influence on Differential Astrometry: a Simple Method Applied to Wide Field CCD Frames",
+      "venue": "Publications of the Astronomical Society of the Pacific (arXiv:astro-ph/9609143)",
+      "url": "https://arxiv.org/abs/astro-ph/9609143",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Differential atmospheric noise over a 20 arcmin field is 3-7 mas for 100 s, falling as t^(-1/2); absolute positions suffer about 100 mas."
+      ],
+      "quote": "The effect is largest, about 100 mas, for absolute astrometry.",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    },
+    {
+      "id": "Wu2023",
+      "authors": "X. Wu, Q. Yang, H. Huang, C. Qing, X. Hu, Y. Wang",
+      "year": "2023",
+      "title": "Study of Cn2 profile model by atmospheric optical turbulence model (in Chinese)",
+      "venue": "Acta Physica Sinica 72, 069201",
+      "url": "https://doi.org/10.7498/aps.72.20221985",
+      "kind": "paper",
+      "opened": "full_text",
+      "key_facts": [
+        "Mentions a dedicated 'winter Xinglong' Cn2 profile formula (Wu et al. 1996, Chinese Journal of Quantum Electronics 13, 385; reportedly from balloon data) but does not reproduce its coefficients.",
+        "Finds that the published CLEAR I night coefficients do not reproduce the r0 = 5.8 cm and theta0 = 6.7 microrad quoted for that model, and proposes a corrected version."
+      ],
+      "quote": "这类模式是在大量观测数据基础上拟合出的经验公式, 基本上代表的是一个统计平均的结果.",
+      "bears_on": ["background"],
+      "direction": "neutral"
+    }
+  ],
+  "numbers": [
+    {"quantity": "One-axis G-tilt (centroid) variance coefficient K in sigma^2 = K lambda^2 r0^(-5/3) D^(-1/3) [rad^2]", "value": "0.170 (my numerical integration: 0.1698)", "conditions": "Kolmogorov, infinite outer scale, instantaneous, near field. lambda = wavelength at which r0 is quoted, r0 = Fried parameter, D = aperture diameter", "source_id": "Martin1987"},
+    {"quantity": "One-axis Z-tilt (best-fit plane) coefficient K", "value": "0.182 (= 0.364/2; my integration: 0.1820)", "conditions": "as above; windowed or thresholded centroids behave like this", "source_id": "Tokovinin2002"},
+    {"quantity": "Same variances written with J = integral of Cn2 dh: sigma^2 = C sec(z) J D^(-1/3)", "value": "C = 2.84 (G-tilt), 3.04 (Z-tilt) per axis; 5.67 and 6.08 for two axes", "conditions": "2.84 from 11.35/4 in the paper; Z values from r0^(-5/3) = 16.70 J/lambda^2 and confirmed numerically here; z = zenith angle", "source_id": "Hickson2019"},
+    {"quantity": "Older approximate one-axis coefficient", "value": "0.179", "conditions": "crude approximation used in DIMM work", "source_id": "SarazinRoddier1990"},
+    {"quantity": "Handy form of one-axis rms motion", "value": "0.0425 (lambda/0.5 um)(r0/1 m)^(-5/6)(D/1 m)^(-1/6) arcsec", "conditions": "G-tilt, infinite outer scale, zenith; multiply by (sec z)^(1/2)", "source_id": "Martin1987"},
+    {"quantity": "Outer-scale correction", "value": "sigma^2 = 0.17 lambda^2 r0^(-5/3) [D^(-1/3) - 1.525 L0^(-1/3)]", "conditions": "von Karman, D << L0; checked here to 0.1% for L0/D from 100 to 2300", "source_id": "Aristidi2019"},
+    {"quantity": "Optical outer scale L0, site medians", "value": "22.0 m (Paranal), 24-31 m (earlier GSM sites); log-normal, dispersion of log L0 about 0.23", "conditions": "night, GSM, von Karman definition; no value found for the Beijing area", "source_id": "MartinF2000"},
+    {"quantity": "Tilt temporal spectrum", "value": "slope f^(-2/3) below and f^(-11/3) above a knee near 0.2 V/D (G-tilt); Z-tilt steeper by f^(-2); flat below about V/L0", "conditions": "single layer moving at V across aperture D, frozen flow", "source_id": "Hickson2019"},
+    {"quantity": "Low-frequency one-axis tilt spectrum", "value": "0.804 sec(z) f^(-2/3) x integral(Cn2 V^(-1/3) dh) rad^2/Hz", "conditions": "f below the knee and above V/L0. My derivation shows this is the two-sided, direction-averaged form; the one-sided coefficient is 1.61", "source_id": "Taylor2013"},
+    {"quantity": "Turbulence tracking frequency", "value": "fTG = 0.331, fTZ = 0.368, times D^(-1/6) lambda^(-1) [integral Cn2 V^2 dz]^(1/2)", "conditions": "SI units, single-pole tracker", "source_id": "Tyler1994"},
+    {"quantity": "Pseudo-wind of a slewing line of sight", "value": "V(h) = omega_s h + V_wind(h)", "conditions": "omega_s = angular rate in rad/s, h = height (use range for slant paths)", "source_id": "Gruneisen2021"},
+    {"quantity": "Pseudo-wind for a meteor at 10 deg/s", "value": "175 m/s at 1 km, 1750 m/s at 10 km", "conditions": "computed here from omega*h; about 50 times natural wind aloft, so the air is effectively frozen during the streak", "source_id": "Gruneisen2021"},
+    {"quantity": "Measured tip/tilt while tracking a LEO satellite", "value": "9.5 and 7.8 microrad rms (2.0 and 1.6 arcsec); corner about 40 Hz", "conditions": "80 cm telescope, slew up to 1.2 deg/s, includes tracking error and vibration", "source_id": "Sinn2022"},
+    {"quantity": "Differential tilt of two directions separated by a small angle alpha", "value": "longitudinal 6.501 alpha^2 D^(-7/3) integral(Cn2 z^2 dz); transverse one third of that", "conditions": "valid for alpha z << D", "source_id": "Hickson2019"},
+    {"quantity": "Angle over which small-lens tilt decorrelates", "value": "about 4 arcsec for D = 7.1 cm, 0.5 arcsec for D = 0.86 cm", "conditions": "computed here for HV5/7: angle at which total differential variance equals the single-star variance; for one layer the scale is D/z, e.g. 146 arcsec at 100 m and 1.5 arcsec at 10 km for D = 7.1 cm", "source_id": "Hickson2019"},
+    {"quantity": "Isokinetic angle, large telescope", "value": "64, 73, 95 arcsec on three nights", "conditions": "Keck 10 m, 2.2 um, reduced to zenith", "source_id": "vanDam2006"},
+    {"quantity": "Hufnagel-Valley 5/7 profile, Cn2(h) in m^(-2/3), h in m", "value": "0.00594 (w/27)^2 (1e-5 h)^10 exp(-h/1000) + 2.7e-16 exp(-h/1500) + A exp(-h/100); w = 21 m/s, A = 1.7e-14", "conditions": "r0 = 5 cm and theta0 = 7 microrad at 500 nm (I get 5.0 cm, 6.9 microrad, seeing 2.04 arcsec)", "source_id": "Quatresooz2025"},
+    {"quantity": "SLC night profile", "value": "8.40e-15 (h <= 18.5 m); 2.87e-12 h^(-2) (to 110 m); 2.5e-16 (to 1500 m); 8.87e-7 h^(-3) (to 7200 m); 2.0e-16 h^(-0.5) (to 20 km)", "conditions": "Maui, night, h above ground; my integral gives r0 = 8.9 cm", "source_id": "Quatresooz2025"},
+    {"quantity": "Greenwood profile", "value": "good seeing 2.2e-13 (h+10)^(-1.3) + 4.3e-17 exp(-h/4000); poor seeing 2.2e-12 (h+10)^(-1.3) + 7e-16 exp(-h/2000)", "conditions": "Maui, night; my integrals give seeing of 0.84 and 3.2 arcsec", "source_id": "Quatresooz2025"},
+    {"quantity": "CLEAR I night profile, log10 Cn2, z in km above sea level", "value": "-10.7025 - 4.3507z + 0.8141z^2 (1.23-2.13 km); -16.2897 + 0.0335z - 0.0134z^2 (to 10.34 km); -17.0577 - 0.0449z - 0.0005z^2 + 0.6181 exp{-0.5[(z-15.5617)/3.4666]^2} (to 30 km)", "conditions": "New Mexico summer; Wu2023 disputes the consistency of these coefficients", "source_id": "Quatresooz2025"},
+    {"quantity": "Bufton/Greenwood wind model", "value": "V(h) = Vg + 30 exp{-[(h-9400)/4800]^2} m/s, Vg = 5-8 m/s", "conditions": "Hawaii; the tropopause term should be adapted for Beijing", "source_id": "Quatresooz2025"},
+    {"quantity": "Night boundary-layer Cn2, 9 astronomical sites", "value": "median 1.39e-13 h^(-1.45); mean 1.24e-12 h^(-1.53) m^(-2/3)", "conditions": "0-1 km above ground, 168 balloons; gives 4.9e-15 (median) and 3.7e-14 (mean) at 10 m. Fit of Abahamid et al. 2004", "source_id": "Quatresooz2025"},
+    {"quantity": "Dewan and HMNSP99 radiosonde models", "value": "Cn2 = 2.8 M^2 L0^(4/3), M = -(79e-6 P/T^2)(dT/dz + 0.0098), L0^(4/3) = 0.1^(4/3) 10^Y. Dewan: Y = 1.64 + 42.0 S (troposphere), 0.506 + 50.0 S (stratosphere). HMNSP99: Y = 0.362 + 16.728 S - 192.347 dT/dz, and 0.757 + 13.819 S - 57.784 dT/dz", "conditions": "S = wind shear in 1/s over 300 m layers, dT/dz in K/m, P in hPa, T in K; not valid in the boundary layer", "source_id": "Quatresooz2025"},
+    {"quantity": "Numerical-model Cn2 from mean gradients", "value": "Cn2 = (80e-6 P/T^2)^2 x 0.58 phi3 L^(4/3) (d theta/dz)^2", "conditions": "phi3 = 0.78 in very stable air; L = buoyancy-limited mixing length", "source_id": "Masciadri1999"},
+    {"quantity": "Near-ground Cn2, Tibetan plateau site", "value": "1e-15 to 1e-13 m^(-2/3), as low as 1e-17 at night", "conditions": "6-18 m height, April-August 2017", "source_id": "Qian2022"},
+    {"quantity": "Night surface-layer Cn2 integral", "value": "3.9e-14 m^(1/3) below 4 m; 7.2e-14 below 16 m; 1.7e-13 below 256 m", "conditions": "Maidanak medians 2021-2022", "source_id": "Azimov2023"},
+    {"quantity": "Xinglong seeing, December", "value": "median 2.05, mean 2.31, standard deviation 0.98 arcsec", "conditions": "DIMM, December 2014, 25068 values; r0 = 4.9 cm at the median", "source_id": "Zhang2016"},
+    {"quantity": "Xinglong seeing, year 2014", "value": "median 1.74, mean 1.94 arcsec", "conditions": "DIMM, no July-August data", "source_id": "Zhang2016"},
+    {"quantity": "Xinglong seeing, spring to autumn 2011", "value": "1.01 (DIMM), 1.17 arcsec (single star SCIDAR)", "conditions": "8 nights; Cn2 about 1e-15 m^(-2/3) in the first km", "source_id": "Liu2015"},
+    {"quantity": "Beijing winter surface inversion", "value": "3.5 K over about 250 m; present alone in 24% of soundings; 16% of surface inversions are 5 K or more (all seasons)", "conditions": "1976-2015 soundings, plains station", "source_id": "Xu2021"},
+    {"quantity": "Elevated inversion on the event night", "value": "+3.2 K between 2676 and 3028 m, wind 23-27 m/s", "conditions": "Beijing 54511, 2013-12-13 12 UTC, 3-9 h before the photographs", "source_id": "UWyo54511"},
+    {"quantity": "Upper-level wind around the events", "value": "39 m/s at 9.2 km (2013-12-13 12 UTC); 44-45 m/s at 10.7-12.5 km (2013-12-14 00 UTC); 35-36 m/s at 12-14 km (2024-03-13/14)", "conditions": "single soundings at Beijing, not a climatology", "source_id": "UWyo54511"},
+    {"quantity": "Predicted one-axis rms image motion, 85 mm f/1.2 lens (D = 7.1 cm)", "value": "0.71 arcsec at zenith, 0.85 at 45 deg, 1.0 at 30 deg, 1.7 at 10 deg, 2.3 at 5 deg elevation", "conditions": "computed here: G-tilt, zenith seeing 2.05 arcsec, L0 = 20 m, full aperture, frozen exposure; multiply by about 1.75 for 4 arcsec seeing", "source_id": "Aristidi2019"},
+    {"quantity": "Predicted one-axis rms image motion, 24 mm f/2.8 lens (D = 0.86 cm)", "value": "1.1 arcsec at zenith, 1.3 at 45 deg, 1.5 at 30 deg, 2.6 at 10 deg, 3.5 at 5 deg elevation", "conditions": "as above. Pupils this small are in the regime where diffraction reduces the motion from high layers, so these are upper values", "source_id": "Aristidi2019"},
+    {"quantity": "Predicted one-axis rms wander for the satellite frame", "value": "0.71-0.82 arcsec (0.57-0.65 pixel)", "conditions": "computed here for D = 155 and 80 mm, elevation 45 deg, zenith seeing 2.05 arcsec, L0 = 20 m; site seeing at Baihuashan is unknown", "source_id": "Aristidi2019"},
+    {"quantity": "Turbulent displacement within one octave of period along a frozen cut", "value": "0.28 arcsec rms (periods 0.7-1.4 m), 0.22 (7-14 m), 0.13 (35-70 m)", "conditions": "computed here from Martin's filters, D = 7.1 cm, zenith seeing 2.05 arcsec, L0 = 20 m, displacement perpendicular to the cut; angular period = length/range", "source_id": "Martin1987"},
+    {"quantity": "Refraction step of air per kelvin", "value": "0.22 arcsec/K at sea level, 0.21 at 900 hPa, 0.18 at 710 hPa, 0.09 at 250 hPa", "conditions": "computed here from n - 1 = 79.5e-6 P/T (P in hPa, T in K)", "source_id": "Quatresooz2025"},
+    {"quantity": "Ripple from a wavy inversion, elevations 30-60 deg", "value": "0.4-2.9 arcsec peak-to-peak", "conditions": "first-order path integral computed here: 3.2 K and 5 K steps, wavelengths 100-320 m, amplitudes 8-15 m, inversion at 1 km; script /private/tmp/claude-502/s/779143648897/scratchpad/F3/calc/wavy_inversion.py", "source_id": "Blumen2001"},
+    {"quantity": "Same ripple, elevations 5-10 deg", "value": "0 to 13 arcsec peak-to-peak, depending on wave orientation and layer sharpness", "conditions": "as above. Grazing rays average over many wave crests, so the simple tilted-layer formula overestimates here", "source_id": "Blumen2001"},
+    {"quantity": "Night Kelvin-Helmholtz billows near the ground", "value": "wavelength about 320 m, layer 30 m, period about 60 s, passage about 30 min", "conditions": "one event, Kansas, October 1999", "source_id": "Blumen2001"},
+    {"quantity": "Night canopy waves", "value": "wavelength 30-100 m, period 20-100 s, temperature amplitude 0.3-2.2 K, 53 episodes", "conditions": "California orchard, March-June 2007, heights below about 30 m", "source_id": "Mayor2017"},
+    {"quantity": "Anomalous refraction, amplitude and time scale", "value": "0.1-1 arcsec over 1-10 min, coherent over about 2 deg", "conditions": "optical drift scans, 0.25-2.5 m telescopes, mostly high elevation", "source_id": "Taylor2013"},
+    {"quantity": "Anomalous refraction against zenith distance", "value": "about 0.088 sec(z) arcsec rms per axis; 0.23-0.27 arcsec at zenith distance 70 deg", "conditions": "81 s bins, Flagstaff", "source_id": "Stone1996"},
+    {"quantity": "Faster refraction excursions", "value": "0.1-0.3 arcsec peak-to-peak on about 18 s scales", "conditions": "SDSS 2.5 m, 11 s exposures", "source_id": "Pier2003"},
+    {"quantity": "Measured image motion, small apertures", "value": "7.6 cm: 1.13 (z = 65 deg, 1/25 s) and 1.50 (1/60 s); 9 cm: 0.51-0.81; 10 cm: 0.43-1.80; 16.5 cm: 0.40; 20 cm: 1.10 arcsec", "conditions": "one-axis rms, night, compiled from 1936-1967 work at several sites, exposures 1/10 to 1/1000 s", "source_id": "Lambeck1968"},
+    {"quantity": "Measured growth of image motion with air mass", "value": "9 cm: 0.50 arcsec at sec z = 1.09 rising to 0.80 at sec z = 2.50; consistent with (sec z)^(1/2)", "conditions": "Hansson et al. 1950, tabulated by Lambeck; elevation down to about 24 deg", "source_id": "Lambeck1968"},
+    {"quantity": "Atmospheric scatter of satellite trails in a wide-field camera", "value": "2.86 um = 1.31 arcsec rms (stars: 2.58 um = 1.18 arcsec)", "conditions": "450 mm lens, 132 mm aperture, 1/15-1/30 s, average of 500 plates worldwide; can reach several arcsec", "source_id": "Schmid1974"},
+    {"quantity": "Image motion with a 15 cm telescope", "value": "monthly means 0.49-0.73 arcsec; 94% of values below 1.0; maximum 1.40", "conditions": "one-axis rms reduced to zenith, Arizona 1969-1970, clear calm nights", "source_id": "Pearlman1974"},
+    {"quantity": "Largest night-time star motion quoted in a survey", "value": "10 arcsec or more in exceptionally poor seeing; 1 arcsec in average seeing", "conditions": "small apertures, literature statement without instrument details; whether rms or peak is not said", "source_id": "MeyerArendt1965"},
+    {"quantity": "Star motion statement at 30 deg elevation", "value": "about 1e-4 rad (20 arcsec) in average seeing", "conditions": "unsupported survey statement, about ten times above measured rms values; treat as an outlier", "source_id": "MeyerArendt1965"},
+    {"quantity": "Day-to-day range of low-altitude refraction", "value": "6-7 arcsec at 15 deg altitude, 15 at 11 deg, over 30 at 4-8 deg", "conditions": "Delambre 1814 as annotated by Young; includes observing error and is not a short-term motion", "source_id": "YoungBibliography"},
+    {"quantity": "Cross-track wobble of LEO streaks", "value": "about 0.26 arcsec rms", "conditions": "ZTF 1.2 m aperture, 5-50 Hz, unrefereed; my formula gives about 0.32 arcsec for 2 arcsec seeing", "source_id": "TrailSeer2026"}
+  ],
+  "not_found": [
+    "No published seeing, Cn2 or inversion measurements for Baihuashan, Miyun, Simatai, Jinshanling or any other Great Wall site (searched in English and Chinese). Xinglong is the nearest measured site, about 43 km from the assumed Jinshanling position.",
+    "No optical measurement of star image motion on sub-second scales at 5-10 deg elevation. Direct data end near zenith distance 65-70 deg; values below about 20 deg elevation are extrapolations with sec z, whose validity there I could not confirm.",
+    "No optical report of quasi-periodic star, satellite or meteor displacement above a few arcsec at elevations of 30-45 deg. Absence from these searches does not prove that it never happens.",
+    "Kolchinskii's original image-motion data against zenith distance (1952, 1957, and 'Vibration of Star Images in Telescopes as a Function of Zenith Distance', in Atmospheric Optics, 1970) were not accessible; his results are known here only through Lambeck1968 and Pearlman1974.",
+    "Coefficients of the 'winter Xinglong' Cn2 formula (Wu et al. 1996, Chinese Journal of Quantum Electronics 13, 385) were not found. It would be the best local profile for December and is worth obtaining from CNKI or Wanfang.",
+    "Naito and Sugawa 1984, Webb 1984, Hughes 1979, Hudson 1929, Schlesinger 1916 and Hog 1968 were not opened; they are cited only through the sources that describe them.",
+    "Sasiela 1994/2007 and Hardy 1998 were not opened. Their coefficients (0.170, 0.182, 2.84, 3.04, 5.67, 6.08) were confirmed by numerical integration instead.",
+    "The -17/3 high-frequency slope for Zernike tilt was not read in Conan1995 (abstract only); it follows from the omega^2 steeper fall stated in Hickson2019.",
+    "Primary papers for SLC, AFGL AMOS, CLEAR I, HMNSP99, PAMELA, Dewan, Coulman, Kaimal, Greenwood and Bufton models were not opened; equations come from the Quatresooz2025 review. HMNSP99 and Dewan were not validated for Beijing.",
+    "No climatological mean of the December jet-stream wind over Beijing in an opened source; only four individual soundings.",
+    "No occurrence statistics for Kelvin-Helmholtz billows or gravity waves on inversions near Beijing, and no billow wavelength distribution for the free troposphere at the 5-100 m scales that would give sub-degree angular periods.",
+    "No published image-motion measurement with ordinary photographic lenses of 1-7 cm pupil; the closest are the BC-4 cameras (10-13 cm) and a 2.8 cm Polaris monitor.",
+    "Ma et al. 2016 (Proc. SPIE 9906, 99060A), which derives seeing from the jitter of bright star trails, was seen only as a search result.",
+    "The full text of Taylor's 2009 dissertation, with refraction models for waves and billows, was behind a bot check and was not opened.",
+    "Not checked: refraction by heated air next to the lens (hand warmers, dew heaters, body heat). No quantitative source was found, and it could act as a local version of H1."
+  ]
+}

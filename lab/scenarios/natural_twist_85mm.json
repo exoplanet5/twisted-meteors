@@ -1,0 +1,31 @@
+{
+ "title": "85 mm lens: meteor moving sideways 2.2 deg above the horizon, billows on a 7.0 K inversion 27 m thick, 1855 m up",
+ "meteor": {
+  "xi_deg": 82.5609563744871,
+  "speed_kms": 20.0,
+  "elev_deg": 2.1966849581632006,
+  "pa_deg": 93.88460705098217
+ },
+ "ground": {
+  "H": -50.0,
+  "U10": 1.5524713748797119
+ },
+ "free_seeing": 1.1731884728766984,
+ "seed": 249,
+ "solids": [
+  {
+   "type": "billow3d",
+   "dT": 6.9988410792118065,
+   "thick": 26.64364668238548,
+   "zi": 1856.6135320480905,
+   "psi_deg": 79.60760455536125,
+   "stage": 62,
+   "drift": 5.717588926623379,
+   "shift": [
+    9178.666927901917,
+    21077.21975309711
+   ]
+  }
+ ],
+ "from_search_case": 249
+}

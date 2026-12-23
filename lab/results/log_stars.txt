@@ -1,0 +1,20 @@
+natural_twist_85mm: 7.0 K over 27 m, 1857 m up. Shear 8.3 m/s, wavelength 187 m, drift at least 4.1 m/s: one wave passes in 45 s or less. Meteor: 44" peak to peak in 1.25 s
+star at the meteor's height (2.2 deg): full range up and down 48", sideways 12"
+  mean range up and down during an exposure [arcsec] (share of starting moments with more than half of the full range)
+  drift  4.1 m/s:  1s   2 (  2%)   2s   5 (  5%)   4s   9 (  9%)   8s  17 ( 17%)  15s  30 ( 67%)  30s  47 (100%)  60s  48 (100%)
+  drift  8.3 m/s:  1s   5 (  5%)   2s   9 (  9%)   4s  17 ( 17%)   8s  32 ( 71%)  15s  47 (100%)  30s  48 (100%)  60s  48 (100%)
+  drift 12.4 m/s:  1s   7 (  7%)   2s  13 ( 13%)   4s  25 ( 53%)   8s  43 ( 91%)  15s  48 (100%)  30s  48 (100%)  60s  48 (100%)
+stars at other heights in the same frame, exposed while one whole wave passes: range [arcsec]
+    2.0 deg: up and down  44.7" (90 % of the light within 43.3")  sideways  10.6" (10.3")  mean lift  28.6"
+    2.2 deg: up and down  48.5" (90 % of the light within 47.1")  sideways  12.2" (11.9")  mean lift  26.6"
+    3.0 deg: up and down  69.9" (90 % of the light within 64.0")  sideways  22.2" (20.5")  mean lift  20.3"
+    4.0 deg: up and down  77.1" (90 % of the light within 60.6")  sideways  31.8" (24.5")  mean lift  16.1"
+    5.0 deg: up and down  61.2" (90 % of the light within 50.2")  sideways  30.9" (25.0")  mean lift  14.1"
+    6.0 deg: up and down  37.8" (90 % of the light within 32.8")  sideways  22.4" (19.3")  mean lift  11.9"
+    8.0 deg: up and down  17.4" (90 % of the light within 16.1")  sideways  13.4" (12.4")  mean lift   9.0"
+   10.0 deg: up and down  10.2" (90 % of the light within  9.6")  sideways   9.7" ( 9.1")  mean lift   7.2"
+   12.0 deg: up and down   6.7" (90 % of the light within  6.4")  sideways   7.7" ( 7.3")  mean lift   6.0"
+   15.0 deg: up and down   4.2" (90 % of the light within  4.0")  sideways   5.9" ( 5.7")  mean lift   4.8"
+   20.0 deg: up and down   2.3" (90 % of the light within  2.3")  sideways   4.4" ( 4.2")  mean lift   3.5"
+   30.0 deg: up and down   1.1" (90 % of the light within  1.0")  sideways   2.9" ( 2.8")  mean lift   2.2"
+   45.0 deg: up and down   0.5" (90 % of the light within  0.5")  sideways   2.1" ( 2.0")  mean lift   1.3"

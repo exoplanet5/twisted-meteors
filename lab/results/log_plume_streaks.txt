@@ -1,0 +1,4 @@
+ 5 deg: plumes rms falling 0.46" sideways 0.45" | same heat flux, similarity theory (all eddy sizes) 3.01" | peakedness 2.5 | regularity 0.82 | twisted-looking (85 mm) 0% | typical wave 1.10 deg
+ 9 deg: plumes rms falling 0.26" sideways 0.24" | same heat flux, similarity theory (all eddy sizes) 2.29" | peakedness 2.2 | regularity 0.85 | twisted-looking (85 mm) 0% | typical wave 1.69 deg
+20 deg: plumes rms falling 0.15" sideways 0.13" | same heat flux, similarity theory (all eddy sizes) 1.54" | peakedness 2.3 | regularity 0.83 | twisted-looking (85 mm) 0% | typical wave 3.15 deg
+40 deg: plumes rms falling 0.11" sideways 0.11" | same heat flux, similarity theory (all eddy sizes) 1.13" | peakedness 2.2 | regularity 0.89 | twisted-looking (85 mm) 0% | typical wave 6.01 deg

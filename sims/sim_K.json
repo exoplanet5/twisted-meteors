@@ -1,0 +1,70 @@
+{
+ "1dx": {
+  "shrink_predicted": -0.42836119608684253,
+  "elev": [
+   10.1142,
+   7.6299
+  ],
+  "explained": {
+   "constant beat in time": 0.9330960539230468,
+   "constant length on the sky": 0.9230976202728647,
+   "wave in a flat air layer": 0.6160462166864731
+  },
+  "cycles": {
+   "constant beat in time": 12.076751946607342,
+   "constant length on the sky": 12.152391546162402,
+   "wave in a flat air layer": 10.809788654060068
+  }
+ },
+ "spiral": {
+  "shrink_predicted": -0.4982003782038461,
+  "elev": [
+   7.6354,
+   5.4007499999999995
+  ],
+  "explained": {
+   "constant beat in time": 0.8406205922663357,
+   "constant length on the sky": 0.8531402716088118,
+   "wave in a flat air layer": 0.3154312682399729
+  },
+  "cycles": {
+   "constant beat in time": 12.870967741935484,
+   "constant length on the sky": 12.833147942157954,
+   "wave in a flat air layer": 14.308120133481646
+  }
+ },
+ "6194": {
+  "shrink_predicted": -0.18026701663772704,
+  "elev": [
+   37.658,
+   33.5831
+  ],
+  "explained": {
+   "constant beat in time": 0.8352930015198761,
+   "constant length on the sky": 0.8601561797046207,
+   "wave in a flat air layer": 0.8611400930373011
+  },
+  "cycles": {
+   "constant beat in time": 7.519466073414906,
+   "constant length on the sky": 7.254727474972191,
+   "wave in a flat air layer": 6.725250278086763
+  }
+ },
+ "4861": {
+  "shrink_predicted": -0.050986564088695396,
+  "elev": [
+   41.495,
+   40.1989
+  ],
+  "explained": {
+   "constant beat in time": 0.46743770756141867,
+   "constant length on the sky": 0.6159358608525098,
+   "wave in a flat air layer": 0.6321268546042469
+  },
+  "cycles": {
+   "constant beat in time": 7.708565072302559,
+   "constant length on the sky": 8.275862068965516,
+   "wave in a flat air layer": 8.21913236929922
+  }
+ }
+}

@@ -1,0 +1,7 @@
+tilt 0.72" rms, slow mount motion needed by the star images 1.08" rms
+LEO: seeing alone 0.62" (0.50-0.76) = 0.49 px; mount 0.50"; both 0.80" = 0.63 px; share of a 9.26 Hz ringing that survives the blur 99.9%, of 72 Hz 94.1%
+MEO: seeing alone 0.64" (0.61-0.67) = 0.51 px; mount 1.04"; both 1.23" = 0.98 px; share of a 9.26 Hz ringing that survives the blur 7.6%, of 72 Hz 0.0%
+GEO: seeing alone 0.58" (0.56-0.61) = 0.46 px; mount 1.05"; both 1.22" = 0.97 px; share of a 9.26 Hz ringing that survives the blur 0.0%, of 72 Hz 0.0%
+measured T1: 1.21" rms (per-sample noise 0.06")
+measured T2: 0.53" rms (per-sample noise 0.25")
+4.7s

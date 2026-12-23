@@ -1,0 +1,1587 @@
+{
+ "topic": "F2 meteor physics: (A) non-straight meteor paths, (B) luminous trains and 80-105 km winds, plus Geminid facts. In sources, direction is given for the first hypothesis listed in bears_on.",
+ "synthesis": "(A) Non-straight paths. Reports of wavy meteors are old and rare: 38 of 7077 visual meteors (0.54 %) looked non-linear, two fifths of such trails in another sample were sinusoidal, and 3 of 603 Harvard plate trails were wavy [Beech1988]. Denning, a leading observer, thought most were illusions [Denning1887]. The only measured photographic case I found has waves 12.7-17.1 arcmin long but just 7-8 arcsec from crest to trough; its author left a vibrating camera open as the cause [Olmsted1932].\n\nTwo causes other than meteoroid motion were already recognised by professionals. The Harvard reduction manual says camera oscillation gives \"a sinuous trajectory\" [WhippleJacchia1957]. A trail-width study says seeing gives minor deviations from linearity, of order 1 arcsec at a few hertz for 3-inch apertures [HawkinsWhipple1958].\n\nChecked samples show straight paths. Experts found no wavy meteor among more than 3000 on photographs and TV or nearly 2000 on digital images; of two wavy meteors photographed in 2012-13, one was shown by simultaneous data not to be natural [Toda2013]. A tracking telescope fits compact meteors to under 1 m [Vida2020CAMO]; 16 mm network cameras leave 10 arcsec [Vida2021GMN]. Real sideways motion exists, but as single kicks of 100-300 m/s at break-up [StokanCampbellBrown2014, BorovickaKalenda2003] or slow drift of deep fireballs [Sansom2019], not as waves.\n\nMeteoroids probably spin. Geminid flicker runs from 6 Hz to over 100 Hz [Beech2003, SpurnyBorovicka2026, BabadzhanovKonovalova2004], overlapping the 8-12 Hz inferred for wavy images [IMOHandbook2022], although rotation as its cause is disputed. The sideways force is too small, though. Measured lift coefficients peak at 0.2-0.3 against drag near 1 [Mancuso2024]. My estimate: even a side force equal to drag moves the path 0.25-1.3 m at 10 Hz, under 3 arcsec at 120 km, while a 1 arcmin wave needs about 140 km/s2, some 30 times the strongest deceleration assumed.\n\n(B) Trains. Winds do bend trains. Mean shear at 85-105 km is 25 +- 15 m/s per km [Philbrick2021], some layers exceed 40 [Lehmacher2011], and drifts of 27-81 m/s were measured on one train [Cordonnier2024]. Three Leonid trains carried waves of 2.4-8.3 km vertical wavelength and 11-57 m/s amplitude [Drummond2002]. At 50 m/s a train moves 50, 300 and 500 m in 1, 6 and 10 s, or 1.4, 8.6 and 14 arcmin at 120 km. The wave part alone reaches 0.3-1.6, 2-10 and 3-16 arcmin. A spiral of 300 m pitch was photographed 9-13 s after a Leonid [Shigeno1998].\n\nThe limit is light, not wind. Wakes last under 0.1 s [Borovicka2006trains]. The green line fades in about 0.7 s and is quenched below 95 km [Baggaley1976]; it was seen in 1 of 19 Geminids [Millman1973], though a better detector found it often, lasting 0.73 s [MillmanClifton1975]. Longer trains fade by 0.2 mag/s at 93 km but 1.2 mag/s at 84 km [HawkinsHoward1959]. Still, 17 % of Geminids left trains over a minute long for a sensitive camera [Cordonnier2024], so rarity alone does not exclude H4. A photograph also records the undisplaced meteor, so the expected look is a straight core with light on one side [Bektesevic2017], although the overlap is said to look wavy at times [IMOHandbook2022].\n\nGeminids enter at 35.7 km/s and begin near 96-98 km at any brightness. Median end height falls from 85 km at magnitude 0 to +1 to 60 km at -5 to -4, and duration rises from 0.36 to 1.25 s [GMNdata].\n\nFor the hypotheses: H2 has direct documentary support [WhippleJacchia1957] and fits a cluster of at least ten \"corkscrew\" meteors from one trip, though their photographer doubted wind [BAAforum2017]. Against steady vibration stands a 2011 frame with one straight and one wavy meteor 10 s apart [IMOHandbook2022]. H3 looks physically too weak for arcminute waves. H4 can reach the amplitude in 6-10 s but needs a bright train. H1 is barely covered here; the one quoted amplitude is about 1 arcsec.",
+ "sources": [
+  {
+   "id": "Beech1988",
+   "authors": "M. Beech",
+   "year": "1988",
+   "title": "Non-linear meteor trails",
+   "venue": "Earth, Moon, and Planets 42, 185-199",
+   "url": "https://doi.org/10.1007/BF00054546",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Review of historical reports. Counts by Denning and Olivier: 38 non-linear among 7077 visual meteors = 0.54 % (yearly values 0.13-1.05 %).",
+    "133 non-linear meteors in British Association reports: 58.6 % curved (C types), 41.4 % sinusoidal (S types); durations mostly 1-6 s, magnitudes about +4 to -6.",
+    "Photographic plates: 1 of 386 (Fisher & Olmsted 1931) plus 2 of 217 (Hoffleit 1937) = 3/603 = 0.5 %, all S type; no C-type trail known on a photograph.",
+    "Proposes the Magnus effect for curved trails and torque-free precession for sinusoidal ones, without computing an amplitude; states it is not certain that these processes can operate at meteor speeds.",
+    "Remark (not in the paper): torque-free precession changes the attitude of a body, not the path of its centre of mass.",
+    "Direction refers to H3."
+   ],
+   "quote": "approximately one in every two hundred of the visual meteors is likely to show a non-linear trail, and that of such trails about 60% will be continuously curved and 40% sinusoidal",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Hopkins1885",
+   "authors": "B. J. Hopkins",
+   "year": "1885",
+   "title": "Erratic Meteors",
+   "venue": "MNRAS 46, 27",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1885MNRAS..46...27H",
+   "kind": "paper",
+   "opened": "page",
+   "key_facts": [
+    "Naked-eye reports of \"zigzag or wavy\" meteors: three in 1879-1885; one had two bends.",
+    "A follow-up note (MNRAS 47, 73, 1886; opened) quotes Denning: only four similar cases among more than 1,300 meteors in 1885."
+   ],
+   "quote": "they travel in a zigzag or wavy path ; from which circumstance and the rarity of their appearance I propose designating them",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Denning1887",
+   "authors": "W. F. Denning",
+   "year": "1887",
+   "title": "Meteors with Curved Paths",
+   "venue": "MNRAS 47, 119-120",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1887MNRAS..47..119D",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "4 of 1,334 meteors (1885) and about 15 of 1,431 (1886) looked conspicuously curved.",
+    "On 1886 Dec 20 a meteor looked much crooked, but the streak that appeared about 1.5 s later was perfectly straight; he blamed the scintillation of the meteor and a poor glimpse.",
+    "Notes that streaks and trains are straight until they drift with atmospheric currents, which sometimes mould them into serpentine forms (relevant to H4).",
+    "Direction refers to H3."
+   ],
+   "quote": "As a rule, I believe the alleged crooked paths are nothing more than mere impressions.",
+   "bears_on": [
+    "H3",
+    "H4"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "Olmsted1932",
+   "authors": "M. Olmsted",
+   "year": "1932",
+   "title": "An Unusual Meteor Trail",
+   "venue": "Harvard College Observatory Bulletin 888, 16-19",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1932BHarO.888...16O",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Only measured photographic wavy meteor found in this search. Harvard plate RH 2075, 1930 Apr 9-10, about 8 deg of trail.",
+    "Wavelength 12.72 arcmin with crest-to-trough 0.12 arcmin (7.2 arcsec) over 3 cm; then 17.10 arcmin with 0.14 arcmin (8.4 arcsec) over 2.7 cm.",
+    "Flicker, about 7-10 per wave, did not correlate with wave phase; she notes this may point to a flickering meteor photographed on a vibrating plate.",
+    "Offers three explanations: uneven air resistance on a flat body, a rotating gas jet forming a spiral train, or a vibrating camera. A few other slightly sinuous trails exist among Harvard plates.",
+    "Direction is for H2 versus H3, left open by the author."
+   ],
+   "quote": "Another explanation might be that the camera was vibrating during the exposure. This would mean a component of vibration normal to the trail of 0'.1",
+   "bears_on": [
+    "H2",
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "FisherDimitroff1930",
+   "authors": "W. J. Fisher, G. Z. Dimitroff",
+   "year": "1930",
+   "title": "The Curvature of a Meteor Path",
+   "venue": "Harvard College Observatory Bulletin 877, 1-6",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1930BHarO.877....1F",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "A 52.6 deg long trail (plate AI 20401, 1921 Feb 6) measured at 23 points against a great circle: deviations within about +-3 to 4 arcmin, \"very nearly straight but slightly sinuous\", with undulations tens of degrees long.",
+    "States that in almost all measured cases paths match great circles to little more than measuring error.",
+    "Direction refers to H3."
+   ],
+   "quote": "the paths deviate so slightly from great circles - generally little more than errors of measurement, of star positions, and of final places of logarithms, would render probable",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "WhippleJacchia1957",
+   "authors": "F. L. Whipple, L. G. Jacchia",
+   "year": "1957",
+   "title": "Reduction Methods for Photographic Meteor Trails",
+   "venue": "Smithsonian Contributions to Astrophysics 1, 183-206",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1957SCoA....1..183W",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Standard reduction manual of the Harvard meteor programme. Has a section on camera vibration as a known cause of semiperiodic oscillation of the measured meteor position.",
+    "Calls vibration imparted by the rotating shutter \"a common trouble\" with small cameras; the image of a point moves along an ellipse; the transverse wave is removed by fitting a straight line.",
+    "Super-Schmidt shutters were too light to shake the camera.",
+    "Direction refers to H2."
+   ],
+   "quote": "A true camera oscillation is revealed by its occasional effect on the transverse (y) coordinate of the meteor trail, resulting in a sinuous trajectory.",
+   "bears_on": [
+    "H2",
+    "H3"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "HawkinsWhipple1958",
+   "authors": "G. S. Hawkins, F. L. Whipple",
+   "year": "1958",
+   "title": "The Width of Meteor Trails",
+   "venue": "Astronomical Journal 63, 283-291",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1958AJ.....63..283H",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Only source found that discusses seeing acting on a meteor trail: image dancing gives small deviations from linearity.",
+    "Quoted size: elements about 3 inches across dance with a mean excursion of about 1 arcsec under average conditions, a few cycles per second; 0.5 arcsec rms centroid motion assumed for the 48-inch Schmidt.",
+    "51 trails on Palomar Sky Survey plates: mean true width 1.3 m. No comment on wavy trails.",
+    "Direction refers to H1: the effect exists in principle, but the quoted amplitude is arcseconds, not arcminutes."
+   ],
+   "quote": "The dancing of the image has a periodicity of a few cycles per second, producing minor deviations from linearity in the meteor trail which do not affect its width.",
+   "bears_on": [
+    "H1",
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "CookHawkinsStienon1962",
+   "authors": "A. F. Cook, G. S. Hawkins, F. M. Stienon",
+   "year": "1962",
+   "title": "Meteor Trail Widths",
+   "venue": "Astronomical Journal 67, 158-162",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1962AJ.....67..158C",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "48-inch Palomar Schmidt during the 1957 Geminids: 33 trails found, 16 Geminids traced, 9 kept.",
+    "Trail width usually of order 1 m, up to 6 m in single cases, so a Geminid is a thin line at arcsecond scale.",
+    "The text says nothing about wavy trails, either way."
+   ],
+   "quote": "The results indicate that the trail width is usually of the order of 1 m, although in individual cases the width may be as much as 6 m.",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "JacchiaWhipple1961",
+   "authors": "L. G. Jacchia, F. L. Whipple",
+   "year": "1961",
+   "title": "Precision Orbits of 413 Photographic Meteors",
+   "venue": "Smithsonian Contributions to Astrophysics 4, 97-129",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1961SCoA....4...97J",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Great-circle fits to Super-Schmidt trails: direction error about 10 arcsec for good meteors, about 20 arcsec on average.",
+    "The first 14 pages were searched; no wavy trail is mentioned."
+   ],
+   "quote": "For a good meteor the error in the direction of motion is of the order of 10\", but 20\" is probably closer to the average.",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Shigeno1998",
+   "authors": "Y. Shigeno, M. Toda, M. Kobayashi",
+   "year": "1998",
+   "title": "A Spiral Meteor Train",
+   "venue": "WGN, Journal of the IMO 26(5), 220-225",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1998JIMO...26..220S",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Two-station (72 km apart) photographs of the TRAIN of a magnitude -4 Leonid, 1997 Nov 17, taken 9-13 s after the meteor.",
+    "Spiral with pitch 300 +- 39 m along the path (4.17 ms at 72 km/s) and diameter 461 +- 64 m, at 97.7-92.8 km height, range about 250 km.",
+    "If the body itself moved that way it would need 3.1e8 m/s2, against a drag deceleration of about 380 m/s2; the authors conclude that only the gas spirals.",
+    "First author had measured more than 1000 double-station photographic and TV meteors and never saw a non-linear one.",
+    "Direction refers to H3 (contradicts); for H4 it documents a real spiral train within 13 s."
+   ],
+   "quote": "it is not the meteoroid but only the emitted gas which is making a spiral motion",
+   "bears_on": [
+    "H3",
+    "H4"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "Toda2013",
+   "authors": "M. Toda, J. Watanabe, M. Ishizaki, M. Ueda, Y. Shigeno, M. Sato, Y. Iijima, S. Iijima",
+   "year": "2013",
+   "title": "Meteors with non-linear paths (Hi-chokusen keiro no ryusei; in Japanese)",
+   "venue": "Astronomical Society of Japan, autumn meeting 2013, abstract L12b",
+   "url": "https://www.asj.or.jp/nenkai/archive/2013b/pdf/L12b.pdf",
+   "kind": "report",
+   "opened": "abstract",
+   "key_facts": [
+    "One co-author checked nearly 2000 meteors on high-sensitivity digital images, another measured more than 3000 photographic and TV meteors; neither had ever seen a non-linear meteor.",
+    "Two wavy meteors were photographed with digital cameras in December 2012 and January. By comparison with simultaneous records (SonotaCo network) one was already found NOT to be of natural origin; the other was still under study.",
+    "Quote in English: \"it was found that one is not of natural origin\". The abstract does not say which artefact it was.",
+    "Direction refers to H3."
+   ],
+   "quote": "１件は天然起源のものでは無いことがわかった",
+   "bears_on": [
+    "H3",
+    "H2",
+    "H5"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "IMOHandbook2022",
+   "authors": "J. Rendtel (ed.)",
+   "year": "2022",
+   "title": "Handbook for Meteor Observers, section 5.7 \"Unusual meteor trails\", pp. 115-117",
+   "venue": "International Meteor Organization",
+   "url": "https://www.imo.net/files/books/Handbook_for_meteors_observers.pdf",
+   "kind": "book",
+   "opened": "full_text",
+   "key_facts": [
+    "Discusses four photographed cases: 1986 Jan 1 (8-inch telescope, Westlake), 2010 May 19 (Tenerife, 8 mm fisheye), 2011 Aug 12 (Wuerzburg, 10 mm lens), December 2017 Geminids (Tenerife, Ward).",
+    "2010 case: eight periods, about 8 Hz if the meteor lasted 1 s; shutter shock judged unlikely after tests, tripod only 20 cm high. 2017 case: 5-6 wobbles in about 0.5 s, 10-12 Hz; three cameras on a top-heavy tripod, mirror slap plus wind resonance suggested.",
+    "2011 case: two bright meteors 10 s apart in one 21 s exposure, the first straight, the second (closer to the horizon) wavy; the authors take this as evidence against camera vibration.",
+    "Says trails occasionally look wavy because the later train with its winding structure is superposed on the meteor image (H4). A zig-zag path hundreds of metres across is called physically unrealistic.",
+    "Its \"6-12 ms\" period does not follow from its own numbers: 5-8 periods in 0.5-1 s give roughly 60-200 ms."
+   ],
+   "quote": "At the moment we have no conclusive information whether a meteoroid is physically able to move in the way the images suggest.",
+   "bears_on": [
+    "H3",
+    "H2",
+    "H4"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "BAAforum2017",
+   "authors": "W. Ward, N. James and others",
+   "year": "2017",
+   "title": "The curious case of the corkscrew meteors",
+   "venue": "British Astronomical Association forum",
+   "url": "https://britastro.org/forums/topic/the-curious-case-of-the-corkscrew-meteors",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "Ward recorded at least 10 \"corkscrew\" meteors (3 of the 4 shown are Geminids) in one trip (Tenerife, December 2017) with Canon 1000D cameras, 30 mm f/1.4, ISO 1600, 27 s and 43 s, no mirror lock-up. The peak night had short gusts and the third night was fairly windy. Ward had sheltered the rig behind a wall and was not convinced that wind was the cause.",
+    "James reports the same look in his own images from wind vibration; star images hide it because they integrate over minutes.",
+    "James estimates that about 7 cycles of 600 m amplitude need a transverse force more than 40 times the drag. Not peer reviewed.",
+    "Direction refers to H2."
+   ],
+   "quote": "This can have a negligible effect on the star images since they are integrated over minutes but show up very clearly on meteors which are only present for a fraction of a second.",
+   "bears_on": [
+    "H2",
+    "H3"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Vida2020CAMO",
+   "authors": "D. Vida, P. G. Brown, M. Campbell-Brown, R. J. Weryk, G. Stober, J. P. McCormack",
+   "year": "2020",
+   "title": "High precision meteor observations with the Canadian Automated Meteor Observatory: Data reduction pipeline and application to meteoroid mechanical strength measurements",
+   "venue": "preprint submitted to Elsevier, arXiv:2009.01372",
+   "url": "https://arxiv.org/abs/2009.01372",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Mirror-tracked 80 mm telescope, 6 arcsec per pixel, 100 frames/s, effective 1 arcsec precision; straight-line plus gravity trajectories fit to < 1 m for compact meteors.",
+    "A 3.5 s meteor showed the expected gravity bend of about 50 m. No oscillating path is mentioned.",
+    "The authors place this 1-2 arcsec precision \"at the limit of the average atmospheric seeing\" of the site, which also bounds normal seeing motion through a small aperture (H1).",
+    "Direction refers to H3."
+   ],
+   "quote": "In ideal conditions, CAMO achieves trajectory fit precision of <1 m and initial velocity measurement precision on the order of 1 m s",
+   "bears_on": [
+    "H3",
+    "H1"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "Vida2021GMN",
+   "authors": "D. Vida, D. Segon, P. S. Gural, P. G. Brown and others",
+   "year": "2021",
+   "title": "The Global Meteor Network - Methodology and First Results",
+   "venue": "MNRAS 506, 5046; arXiv:2107.12335",
+   "url": "https://arxiv.org/abs/2107.12335",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Over 220,000 trajectories. Angular residuals from straight trajectories are about 1 arcmin for 3.6 mm lenses (4 arcmin per pixel) and about 10 arcsec for 16 mm lenses, both consistent with measuring error.",
+    "One meteorite-dropping fireball: fit errors about 40 m; a late fragment gained a transverse velocity of about 100 m/s.",
+    "Direction refers to H3."
+   ],
+   "quote": "For meteors observed using 16 mm cameras, the median fit residuals are significantly more accurate, at around 10 arc seconds",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "GMNdata",
+   "authors": "Global Meteor Network (own statistics computed for this review)",
+   "year": "2022-2025",
+   "title": "Daily trajectory summary files, Geminid peak nights (7 files: 2022, 2023, 2024, 2025)",
+   "venue": "globalmeteornetwork.org, CC BY 4.0",
+   "url": "https://globalmeteornetwork.org/data/traj_summary_data/daily/",
+   "kind": "web_page",
+   "opened": "page",
+   "key_facts": [
+    "77,199 trajectories, 57,764 labelled GEM; 55,864 kept (begin and end inside the field, convergence angle >= 10 deg).",
+    "Median straight-line fit error 56 arcsec (16-84 %: 39-79); 1.0 % exceed 120 arcsec, 7 of 55,837 exceed 180 arcsec. Coarse cameras: a 1 arcmin wave could hide in this noise, a 3 arcmin wave could not unless rejected upstream.",
+    "Entry speed 35.7 km/s (35.1-36.4). Heights, durations and decelerations by magnitude are in the numbers table.",
+    "Caveats: magnitudes brighter than about -1 are saturated and underestimated; the upstream rejection rules were not found, so the tail counts are not a strict limit on wavy paths."
+   ],
+   "quote": "The GMN orbital data are released under the CC BY 4.0 license.",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "StokanCampbellBrown2014",
+   "authors": "E. Stokan, M. D. Campbell-Brown",
+   "year": "2014",
+   "title": "Transverse motion of fragmenting faint meteors observed with the Canadian Automated Meteor Observatory",
+   "venue": "Icarus 232, 1-12",
+   "url": "https://doi.org/10.1016/j.icarus.2014.01.002",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "Fragments of 8 of 9 selected faint meteors moved sideways at about 100 m/s, 200 times the aerodynamic prediction (0.5 m/s), with negligible transverse acceleration, i.e. straight diverging lines and no wave.",
+    "Rotation and electrostatic charging considered as causes. Abstract read on a mirror page (cosmochemistry-papers.com).",
+    "Direction refers to H3: lateral speed is real, periodic motion is not seen."
+   ],
+   "quote": "Transverse speeds of the order 100 m s-1 were observed, while models of aerodynamic loading predict speeds of the order 0.5 m s-1.",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "CampbellBrown2019",
+   "authors": "M. D. Campbell-Brown",
+   "year": "2019",
+   "title": "Meteoroid structure and fragmentation",
+   "venue": "Planetary and Space Science (review), arXiv:1903.06572",
+   "url": "https://arxiv.org/abs/1903.06572",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "CAMO narrow field resolves 3-6 m per pixel at 10 ms cadence. About 90 % of meteors fragment (5 % discrete pieces, the rest long wakes).",
+    "Fragments usually line up with the motion; large transverse speeds are rare. The words spiral, helical, spin and rotation do not occur in the text."
+   ],
+   "quote": "The fragments are usually aligned with the motion of the meteor, but in a small number of cases the fragments show large transverse speeds",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "LeBlanc2000",
+   "authors": "A. G. LeBlanc, I. S. Murray, R. L. Hawkes, P. Worden, M. D. Campbell, P. Brown and others",
+   "year": "2000",
+   "title": "Evidence for transverse spread in Leonid meteors",
+   "venue": "MNRAS 313, L9-L13",
+   "url": "https://aquarid2.physics.uwo.ca/publications/Leblancetal.pdf",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "One 1998 Leonid looked 600 m wide (centre to edge) for at least 0.3 s; another showed jet-like features of 0.8-1.9 km high in the path (133 km).",
+    "Tests with slewed images of Jupiter gave somewhat similar artefacts when the slew was irregular; an instrumental cause was not excluded.",
+    "Shows sideways structure in very fast, very high meteors, not a periodic path."
+   ],
+   "quote": "One Leonid meteor has an apparent spread in the light production region of about 600 m perpendicular to the flight path",
+   "bears_on": [
+    "H3",
+    "H5"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "BorovickaKalenda2003",
+   "authors": "J. Borovicka, P. Kalenda",
+   "year": "2003",
+   "title": "The Moravka meteorite fall: 4. Meteoroid dynamics and fragmentation in the atmosphere",
+   "venue": "Meteoritics & Planetary Science 38, 1023-1043",
+   "url": "https://articles.adsabs.harvard.edu/pdf/2003M%26PS...38.1023B",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Fragments of a deep fireball (break-up at 45-29 km) gained lateral velocities up to 300 m/s, about ten times the aerodynamic prediction.",
+    "Quotes about 1 km lateral displacement for small Peekskill fragments and about 200 m/s for another fireball.",
+    "One-off kicks at break-up, not oscillation."
+   ],
+   "quote": "During fragmentation, some pieces achieved lateral velocities up to 300 m/s, about an order of magnitude more than can be explained by aerodynamic loading.",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Spurny2020Zdar",
+   "authors": "P. Spurny, J. Borovicka, L. Shrbeny",
+   "year": "2020",
+   "title": "The Zdar nad Sazavou meteorite fall: Fireball trajectory, photometry, dynamics, fragmentation, orbit, and meteorite recovery",
+   "venue": "arXiv:1912.11784",
+   "url": "https://arxiv.org/abs/1912.11784",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "170 km long, 9.2 s fireball. Deviations from a straight line stay mostly below 200 m and are explained by gravity plus one sharp turn of 0.63 deg at break-up.",
+    "The turn equals a lateral kick of 200 m/s and moved the fragment about 250 m sideways by the end."
+   ],
+   "quote": "this angle means that the fragment gained a lateral velocity of 200 m s-1",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Sansom2019",
+   "authors": "E. K. Sansom, T. Jansen-Sturgeon, M. G. Rutten, H. A. R. Devillepoix, P. A. Bland and others",
+   "year": "2019",
+   "title": "3D Meteoroid Trajectories",
+   "venue": "arXiv:1802.02697",
+   "url": "https://arxiv.org/abs/1802.02697",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Two meteorite-dropping fireballs departed from a straight line by up to 3.09 km (21 s, shallow) and 360 m (under 5 s); observational precision < 100 m.",
+    "The departures grow slowly, mainly below 50 km height, and are not explained by gravity or Earth rotation; no periodic wave is reported."
+   ],
+   "quote": "We show that a straight line is not valid for these two meteorite dropping events",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Whalen2026",
+   "authors": "T. Whalen, R. Deiterding, S. J. Laurence",
+   "year": "2026",
+   "title": "Computational study of the separation of regular sphere clusters in high-Mach-number flow",
+   "venue": "Journal of Fluid Mechanics 1029, A35",
+   "url": "https://doi.org/10.1017/jfm.2026.11180",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Restates the Passey & Melosh (1980) lateral separation speed V_T = V sqrt(C (rho_a/rho_m)(r1/r2)), with C between 0.03 and 2.28 from crater fields.",
+    "Own evaluation for a Geminid (35 km/s, 2600 kg/m3, C = 1, equal fragments): about 1.3 m/s at 90 km and 3 m/s at 80 km.",
+    "Direction refers to H3: aerodynamic separation is far too slow, and not periodic."
+   ],
+   "quote": "derived a final lateral separation velocity of the smaller body",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "PasseyMelosh1980",
+   "authors": "Q. R. Passey, H. J. Melosh",
+   "year": "1980",
+   "title": "Effects of atmospheric breakup on crater field formation",
+   "venue": "Icarus 42, 211-233",
+   "url": "https://doi.org/10.1016/0019-1035(80)90072-X",
+   "kind": "paper",
+   "opened": "not_opened",
+   "key_facts": [
+    "Original source of the lateral separation formula; not opened, used only as restated by Whalen2026."
+   ],
+   "quote": "",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Mancuso2024",
+   "authors": "S. Mancuso, D. Barghini, D. Gardiol",
+   "year": "2024",
+   "title": "Meteoroid rotation and quasi-periodic brightness variation of meteor light curves",
+   "venue": "Astronomy & Astrophysics, March 2024 (doi 10.1051/0004-6361/202348358); arXiv:2505.01100",
+   "url": "https://arxiv.org/abs/2505.01100",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Models rotating cubes and cylinders with measured hypersonic coefficients. Read from its Fig. 1: the lift coefficient oscillates with peaks of only about 0.2-0.3, against a drag coefficient of 0.85-1.75.",
+    "Flickering occurs in about 5 % of fireballs. Lateral displacement of the path is not calculated.",
+    "Direction refers to H3: a periodic lift force exists for spinning non-spheres, but it is weaker than drag."
+   ],
+   "quote": "The assumption of negligible lift for meteoroids is usually reasonable for first-order evaluations of aerodynamic effects on quasi-spherical falling bodies.",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "TaguchiTsuji2022",
+   "authors": "S. Taguchi, T. Tsuji",
+   "year": "2022",
+   "title": "Inverse Magnus effect in a rarefied gas",
+   "venue": "arXiv:2211.01649",
+   "url": "https://arxiv.org/abs/2211.01649",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Transverse force on a spinning sphere F = pi rho a^3 (Omega x v) h, with h changing sign between continuum and free-molecular flow. Derived for flow slower than the thermal speed, so only a scaling guide for meteors.",
+    "Own estimate with |h| = 1: Magnus force / drag = 4e-5 to 9e-5 for 5-20 mm bodies spinning at 10-100 Hz at 35 km/s.",
+    "Direction refers to H3."
+   ],
+   "quote": "the transverse force acting on the sphere, also known as the Magnus force, has opposite signs in the free molecular and continuum flows",
+   "bears_on": [
+    "H3"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "Capek2014",
+   "authors": "D. Capek",
+   "year": "2014",
+   "title": "Rotation of cometary meteoroids",
+   "venue": "Astronomy & Astrophysics 568, A39; arXiv:1404.0800",
+   "url": "https://arxiv.org/abs/1404.0800",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Theory for spin gained at ejection from comet 2P/Encke: median 71 Hz (2-sigma 7-963) at 1 mm, 2.9 Hz (0.3-32) at 1 cm, 0.16 Hz at 10 cm.",
+    "Lists non-linear trails (Beech 1988) only as a possible sign of rotation and notes that a rotational origin of flickering has been doubted."
+   ],
+   "quote": "Unfortunately, precise and reliable determination of preatmospheric rotation from observations of meteors and bolides represents a significant problem so far.",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Beech2001",
+   "authors": "M. Beech",
+   "year": "2001",
+   "title": "Meteoroid rotation and fireball flickering: a case study of the Innisfree fireball",
+   "venue": "MNRAS 326, 937-942",
+   "url": "https://articles.adsabs.harvard.edu/pdf/2001MNRAS.326..937B",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Innisfree parent body (about 20 kg) spun at 2.5 Hz on entry; Ridgedale fireball flickered from 24 Hz upward.",
+    "About 5 % of bright meteors flicker. No path deviation is discussed."
+   ],
+   "quote": "We find that the parent object to the Innisfree meteorite was spinning at a rotation frequency of 2.5 Hz when it encountered the Earth",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Beech2002",
+   "authors": "M. Beech",
+   "year": "2002",
+   "title": "The age of the Geminids: a constraint from the spin-up time-scale",
+   "venue": "MNRAS 336, 559-563",
+   "url": "https://articles.adsabs.harvard.edu/pdf/2002MNRAS.336..559B",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Flickering Geminids: one 1960 fireball rose from about 300 to 2000 rad/s (about 50 to 320 Hz) during descent; others up to about 4000 rad/s (about 640 Hz).",
+    "Quotes Halliday (1988): some 50 % of observed Geminid fireballs flicker."
+   ],
+   "quote": "the later event showed spin-up from ~300 to ~2000 radians per second as the meteoroid descended through the atmosphere",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Beech2003",
+   "authors": "M. Beech, A. Illingworth, I. S. Murray",
+   "year": "2003",
+   "title": "Analysis of a \"flickering\" Geminid fireball",
+   "venue": "Meteoritics & Planetary Science 38, 1045-1051",
+   "url": "https://articles.adsabs.harvard.edu/pdf/2003M%26PS...38.1045B",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Magnitude -9.2 Geminid of 2002 Dec 13: flicker 6 Hz (radiometer) to 7 Hz (video), nearly constant, read as rotation.",
+    "Small sample: 70 % of Geminid fireballs brighter than -3 flicker, against 18 % of sporadic ones."
+   ],
+   "quote": "We find that 70% of Geminid fireballs brighter than magnitude -3 display distinct flickering effects",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "BabadzhanovKonovalova2004",
+   "authors": "P. B. Babadzhanov, N. A. Konovalova",
+   "year": "2004",
+   "title": "Some features of Geminid meteoroid disintegration in the Earth's atmosphere",
+   "venue": "Astronomy & Astrophysics 428, 241-246",
+   "url": "https://www.aanda.org/articles/aa/abs/2004/46/aa1398/aa1398.html",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "3 of 11 bright Geminids flickered faster than 100 Hz, starting at about 75 km height.",
+    "Explains it by cyclic melting and shedding of the surface layer, not by rotation."
+   ],
+   "quote": "the observed high-frequency flickering of Geminid fireballs may be explained by an autofluctuating mechanism of the meteoroid ablation",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "Borovicka2006IAU",
+   "authors": "J. Borovicka",
+   "year": "2006",
+   "title": "Physical and chemical properties of meteoroids as deduced from observations",
+   "venue": "IAU Symposium 229 (Asteroids, Comets, Meteors 2005)",
+   "url": "https://doi.org/10.1017/S1743921305006782",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Reported flicker spans a few Hz to 500 Hz; its nature \"remains open\". Best rotation value: Lost City, 3.3 +- 0.3 s for a 36 x 17 cm body.",
+    "Lateral fragment velocities: 300 m/s (Moravka), 130 m/s for a Taurid at 65 km.",
+    "Lift and non-linear trails are not mentioned."
+   ],
+   "quote": "The question of the nature of fireball flickering remains open.",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "SpurnyBorovicka2026",
+   "authors": "P. Spurny, J. Borovicka",
+   "year": "2026",
+   "title": "Deepest ever photographed Geminid with small but not negligible terminal mass",
+   "venue": "Astronomy & Astrophysics (accepted), arXiv:2602.16396",
+   "url": "https://arxiv.org/abs/2602.16396",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "2012 Dec 13 fireball: height 99.3 to 32.5 km, speed 35.75 to 6.8 km/s, 81.9 km in 2.79 s, slope 55 deg. Fitted as a straight line with a gravity correction.",
+    "Regular brightness fluctuations rising from just under 20 Hz to about 70 Hz between 73 and 61 km; rotation is possible \"but this is far from certain\".",
+    "Disputes the 24.8 km end height claimed for another Geminid by Madiedo et al. (2013)."
+   ],
+   "quote": "their frequency increases approximately exponentially from the original value of just under 20 Hz to a value of around 70 Hz",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Madiedo2013",
+   "authors": "J. M. Madiedo, J. M. Trigo-Rodriguez, A. J. Castro-Tirado, J. L. Ortiz, J. Cabrera-Cano",
+   "year": "2013",
+   "title": "The Geminid meteoroid stream as a potential meteorite dropper: a case study",
+   "venue": "arXiv:1309.6465",
+   "url": "https://arxiv.org/abs/1309.6465",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Magnitude -13 Geminid of 2009 Dec 15, 35.7 +- 0.5 km/s, flicker about 12 Hz with 0.4 mag amplitude.",
+    "Its end height (about 25 km) is disputed by SpurnyBorovicka2026."
+   ],
+   "quote": "The light curve reveals a flickering frequency of about 12 Hz, with a maximum flickering modulation amplitude of 0.4 magnitudes.",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "HawkesJones1978",
+   "authors": "R. L. Hawkes, J. Jones",
+   "year": "1978",
+   "title": "The effect of rotation on the initial radius of meteor trains",
+   "venue": "MNRAS 185, 727-734",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1978MNRAS.185..727H",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "Infers spin of about 5e3 rad/s (about 800 Hz) for small meteoroids from the initial radius of radio trains."
+   ],
+   "quote": "the rapid rotation (~ 5 x 103 rad/s) of the meteoroids which causes considerable spreading of the meteoroid grains",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Ohsawa2019",
+   "authors": "R. Ohsawa, S. Sako, Y. Sarugaku and others",
+   "year": "2019",
+   "title": "Luminosity function of faint sporadic meteors measured with a wide-field CMOS mosaic camera Tomo-e PM",
+   "venue": "Planetary and Space Science 165, 281; arXiv:1809.08816",
+   "url": "https://arxiv.org/abs/1809.08816",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "105 cm Kiso Schmidt, 1.19 arcsec per pixel, 2 Hz: 1514 + 706 meteors of magnitude +4 to +10 on two nights.",
+    "The trail shape is not discussed; such archives could test for arcsecond waves."
+   ],
+   "quote": "The numbers of detected meteors are 1514 and 706 on April 11 and 14, respectively.",
+   "bears_on": [
+    "H3",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Borovicka2006trains",
+   "authors": "J. Borovicka",
+   "year": "2006",
+   "title": "Meteor Trains - Terminology and Physical Interpretation",
+   "venue": "Journal of the Royal Astronomical Society of Canada 100, 194-198",
+   "url": "https://articles.adsabs.harvard.edu/pdf/2006JRASC.100..194B",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Wake: usually < 0.1 s at a given point. Green train (557.7 nm): peak after about 0.1 s, not visible beyond about 3 s, brightest near 105 km; only marginal in Geminids.",
+    "Persistent trains: rare, from bright fast fireballs, usually at 75-100 km; the afterglow fades within a few seconds (4500 to 1200 K in 2 s for one bright Leonid), then recombination for tens of seconds, then a continuum phase.",
+    "Direction refers to H4 for Geminids."
+   ],
+   "quote": "It occurs marginally in Geminids (36 km s) but not in slower meteors.",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "Baggaley1976",
+   "authors": "W. J. Baggaley",
+   "year": "1976",
+   "title": "The quenching of meteoric O I forbidden radiation",
+   "venue": "Bulletin of the Astronomical Institutes of Czechoslovakia 27, 296-300",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1976BAICz..27..296B",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Radiative lifetime of O(1S) for the 5577 A line 0.74 s; observed duration about 1 s at a point.",
+    "Quenching: at 90 km the line of a magnitude 0 meteor is 3 mag weaker than at 110 km; emission confined to 95-110 km with peak near 106 km. For magnitude -4 the total quenching rate at 105 km is 5.1 per second.",
+    "Direction refers to H4 for Geminids, which shine mostly below 97 km."
+   ],
+   "quote": "little 5577 A radiation would be expected below 95 km",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "Baggaley1977",
+   "authors": "W. J. Baggaley",
+   "year": "1977",
+   "title": "The velocity dependence of meteoric green line emission",
+   "venue": "Bulletin of the Astronomical Institutes of Czechoslovakia 28, 277-280",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1977BAICz..28..277B",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Green line seen between 120 and 95 km, almost only in Leonids, Orionids and Perseids.",
+    "The word \"rately\" is a misprint for \"rarely\" in the original. Direction refers to H4 for Geminids."
+   ],
+   "quote": "The green line has rately been reported from the abundant but low velocity (36 km/s) Geminids.",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "Millman1973",
+   "authors": "P. M. Millman, A. F. Cook, C. L. Hemenway",
+   "year": "1973",
+   "title": "Image-orthicon spectra of Geminids in 1969",
+   "venue": "NASA SP-319, Evolutionary and Physical Properties of Meteoroids, 147",
+   "url": "https://ntrs.nasa.gov/citations/19740011335",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Only 1 of 19 Geminids of magnitude 0 to +2 showed the 5577 A line; all Perseids recorded that August did."
+   ],
+   "quote": "Of 19 Geminid meteors in the absolute visual magnitude range 0 to +2, only one showed any evidence of the forbidden line of oxygen at 5577 A",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "contradicts"
+  },
+  {
+   "id": "MillmanClifton1975",
+   "authors": "P. M. Millman, K. S. Clifton",
+   "year": "1975",
+   "title": "SEC Vidicon spectra of Geminid meteors, 1972",
+   "venue": "Canadian Journal of Physics 53",
+   "url": "https://ntrs.nasa.gov/citations/19760033022",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "With a more sensitive detector the green line was \"surprisingly\" frequent in Geminids, which qualifies the two older statements.",
+    "Mean duration 0.73 s at 95 km for magnitude about 0. At 50 m/s that is 37 m of drift, about 1 arcmin at 120 km."
+   ],
+   "quote": "The average green line duration in Geminid meteors with a luminosity near zero absolute visual magnitude is 0.73 sec at a mean height of 95 km",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Toda2010",
+   "authors": "M. Toda, M. Yamamoto, Y. Shigeno",
+   "year": "2010",
+   "title": "Measuring short-duration meteor trains (in Japanese, English abstract)",
+   "venue": "Kochi University of Technology Research Bulletin 7, 45-55",
+   "url": "https://kutarr.kochi-tech.ac.jp/record/1454/files/rb7_045-055.pdf",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "26 short trains (18 Leonids, 8 others) from two-station intensified video: heights 120-96 km, contracting to about 107 km before fading; durations 0.1-5 s, longer for brighter meteors.",
+    "Consistent with O I 557.7 nm and quenching."
+   ],
+   "quote": "duration time of short-duration meteor trains was in a range between 0.1 s to 5 s",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "HawkinsHoward1959",
+   "authors": "G. S. Hawkins, W. E. Howard",
+   "year": "1959",
+   "title": "Decay of Light from a Meteor Train",
+   "venue": "Astrophysical Journal 130, 1003-1007",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1959ApJ...130.1003H",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Seven exposures over 18 s of the train of a slow meteor (26.2 km/s, magnitude -1.4). Exponential decay: 0.2 mag/s at 93 km (e-fold 5.4 s), 1.2 mag/s at 84 km (e-fold 0.9 s).",
+    "Decay rate depends on height, not on the parent meteor; it is slow only at about 88-98 km. A normal train at this brightness and speed would last under 1 s.",
+    "Side note for H2: tilting the camera set off a vibration of about 0.05 deg amplitude for about 0.1 s."
+   ],
+   "quote": "At 93 km the light decayed at a rate of 0.2 magnitudes per second; at 84 km the rate was 1.2.",
+   "bears_on": [
+    "H4",
+    "H2"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Poole1978",
+   "authors": "L. M. G. Poole",
+   "year": "1978",
+   "title": "The decay of luminosity in the trains of moderately bright meteors",
+   "venue": "Planetary and Space Science 26, 697-701",
+   "url": "https://doi.org/10.1016/0032-0633(78)90102-2",
+   "kind": "paper",
+   "opened": "snippet_only",
+   "key_facts": [
+    "Search excerpt of the abstract: luminosity falls as (1 + Kt)^-2 with K from about 0.3 per second near 90 km to about 3 per second below 85 km. Publisher page could not be opened."
+   ],
+   "quote": "",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Cordonnier2024",
+   "authors": "L. E. Cordonnier, K. S. Obenberger, J. M. Holmes, G. B. Taylor, D. Vida",
+   "year": "2024",
+   "title": "Not So Fast: A New Catalog of Meteor Persistent Trains",
+   "venue": "JGR Space Physics, doi 10.1029/2024JA032643; arXiv:2407.18344",
+   "url": "https://arxiv.org/abs/2407.18344",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Camera with 5 s exposures, near-infrared sensitive. 636 trains among 4726 meteors.",
+    "Geminids: 41 of 238 (17.2 %) left a train lasting over 1 min, 6 more a shorter one, although they are slow: more than earlier work suggests.",
+    "Trains sit at 93.2 to 85.5 km on average; meteors ending above 93.5 km rarely leave one. Horizontal train motion 27-81 m/s and mean uplift 2 m/s in a Perseid (citing Spurny et al. 2014)."
+   ],
+   "quote": "wind shears are capable of producing large-scale morphologies such as loops, spirals, and bright knots in the trains",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Kelley2000",
+   "authors": "M. C. Kelley, C. Gardner, J. Drummond and others",
+   "year": "2000",
+   "title": "First observations of long-lived meteor trains with resonance lidar and other optical instruments",
+   "venue": "Geophysical Research Letters 27, 1811-1814",
+   "url": "https://cires1.colorado.edu/science/groups/chu/pubs/documents/2000GRL_Kelley_Leonid1stlonglive.pdf",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Leonid trains of 1998 at 90-100 km; the \"Diamond Ring\" loop came from a magnitude -1.5 meteor and was imaged 82 s after it. A \"Glowworm\" train was followed for over an hour.",
+    "Double edges questioned as a hollow-cylinder effect."
+   ],
+   "quote": "The distortion of the trail is due to atmospheric winds that vary with altitude.",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Drummond2002",
+   "authors": "J. D. Drummond, B. W. Grime, C. S. Gardner, A. Z. Liu, X. Chu and others",
+   "year": "2002",
+   "title": "Observations of persistent Leonid meteor trails 3. The \"Glowworm\"",
+   "venue": "JGR 107(A8), doi 10.1029/2001JA000223",
+   "url": "https://cires1.colorado.edu/science/groups/chu/pubs/documents/2002JGR_Drummond_MeteorGloworm.pdf",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Single gravity waves shaped three Leonid trains: Glowworm vertical wavelength 2.36 +- 0.02 km, amplitude 10.9 +- 0.5 m/s (87.1-90.4 km); Diamond Ring 5.5 km, 23.0 +- 0.2 m/s (92.5-98 km); Corsica 1999 8.3 +- 0.5 km, 57 +- 8 m/s (79-91 km).",
+    "Images start 94 s after the meteor. Type I trails about 1 km wide, diffusion 800 m2/s; Type II narrow, 12 m2/s."
+   ],
+   "quote": "a gravity wave with a vertical wavelength of 2.4 km was responsible for the right-angled appearance of the trail",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "DrummondTypes2001",
+   "authors": "J. D. Drummond, S. Milster, B. W. Grime and others",
+   "year": "2001",
+   "title": "Persistent Leonid meteor trails: Types I and II",
+   "venue": "ESA SP-495, 215-219",
+   "url": "https://experts.illinois.edu/en/publications/persistent-leonid-meteor-trails-types-i-and-ii/",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "Type II trails are 100-200 m thin and often parallel pairs; Type I are about 1 km wide. At 120 km, 100-200 m is 2.9-5.7 arcmin."
+   ],
+   "quote": "Type II trails are thin (100-200 m), smooth in appearance",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "JenniskensNugentPlane2000",
+   "authors": "P. Jenniskens, D. Nugent, J. M. C. Plane",
+   "year": "2000",
+   "title": "The dynamical evolution of a tubular Leonid persistent train",
+   "venue": "Earth, Moon and Planets 82-83, 471-488",
+   "url": "https://ntrs.nasa.gov/citations/20010004104",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Two parallel tracks, read as tube walls, separated at a near constant 10.5 m/s between 86 and 97 km.",
+    "With little wind shear the train stayed intact for nearly 200 s, so distortion within seconds is not automatic."
+   ],
+   "quote": "A general lack of wind shear along the trail allowed these structures to remain intact for nearly 200 s",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "JenniskensRairden2000",
+   "authors": "P. Jenniskens, R. L. Rairden",
+   "year": "2000",
+   "title": "Buoyancy of the \"Y2K\" persistent train and the trajectory of the 04:00:29 UT Leonid fireball",
+   "venue": "Earth, Moon and Planets 82-83, 457-470",
+   "url": "https://ntrs.nasa.gov/citations/20010003444",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Magnitude -13 Leonid of 1999 Nov 18: the train curled into a \"2\" within a minute; a corkscrew feature is visible 48 s after the meteor.",
+    "Wind waves of 8.3 km vertical scale at 79-91 km; relative drifts of about 70 m/s."
+   ],
+   "quote": "horizontal winds from gravity waves with a scale height of 8.3 km",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "ZinnDrummond2005",
+   "authors": "J. Zinn, J. Drummond",
+   "year": "2005",
+   "title": "Observations of persistent Leonid meteor trails: 4. Buoyant rise/vortex formation as mechanism for creation of parallel meteor train pairs",
+   "venue": "JGR 110, doi 10.1029/2004JA010575",
+   "url": "https://earthref.org/ERR/85971/",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "Model: a hot train of a large, inclined Leonid expands, rises and rolls into two counter-rotating line vortices, giving a parallel pair, not a sine wave."
+   ],
+   "quote": "The computed results show the hot cylinder first expanding radially and then rising because of buoyancy, while evolving into a pair of counterrotating linear vortices.",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Yamamoto2004",
+   "authors": "M. Yamamoto, M. Toda, Y. Higa, K. Maeda, J. Watanabe",
+   "year": "2004",
+   "title": "Altitudinal Distribution of 20 Persistent Meteor Trains: Estimates Derived from METRO Campaign Archives",
+   "venue": "Earth, Moon and Planets 95, 279-287",
+   "url": "https://doi.org/10.1007/s11038-005-9048-4",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "20 triangulated trains (18 Leonids, 2 Orionids): Leonid mean upper height 99.8 km, central height 93.0 km."
+   ],
+   "quote": "The average upper altitude of persistent Leonid trains was 99.8 km, while the average central altitude was 93.0 km.",
+   "bears_on": [
+    "H4",
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "TodaYamamoto2001",
+   "authors": "M. Toda, M. Yamamoto",
+   "year": "2001",
+   "title": "Meteor train campaign in Japan: Leonids 2000 (in Japanese)",
+   "venue": "Japan Earth and Planetary Science Joint Meeting 2001, Et-P010",
+   "url": "https://www2.jpgu.org/meeting/2001/pdf/et/et-p010.pdf",
+   "kind": "report",
+   "opened": "abstract",
+   "key_facts": [
+    "Persistent trains show spiral structure on two scales: about 300 m (Shigeno 1998) and a large spiral of about 10 km (1998 Izu train).",
+    "States that the formation mechanism is largely unexplained."
+   ],
+   "quote": "10km オーダの大スパイラル構造",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "ShrbenySpurny2016",
+   "authors": "L. Shrbeny, P. Spurny",
+   "year": "2016",
+   "title": "September epsilon Perseids observed by the Czech Fireball Network in 2013 and 2015",
+   "venue": "Meteoroids 2016 conference abstract",
+   "url": "https://www.cosmos.esa.int/documents/653713/1000954/03_ORAL_Shrbeny.pdf",
+   "kind": "report",
+   "opened": "full_text",
+   "key_facts": [
+    "Two long trains (15 min and over 30 min) lasted longest near 90 km; largest horizontal drift 70 m/s."
+   ],
+   "quote": "the maximum horizontal shift due to the high-altitude wind was 70 m/s",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Bektesevic2017",
+   "authors": "D. Bektesevic, D. Vinkovic, A. Rasmussen, Z. Ivezic",
+   "year": "2017",
+   "title": "Linear feature detection algorithm for astronomical surveys - II. Defocusing effects on meteor tracks",
+   "venue": "MNRAS; arXiv:1707.07223",
+   "url": "https://arxiv.org/abs/1707.07223",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Models a meteor plus a drifting trail (decay time 1 s): the result is a straight track with light on one side, not a displaced or wavy track; one SDSS meteor looks like this.",
+    "Another SDSS meteor shows fragments separating at about 45 m/s.",
+    "Tracks are out of focus on large telescopes, which hides metre-scale structure."
+   ],
+   "quote": "this drifting trail causes asymmetrical heights of the defocusing brightness peaks and extended brightness on one side of the meteor track profile",
+   "bears_on": [
+    "H4",
+    "H3",
+    "H5"
+   ],
+   "direction": "mixed"
+  },
+  {
+   "id": "Iye2007",
+   "authors": "M. Iye, M. Tanaka, M. Yanagisawa, N. Ebizuka and others",
+   "year": "2007",
+   "title": "SuprimeCam Observation of Sporadic Meteors during Perseids 2004",
+   "venue": "PASJ; arXiv:0704.3491",
+   "url": "https://arxiv.org/abs/0704.3491",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "13 meteors with the 8.2 m Subaru telescope at 0.2 arcsec per pixel, defocused to more than 10 arcsec. Track shape is not commented on.",
+    "The [O I] 5577 zone may be a few 100 m wide because excited atoms travel before they radiate (0.7 s)."
+   ],
+   "quote": "The actual column diameter of the radiating zone, however, could be as large as few 100m because the excited atoms travel that distance before they emit forbidden lines in 0.7 sec of its average lifetime.",
+   "bears_on": [
+    "H4",
+    "H3"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Larsen2002",
+   "authors": "M. F. Larsen",
+   "year": "2002",
+   "title": "Winds and shears in the mesosphere and lower thermosphere: Results from four decades of chemical release wind measurements",
+   "venue": "JGR 107(A8), doi 10.1029/2001JA000218",
+   "url": "https://earthref.org/ERR/72620",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "Over 400 rocket tracer profiles since 1958. Wind maximum at 100-110 km, above 100 m/s in over 60 % of cases, with near-unstable shear just below it. Shear values are not given in the abstract."
+   ],
+   "quote": "The wind speed associated with the maximum exceeds 100 m s -1 in over 60% of the observations.",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Yue2010",
+   "authors": "J. Yue, C.-Y. She, H.-L. Liu",
+   "year": "2010",
+   "title": "Large wind shears and stabilities in the mesopause region observed by Na wind-temperature lidar at midlatitude",
+   "venue": "JGR 115, A10307, doi 10.1029/2009JA014864",
+   "url": "https://zendy.io/title/10.1029/2009ja014864",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "About 1600 night hours at Fort Collins, 80-105 km; shears above 50 m/s per km occur and correlate 60 % with tides."
+   ],
+   "quote": "strong correlation of 60% between large wind shears (>50 m s −1 km −1 ) and tidal waves",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Philbrick2021",
+   "authors": "C. P. Philbrick, F. Yang, F. A. Vargas, G. R. Swenson, A. Z. Liu",
+   "year": "2021",
+   "title": "A Na density lidar method and measurements of turbulence to 105 km at the Andes Lidar Observatory",
+   "venue": "Journal of Atmospheric and Solar-Terrestrial Physics 219, 105642",
+   "url": "https://par.nsf.gov/servlets/purl/10223505",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Mean shear 25 +- 15 m/s per km over 85-105 km (25 nights, 500 m resolution); values near 40, the nominal instability threshold, are infrequent and most common at 92-102 km."
+   ],
+   "quote": "a wind shear in excess of 40 ms−1 km−1 in the MLT region is the threshold of shear instability",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Lehmacher2011",
+   "authors": "G. A. Lehmacher, T. D. Scott, M. F. Larsen, S. G. Bilen and others",
+   "year": "2011",
+   "title": "The Turbopause experiment: atmospheric stability and turbulent structure spanning the turbopause altitude",
+   "venue": "Annales Geophysicae 29, 2327-2339",
+   "url": "https://angeo.copernicus.org/articles/29/2327/2011/",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "Rocket tracer winds, Alaska, winter: shear above 40 m/s per km in layers at 87-88, 92-94 and 102-104 km.",
+    "Waves fitted: vertical wavelength about 30 km (60 m/s) and about 10 km (40 m/s)."
+   ],
+   "quote": "In all three regions the wind shear magnitude exceeds 40 m s−1 per km.",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Oppenheim2009",
+   "authors": "M. M. Oppenheim, G. Sugar, N. O. Slowey, E. Bass, J. L. Chau, S. Close",
+   "year": "2009",
+   "title": "Remote sensing lower thermosphere wind profiles using non-specular meteor echoes",
+   "venue": "Geophysical Research Letters 36, L09817, doi 10.1029/2009GL037353",
+   "url": "https://repositorio.igp.gob.pe/items/6dd64551-6e83-42c1-86e3-975f0b6ec799",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "Radar tracking of plasma trails at 93-110 km over Jicamarca: up to 150 m/s, sometimes changing by 100 m/s over 6 km (17 m/s per km on average)."
+   ],
+   "quote": "These observations show speeds reaching 150 m/s and sometimes changing by as much as 100 m/s over a 6 km altitude range.",
+   "bears_on": [
+    "H4"
+   ],
+   "direction": "supports"
+  },
+  {
+   "id": "Henych2026",
+   "authors": "T. Henych, J. Borovicka, D. Capek, V. Vojacek, P. Spurny, P. Koten, L. Shrbeny",
+   "year": "2026",
+   "title": "Geminids are initially cracked by atmospheric thermal stress",
+   "venue": "Astronomy & Astrophysics 706, A26; arXiv:2512.14516",
+   "url": "https://arxiv.org/abs/2512.14516",
+   "kind": "paper",
+   "opened": "full_text",
+   "key_facts": [
+    "39 modelled Geminids: mean entry speed 36.0 km/s; mean beginning height 101 +- 2 km below 0.1 g and 99 +- 4 km above; bulk density 1400-2800 kg/m3 (small) to about 3000 (large)."
+   ],
+   "quote": "For Geminids with an initial mass smaller than 0.1 g it is 101 ± 2 km; for more massive Geminids, it is 99 ± 4 km.",
+   "bears_on": [
+    "background"
+   ],
+   "direction": "neutral"
+  },
+  {
+   "id": "Koten2004",
+   "authors": "P. Koten, J. Borovicka, P. Spurny, H. Betlem, S. Evans",
+   "year": "2004",
+   "title": "Atmospheric trajectories and light curves of shower meteors",
+   "venue": "Astronomy & Astrophysics 428, 683-690",
+   "url": "https://www.aanda.org/articles/aa/abs/2004/47/aa1485/aa1485.html",
+   "kind": "paper",
+   "opened": "abstract",
+   "key_facts": [
+    "Double-station video of 496 meteors, magnitude +4.7 to -2.1. Geminids start suddenly at a nearly constant height whatever their mass."
+   ],
+   "quote": "They start to ablate suddenly and their beginning height is almost constant in the whole range of studied meteoroid masses.",
+   "bears_on": [
+    "background"
+   ],
+   "direction": "neutral"
+  }
+ ],
+ "numbers": [
+  {
+   "quantity": "Fraction of visual meteors reported as non-linear",
+   "value": "0.54 % (38 of 7077; 95 % interval 0.38-0.74 %, own calculation)",
+   "conditions": "Naked-eye counts by Denning 1885-86 and Olivier 1900-09; yearly 0.13-1.05 %",
+   "source_id": "Beech1988"
+  },
+  {
+   "quantity": "Share of sinusoidal among non-linear visual meteors",
+   "value": "41 % (55 of 133)",
+   "conditions": "British Association reports 1841-1879",
+   "source_id": "Beech1988"
+  },
+  {
+   "quantity": "Fraction of photographic trails that are sinusoidal",
+   "value": "0.5 % (3 of 603; 95 % interval 0.1-1.5 %, own calculation)",
+   "conditions": "Harvard plates, two studies published 1931 and 1937",
+   "source_id": "Beech1988"
+  },
+  {
+   "quantity": "Non-linear meteors in expert modern samples",
+   "value": "0 of more than 1000; 0 of nearly 2000 and 0 of more than 3000",
+   "conditions": "First: double-station photo/TV (Shigeno1998). Last two: digital stills and photo/TV (Toda2013); samples may overlap. 0 of 1000 means < 0.3 % at 95 %",
+   "source_id": "Toda2013"
+  },
+  {
+   "quantity": "Corkscrew meteors recorded in one trip",
+   "value": "at least 10",
+   "conditions": "December 2017, Tenerife, Canon 1000D with 30 mm lens, 27 and 43 s; total number of meteors not given",
+   "source_id": "BAAforum2017"
+  },
+  {
+   "quantity": "Wavelength and crest-to-trough amplitude of a photographed wavy meteor",
+   "value": "12.72 arcmin with 7.2 arcsec; 17.10 arcmin with 8.4 arcsec",
+   "conditions": "Harvard plate RH 2075, 1930; two parts of one 8 deg trail",
+   "source_id": "Olmsted1932"
+  },
+  {
+   "quantity": "Oscillation frequency inferred for modern wavy images",
+   "value": "about 8 Hz (2010) and 10-12 Hz (2017)",
+   "conditions": "Assumes meteor durations of 1 s and 0.5 s",
+   "source_id": "IMOHandbook2022"
+  },
+  {
+   "quantity": "Deviation of a 52.6 deg photographic trail from a great circle",
+   "value": "within about 3-4 arcmin",
+   "conditions": "Harvard plate, 1921; slow undulation",
+   "source_id": "FisherDimitroff1930"
+  },
+  {
+   "quantity": "Image dancing by seeing applied to meteor trails",
+   "value": "about 1 arcsec mean excursion, a few cycles per second",
+   "conditions": "Apertures of about 3 inches, average sky; authors estimate, 1958",
+   "source_id": "HawkinsWhipple1958"
+  },
+  {
+   "quantity": "Straight-trajectory fit precision, tracking telescope",
+   "value": "< 1 m; 1 arcsec",
+   "conditions": "CAMO 80 mm, 100 frames/s, compact meteors",
+   "source_id": "Vida2020CAMO"
+  },
+  {
+   "quantity": "Straight-trajectory residual, video network",
+   "value": "about 10 arcsec (16 mm lens); about 1 arcmin (3.6 mm lens)",
+   "conditions": "GMN medians to 2021",
+   "source_id": "Vida2021GMN"
+  },
+  {
+   "quantity": "Straight-line fit error of Geminids",
+   "value": "median 56 arcsec; 95th percentile 98; 99th 120; 7 of 55,837 above 180",
+   "conditions": "GMN, 7 Geminid nights 2022-2025, mostly 4 arcmin pixels; own statistics",
+   "source_id": "GMNdata"
+  },
+  {
+   "quantity": "Lateral velocity of fragments, faint meteors",
+   "value": "about 100 m/s, no transverse acceleration",
+   "conditions": "8 of 9 fragmenting meteors, magnitude about +1",
+   "source_id": "StokanCampbellBrown2014"
+  },
+  {
+   "quantity": "Lateral velocity of fragments, fireballs",
+   "value": "up to 300 m/s (Moravka); 200 m/s (Zdar)",
+   "conditions": "Break-ups at 45-29 km and near 37 km",
+   "source_id": "BorovickaKalenda2003"
+  },
+  {
+   "quantity": "Lateral velocity from aerodynamic separation of a Geminid",
+   "value": "about 1.3 m/s at 90 km, 3 m/s at 80 km",
+   "conditions": "Own evaluation of the Passey-Melosh formula, C = 1, 35 km/s, 2600 kg/m3",
+   "source_id": "Whalen2026"
+  },
+  {
+   "quantity": "Slow lateral departure of deep fireballs",
+   "value": "0.36 km (under 5 s) and up to 3.09 km (21 s)",
+   "conditions": "Meteorite droppers, mostly below 50 km",
+   "source_id": "Sansom2019"
+  },
+  {
+   "quantity": "Spin frequency by size (theory)",
+   "value": "71 Hz at 1 mm (7-963); 2.9 Hz at 1 cm (0.3-32); 0.16 Hz at 10 cm",
+   "conditions": "Ejection from 2P/Encke, medians with 2-sigma range",
+   "source_id": "Capek2014"
+  },
+  {
+   "quantity": "Geminid flicker frequency",
+   "value": "6-7 Hz (2002); about 12 Hz (2009); 20 to 70 Hz (2012); 50 to 320 Hz (1960); above 100 Hz (3 of 11)",
+   "conditions": "Single bright fireballs; sources Beech2003, Madiedo2013, SpurnyBorovicka2026, Beech2002, BabadzhanovKonovalova2004",
+   "source_id": "SpurnyBorovicka2026"
+  },
+  {
+   "quantity": "Fraction of Geminid fireballs that flicker",
+   "value": "70 % (brighter than -3); 18 % for sporadic fireballs",
+   "conditions": "Small sample, Saskatchewan",
+   "source_id": "Beech2003"
+  },
+  {
+   "quantity": "Peak lift coefficient of rotating cube or cylinder",
+   "value": "about 0.2-0.3 (drag coefficient 0.85-1.75)",
+   "conditions": "Hypersonic data, read by eye from Fig. 1",
+   "source_id": "Mancuso2024"
+  },
+  {
+   "quantity": "Path amplitude that a periodic side force can give",
+   "value": "0.25-1.3 m at 10 Hz, 1-5 m at 5 Hz (0.4-2 and 2-9 arcsec at 120 km)",
+   "conditions": "Own upper estimate: side acceleration equal to a full deceleration of 1-5 km/s2, about 3-5 times the measured lift-to-drag ratio",
+   "source_id": "Mancuso2024"
+  },
+  {
+   "quantity": "Side acceleration needed for a 1 arcmin (35 m) wave at 120 km",
+   "value": "34 km/s2 at 5 Hz; 138 km/s2 at 10 Hz",
+   "conditions": "Own calculation, A (2 pi f)^2; typical Geminid deceleration is 0.7-4 km/s2 (GMNdata)",
+   "source_id": "GMNdata"
+  },
+  {
+   "quantity": "Magnus force / drag",
+   "value": "4e-5 to 9e-5",
+   "conditions": "Own scaling, 5-20 mm bodies at 10-100 Hz, 35 km/s; low-speed formula extrapolated",
+   "source_id": "TaguchiTsuji2022"
+  },
+  {
+   "quantity": "Side acceleration if the body followed the observed spiral train",
+   "value": "3.1e8 m/s2 against 380 m/s2 of drag",
+   "conditions": "Leonid, 72 km/s, 94 km",
+   "source_id": "Shigeno1998"
+  },
+  {
+   "quantity": "Spiral train pitch and diameter",
+   "value": "300 +- 39 m and 461 +- 64 m",
+   "conditions": "Leonid train, 9-13 s after the meteor, 97.7-92.8 km",
+   "source_id": "Shigeno1998"
+  },
+  {
+   "quantity": "Wake duration at a point",
+   "value": "usually < 0.1 s",
+   "conditions": "Bright fireballs",
+   "source_id": "Borovicka2006trains"
+  },
+  {
+   "quantity": "Green line (557.7 nm) lifetime and duration",
+   "value": "radiative 0.74 s; visible up to about 3 s; peak near 105-106 km, little below 95 km",
+   "conditions": "Fast showers",
+   "source_id": "Baggaley1976"
+  },
+  {
+   "quantity": "Green line in Geminids",
+   "value": "1 of 19 (1969); frequent with a better detector, 0.73 s at 95 km (1972)",
+   "conditions": "Magnitudes 0 to +2 (1969; Millman1973) and about 0 (1972)",
+   "source_id": "MillmanClifton1975"
+  },
+  {
+   "quantity": "Duration and height of short trains",
+   "value": "0.1-5 s; 120-96 km",
+   "conditions": "26 trains, 18 of them Leonids",
+   "source_id": "Toda2010"
+  },
+  {
+   "quantity": "Decay rate of train light",
+   "value": "0.2 mag/s at 93 km; 1.2 mag/s at 84 km",
+   "conditions": "e-fold 5.4 s and 0.9 s; train of a 26 km/s, magnitude -1.4 meteor",
+   "source_id": "HawkinsHoward1959"
+  },
+  {
+   "quantity": "Geminids leaving a train over 1 min",
+   "value": "17.2 % (41 of 238)",
+   "conditions": "New Mexico, 2021-2023, sensitive near-infrared camera, 5 s exposures",
+   "source_id": "Cordonnier2024"
+  },
+  {
+   "quantity": "Persistent train heights",
+   "value": "93.2 to 85.5 km (all showers); 99.8 km top, 93.0 km centre (Leonids)",
+   "conditions": "160 trains (Cordonnier2024); 18 Leonid trains (Yamamoto2004)",
+   "source_id": "Cordonnier2024"
+  },
+  {
+   "quantity": "Train width",
+   "value": "100-200 m (Type II); about 1 km (Type I)",
+   "conditions": "Leonids, tens of seconds or more after the meteor",
+   "source_id": "DrummondTypes2001"
+  },
+  {
+   "quantity": "Horizontal drift measured on trains",
+   "value": "27-81 m/s (Perseid); up to 70 m/s (September epsilon Perseids)",
+   "conditions": "Near 90 km; second value from ShrbenySpurny2016",
+   "source_id": "Cordonnier2024"
+  },
+  {
+   "quantity": "Peak wind at 100-110 km",
+   "value": "above 100 m/s in more than 60 % of profiles",
+   "conditions": "Over 400 rocket profiles",
+   "source_id": "Larsen2002"
+  },
+  {
+   "quantity": "Largest wind and change with height",
+   "value": "150 m/s; 100 m/s over 6 km",
+   "conditions": "93-110 km, Jicamarca, small sample",
+   "source_id": "Oppenheim2009"
+  },
+  {
+   "quantity": "Mean wind shear 85-105 km",
+   "value": "25 +- 15 m/s per km",
+   "conditions": "25 nights, Andes, 500 m resolution",
+   "source_id": "Philbrick2021"
+  },
+  {
+   "quantity": "Strong shear layers",
+   "value": "above 40 m/s per km at 87-88, 92-94, 102-104 km; above 50 m/s per km also seen",
+   "conditions": "Alaska rockets; Colorado lidar (Yue2010)",
+   "source_id": "Lehmacher2011"
+  },
+  {
+   "quantity": "Vertical wavelength and amplitude of waves that bent trains",
+   "value": "2.36 km and 10.9 m/s; 5.5 km and 23.0 m/s; 8.3 km and 57 m/s",
+   "conditions": "Three Leonid trains, 79-98 km",
+   "source_id": "Drummond2002"
+  },
+  {
+   "quantity": "Train displacement after 1 s",
+   "value": "50 m (1.4 arcmin) for a 50 m/s wind; wave part 11-57 m (0.3-1.6 arcmin)",
+   "conditions": "Own calculation at 120 km range, motion across the line of sight; wave part uses the three measured amplitudes 10.9-57 m/s",
+   "source_id": "Drummond2002"
+  },
+  {
+   "quantity": "Train displacement after 6 s",
+   "value": "300 m (8.6 arcmin) for a 50 m/s wind; wave part 65-342 m (1.9-9.8 arcmin)",
+   "conditions": "Own calculation at 120 km range, motion across the line of sight; wave part uses the three measured amplitudes 10.9-57 m/s",
+   "source_id": "Drummond2002"
+  },
+  {
+   "quantity": "Train displacement after 10 s",
+   "value": "500 m (14 arcmin) for a 50 m/s wind; wave part 109-570 m (3.1-16 arcmin)",
+   "conditions": "Own calculation at 120 km range, motion across the line of sight; wave part uses the three measured amplitudes 10.9-57 m/s",
+   "source_id": "Drummond2002"
+  },
+  {
+   "quantity": "Geminid entry speed",
+   "value": "35.7 km/s (16-84 %: 35.1-36.4); 36.0 km/s mean",
+   "conditions": "GMN 55,864 meteors; 39 modelled meteors (Henych2026)",
+   "source_id": "GMNdata"
+  },
+  {
+   "quantity": "Geminid of magnitude 0 to +1: begin height, end height, duration, mean deceleration",
+   "value": "95.8 (93.7-98.1) km; 84.8 (83.1-86.5) km; 0.36 (0.28-0.46) s; 3.9 km/s2",
+   "conditions": "Medians (16-84 %), radiant 50-85 deg high; deceleration 2(V0-Vmean)/T from all radiant heights; magnitudes below about -1 saturated",
+   "source_id": "GMNdata"
+  },
+  {
+   "quantity": "Geminid of magnitude -1 to 0: begin height, end height, duration, mean deceleration",
+   "value": "96.0 (93.6-98.3) km; 82.2 (79.4-84.3) km; 0.45 (0.36-0.58) s; 2.7 km/s2",
+   "conditions": "Medians (16-84 %), radiant 50-85 deg high; deceleration 2(V0-Vmean)/T from all radiant heights; magnitudes below about -1 saturated",
+   "source_id": "GMNdata"
+  },
+  {
+   "quantity": "Geminid of magnitude -2 to -1: begin height, end height, duration, mean deceleration",
+   "value": "96.6 (93.9-98.9) km; 78.5 (73.4-81.8) km; 0.60 (0.45-0.79) s; 1.5 km/s2",
+   "conditions": "Medians (16-84 %), radiant 50-85 deg high; deceleration 2(V0-Vmean)/T from all radiant heights; magnitudes below about -1 saturated",
+   "source_id": "GMNdata"
+  },
+  {
+   "quantity": "Geminid of magnitude -3 to -2: begin height, end height, duration, mean deceleration",
+   "value": "97.2 (94.4-99.5) km; 72.9 (64.2-78.2) km; 0.79 (0.58-1.09) s; 0.9 km/s2",
+   "conditions": "Medians (16-84 %), radiant 50-85 deg high; deceleration 2(V0-Vmean)/T from all radiant heights; magnitudes below about -1 saturated",
+   "source_id": "GMNdata"
+  },
+  {
+   "quantity": "Geminid of magnitude -4 to -3: begin height, end height, duration, mean deceleration",
+   "value": "97.5 (94.6-100.0) km; 65.2 (55.7-72.9) km; 1.05 (0.75-1.39) s; 0.7 km/s2",
+   "conditions": "Medians (16-84 %), radiant 50-85 deg high; deceleration 2(V0-Vmean)/T from all radiant heights; magnitudes below about -1 saturated",
+   "source_id": "GMNdata"
+  },
+  {
+   "quantity": "Geminid of magnitude -5 to -4: begin height, end height, duration, mean deceleration",
+   "value": "97.6 (94.3-100.8) km; 59.8 (48.9-71.8) km; 1.25 (0.81-1.60) s; 1.0 km/s2",
+   "conditions": "Medians (16-84 %), radiant 50-85 deg high; deceleration 2(V0-Vmean)/T from all radiant heights; magnitudes below about -1 saturated",
+   "source_id": "GMNdata"
+  },
+  {
+   "quantity": "Deepest reliable Geminid",
+   "value": "99.3 to 32.5 km in 2.79 s, slowing from 35.75 to 6.8 km/s",
+   "conditions": "0.25 kg, 2012 Dec 13, slope 55 deg",
+   "source_id": "SpurnyBorovicka2026"
+  },
+  {
+   "quantity": "Geminid beginning height by mass",
+   "value": "101 +- 2 km (below 0.1 g); 99 +- 4 km (above)",
+   "conditions": "More sensitive or more carefully modelled cameras than GMN",
+   "source_id": "Henych2026"
+  }
+ ],
+ "not_found": [
+  "Final outcome of the second 2012-13 wavy meteor in Toda2013, and which artefact explained the first: no follow-up paper found in Japanese or English.",
+  "Any published wavy meteor that was confirmed as wavy, or shown to be straight, by two cameras or stations, apart from the brief statement in Toda2013.",
+  "Any measured amplitude and wavelength of a modern digital wavy meteor in the refereed literature.",
+  "Any explicit statement, for or against helical motion, in the CAMO, Palomar, Subaru, SDSS and Tomo-e papers opened; they are silent, which is weak evidence only.",
+  "ZTF, DECam, Pan-STARRS, Hyper Suprime-Cam or Keck papers on the resolved path shape of meteors.",
+  "A Beech paper with \"meandering\" in its title. Beech 1989 (Astronomy Now, August, 18-20), Beech 1992 (WGN 20:1, 2-3) and \"Spinning Meteors\" (Sky & Telescope, January 1989, 11-12) are cited by Shigeno1998 but could not be opened.",
+  "A report on wavy meteors by Kingsley: two searches, nothing found.",
+  "Not opened, known only through Beech1988 or Olmsted1932: Fisher & Olmsted 1931, Hoffleit 1937, Fisher, Wurl & Desmond 1927, Olivier 1925, Millman 1935, and visual reports by Rambaud 1883, Libert 1898, Steavenson 1916, Vilain 1926.",
+  "Not opened, known only through later papers: Passey & Melosh 1980, Beech & Brown 2000 (Planet. Space Sci. 48, 925), Adolfsson & Gustafson 1994 (rotation and beginning height), Adolfsson 1996 (Lost City), Stokan et al. 2013 (trail widths).",
+  "Maximum shear values: the full text of Larsen 2002 and Yue 2010 was not opened, and their abstracts give no maximum.",
+  "A light curve of a Geminid train during its first 10 s. The decay rates used here come from one 26 km/s meteor, so scaling to Geminids is an assumption.",
+  "Rejection rules applied before GMN trajectories reach the public tables; a strongly wavy meteor might be dropped, so the GMN tail is not a strict limit.",
+  "Long full texts were searched by keyword and read in the relevant sections, not end to end."
+ ]
+}

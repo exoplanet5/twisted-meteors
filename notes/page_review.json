@@ -1,0 +1,644 @@
+{
+ "numbers": {
+  "issues": [
+   {
+    "severity": "wrong",
+    "where": "Test 4 table, row \"Simulated: normal air, still camera\", cell \"0 (noise 3)\"",
+    "problem": "The value is not 0. This simulated frame contains the air of a normal 2\u2033 night, which moves the streak by about 1.5\u2033 rms. The cell is typed by hand and contradicts the page's own value for normal air on meteor A (1.4\u2033).",
+    "evidence": "report/page.js has the literal '0 (noise 3)'. sims/sim_E.json calm.wiggle_rms_as = 3.10. data.json air.1dx.typ = 1.36. I ran a copy of sim_E in scratch with 4 seeds: without air the code measures 2.6 to 2.8\u2033, with 2\u2033 air 2.9 to 3.3\u2033, and the air wiggle that went in was 1.5 to 1.65\u2033.",
+    "fix": "In page.js show the file value: f1(e.wiggle_rms_as) + ' (mostly noise)', which gives \"3.1 (mostly noise)\". Add to the caption: \"In still air the 3.1\u2033 is about 1.5\u2033 of real air wiggle hidden under 2.7\u2033 of measuring noise.\""
+   },
+   {
+    "severity": "wrong",
+    "where": "Test 3: \"Along C and D the beat seems to speed up, by 20 to 30 %\"",
+    "problem": "20 and 30 % is how much shorter each swing gets, not how much faster the beat gets. The beat is the inverse, so it speeds up by about 20 and 40 %.",
+    "evidence": "analysis/attack_atmosphere.json, 3_which_coordinate, change_of_half_cycle_length_start_to_end_percent in time: -19 \u00b1 10 (C) and -29 \u00b1 13 (D), defined as end/start - 1 (attack_atmosphere.py line 305). 1/0.81 = +23 %, 1/0.71 = +41 %.",
+    "fix": "\"Along C and D each swing gets shorter in time, by about 20 and 30 % from start to end. The beat therefore seems to speed up by about 20 and 40 %, which a perfectly steady vibration would not do.\""
+   },
+   {
+    "severity": "wrong",
+    "where": "Test 3: \"Measurements of SLR cameras on tripods found 18 to 26 Hz [2]\"",
+    "problem": "The 26 Hz was measured on a mirrorless camera. The SLR in that paper gave 18 to 25 Hz.",
+    "evidence": "Nishi & Matsuda 2017, opened at opg.optica.org. SLR with 200 mm lens: \"about 20 Hz\" vertical, \"approximately 18 Hz and 25 Hz\" horizontal. Shutter shock \"with a commercial mirrorless camera\", 210 mm: \"about 26 Hz\". Same in literature/F4_streaks_vibration.json, numbers.",
+    "fix": "\"An SLR on a tripod rang at 18 to 25 Hz after its mirror flipped, and a mirrorless camera at 26 Hz [2]. Another SLR test found swings of 37 to 60\u2033 from peak to peak at 25 Hz with a 135 mm lens [3].\""
+   },
+   {
+    "severity": "wrong",
+    "where": "Shadow bands: \"Observers report 5 to 30 cm and 2 to 3 % close to totality [4] [5]\"",
+    "problem": "The cited sources do not contain 5 cm. Their smallest observed spacing is 10 cm, so the simulated 6 cm lies below the cited range, and the sentence hides that. Source [5] measured 2 to 4 % contrast. The simulated 0.8 to 2.5 % is an rms value, while the observers' figure is the difference between light and dark bands.",
+    "evidence": "strickling.net (opened): \"at the beginning of visibility appr. 30 cm and before the totality approx. 10 cm\" and \"measured 2 .. 4 %\". Madhani 2020: 13 cm (10 to 15 cm), and it quotes 2-3 % as the \"intensity difference between the light and dark portion\". In literature/F5_shadowbands.json the 5 cm comes from Firneis 2006, which is not cited. The sims/sim_G.json field is contrast_rms.",
+    "fix": "\"The simulated bands are 6 cm apart with 0.8 to 2.5 % contrast (rms) in the last minute. Observers saw the spacing shrink from about 30 to 10 cm, with 2 to 4 % between light and dark bands [4] [5]. The simulated bands are a little finer.\""
+   },
+   {
+    "severity": "wrong",
+    "where": "Try it, preset \"Meteor A as photographed\": Camera swing 21.4\u2033, Swing frequency 20.1 Hz",
+    "problem": "These are old values. The page's own table for meteor A gives 20.1 \u00b1 1.3\u2033 and 19.9 \u00b1 0.7 Hz.",
+    "evidence": "report/simui.js: A: 21.4, F: 20.1. data.json rec_table.1dx: amp_arcsec 20.11, freq_hz 19.91, the same as the reconciled results in crosscheck_reports.json. 21.4\u2033 is the first-round value in measurement_reports.json.",
+    "fix": "In simui.js set A: 20.1 in the first preset and F: 19.9 in the first three presets."
+   },
+   {
+    "severity": "wrong",
+    "where": "Earlier reports: \"NASA's Astronomy Picture of the Day showed twisted meteors in 2005 and 2010 without a settled explanation\"",
+    "problem": "True for 2010 only. The 2005 text states a cause with confidence.",
+    "evidence": "APOD 2 Feb 2005 (opened): \"Did this meteor leave a twisting path? Evidently. ... The underlying reason for unusual meteor trains is that many meteors are markedly non-spherical in shape and non-uniform in composition.\" APOD 2 June 2010 (opened): \"No one is sure.\" The synthesis in literature/F1_photos.json notes the same change.",
+    "fix": "\"NASA's Astronomy Picture of the Day showed a twisted meteor in 2005, which it put down to an irregular, rotating body, and another in 2010 with the comment 'No one is sure' [9].\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Earlier reports: \"and no expert source that blames seeing\"",
+    "problem": "This holds for meteors only. Several papers blame seeing for wavy satellite streaks, and this section discusses a satellite trail too.",
+    "evidence": "Nir et al. 2018 (opened): \"The wobbles in the streak are likely caused by tracking errors and more importantly by the turbulent atmosphere\". The overall note in V_F3_seeing_F4_streaks_vibration.json names Nir 2018, Rachith 2026 and Hellmich 2025 as papers that blame seeing without testing it. The not_found list in F1_photos.json limits the statement to meteor streaks.",
+    "fix": "\"... and no expert source that blames seeing for a wavy meteor. Some papers on satellite streaks do blame it, but none tests it.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Intro and cause table: \"0.2 to 4.9\"; Test 1: \"Even the worst case falls short by a factor of 4 to 6 ... 35 to 80 arcseconds\"; star charts: \"most that turbulence can do\"",
+    "problem": "The lower end is a 5th percentile, but the upper end is only the median of the worst case, so single streaks can exceed it. The exact ratios are 3.6 to 5.6. The caption just below then gives a still worse case that falls short by only 2.5 to 3 times, which contradicts \"even the worst case\".",
+    "evidence": "report/make_data.py takes lo = rms[0] (5 %) and hi from the sim_I predictions, which sim_I_soundings.py stores as np.median. Ratios: 15.5/4.34 = 3.6, 21.5/4.94 = 4.3, 16.2/2.87 = 5.6, 9.87/2.22 = 4.4. I reran the worst profiles with 3,000 trails each: the 95th percentiles are 5.1, 5.8, 3.3 and 2.7\u2033 (A to D), short by 3.1 to 4.9 times. seeing_needed in sim_A.json runs from 35.4 to 77.3.",
+    "fix": "Store the 95th percentile in sim_I and use it for hi. Intro: \"by 0.2 to about 6 arcseconds rms\". Test 1: \"Even an unusually large air wiggle on the worst of these nights falls short by a factor of 3 to 5. To match, the seeing overhead would have to be 35 to 77 arcseconds.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "How it was done: \"a first visible point at 97 \u00b1 3 km, which makes the beats uncertain by 0.6 to 1.2 Hz\"",
+    "problem": "0.6 to 1.2 Hz is the total error. The time axis alone gives 0.6 to 0.8 Hz. In meteor D the larger part comes from measuring the wave length.",
+    "evidence": "analysis/meteor/reconciled_summary.json, order A, B, C, D: freq_err_from_omega_hz 0.63, 0.57, 0.66, 0.85; freq_err_hz (total) 0.66, 0.58, 0.84, 1.25; freq_err_from_period_hz for D 0.92.",
+    "fix": "\"... which makes the beats uncertain by 0.6 to 0.8 Hz. With the error of the measured wave length the total is 0.6 to 1.2 Hz.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "MEO and GEO trails: \"They move so slowly that the 9 Hz ringing shrinks to about 0.1\u2033\"",
+    "problem": "0.1\u2033 holds for MEO trails only. In a GEO trail the ringing disappears.",
+    "evidence": "analysis/attack_satellite.json item h1: MEO 0.11 to 0.13\u2033, GEO up to 0.006\u2033. sims/sim_F.json ring_left: 7.6 % for MEO, 0.0008 % for GEO.",
+    "fix": "\"They move so slowly that the 9 Hz ringing shrinks to about 0.1\u2033 in a MEO trail and vanishes in a GEO trail.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "What it takes: \"The wander on the sky is nearly the same for every lens, about 1\u2033 in normal conditions\" and \"Aperture hardly matters. A small lens wanders slightly more\"",
+    "problem": "The model behind the map gives 0.3 to 1.8\u2033 at 2\u2033 seeing. At one height the lenses differ by 1.5 to 2.6 times. Near the horizon the two widest lenses record less wander than the 85 to 300 mm ones, not more.",
+    "evidence": "sims/sim_B.json rms_as: 0.28\u2033 (2000 mm, 70\u00b0) to 1.81\u2033 (300 mm, 7\u00b0). Largest over smallest lens: 1.5 at 7\u00b0, 2.2 at 30\u00b0, 2.6 at 70\u00b0. At 10\u00b0: 14 mm 1.17\u2033, 24 mm 1.30\u2033, 300 mm 1.52\u2033. I ran the project engine with equal streak and blur: from a 5 mm to a 280 mm opening the wander falls by 1.9 to 2.7 times.",
+    "fix": "\"In normal 2\u2033 seeing the wander is 0.3 to 1.8\u2033. At a given height it differs by only 1.5 to 2.6 times from lens to lens.\" Bullet: \"Aperture matters little. From a 5 mm to a 280 mm opening the wander falls by a factor of 2 to 3, while the pixel scale changes more than 200 times.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "What it takes: \"The wander at 10\u00b0 is about twice that overhead\"",
+    "problem": "This fits only the wide lenses, which cannot record air. For lenses of 200 mm and longer the ratio is 2.4 to 3.4.",
+    "evidence": "sims/sim_B.json rms_as at 10\u00b0 divided by 70\u00b0: 1.8 to 2.0 for 14 to 50 mm, 2.4 for 85 to 200 mm, 2.6 to 3.4 for 300 to 2000 mm.",
+    "fix": "\"The wander at 10\u00b0 is two to three times that overhead.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Cause table, warm air at the lens: \"about 1 kW for the 85 mm lens\"",
+    "problem": "Rounded up too far. The calculation gives 0.6 kW for A and 0.8 kW for B.",
+    "evidence": "analysis/attack_atmosphere.json, 5_coherent_waves, regular_warm_eddies_close_to_the_lens, heat_W: 604 (A), 814 (B), 3 (C), 2 (D).",
+    "fix": "\"with 0.6 to 0.8 kW for the 85 mm lens and 2 to 3 W for the 24 mm lens\""
+   },
+   {
+    "severity": "misleading",
+    "where": "The air on the night: \"The evening one found strong shear ... below an ordinary winter jet of 39 to 45 m/s\"",
+    "problem": "The evening balloon measured 39 m/s. The 45 m/s belongs to the next morning's balloon.",
+    "evidence": "analysis/weather/sounding_54511_2013121312.csv: at most 39.0 m/s at 9.2 km. sounding_54511_2013121400.csv: 45.0 m/s at 12.5 km.",
+    "fix": "\"... below an ordinary winter jet of 39 m/s (45 m/s on the morning balloon).\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 5: \"The measured waves keep their length. A steady wave explains 93 % and 85 % of the motion in A and B\"",
+    "problem": "The two numbers come from different models: 93 % is a constant beat in time, 85 % a constant length on the sky. The wave is also not steady, because its strength may change in the fit.",
+    "evidence": "sims/sim_K.json: constant length 92.3 % (A) and 85.3 % (B), constant beat 93.3 % and 84.1 %. report/make_values.py takes the larger one for each meteor. sim_K_flat_layer.py lets the strength change linearly. With constant strength and length I get 85 % for A.",
+    "fix": "\"A wave of constant length that may grow or fade explains 92 % and 85 % of the motion in A and B. A flat-layer wave with the same freedom explains only 62 % and 32 %.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "The air on the night, third chart \"Where the wiggle would come from\" and \"the lowest 63 m\"",
+    "problem": "The curve and the 63 m come from a standard 2\u2033 winter profile, not from the balloons. The legend says a solid blue line is \"turbulence model 1 (HMNSP99)\", so readers take it for the balloon result.",
+    "evidence": "report/page.js line 35 draws D.C['1dx']. sims/sim_C_layers.py uses standard_cases()[\"Beijing winter 2.0in\"]. With the balloon profiles of sim_I I get 54 to 66 m.",
+    "fix": "Caption: \"The right chart uses a standard winter profile with 2\u2033 seeing. Half of the wiggle that an 85 mm lens could record would come from the lowest 60 m or so; the balloon profiles give 54 to 66 m.\" Give that line its own legend entry, \"standard winter profile\"."
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 2: \"In both 85 mm frames ... It is equally strong in every part of the field\"",
+    "problem": "This was shown for frame A only.",
+    "evidence": "analysis/attack_stars.json and crosscheck_reports.json: 0.93 to 1.21 px\u00b2 in six parts of frame A. Stated caveat: frame B has 77 to 101 usable stars and covers 6 degrees, \"so 'whole field' rests on 1dx\" (frame A).",
+    "fix": "\"In frame A, where it can be tested, it is equally strong in every part of the field. It has its own history: it grows through frame A and lasts for most of frame B.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 2, chart for meteor A against the text \"14\u2033 against 15\u2033 rms in A\"",
+    "problem": "The chart still shows the first analysis, which gives 12.7\u2033 rms over the exposure. The 14\u2033 in the text comes from the newer check.",
+    "evidence": "Chart: stars_control.json 0.37, 1.06, 1.41 px = 6.4, 18.2, 24.3\u2033. Newer check: attack_stars.json, pair, \"G srgb\", A_1dx_px 0.47, 1.10, 1.62 px = 8.0, 18.8, 27.8\u2033, 14.1\u2033 rms.",
+    "fix": "In make_data.py take the plotted swings from analysis/attack_stars.json (pair, \"G srgb\", A_1dx_px and A_spiral_px)."
+   },
+   {
+    "severity": "unclear",
+    "where": "Size chart caption: \"the bar covers 2 to 4\u2033 seeing\"; spectrum caption and legend: \"anything from 1.5 to 4\u2033\", \"turbulence for 2 to 4\u2033 seeing\"",
+    "problem": "For the satellites, seeing is meant along the line of sight. Elsewhere on the page it means overhead, even in the same caption (\"8\u2033 seeing\").",
+    "evidence": "sims/sim_F_satellites.py: \"seeing 3 arcsec along the line of sight\". make_data.py scales by sin(44.4\u00b0)^0.6. attack_satellite.py line 281: \"along the sight line\". So 2 to 4\u2033 at 44\u00b0 equals 1.6 to 3.2\u2033 overhead.",
+    "fix": "\"For the satellite trails the bar covers 2 to 4\u2033 seeing along the line of sight, which is 1.6 to 3.2\u2033 overhead.\" Add \"along the line of sight\" in the spectrum caption too."
+   },
+   {
+    "severity": "unclear",
+    "where": "Spectrum caption: \"T2 follows the turbulence band\"",
+    "problem": "In the chart T2 leaves the band at high frequency and flattens. That is measuring noise, but the page does not say so.",
+    "evidence": "data.json sat.T2 against sat.pred: inside or below the band up to about 65 Hz, then 1.2 to 2.5 times above its upper edge from 120 to 190 Hz. The noise of 1.0 \u00d7 10\u207b\u2074 \u2033\u00b2 per Hz is in measurement_reports.json and in data.json (sat.noise), but it is not drawn.",
+    "fix": "\"T2 follows the turbulence band up to about 65 Hz. Above 100 Hz its line is mostly measuring noise.\""
+   },
+   {
+    "severity": "unclear",
+    "where": "Test 4 table, row Photograph: \"17.6\" and \"2.1 / 2.0\"",
+    "problem": "The same wave is 15\u2033 rms in the text above and 17.6\u2033 here, with no reason given. The star widths look round, right after the text says stars are widened \"only sideways\".",
+    "evidence": "sim_E_frames.py measures only rows 960 to 1440, where the ridge table gives 16.2\u2033 instead of 15.5\u2033, and its value includes about 2.7\u2033 of noise. The stars' own diagonal drift of 5.2 px is 3.2 px across and 4.1 px along, so a still camera gives 1.5 / 1.8 px (sim_E.json, calm).",
+    "fix": "Add to the caption: \"The table covers the part of the streak shown here, where the wave is stronger than average, and includes about 3\u2033 of noise. Star widths include the star's own diagonal drift, which alone gives 1.5 / 1.8 px.\""
+   },
+   {
+    "severity": "unclear",
+    "where": "Cause table, camera or mount: \"1\u2033 (telescope mount) to 100\u2033 (light tripod)\"",
+    "problem": "The 100\u2033 is neither measured nor cited. It can only be traced to rough estimates, whose peak values are higher.",
+    "evidence": "literature/F4_streaks_vibration.json, entries marked ENGINEERING ESTIMATE: light travel tripod in wind 0.4 to 1.6 arcmin on average and 2.6 to 4.6 arcmin at peak; mirror slap \u00b120 to 90\u2033.",
+    "fix": "\"1\u2033 (telescope mount, measured) to about 100\u2033 (light tripod in wind, estimated)\""
+   },
+   {
+    "severity": "cosmetic",
+    "where": "The waves, legend \"best single wave with changing strength\", clearest in meteor D",
+    "problem": "The drawn wave is not the best one of that kind. Its beat was chosen for constant strength, and the strength was freed only afterwards.",
+    "evidence": "report/make_data.py takes f0 from wg.analyse, then fits five terms at that f0. Meteor D: the drawn 17.15 Hz explains 33 % of the motion, while the best such wave is at 18.2 Hz and explains 44 %. A, B and C change by at most 2 points.",
+    "fix": "In make_data.py scan f0 with the same five terms, or change the legend to \"single wave at the best steady beat\"."
+   },
+   {
+    "severity": "cosmetic",
+    "where": "Cause table, meteoroid flying a spiral: \"8 \u00d7 10\u2074 to 1 \u00d7 10\u2076 m/s\u00b2\"",
+    "problem": "The rounding moves both ends away from the results.",
+    "evidence": "reconciled_summary.json: 74,800 to 1,099,000. attack_atmosphere.json: 72,000 to 1,100,000; the factor 270 belongs to the 72,000.",
+    "fix": "\"7.5 \u00d7 10\u2074 to 1.1 \u00d7 10\u2076 m/s\u00b2\""
+   },
+   {
+    "severity": "cosmetic",
+    "where": "How it was done: \"Two limits apply throughout. Only JPEGs were available\"",
+    "problem": "This is not true for the satellite frame, which is a linear FITS file with bias and flat.",
+    "evidence": "notes/BRIEF.md, satellite_trails_fits/ and attack_satellite.json (\"linear FITS frame, no tone curve involved\").",
+    "fix": "\"Two limits remain. For the meteors only JPEGs were available, so their brightness is approximate. And the wind at the cameras is not known.\""
+   },
+   {
+    "severity": "cosmetic",
+    "where": "Credits: \"Star positions: Gaia, Tycho-2\"",
+    "problem": "The catalogue and terrain model behind the time axis are missing. Every Hz value on the page depends on that time axis.",
+    "evidence": "analysis/meteor/timeaxis.py fits Hipparcos stars (hip_main.dat) and matches the skyline to the Copernicus GLO-30 terrain model. ridge_A.py, loose_ends.py and attack_atmosphere.py also use Hipparcos.",
+    "fix": "\"Star positions: Gaia, Tycho-2, Hipparcos. Terrain: Copernicus GLO-30.\""
+   }
+  ],
+  "checked_ok": [
+   "Build: index.html holds the current data.json; the embedded results equal the sim files, reconciled_summary.json and tilt_table.json; no unfilled placeholders; the supplied page text equals the live page",
+   "Chart series for the four streaks, T1, T2, MEO, GEO, wind and Cn\u00b2 match their source tables",
+   "Beats 20, 19, 17, 17 Hz; heights 9, 7, 36\u00b0; ranges 450 and 140 km; 33 s; almost 4 hours (3 h 47 min)",
+   "Waves 10 to 21\u2033 rms; 21 to 56\u2033 peak to peak is twice 10.55 and 27.9\u2033",
+   "Speed ratio 3.7, wave-length ratio 3.6, one case in fifty (0.2 to 2 %), 1 to 13 %",
+   "Strip magnification 8 (7.9); wave in D a quarter of a pixel (0.27 px); star drift five pixels (5.2)",
+   "14 against 15\u2033 and 19 against 21\u2033 (14.1/15.4 and 19.4/21.1)",
+   "Xinglong December median 2.05\u2033 (paper opened, Table 5)",
+   "Kasson: 5 and 7 to 8 pixels at 25 Hz are 37 to 60\u2033 (both pages opened)",
+   "Second model within 10 %; 2.5 to 3 times short at 8\u2033 seeing",
+   "Bad-air case 38\u2033; none of 7,200 trails (6 \u00d7 400 \u00d7 3)",
+   "Layer bending 6 to 8\u2033 and about 2\u2033, three to nine times short; 43 and 50 % shrinkage; 62 and 32 %",
+   "270 to 5,000 times; 50 m/s gives 23\u2033 per second; 2 to 3 W",
+   "Balloon shear between 1.5 and 3 km, 2.6 hours, about 120 km (117); gusts 6 to 7 m/s",
+   "Air visible from 200 mm near the horizon and 400 to 600 mm at 30 to 45\u00b0 (overhead the model needs about 700 mm)",
+   "Satellite names, about 750 km (766 and 752), under 1 ms per pixel, 198 s, 1.2 and 0.5\u2033 rms, 9.3 Hz, 0.35 s, 8.8\u2033, 72 Hz, 190 mm",
+   "8,160 trails is 4,800 plus 3,360",
+   "MEO 32\u2033/s and GEO 15\u2033/s, about 0.5 px and 1 px",
+   "Shadow bands: 5 \u00d7 5 m, 20 s, 6 cm, 0.8 to 2.5 %, tilt about 1\u2033 (0.85)",
+   "Browser simulator within 6 %: rerun gives +6, +1, +2 and 0 %",
+   "Quote \"a sinuous trajectory\" (1957), about one arcsecond (1958), Lodriguss text; years, volumes, pages and DOIs of the sources; watermark @Lysuna"
+  ],
+  "not_checked": [
+   "The pixel measurements themselves (streak tracing, star shapes, skyline blur, plate solutions): I compared the page with the result files, not with the photographs",
+   "The orbit identification of the two Starlinks and of the two satellites in frame A",
+   "The 1957, 1958 and Codona papers were read only in the project's saved scans; ADS refused the Codona download",
+   "Rachith 2026 was read only in extracts; Hellmich 2025 and Firneis 2006 only through the project's notes",
+   "Negative statements such as \"I found no published case\"",
+   "The physics of the turbulence engine: my reruns used the project's own code",
+   "Tooltips, dark mode and phone layout; the tooltips use the same data"
+  ]
+ },
+ "referee": {
+  "issues": [
+   {
+    "severity": "wrong",
+    "where": "Try it, simulator: preset \"GNSS satellite, your telescope\" with the \"Camera swing\" slider raised, and any slow \"Speed on the sky\" with a swing",
+    "problem": "The simulator shows a strongly twisted GNSS trail that cannot exist. The swing is sampled only 1,500 times over the whole 194 s crossing, too coarse for 9.3 Hz, and the blur is applied afterwards. The fast swing becomes a false slow wave. This contradicts the page's own text: \"the 9 Hz ringing shrinks to about 0.1\u2033\".",
+    "evidence": "Live page, GNSS preset, swing 10.2\u2033 at 9.3 Hz: \"6.94\u2033 = 5.51 px rms from the camera: obvious\". The same blur applied analytically leaves 0.13\u2033. Cause: draw() in ~/atmosphere/twisted-meteor-research/report/simui.js uses n = 1500 and S.smooth(S.shake(...), blur) with a blur of 0.37 samples, so the sampling limit is 3.9 Hz. With a 10\u2033 swing, about a third of the speed and frequency range of the three long-lens presets shows more than 1\u2033 of false wave. Screenshot: /private/tmp/claude-502/s/779143648897/scratchpad/refB/sim_gnss_swing.png",
+    "fix": "In draw(), delete `n = 1500` from the const list. After `sig` is known use: `const left = Math.exp(-2 * (Math.PI * q.F * sig * sc / om) ** 2), n = Math.max(1500, left > 0.01 ? Math.ceil(8 * q.F * T0) : 0), blur = sig * sc / L * (n - 1), air = S.smooth(S.atmosphere(p, n, T0, seed), blur), cam = S.shake({ shakeA: left > 0.01 ? q.A * left : 0, shakeF: q.F, decay: q.tau }, n, T0)`. Tested in a scratch copy: the readout becomes 0.13\u2033 = 0.1 px, and the other presets keep their values."
+   },
+   {
+    "severity": "wrong",
+    "where": "Try it, simulator: \"Focal length\" slider",
+    "problem": "The slider keeps f/1.2 and 6.95 \u00b5m pixels at every focal length. It then shows 2 to 3.6 times less wiggle from air than the page's own map. It also contradicts the sentence \"air becomes visible from about 200 mm near the horizon\", which is the page's main positive result for air.",
+    "evidence": "At 2\u2033 seeing and 10\u00b0 height, sim.js against the map (~/atmosphere/twisted-meteor-research/sims/log_B_requirements.txt): 200 mm 0.16 px (aperture 167 mm) against 0.34; 400 mm 0.26 against 0.57; 2000 mm 0.68 (aperture 1,667 mm) against 2.48. On the live page 2000 mm reads \"aperture 1667 mm\".",
+    "fix": "Let aperture and pixel size follow the map's lens list. In simui.js add: `const lens = f => { const c = D.B.cams, i = c.findIndex(x => x.f >= f - 0.01), j = i < 0 ? c.length - 1 : Math.max(1, i), a = c[j - 1], b = c[j], w = Math.log(f / a.f) / Math.log(b.f / a.f), mix = k => a[k] ** (1 - w) * b[k] ** w; return { N: f / mix('D_mm'), p: mix('scale') * f * 1000 / 206264.8 }; };` and in the slider's oninput: `if (k === 'f') Object.assign(q, lens(q.f));`. Tested: 0.32, 0.55, 1.63 and 2.87 px at 200, 400, 1000 and 2000 mm; the map has 0.33, 0.57, 1.56 and 2.48."
+   },
+   {
+    "severity": "wrong",
+    "where": "Test 5, last sentence: \"For C and D, higher in the sky, this test has no power.\"",
+    "problem": "The test does separate a steady beat from a flat-layer wave in C and D, and there it leans towards the layer. The page reports the two streaks where the test goes its way and dismisses the two where it does not.",
+    "evidence": "~/atmosphere/twisted-meteor-research/sims/sim_K.json, variance explained by steady beat / flat layer: C 84 / 86 %, D 47 / 63 % (I reproduce these). Change of wave length along the streak: measured -12 % in both; a steady beat predicts +15 % (C) and +29 % (D), a flat layer -18 % and -5 %. ~/atmosphere/twisted-meteor-research/analysis/attack_atmosphere.json, section 3: chance of the measured change is 0.06 (C) and 0.02 (D) for a steady beat, 0.99 and 0.47 for a flat layer.",
+    "fix": "\"For C and D the test leans the other way, weakly: a flat-layer wave explains 86 % and 63 % of their motion, a steady beat 84 % and 47 %. For those two, only the size speaks against a layer.\""
+   },
+   {
+    "severity": "wrong",
+    "where": "Table \"What each cause can do\", last column: Turbulence \"Excluded by size, shape and sharpness\"; Glowing train \"Excluded as the cause for A, B and C\"",
+    "problem": "The turbulence verdict is given for all four meteors, but the cross-check allows size only for C and D. Sharpness was simulated only for A and has no force for D. The train row leaves out that D was not tested and that drift may supply part of the offset.",
+    "evidence": "~/atmosphere/twisted-meteor-research/notes/crosscheck_reports.json, attack/atmosphere: \"For 6194 and 4861 free air is excluded by size only\". sims/sim_E_frames.py renders only 1dx. My check: air strong enough to bend D would blur it to 60-72\u2033, but the streak is already 90\u2033 wide; for C it is 84-107\u2033 against 75\u2033. loose_ends (c): drift can supply at most 53 % (A), 29 % (B) and 71 % (C) of the offsets; 4861 is not in that test.",
+    "fix": "Turbulence: \"A and B: excluded by size, shape and sharpness. C and D: excluded by size.\" Glowing train: \"Excluded as the cause for A, B and C: their width does not follow the offset. It could still supply part of it, at most 53, 29 and 71 %. D was not tested.\""
+   },
+   {
+    "severity": "wrong",
+    "where": "How to settle it, item 2: \"other meteors, aircraft and satellites from that night will show the same 20 Hz or 17 Hz beat\"",
+    "problem": "By the page's own rule (a wave must be longer than the blur) most satellites and aircraft are too slow to record these beats. The test would come back empty and could be misread as \"no vibration\". The stronger test, star widths in every 85 mm frame, is not mentioned.",
+    "evidence": "Rule in ~/atmosphere/twisted-meteor-research/sims/sim_H_window.py: f_max = speed / (4 x blur). It needs 0.41\u00b0/s for 20 Hz at 85 mm and 0.68\u00b0/s for 17 Hz at 24 mm. The two satellites in frame A moved at 0.19 and 0.13\u00b0/s (analysis/meteor/satellites_in_1dx.json, speed_deg_s): 20 Hz is then 1.4 to 2 px long and less than 1 % of it survives the blur. They also run nearly along the swing. With the 24 mm lens even a satellite overhead at 550 km would show only 0.16 px.",
+    "fix": "\"<b>Look at other frames from the same sequence.</b> In every 85 mm frame the stars alone show whether the camera swung. The beat needs a fast target that crosses the swing: another meteor with either lens or, at 85 mm, an aircraft or satellite faster than about 0.4\u00b0 per second. The two satellites in frame A were too slow, 0.13 and 0.19\u00b0 per second, and ran along the swing.\""
+   },
+   {
+    "severity": "wrong",
+    "where": "What shadow bands add: \"a filter turns formless turbulence into something that looks almost periodic. The simulated bands are 6 cm apart\" and \"its ripples only look regular\"",
+    "problem": "The simulation shows no preferred spacing. The 6 cm is set by the assumed 2 cm wide detector, not by the air, so the agreement with \"5 to 30 cm\" is no test. For streaks the sentence also contradicts test 4, where random air gives an irregular line.",
+    "evidence": "My own rerun of the model in ~/atmosphere/twisted-meteor-research/sims/sim_G_shadowbands.py: spacing 2.5-2.7 cm for a 0.5 cm detector, 3.4-4.0 for 1 cm, 6 for 2 cm, 14 for 5 cm, 25-27 for 10 cm. Accurate autocorrelation: +0.03 to +0.07 at one spacing, -0.03 to +0.04 at two, no real dip. The \"lowest autocorrelation -0.10 to -0.14\" in sims/log_G_shadowbands.txt sits at lags near 80 cm and is an integration error of the coarse logarithmic k grid. For streaks, sim_A gives a median regularity of only 0.16-0.19 for A to C.",
+    "fix": "Bullet 1: \"Both come mostly from low air, and in both a filter leaves ripples of a limited range of sizes, without a fixed spacing. Counted with a patch 2 cm wide, as in my simulation, the bands are 6 cm apart; with a patch 5 cm wide, 14 cm. Their contrast is 0.8 to 2.5 % in the last minute. Observers report 5 to 30 cm and 2 to 3 %.\" Bullet 3: \"And its ripples are not regular: one band says almost nothing about where the next one lies.\" In sim_G compute the autocorrelation on a dense linear k grid."
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 2 caption \"The stars give the size of the swing, not its beat\"; answer table, Meteor B: \"with the two-peaked shape a steady swing leaves\"",
+    "problem": "The cross-check found that a slow zigzag of the camera explains the smeared stars as well as a 20 Hz swing, also for the two-peaked profile in B. It lists this as an open alternative. The page never says so. If the smear came from a zigzag, it would not explain the meteor's wave. It also does not say here that warm air at the lens would pass the star test.",
+    "evidence": "~/atmosphere/twisted-meteor-research/notes/crosscheck_reports.json, attack/stars: \"a zigzag of 2-3 px within the exposure (about 0.4 Hz) fits as well as a fast shake (175 against 196)\"; caveat: \"The two-peaked star profile in spiral fits a steady sine, but a zigzag drift could also produce it\"; \"The slow zigzag remains open\"; warm plume \"NOT EXCLUDED by the star images alone\", 40 K or 13 K across the lens, reversing every 26 ms.",
+    "fix": "Caption: \"The stars give the size of the swing, not its beat: a slow zigzag of 2 to 3 pixels during the exposure would smear them just as well. The 20 Hz comes from the streak alone. Warm air right at the lens could also smear everything sideways, but it would need 13 to 40 K across the lens, reversing every 26 milliseconds.\" Table, B: \"High. Its stars show the same smear. It has two peaks, as a steady swing leaves, though a slow zigzag could leave them too.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 2: \"The widening matches the meteor's wave: 14\u2033 against 15\u2033 ... It is equally strong in every part of the field\"; test 4 caption: \"read from the star images alone, not from the streak. It still predicts most of the streak's wave\"",
+    "problem": "The match depends on when each meteor crossed during the exposure, and that is unknown. The simulated \"prediction\" uses a hand-chosen arrival time that is not disclosed. \"Every part of the field\" was shown only for A, and the skyline result is 3 to 4 sigma.",
+    "evidence": "crosscheck_reports.json, loose_ends (d): they agree if A came after about 2.4 s and B before about 4.9 s; \"this is a consistency check, not a proof\". ~/atmosphere/twisted-meteor-research/sims/sim_E_frames.py: `tm = 3.2 + ...  # the streak falls in the second half of the exposure`. With the same swing history I get 4.9\u2033 rms for a meteor in the first second, 14.3\u2033 at 3.2 s and 17\u2033 in the last second. attack/stars: \"'whole field' rests on 1dx\"; skyline 3.3-3.8 sigma, the distant mountains alone 0.41 \u00b1 0.46 px\u00b2.",
+    "fix": "Test 2: \"The widening is about as large as the meteor's wave: 14\u2033 against 15\u2033 rms in A, and 19\u2033 against 21\u2033 in B. It grows through frame A and lasts for most of frame B, so the match needs meteor A to have come after the first 2.4 s and meteor B before 4.9 s. Their true moments are not known: this is a consistency check, not a proof. In A it is equally strong in every part of the field; B shows too few stars to tell. The skyline in frame A is blurred the same way, at 3 to 4 sigma.\" Test 4 caption: \"The strength of the swing was read from the stars alone, and the meteor was placed 3.2 s into the exposure. With that choice it predicts most of the wave; in the first second it would give only 5\u2033 rms, in the last second 17\u2033.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 2 figure, blue band labelled \"most that turbulence can do\" (6\u2033 in A, 7\u2033 in B)",
+    "problem": "The band is the limit for the meteor's line, not for the stars plotted in this chart. The same air widens stars 2.3 to 2.4 times more than the band shows. The conclusion survives because such widening is equal in all directions, but the figure misstates the limit.",
+    "evidence": "~/atmosphere/twisted-meteor-research/report/page.js draws D.air[k].hi * 1.414 = 6.1\u2033 and 7.0\u2033, the recorded wander of the streak from sim_A and sim_I. For that worst case (zenith seeing 7.7\u2033) the line-of-sight disc is 24\u2033 (A) and 29\u2033 (B) FWHM, or 10\u2033 and 12\u2033 rms per axis, which is 14\u2033 and 17\u2033 on the chart's scale. Image motion alone is already 7.8\u2033 and 9.1\u2033.",
+    "fix": "In page.js change the label to 'most that turbulence can bend the meteor\u2019s line' and the legend to 'turbulence on the meteor\u2019s line, worst case tried'. Add to the caption: \"The same air would widen the stars by 10 to 12\u2033 rms (14 to 17\u2033 on this scale), but equally up and down. The stars widen only sideways.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 5: \"There is also a test that needs no strength at all.\"",
+    "problem": "The test holds only for a level layer. A sloping layer passes it and is then excluded by strength after all. The cross-check says so; the page does not. Slopes of 15 to 30\u00b0 are not absurd over a mountain ridge.",
+    "evidence": "crosscheck_reports.json, attack/atmosphere, caveat: \"The flat-layer test could be escaped by a layer leaning towards the camera by about 15 deg (1dx) or 30 deg (spiral) ... leaves a shortfall of about 8 and 17\". My own fit: with a 15\u00b0 slope a layer wave explains 92 % of A (steady beat 93 %); with 30 to 40\u00b0 it explains 79 to 81 % of B (steady beat 84 %). In this geometry the layer falls away from the camera.",
+    "fix": "\"There is also a test that does not depend on strength, as long as the layer is level.\" After the percentages for A and B add: \"A layer that slopes down away from the camera by about 15\u00b0 (A) or 30\u00b0 (B) would pass this test, but the bending it could then give is 8 and 17 times too small.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 3, last paragraph: \"Along C and D the beat seems to speed up, by 20 to 30 %\"",
+    "problem": "The cross-check result behind this is softened. Along the four streaks together the evidence favours a wave of fixed length on the sky over a fixed beat, about 70 to 1. This is the one rhythm result that leans towards something at rest in the air, and the reader is not told that.",
+    "evidence": "crosscheck_reports.json, reconciled: \"about 70 : 1 for a constant angular period\", from about 5:1 to 250:1 with the ridge and noise used, with spiral (B) contributing most. attack/atmosphere (b): \"R1's lean towards constant angular period CONFIRMED, but weak\".",
+    "fix": "\"One detail does not fit neatly. Along C and D the beat seems to speed up, by 20 to 30 %, which a perfectly steady vibration would not do. Taken alone, the rhythm inside the four streaks even favours a wave of fixed length on the sky over a fixed beat, by about 70 to 1 (5 to 250 to 1, depending on the method). A pattern at rest in the air would do that in C and D. The evidence is weak, because real waves wander, and the equal beats within each camera speak against it. It is one reason why those two verdicts stay cautious.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 3: \"17 Hz in both ... at most about one case in fifty\"; test 4 caption: \"none of 7,200 simulated trails for meteors A, B and C was as regular as the real ones\"",
+    "problem": "Two caveats are missing. Half of the equal-beat test rests on D, whose wave may be chance; the caption drops D without giving its number. And the pictures were chosen because they look wavy, so odds based on regularity count for less.",
+    "evidence": "~/atmosphere/twisted-meteor-research/sims/log_A_atmosphere_vs_meteors.txt: for 4861 0.5 to 2 % of simulated trails are as regular. crosscheck_reports.json: 5.8 % (reconciled); \"Half of the equal-frequency test rests on 4861, the weakest streak\"; \"The photographs were chosen because they look wavy, so small probabilities for regularity need a correction\". attack_atmosphere.json: 7.7 % for 4861. measurement_reports.json, M4: 4861 is about 98 % certain to be a Geminid.",
+    "fix": "Test 3, after \"one case in fifty\": \"Half of this test rests on D, the weakest streak: 1 to 8 % of purely random trails look just as regular, and D is also the least certain Geminid (about 98 %).\" Test 4 caption: \"none of 7,200 simulated trails for meteors A, B and C was as regular as the real ones; for D about 1 in 100 was. The pictures were picked because they look wavy, so such odds count for less than they seem. The size argument does not depend on this.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "What is still open: \"The two 24 mm frames ... it matters whether a lens heater or hand warmer was in use\"; table row \"Warm air at the lens ... about 1 kW for the 85 mm lens\"",
+    "problem": "The cross-check found that this camera was itself about 11 K warmer than the air, so there was a heat source even without a heater. That fact favours the air idea and is left out. The list also omits the second open rival for C and D, glowing gas from a spinning body, which the table calls open. \"About 1 kW\" rounds up 0.6 to 0.8 kW.",
+    "evidence": "crosscheck_reports.json, attack/atmosphere: \"the 6D was about 11 K warmer than the air (EXIF 0 and 2 C, ERA5 -11 and -10 C)\"; heat \"0.6-0.8 kW (85 mm)\"; glowing gas \"CANNOT TELL for 6194 and 4861\". I confirmed the camera temperatures in the EXIF data and 261.95 K / 263.15 K in analysis/weather/era5_jinshanling_20131213.csv.",
+    "fix": "\"<b>The two 24 mm frames.</b> Vibration is the likeliest cause, not a proven one. Two rivals remain. Warm air at the lens would need only 2 to 3 W, and the camera was about 11 K warmer than the air even without a lens heater or hand warmer. The same 17 Hz twice, almost 4 hours apart, would then be a coincidence. Or glowing gas thrown off by a spinning meteoroid drew a real spiral, 7 to 15 m in radius.\" Table: \"with 0.6 to 0.8 kW for the 85 mm lens and 2 to 3 W for the 24 mm lens\"."
+   },
+   {
+    "severity": "misleading",
+    "where": "Answer box: \"The twist is an apparent effect, as proposed: no solid meteoroid can fly such a path.\" and \"from roughly 200 mm upward\"",
+    "problem": "The conclusion does not follow for C and D. There the page's own table leaves open a real spiral of glowing gas, which would not be an apparent effect. The 200 mm holds only near the horizon.",
+    "evidence": "Table row \"Meteoroid flying a spiral\": \"Glowing gas thrown off by a spinning body stays open for C and D\". crosscheck_reports.json, attack/atmosphere (e): \"CANNOT TELL for 6194 and 4861\". Section \"What it takes\": \"from about 200 mm near the horizon and from 400 to 600 mm higher up\".",
+    "fix": "\"No solid meteoroid can fly such a path. In the two 85 mm photographs the twist is an apparent effect, as proposed, but the air did not cause it. The camera was swinging sideways, about 20 times a second. The stars in both frames carry the same sideways smear, and so does the skyline in one of them. In the two 24 mm photographs the twist is most likely apparent too; only glowing gas thrown off by a spinning body could make it real.\" And: \"Air does bend streaks visibly at long focal lengths, from roughly 200 mm near the horizon and 400 mm or more higher up\"."
+   },
+   {
+    "severity": "misleading",
+    "where": "How to settle it, item 1: \"This is the decisive test\"",
+    "problem": "The test separates causes at the camera from distant ones, but not the causes that are still open. Warm air at one lens would also show in one picture only, just like vibration. Glowing gas at the meteor would show the same wave in both pictures, just like a layer. And two similar tripods can ring at nearly the same beat.",
+    "evidence": "Open rivals for C and D on the page itself: warm air at the lens and glowing gas. The two different cameras here rang at 17.1 and 19.6 Hz, only 15 % apart. Geometry: a wave made at the meteor sits at the same stars in both pictures. A layer 1 km away along the line of sight shifts by 3.4\u2032 per metre of separation, 0.27 of a wave in A. The project notes (literature/F1_photos.json, synthesis) claim only that two mounts separate H2 from H1, H3 and H4.",
+    "fix": "\"<b>Two cameras on separate tripods, a metre or two apart.</b> The same wave in both pictures means a distant cause. If it sits at the same stars in both, the meteor itself made it; if it is shifted, a layer in the air did (one metre shifts a layer 1 km away by about a quarter of a wave in a picture like A). A wave in one picture only, or a different one in each, means a cause at the camera: vibration, or warm air at the lens. (Random turbulence would give each camera its own irregular line.) Use unlike tripods, because the two cameras here rang at nearly the same beat. To tell vibration from warm air, record each camera's motion as well, or switch any lens heater on and off. I found no published example.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "What earlier reports say: \"no expert source that blames seeing\" and the paragraph \"Vibration is an old suspicion\"",
+    "problem": "The section is one-sided. Professional papers do blame seeing for wavy satellite trails. The best-known report against vibration is not mentioned, although the project's notes call it evidence against a simple shake. The 1957 manual spoke of a camera shaken by its rotating shutter, a condition the checker asked to keep.",
+    "evidence": "~/atmosphere/twisted-meteor-research/literature/F4_streaks_vibration.json: Rachith 2026 \"the seeing effect produces a visible wobble in OmegaCAM streaks\"; Hellmich 2025 likewise. F1_photos.json: IMO Handbook 2022, section 5.7, one 21 s frame with a straight meteor and about 10 s later a wavy one; its authors exclude vibration. V_F1_photos_F5_shadowbands.json, overall: \"Evidence against a simple H2 also stands\". V_F2_meteor_physics.json, WhippleJacchia1957: \"Condition to keep: the vibration is driven by a frontal rotating shutter\".",
+    "fix": "\"A Harvard manual of 1957 warned that a camera shaken by its rotating shutter can give a meteor trail 'a sinuous trajectory'.\" After the APOD sentence add: \"Not every report fits a shaking camera. The handbook of the International Meteor Organization (2022, section 5.7) describes one frame with a straight meteor and, about ten seconds later, a wavy one, and its authors rule out vibration there. A short shake that caught only the second meteor would also explain it.\" Then: \"no expert source that blames seeing for a wavy meteor. For satellite trails some do, without testing other causes (Rachith et al. 2026, A&A 712, A39).\""
+   },
+   {
+    "severity": "misleading",
+    "where": "What it takes to record a twist made by air: \"Focal length matters most\" and the map's large dots, \"1 px, obvious\"",
+    "problem": "The map compares the wave with a pixel, not with the width of the streak. Once the seeing disc is wider than a pixel, a longer lens enlarges bend and blur together. The twist then gets bigger but not clearer. Someone planning the air experiment would buy focal length for nothing.",
+    "evidence": "My run with the project's engine (/private/tmp/claude-502/s/779143648897/scratchpad/refB/longlens.py), 2\u2033 seeing at 10\u00b0: rms wave divided by streak width is 0.04 at 85 mm, 0.15 at 200, 0.20 at 300, 0.20 at 400, 0.18 at 616, 0.27 at 1000 f/8 and 0.20 at 2000 mm. At 2000 mm the \"obvious\" 2.4 px wave sits on a streak 12 px wide. ~/atmosphere/twisted-meteor-research/sims/sim_B_requirements.py sets the seeing blur to 0.0.",
+    "fix": "\"<b>Focal length matters most, up to a point.</b> In normal 2\u2033 seeing, air becomes visible from about 200 mm near the horizon and from 400 to 600 mm higher up. Beyond about 300 mm near the horizon, or 600 to 1000 mm higher up, a longer lens enlarges the blur as much as the bend: the wave stays at about a fifth of the streak's width.\" Map caption, add: \"The dots compare the wave with a pixel, not with the streak's own width.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 1: \"Even the worst case falls short by a factor of 4 to 6. To match, the seeing overhead would have to be 35 to 80 arcseconds.\"",
+    "problem": "The caption below gives a worse case, 2.5 to 3 times. And 35 to 80\u2033 is what this one model needs, not what is required in general. The cross-check's model-free limit is lower, and it is the stronger argument because nobody can dispute the model.",
+    "evidence": "crosscheck_reports.json, attack/atmosphere (c): \"all unfavourable choices at once still 2.5-3.1\"; \"Without any model, the measured motion needs at least 12-27 arcsec zenith seeing\", because image motion cannot exceed the blur of the same air. With all unfavourable choices the model itself needs only about 25 to 31\u2033 (8\u2033 x shortfall^1.2).",
+    "fix": "\"Even the worst of these cases falls short by a factor of 4 to 6. To match, this model needs 35 to 80 arcseconds of seeing overhead. A limit that needs no model is lower but still out of reach: air cannot move an image by more than it blurs it, and that alone demands 12 to 27 arcseconds.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 5 \"A steady wave explains 93 % and 85 % of the motion in A and B\" and the caption of the four streak charts",
+    "problem": "The page does not say what is left over. The cross-check gives 6 to 10\u2033 rms of irregular motion beside the wave, as an upper limit. That is more than the air model's worst case, and it is the only part of these streaks where air could contribute. The owner's question deserves that number.",
+    "evidence": "crosscheck_reports.json, reconciled: \"irregular motion left beside the wave: 10 / 6 / 6 / 10 arcsec rms\" (C / D / A / B), \"upper limits, since extraction errors are included\". My refit leaves 3.4, 8.5, 5.5 and 5.1\u2033 (A to D) after removing the quoted errors. Regularity in the frame table: photograph 0.75, simulated swing 0.93. Normal 2\u2033 air gives 0.7 to 1.6\u2033 (sims/log_A_atmosphere_vs_meteors.txt).",
+    "fix": "Add to the caption of the four charts: \"What is left beside the wave is irregular, at most 6 to 10\u2033 rms, reading errors included. Normal air would supply 0.7 to 1.6\u2033 of it.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "What is still open: \"Wind is a candidate: the weather model has gusts of 6 to 7 m/s\"",
+    "problem": "Only the gust is quoted. The same model gives almost calm air on average, and stations reported no gusts, so wind is a weaker candidate than the sentence suggests. The best argument against a mirror flip, the direction of the swing, is missing.",
+    "evidence": "~/atmosphere/twisted-meteor-research/notes/measurement_reports.json, M6: 1dx \"10 m wind 1.8 m/s ... largest gust of the hour 6.7 m/s\"; stations 65-146 km away 1-5 m/s and no gusts; \"nearly calm at the ground\". Direction: vertical share of the star smear is 0.02 \u00b1 0.06 (analysis/attack_stars.json), while a mirror flip moved a 400 mm camera about 20 px vertically and 4 to 5 px horizontally (literature/F4_streaks_vibration.json, Kasson2013a).",
+    "fix": "\"The swing grew during frame A, so a mirror flip at the start is unlikely. A flip also shakes a camera mostly up and down, and this swing is purely sideways. Wind is a candidate, not a finding: for that hour the weather model gives a mean wind of only 1.8 m/s with gusts up to 6.7 m/s, and stations 65 to 146 km away reported 1 to 5 m/s and no gusts. The exposed ridge may have been windier.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 3: \"These beats are what tripods do. Measurements of SLR cameras on tripods found 18 to 26 Hz\"",
+    "problem": "This supports A and B only. C and D were taken from a mount that tracked the sky, and the project found no measured beat for such a mount or for a 24 mm lens. The 17 Hz also lies just outside the quoted range.",
+    "evidence": "crosscheck_reports.json, attack/stars: 24 mm camera tracked the sky, CONFIRMED. ~/atmosphere/twisted-meteor-research/literature/F4_streaks_vibration.json, not_found: \"No measured resonance frequency of a small amateur equatorial mount\"; \"No measured image motion after mirror-up with 24 mm or 85 mm lenses\".",
+    "fix": "Add after \"The meteors here show 21 to 56\u2033 peak to peak.\": \"C and D were taken from a tracking mount, not a bare tripod, and I found no measured beat for such a mount with a 24 mm lens. For those two the comparison is only a hint.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "How to settle it, item 3: phone accelerometer, \"would confirm the source\"",
+    "problem": "A resonance near 20 Hz shows that a set-up can ring at this beat, not that it did so that night; many tripods ring there. An accelerometer reads a sideways turn only through its distance from the axis, so the gyroscope is the right sensor. The phone's weight also shifts the beat.",
+    "evidence": "The swing in A is 20.1\u2033 at 19.9 Hz, or 0.70\u00b0 per second. An accelerometer would read 0.15 m/s\u00b2 at 10 cm from the axis and nothing on the axis. A 0.2 kg phone 8 cm from the axis lowers the beat by about 2 to 12 % for moments of inertia of 0.04 to 0.006 kg m\u00b2, the range in literature/F4_streaks_vibration.json; the two beats differ by 15 %.",
+    "fix": "\"<b>Tape a phone to the camera</b> and record its gyroscope while you tap the tripod or let the wind blow. A sideways resonance near 20 Hz (85 mm set-up) or 17 Hz (24 mm set-up) would show that the set-up can ring at this beat, not that it did so that night. The swing in A is about 0.7\u00b0 per second. The phone's own weight can lower the beat by up to about 10 %.\""
+   },
+   {
+    "severity": "unclear",
+    "where": "Try it, simulator: \"Zenith seeing\" slider, which runs to 80\u2033",
+    "problem": "The map's caption says no usable night reaches the highest values. The simulator says nothing, so a reader can push the slider to 40 to 80\u2033 and see the air give a \"visible\" or \"obvious\" wave of the measured size.",
+    "evidence": "Live page, preset \"Same meteor, still camera\": at 37.9\u2033 it reads \"14.8\u2033 = 0.88 px rms from the air: visible at 100 %\", at 80\u2033 \"24\u2033 = 1.42 px: obvious\". Slider defined in ~/atmosphere/twisted-meteor-research/report/simui.js, array C: ['seeing', 'Zenith seeing', 0.5, 80, ...].",
+    "fix": "Change the slider's label function to `v => f1(v) + '\u2033' + (v > 8 ? ' (no real night)' : '')`."
+   },
+   {
+    "severity": "unclear",
+    "where": "Test 4, table under the four frames, column \"Star width across / along (px)\"",
+    "problem": "The simulated swing is presented as the match, but its stars do not match: 1.7 / 1.8 px against 2.1 / 2.0 in the photograph. By the ratio across to along, the photograph (1.02) even lies closer to the bad-air case (1.05) than to the swing (0.93). Nothing explains this, and a critical reader will use it.",
+    "evidence": "~/atmosphere/twisted-meteor-research/sims/sim_E.json: star_h_px / star_v_px are real 2.05 / 2.01, shake 1.69 / 1.81, badair 3.21 / 3.07, calm 1.54 / 1.84. sims/sim_E_frames.py uses one round profile (psf = 0.97) for all stars. attack/stars: real stars widen by 28 % from bright to faint.",
+    "fix": "Add to the caption: \"The simulated stars are narrower than the real ones in both directions, because one round star shape was used for all and the camera's broadening of faint stars was left out. The streak columns are the test, not the star widths.\""
+   },
+   {
+    "severity": "unclear",
+    "where": "Table \"What each cause can do\" and the bullet \"Different quantity\"",
+    "problem": "Scintillation is part of the idea under test, but the page never says what it does to a streak. The word appears only in a reference title.",
+    "evidence": "~/atmosphere/twisted-meteor-research/notes/BRIEF.md, Question: \"turbulence / seeing / scintillation / refractive-index layers\". A search of the page text finds \"scintillation\" only in the title of source 4.",
+    "fix": "Add to the bullet: \"Twinkling (scintillation) is such a brightness effect: along a streak it makes brighter and fainter stretches, not a sideways wave.\""
+   },
+   {
+    "severity": "cosmetic",
+    "where": "Satellite trails, label inside the T1 chart: \"sudden jump, then a 9.3 Hz ringing\"",
+    "problem": "The label keeps the uncorrected story. The caption below it has the corrected order.",
+    "evidence": "crosscheck_reports.json, attack/satellite: \"The step did not come first. The image had already moved 3.4 arcsec the other way\". Label in ~/atmosphere/twisted-meteor-research/report/page.js, section 9.",
+    "fix": "'pushed, snaps back, then rings at 9.3 Hz'"
+   }
+  ],
+  "checked_ok": [
+   "sim_K reproduced with my own code: 93 / 92 / 62 % (A) and 84 / 85 / 32 % (B); the smooth trend adds at most 0.1 %. The exclusion of a level layer for A and B survives Earth's curvature (shrinkage -39 to -42 % for A and -44 to -49 % for B, for layers up to 10 km high), any wave direction and the meteors' drift in azimuth. Besides a sloping layer, only a pattern blown past within about 1 m above the lens escapes",
+   "sim_G contrast and heights reproduced with an independent crescent: 0.79, 1.35 and 2.53 % at 60, 20 and 5 s; they agree with Codona's 1.3 % at 18 s and 2.6 % at 3.6 s",
+   "Air that makes ordinary shadow bands tilts the view by about 1\u2033: 0.85\u2033 rms for 71 mm",
+   "Browser simulator against the Python engine in the four test cases: +6, +1, +2 and 0 % (air part only)",
+   "Meteor simulator presets: the swing is drawn correctly at meteor speeds",
+   "Ringing in MEO trails shrinks to about 0.1\u2033 (0.13\u2033 by my calculation)",
+   "Wander of low satellites grows as the square root of the air mass, within 10 % from 90\u00b0 down to 10\u00b0, even though low satellites move more slowly",
+   "\"Half of the wiggle from the lowest 63 m\" is robust: 46 to 93 m over 14 profiles, balloon ones included",
+   "Accelerations 8 x 10^4 to 1 x 10^6 m/s\u00b2 and train drift of 23\u2033 per second",
+   "Coherent waves: up to 6-8\u2033 and about 2\u2033 sideways, three to nine times too small, as in the cross-check",
+   "\"One case in fifty\" is the cautious end of the cross-check's 0.2 to 2 %",
+   "Satellite corrections are in the text: DATE-OBS as end of exposure, push before the step, 1.5 to 4\u2033 allowed by T2, about 0.1\u2033 in MEO, 8,160 trails",
+   "All four meteors move within 5\u00b0 of straight down, so the measured offsets are horizontal",
+   "Sharpness does exclude turbulence for A and B: it would need 109-137\u2033 and 161-210\u2033 of blur against streaks 49\u2033 wide",
+   "Gusts of 6 to 7 m/s, the 2.6 h and the 120 km to the nearest balloon match the weather report"
+  ],
+  "not_checked": [
+   "Star, skyline, train-width and delayed-light measurements: taken from the cross-check reports, not redone",
+   "Satellite identification, the T2 spectrum fit and the telescope aperture",
+   "Kasson's and Nishi's original pages: Kasson's site refused access (HTTP 403), so the axis of the mirror-flip motion rests on the project's notes",
+   "The IMO Handbook and Rachith 2026 were not opened by me; I rely on the project's verified notes",
+   "The cross-check's heat figures in detail: a rough estimate of mine gives 0.5 to 1 W for the 24 mm lens and a few hundred watts for the 85 mm lens, the same order",
+   "Real tone curves of the cameras and of Lightroom",
+   "Phone layout, light theme and accessibility",
+   "Numbers in the source list and in the hover tables"
+  ]
+ },
+ "reader": {
+  "issues": [
+   {
+    "severity": "wrong",
+    "where": "The waves, all four panels: \"Below it is the sideways offset measured from the pixels.\" The same fault is in the simulator strip under \"Try it\".",
+    "problem": "Picture and chart are upside down relative to each other. Where the streak bends up in the picture, the line goes down (meteor A at 600 ms, meteor B at 410 ms). A reader who compares them will doubt the measurement.",
+    "evidence": "I traced the streak in report/assets/strip_*.jpg. Its position measured DOWN the picture correlates with the value plotted UP the chart: +0.93 (A), +0.97 (B), +0.98 (C), +0.79 (D). In the simulator the strip and the chart line correlate at -0.99. Cause: make_data.py puts offset -HALF in the top row of the strip. Crop: /private/tmp/claude-502/s/779143648897/scratchpad/tester/light_waves.png",
+    "fix": "The strip is a true rotation of the photo, so turn the chart. In make_data.py, in D[\"meteors\"][k] = dict(...), write y=r3(-y, 1) and fit=r3(-fit, 1). In simui.js change ((y - 32 - off) / sig) to ((y - 32 + off) / sig). Tested on a copy: every peak then matches (/private/tmp/claude-502/s/779143648897/scratchpad/tester/fx_waves.png)."
+   },
+   {
+    "severity": "wrong",
+    "where": "Try it: preset \"GNSS satellite, your telescope\", then move \"Camera swing\"",
+    "problem": "The simulator shows a large false wave and a streak broken into dashes. The page itself says that on such slow trails \"the 9 Hz ringing shrinks to about 0.1\u2033\". A reader who tries exactly this gets the opposite answer.",
+    "evidence": "Swing 10\u2033 at 9.3 Hz reads \"6.81\u2033 = 5.41 px rms from the camera: obvious\"; swing 1.68\u2033 reads 1.14\u2033 \"visible at 100 %\". Screenshot: /private/tmp/claude-502/s/779143648897/scratchpad/tester/gnss_swing_167.png. Cause in simui.js: n = 1500 samples over 194 s can draw at most 3.9 Hz, so 9.3 Hz is undersampled and the blur never removes it. With the simulator's own blur (1.23 px) only 1.8 % of the swing should survive.",
+    "fix": "In simui.js replace n = 1500 with n = Math.min(12000, Math.max(1500, Math.ceil(2 * L / sc))). Replace cam = S.smooth(S.shake({ shakeA: q.A, shakeF: q.F, decay: q.tau }, n, T0), blur) with cam = S.shake({ shakeA: q.A * Math.exp(-0.5 * (2 * Math.PI * q.F * sig * sc / om) ** 2), shakeF: q.F, decay: q.tau }, n, T0). Print values below 0.005\u2033 as 0. Tested on a copy: 10\u2033 now gives 0.13\u2033 = 0.1 px \"too small to see\", the meteor and Starlink camera read-outs do not change, and a redraw takes about 30 ms."
+   },
+   {
+    "severity": "wrong",
+    "where": "The air on the night: third panel \"Where the wiggle would come from\", its legend, and the caption \"High turbulence barely matters ... Half of the wiggle that an 85 mm lens could record would come from the lowest 63 m.\"",
+    "problem": "(1) The blue line in panel 3 looks like \"turbulence model 1 (HMNSP99)\" from the balloon, but it is not. It is a standard winter profile. (2) The 63 m comes mainly from the assumed ground layer, not from that night; the text above says the balloons do not cover the air near the ground. (3) \"High turbulence\" can be read as \"strong turbulence\", which would be false. (4) Panel 2 does not say which balloon it uses.",
+    "evidence": "sims/sim_C_layers.py uses standard_cases()[\"Beijing winter 2.0in\"]. In src/twist/atmosphere.py that is a Hufnagel-Valley profile scaled to 2\u2033, whose ground term falls as exp(-h/100 m), so half of that layer lies below 69 m by assumption. page.js draws panel 2 from the 12 UTC balloon only.",
+    "fix": "In page.js use the headings 'Turbulence strength, 13 Dec, 12 UTC' and 'Where the wiggle would come from: standard winter air, 2\u2033 seeing', and add ', middle panel' to both model names in the legend. New caption: \"Turbulence high up, near 10 km, barely matters for a meteor streak: the view sweeps so fast that fine structure there is blurred within a pixel. In standard winter air with 2\u2033 seeing, half of the wiggle that an 85 mm lens could record comes from the lowest {{h50m}} m. That height follows from the assumed layer near the ground, which the balloons did not measure.\""
+   },
+   {
+    "severity": "wrong",
+    "where": "How to settle it, item 2: \"other meteors, aircraft and satellites from that night will show the same 20 Hz or 17 Hz beat\"",
+    "problem": "Satellites in these frames are usually too slow to show the beat. A reader who checks them will see a straight trail and wrongly conclude that the camera was still. The page's own theory says a wave must be longer than the blur.",
+    "evidence": "analysis/meteor/satellites_in_1dx.json: the two satellites in frame A move 0.192 and 0.133 \u00b0/s. At 20 Hz and 17.2\u2033/px that is a wave of 2.0 and 1.4 px; with a 1 px blur about 1 % or less of the swing survives. With the 24 mm lens even 0.5 \u00b0/s gives only 2 px.",
+    "fix": "\"<b>Look at other frames from the same sequence.</b> If the camera swung for minutes, other meteors from that night will show the same 20 Hz or 17 Hz beat. Slow objects will not: the two satellites in frame A move only 0.1 to 0.2\u00b0 per second, so a 20 Hz swing becomes a wave of only 1 to 2 pixels and disappears in the blur.\""
+   },
+   {
+    "severity": "wrong",
+    "where": "What earlier reports say: \"and no expert source that blames seeing\"",
+    "problem": "True for meteors, not for streaks in general. The project's own checked notes hold survey papers that blame seeing for wavy satellite trails. This matters because seeing is the idea under test.",
+    "evidence": "literature/F4_streaks_vibration.json, confirmed in literature/V_F3_seeing_F4_streaks_vibration.json: Rachith et al. 2026, A&A 712, A39 (\"the seeing effect produces a visible wobble in OmegaCAM streaks\") and Hellmich et al. 2025. Stoppa et al. 2024 names seeing and tracking together.",
+    "fix": "\"I found no published case in which two separately mounted cameras recorded the same wavy streak, and no expert source that blames seeing for a wavy meteor. For satellite trails some survey papers do name seeing (for example <a href=\"https://arxiv.org/abs/2606.30286\">arXiv:2606.30286</a>), without testing other causes.\""
+   },
+   {
+    "severity": "wrong",
+    "where": "What earlier reports say: \"NASA's Astronomy Picture of the Day showed twisted meteors in 2005 and 2010 without a settled explanation [9].\"",
+    "problem": "The linked 2005 page does give an explanation. Only the 2010 page leaves the question open.",
+    "evidence": "I opened both links. 2005: \"Did this meteor leave a twisting path? Evidently.\" It then blames a non-spherical, rotating meteor. 2010: \"Did this meteor take a twisting path? No one is sure. Considered opinions are solicited.\"",
+    "fix": "\"NASA's Astronomy Picture of the Day explained a twisted meteor in 2005 by a spinning, uneven meteoroid; for another one in 2010 it wrote 'No one is sure' <a href=\"#s-apod\">[9]</a>.\""
+   },
+   {
+    "severity": "wrong",
+    "where": "Test 3: \"Along C and D the beat seems to speed up, by 20 to 30 %\"",
+    "problem": "The 20 to 30 % is how much shorter each wave becomes, not how much faster the beat becomes. The beat itself would speed up by about 23 and 41 %.",
+    "evidence": "analysis/attack_atmosphere.json, 3_which_coordinate, change_of_half_cycle_length_start_to_end_percent, time: -19 \u00b1 10 (C) and -29 \u00b1 13 (D). 1/0.81 = 1.23 and 1/0.71 = 1.41.",
+    "fix": "\"Along C and D each wave takes about 20 and 30 % less time at the end than at the start, so the beat seems to speed up. A perfectly steady vibration would not do that.\""
+   },
+   {
+    "severity": "wrong",
+    "where": "Tooltips: map in \"What it takes to record a twist made by air\", and all row and cell charts on a phone",
+    "problem": "(1) On the map the tooltip disappears when the pointer is on a dot. These are the cells the reader wants most: 66 of 156 at 30\u00b0. (2) On a phone, after a tap on a row or cell, the tooltip stays fixed on the screen while the page scrolls and covers the text.",
+    "evidence": "Pointer at the centre of the cell 300 mm / 11\u2033: no tooltip; near its edge: \"1.17 px rms wiggle\". The white circle lies on top and catches the pointer. Touch test: tooltip still open after scrolling 721 px, see /private/tmp/claude-502/s/779143648897/scratchpad/tester/touch_tip.png",
+    "fix": "template.html: .mk{fill:var(--mk);pointer-events:none}. charts.js, after the definition of hide: addEventListener('scroll', hide, { passive: true }); Both tested on a copy."
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 4, table under the four pictures, and \"I simulated the 1D X frame\"",
+    "problem": "The table raises questions the page does not answer. (1) \"0 (noise 3)\" is typed by hand, although the text says each result was measured with the same code. (2) The photograph has a wiggle of 17.6\u2033, but test 1 and test 2 say 15\u2033 for the same meteor. (3) The real stars (2.1 / 2.0) are wider than the \"swinging\" ones (1.7 / 1.8) also along the streak, although the page says stars are widened \"only sideways\". (4) \"across / along\" does not say of what. (5) The rows are in a different order from the pictures. (6) There are two 1D X frames. (7) Meteor D is left out of the 7,200 trails without a word.",
+    "evidence": "sims/sim_E.json: calm wiggle_rms_as 3.10, regularity 0.06; real 17.62; star_h/star_v 2.05/2.01 (real), 1.69/1.81 (shake). sims/log_A: the 2\u2033 air alone gives 1.36\u2033 for A. The code measures only rows 960 to 1440, the brighter part; the reconciled ridge gives 16.2\u2033 there and 15.5\u2033 over the whole streak. For D, 0.5 to 2 % of the simulated trails are as regular as the real one.",
+    "fix": "page.js: order the rows real, shake, calm, badair; remove the special case for calm, so that it shows 3.1 and 0.06; header 'Star width across / along the streak (px)'. Text: \"I simulated the frame of meteor A under three assumptions\". Add to the caption: \"This quick measurement uses only the brighter part of the streak, so the photograph gives 17.6\u2033 here and 15.5\u2033 in test 1. The 3.1\u2033 for normal air is mostly noise; the air alone gives 1.4\u2033. The simulation uses an ideal lens blur and no picture processing, so its stars are a little narrower than the real ones in both directions.\" End with: \"For D, about 1 in 100 was.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Phone width (390 px): figure of test 1, the frequency figure in \"The theory\", and the tables",
+    "problem": "The main evidence is off the screen, and nothing tells the reader to swipe. In test 1 the measured dots of all four meteors are hidden; only the bars and the two satellites show. In the frequency figure the rows of meteors A to D and Starlink look empty. In the verdict table \"How sure\" is cut off. In the \"Sharpness\" table the thickness and star columns are hidden. After swiping, the row names and the legend are gone.",
+    "evidence": "Visible width 358 of 640 px. The measured dots start at x = 493 to 560 on a 390 px screen, the bars of A to D at x = 436 to 452. Screenshots: /private/tmp/claude-502/s/779143648897/scratchpad/tester/vp_size_0.png, /private/tmp/claude-502/s/779143648897/scratchpad/tester/vp_window_0.png, /private/tmp/claude-502/s/779143648897/scratchpad/tester/vp_frtab_0.png. Labels are also too small: 6.7 px in the wave charts, 6.1 px in the simulator chart.",
+    "fix": "page.js: const PH = innerWidth < 760. #size: w: PH ? 440 : 760, m.l: PH ? 132 : 168, xt: PH ? [0.2, 1, 5, 20] : (as now). #window: w: PH ? 460 : 760, m.l: PH ? 214 : 232, star label PH ? 'only widens, no wave' : (as now). Wave charts: W = PH ? 400 : 640, nx: PH ? 4 : 7. simui.js chart: w: PH ? 400 : 640. template.html: remove #size, #window, #size>svg and #window>svg from the max-width:760px rule. Show each row of the two text tables as a block with \"How sure:\" in front, and let #frtab shrink with short row names. For the charts that still scroll add \"Swipe sideways to see the rest\". All except the swipe hint is built and tested in /private/tmp/claude-502/s/779143648897/scratchpad/tester/copy/ (patch.py, patch2.py)."
+   },
+   {
+    "severity": "misleading",
+    "where": "Try it: \"What the sensor records: 500 pixels of the streak\"",
+    "problem": "The strip shows only the middle of the trail, while the chart below shows all of it. Nobody is told. With \"Starlink, your telescope\" the strip is an almost straight line although the text beside it says the camera wave is visible, because the ringing at the start is not in the picture. Also, the focal-length slider keeps the f-number of the preset without saying so: at 2000 mm it reports \"aperture 1667 mm\".",
+    "evidence": "Starlink preset: 500 of 4,947 px, that is 1.73 to 2.12 s of 3.85 s; the 1.67\u2033 swing has decayed to 0.44 to 0.33\u2033 there. 400 mm preset: 500 of 4,221 px. Screenshots: /private/tmp/claude-502/s/779143648897/scratchpad/tester/sim_p3.png and /private/tmp/claude-502/s/779143648897/scratchpad/tester/sl_0_0_1000.png",
+    "fix": "simui.js: i0 = q.tau ? 0 : Math.max(0, Math.floor((px - span) / 2)), and write the range into the heading, for example \"What the sensor records: 500 of 4947 pixels, from 0 to 0.39 s\" (tested on the copy). Add to the intro: \"The f-number and the pixel size stay those of the chosen preset.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Test 1: \"Even the worst case falls short by a factor of 4 to 6\", its caption \"With every unfavourable choice at once and 8\u2033 seeing it still fell short by 2.5 to 3 times\", and the label \"most that turbulence can do\" in test 2",
+    "problem": "Two different worst cases in one section. The reader cannot tell which is the real limit. The blue band in test 2 is not the most that turbulence can do either.",
+    "evidence": "4 to 6 is measured rms divided by the highest case in data.json (4.34, 4.94, 2.87, 2.22\u2033). notes/crosscheck_reports.json, attack, atmosphere: \"all unfavourable choices at once still 2.5-3.1\".",
+    "fix": "Main text: \"Even the worst of these cases falls short by a factor of {{short_min}} to {{short_max}}. A separate stress test, with every unfavourable choice at once and 8\u2033 seeing, still falls short by 2.5 to 3.\" Delete the last sentence of the caption. In page.js change the label 'most that turbulence can do' to 'turbulence, worst case tried', as in the legend."
+   },
+   {
+    "severity": "misleading",
+    "where": "What shadow bands add: \"in both a filter turns formless turbulence into something that looks almost periodic\"",
+    "problem": "\"In both\" includes the streak. That contradicts the rest of the page, which says a streak bent by air is irregular, and it weakens the main argument.",
+    "evidence": "Same page: \"Expect an irregular line\"; \"The simulation gives an irregular wander, not a regular wave\"; regularity 0.20 for bad air in test 4. sims/log_A: median regularity of simulated trails 0.16 to 0.19 for A, B and C.",
+    "fix": "\"<b>Shared physics.</b> Both come mostly from low air. The crescent turns formless turbulence into bands that look almost periodic; a streak bent by air stays irregular. The simulated bands are ...\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Satellite spectrum, caption: \"T2 follows the turbulence band.\"",
+    "problem": "In the figure T2 clearly leaves the band above about 110 Hz and runs flat far above it. T1 also has a peak near 48 Hz that is higher than the 72 Hz line, with no label and no word about it. A careful reader will ask about both.",
+    "evidence": "data.json: T2 is 5.3e-5 at 234 Hz where the top of the band is 1.4e-5, and 3.8e-5 at 361 Hz where it is 2.5e-6. The per-sample noise of 0.25\u2033 gives a floor of about 1e-4, so this is noise. T1 at 48 Hz: 2.4e-3, against 1.3e-3 at 72 Hz. From T1_series.csv the 42-55 Hz motion is 0.19 to 0.22\u2033 rms between 1.4 and 2.1 s, but only 0.06 to 0.09\u2033 before and after.",
+    "fix": "\"T2 follows the turbulence band up to about 100 Hz; above that it levels off at the measuring noise. The fit tests the shape of the spectrum, not the seeing: anything from 1.5 to 4\u2033 is allowed. Both trails carry the same weak line at 72 Hz, along the east\u2013west axis of the mount. A motor or a fan could cause it. The extra T1 peak near 48 Hz appears only during the two jolts.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "How to settle it, item 1: \"This is the decisive test\"",
+    "problem": "The test separates the sky from the camera, but not vibration from warm air at one lens. That is the option the page leaves open for C and D. Warm air at the lens would also show \"in one camera only\".",
+    "evidence": "Table \"What each cause can do\": warm air at the lens \"Not excluded for C and D\". \"What is still open\", second bullet: only 2 to 3 W are needed.",
+    "fix": "\"This is the decisive test between the sky and the camera, and I found no published example. It cannot separate vibration from warm air at one lens; for that, repeat the exposure with the lens heater on and off.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "First screen, both paragraphs",
+    "problem": "(1) The first sentence calls the twist an apparent effect in all pictures, but the table further down keeps glowing gas from a spinning meteoroid open for C and D, which would be real motion. \"What is still open\" does not mention that gas. (2) The paragraphs answer the question only for two of the four photographs; on a phone the table is below the first screen. (3) \"0.2 to 4.9\" and \"10 to 21\" do not say rms, while the charts just below swing by 20 to 40\u2033. (4) \"From roughly 200 mm upward\" holds only near the horizon.",
+    "evidence": "body.html, table row \"Meteoroid flying a spiral\"; notes/crosscheck_reports.json, attack, atmosphere (e): \"CANNOT TELL for 6194 and 4861\"; values.json rms_min and rms_max; sims/log_B (200 mm needs 3.3\u2033 seeing at 30\u00b0); /private/tmp/claude-502/s/779143648897/scratchpad/tester/scr_phone.png",
+    "fix": "\"No solid meteoroid can fly such a path, so the twist is an apparent effect, as proposed. But in the two 85 mm photographs (A and B) the air did not cause it. The camera was swinging sideways, about 20 times a second. The stars in both frames carry the same sideways smear, and so does the skyline in one of them. In the two 24 mm photographs (C and D) the camera is also the likeliest cause, but the stars cannot confirm it.\" Second paragraph: \"With these lenses, turbulence moves a meteor's image by {{air_min}} to {{air_max}} arcseconds rms. The waves measured here are {{rms_min}} to {{rms_max}} arcseconds rms. Air does bend streaks visibly at long focal lengths, from roughly 200 mm for a meteor near the horizon and 400 mm higher up, and it accounts for ...\" Add to the 24 mm bullet in \"What is still open\": \"Glowing gas thrown off by a spinning meteoroid is not excluded there either.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "What it takes, bullets: \"from 400 to 600 mm higher up\" and \"The wander at 10\u00b0 is about twice that overhead\"",
+    "problem": "The map right above disagrees when the reader presses 70\u00b0: at 2\u2033 seeing the first dot is at 1000 mm, and 616 mm has none. For the lenses that can record air, the wander at 10\u00b0 is 2.4 to 3.4 times that at 70\u00b0, not twice.",
+    "evidence": "sims/log_B_requirements.txt: at 70\u00b0, 616 mm gives 0.254 px and 1000 mm 0.526 px, so 0.3 px needs about 700 mm. On the sky, 10\u00b0 against 70\u00b0: 200 mm 1.48/0.62\u2033, 616 mm 1.01/0.32\u2033, 2000 mm 0.96/0.28\u2033. Screenshot: /private/tmp/claude-502/s/779143648897/scratchpad/tester/map_70.png",
+    "fix": "\"In normal 2\u2033 seeing, air becomes visible from about 200 mm near the horizon, from 400 to 600 mm at 30 to 45\u00b0, and only from about 700 mm high in the sky.\" and \"<b>Low meteors help.</b> The wander at 10\u00b0 is two to three times that at 70\u00b0.\""
+   },
+   {
+    "severity": "misleading",
+    "where": "Frequency figure in \"The theory\": band \"tripods ring here\" (10 to 50 Hz) and the caption \"exactly the range in which tripods and mounts ring\"",
+    "problem": "The band starts at 10 Hz, but the table below says \"often 5 to 50 Hz\", and the telescope mount on this same page rang at 9.3 Hz, outside the band.",
+    "evidence": "page.js, section 6 window: F.x(10) to F.x(50). body.html, row \"Camera or mount\": \"often 5 to 50 Hz\". T1: 9.3 Hz.",
+    "fix": "page.js: draw the band from F.x(5) to F.x(50), label it 'tripods and mounts ring here' and centre the label at F.x(16). Caption: \"Meteors and low satellites record the range in which tripods and mounts ring.\""
+   },
+   {
+    "severity": "unclear",
+    "where": "Sizes across the page: rms (first screen, tests 1 and 2), \"swing\" (chart in test 2, simulator), \"peak to peak\" (test 3), and no label at all in test 5 (\"6 to 8\u2033 for A and B ... three to nine times too small\")",
+    "problem": "Three different measures of the same wave are used and never defined. Test 2 says 14\u2033 in the text and shows 6 to 24\u2033 in the chart. In test 5 the reader cannot check \"three to nine times\": with the 15 and 21\u2033 given earlier the result is about 2.5.",
+    "evidence": "Test 5 compares swings (semi-amplitudes): 6.4 and 8.4\u2033 against the measured 20.1 and 27.9\u2033, and 2.4 and 1.9\u2033 against 20.8 and 10.6\u2033 (crosscheck_reports.json, attack, atmosphere (d)). Test 1 uses rms, for example 15.5\u2033 for A.",
+    "fix": "Add to \"The waves\": \"Sizes are given as rms, like a guiding error, unless the text says otherwise. For a regular wave the swing to one side is 1.4 times the rms, and the full width from peak to peak is 2.8 times.\" In test 5: \"... the sideways swing reaches 6 to 8\u2033 for A and B and about 2\u2033 for C and D. The measured swings are 20 and 28\u2033, and 21 and 11\u2033, three to nine times more.\""
+   },
+   {
+    "severity": "unclear",
+    "where": "\"visible at 100 %\" (map legend, map tooltips, simulator read-out)",
+    "problem": "The phrase is never explained. It can be read as \"completely visible\" or \"certainly visible\". It means the picture at 100 % zoom.",
+    "evidence": "page.js, legend 'small dot: 0.3 px, visible at 100 %' and the map tooltip; simui.js, function w(). The first map view and four of the five simulator presets show it.",
+    "fix": "Use 'just visible at 100 % zoom' in all three places."
+   },
+   {
+    "severity": "unclear",
+    "where": "Verdict table, row B: \"with the two-peaked shape a steady swing leaves\"; first screen and test 2: the skyline in frame A",
+    "problem": "These two points carry the verdict \"High\", but the page never supports them. \"Two-peaked\" appears only in the table, without a reason. The skyline gets one sentence and no number.",
+    "evidence": "notes/crosscheck_reports.json, attack, stars: \"two-peaked profile, as a steady sine gives; gaussian random jitter is REFUTED\"; skyline horizontal minus vertical blur 1.02 px\u00b2 \u00b1 0.19, controls 0.24 (no shake) and 1.18 (shake of the stars).",
+    "fix": "End the first paragraph of test 2 with: \"In frame B the star images even have two peaks, because a swinging camera is slowest at the two ends of the swing. The skyline in frame A is blurred the same way: its sideways blur exceeds the vertical blur by 1.0 px\u00b2, against 0.2 expected for a still camera and 1.2 for the swing read from the stars.\""
+   },
+   {
+    "severity": "unclear",
+    "where": "Test 2, chart \"Meteor A: stars in the same frame\"",
+    "problem": "In the first two seconds the stars swing by only 6\u2033, below the grey meteor band. The reader asks whether the meteor fell then. The page does not say that this moment is unknown. The vertical bars are explained only in a tooltip.",
+    "evidence": "analysis/meteor/loose_ends.json and notes/crosscheck_reports.json, loose_ends (d): the sizes agree if A came after about 2.4 s and B before about 4.9 s; \"The moment of each meteor within the exposure is unknown, so this is a consistency check, not a proof.\"",
+    "fix": "Add to the caption: \"Vertical bars show the range over processing choices. It is not known when in the exposure each meteor fell: the sizes agree if A came after about 2.4 s and B before about 4.9 s.\""
+   },
+   {
+    "severity": "unclear",
+    "where": "The satellite trails: \"Each crossed in a few seconds\", and the T2 chart, which is empty after 1.9 s",
+    "problem": "T2 did not cross the frame during the exposure. The owner of the picture knows that this trail starts in the middle of the frame, and the page does not explain it.",
+    "evidence": "notes/measurement_reports.json, M5: T2 \"starts inside the frame at shutter opening and leaves at the left edge 1.89 s later\"; T1 in frame 3.85 s.",
+    "fix": "\"T1 crossed the whole frame in 3.8 s. T2 was already inside the frame when the shutter opened, so only its last 1.9 s are recorded. One pixel is less than a millisecond.\""
+   },
+   {
+    "severity": "unclear",
+    "where": "Six sentences that need a second reading, above all in a second language",
+    "problem": "They use idioms or leave out the word that carries the meaning.",
+    "evidence": "Test 5: \"a test that needs no strength at all\" and \"this test has no power\". Shadow bands: \"the next but one\". Still open: \"The star brightness needs an aperture\". How it was done: \"a first visible point at 97 \u00b1 3 km\" (a height, not a distance). Test 2 caption: \"It does not.\"",
+    "fix": "\"There is also a test that does not depend on how strong the layer is.\" | \"For C and D, higher in the sky, this test cannot decide.\" | \"the place of one band says almost nothing about where the second band after it will be\" | \"The stars are too bright for a telescope smaller than about 190 mm. I assumed 279 mm; please check this against the real instrument.\" | \"a first visible point at a height of 97 \u00b1 3 km\" | \"Both frames show the same stars on nearly the same pixels, 33 s apart. A lens fault would look the same in both, but the smear differs.\""
+   },
+   {
+    "severity": "unclear",
+    "where": "Captions of three figures: the waves, the rhythm chart, the shadow bands",
+    "problem": "(1) The strips contain bright vertical marks (A at 0 ms, B at 60 ms, C at 590 ms) and the lines have gaps, all unexplained. (2) The caption speaks of error bars, but the left rhythm chart shows none. (3) The right shadow-band chart has no title, and it is for 30 s before totality while the picture beside it is for 20 s.",
+    "evidence": "I looked up the marks in the original photographs: they are stars. Error bars on the left are 0.05 to 0.9\u2032, smaller than the dots. page.js section 10 uses G.cases['30']; sims/sim_G_shadowbands.py draws the pattern with sb.crescent(tx, ty, 20).",
+    "fix": "Waves: add \"The short bright marks beside the streak are stars; gaps in the line are places that could not be measured.\" Rhythm: add \"On the left the error bars are smaller than the dots.\" Shadow bands: put <h4>Where each effect comes from</h4> above #bands-h, change 20 to 30 in sb.crescent(tx, ty, 20) and write \"30 s before totality\" under the picture."
+   },
+   {
+    "severity": "cosmetic",
+    "where": "Labels and legends: map legend, rhythm tooltip, simulator, verdict table, size tooltip",
+    "problem": "(1) The map dots are white in light mode and black in dark mode, but the legend shows the opposite. (2) The rhythm tooltip says \"waves per second (hz)\". (3) \"a star of this exposure on the left\": on a phone it is above. (4) T2 is rated \"Good\", which has no place on the scale High / Moderate / Low. (5) The presets for meteor A use 21.4\u2033 and 20.1 Hz, while the page's table has the corrected 20.1\u2033 and 19.9 Hz. (6) The tooltip for the satellites says \"all cases tried\", but their bar covers only 2 to 4\u2033 seeing.",
+    "evidence": "/private/tmp/claude-502/s/779143648897/scratchpad/tester/light_map.png and /private/tmp/claude-502/s/779143648897/scratchpad/tester/dark_map.png; tooltip text read in the browser; /private/tmp/claude-502/s/779143648897/scratchpad/tester/vp_sim_0.png; simui.js P (A: 21.4, F: 20.1) against data.json rec_table 1dx (20.1\u2033, 19.9 Hz)",
+    "fix": "(1) Legend class 'mk' for both dots, with .bg-mk{background:var(--mk);box-shadow:0 0 0 3px var(--air)} (tested). (2) lab[0].toLowerCase() + lab.slice(1). (3) 'the small picture is a star in the same exposure'. (4) \"Moderate to high.\" (5) A: 20.1 in the first preset and F: 19.9 in all three meteor presets. (6) For the satellites: 'turbulence, 2 to 4\u2033 seeing'."
+   }
+  ],
+  "checked_ok": [
+   "Desktop first screen: the answer and the verdict table are visible without scrolling, in light and dark mode",
+   "index.html is identical to a fresh build from body.html, page.js, data.json and values.json",
+   "No console errors in any run; no sideways page overflow at 390, 600, 820 and 1200 px, also with the number tables open",
+   "No overlapping or clipped chart labels at 1200 and 390 px; dark mode is readable in every figure",
+   "All six height buttons redraw the map and show the pressed state; dots agree with sims/log_B_requirements.txt at the heights I compared",
+   "All five simulator presets and both ends of all six sliders (from two presets) run without errors; \"New random air\" works",
+   "Simulator air: report/test_sim.py gives +6, +1, +2 and 0 % against the full model, as the page says",
+   "The three number tables match data.json; tooltips on the line, row and dot charts match the plotted values",
+   "Quoted values match the logs: 0.2 to 4.9\u2033, 35 to 80\u2033, 43 and 50 %, 93/85 and 62/32 %, 21 to 56\u2033 peak to peak, 0.5 and 1 px, 6 cm, 0.8 to 2.5 %",
+   "Strip magnification \"by up to 8 times\" is right (5.4, 4.4, 7.9 and 2.1)",
+   "Meteor D \"a quarter of a pixel\" is right for the scale at the frame edge (39\u2033/px)",
+   "T1 swing of 8.8\u2033, second jolt 0.35 s later, 72 Hz line in both trails, T2 198 s before T1",
+   "Reference numbers [1] to [10] point to the right entries; 12 of 14 external links open; AstroPix [8] says what the page claims",
+   "README.md exists and describes the layout and the rerun"
+  ],
+  "not_checked": [
+   "Real phones, Safari and Firefox: I used headless Chrome with phone size and touch emulation only",
+   "The two Kasson pages [3] answer 403 to scripts, so I could not open them",
+   "What sources 1, 2, 4 to 7 and 10 say; I only checked that the links open",
+   "The measurements themselves (ridges, star fits, plate solutions); I compared the page with the result files, not with new measurements",
+   "Whether the mount motion assumed for the MEO and GEO trails is realistic",
+   "Print layout and screen readers",
+   "The swipe hint proposed for the remaining scrolling charts and the 30 s shadow-band picture were not built or tested"
+  ]
+ }
+}

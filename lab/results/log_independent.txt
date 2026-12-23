@@ -1,0 +1,2 @@
+independent RK4: rms 19.47", peak to peak 68.6" | TwistLab: rms 19.34", peak to peak 67.4" | correlation 0.985
+best agreement 0.9991 at an offset of -2 of 300 samples (9 deg of a wave)

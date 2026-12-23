@@ -1,0 +1,24 @@
+{
+ "ground": {
+  "H": -15.0,
+  "U10": 2.0
+ },
+ "free_seeing": 1.0,
+ "title": "85 mm lens, meteor moving sideways 2.6 deg above the horizon, straight (two-dimensional) billows on a 7.6 K inversion 57 m up: the test case of the independent ray integrator",
+ "meteor": {
+  "elev_deg": 2.58,
+  "pa_deg": 106.0,
+  "xi_deg": 60.0,
+  "path_km": 28.0
+ },
+ "solids": [
+  {
+   "type": "billow",
+   "dT": 7.6,
+   "thick": 3.9,
+   "zi": 57,
+   "psi_deg": 71.8,
+   "stage": 62
+  }
+ ]
+}

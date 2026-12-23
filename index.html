@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Twisted meteors</title>
+<style>
+:root{color-scheme:light dark;--page:#fff;--text-1:#191919;--text-2:#5f5f5f;--line:#e4e4e4;--soft:#f5f5f4;--air:#257de0}
+@media (prefers-color-scheme:dark){:root{--page:#191919;--text-1:#efefef;--text-2:#a6a6a6;--line:#363636;--soft:#232323;--air:#338ced}}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--text-1);font:17px/1.6 system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Helvetica Neue",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:72px 24px}h1{font-size:38px;line-height:1.15;margin:0 0 12px}p{margin:0 0 16px}.sub{font-size:19px;color:var(--text-2);margin-bottom:36px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}.cards a{display:block;padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:inherit;text-decoration:none}.cards a:hover{border-color:var(--text-2)}.cards b{display:block;font-size:20px;margin-bottom:6px}.cards a>span{color:var(--text-2);font-size:15.5px}
+.foot{margin-top:40px;font-size:14.5px;color:var(--text-2)}a{color:var(--air)}
+.lang{position:fixed;top:10px;right:12px;display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--page)}.lang button{font:inherit;font-size:13.5px;border:0;background:transparent;color:var(--text-1);padding:5px 11px;cursor:pointer}.lang button[aria-pressed=true]{background:var(--text-1);color:var(--page)}
+[data-l]{display:none}html[lang=en] [data-l=en],html[lang^=zh] [data-l=zh]{display:revert}.lang [data-l]{display:block!important}
+</style></head><body>
+<div class="lang" role="group" aria-label="Language / 语言"><button type="button" data-l="en" lang="en">EN</button><button type="button" data-l="zh" lang="zh-Hans">中文</button></div>
+<main>
+<h1><span data-l="en">Twisted meteors</span><span data-l="zh">扭曲的流星</span></h1>
+<p class="sub"><span data-l="en">Some photographs show meteor streaks that are wavy instead of straight. Is it the air, or the camera?</span><span data-l="zh">有些照片里的流星迹线不是直的，而是波浪形的。是大气造成的，还是相机造成的？</span></p>
+<div class="cards">
+<a id="a-report" href="report/index.html"><b><span data-l="en">The case study</span><span data-l="zh">个案研究</span></b><span data-l="en">Four photographs of Geminid meteors and one satellite frame, measured and tested against air and camera.</span><span data-l="zh">四张双子座流星照片和一幅卫星画面：测量，并分别用大气和相机来检验。</span></a>
+<a id="a-lab" href="lab/index.html"><b>TwistLab</b><span data-l="en">The general study: when can air twist a meteor? With an interactive ray tracer.</span><span data-l="zh">一般性研究：大气在什么条件下能把流星拧弯？附可交互的光线追迹工具。</span></a>
+</div>
+<p class="foot"><span data-l="en">Code, data and the written literature review are in the repository; start with README.md.</span><span data-l="zh">代码、数据和成文的文献综述都在仓库里，请从 README.md 开始。</span></p>
+</main>
+<script>
+{ const q = new URLSearchParams(location.search).get('lang'); let s = null; try { s = localStorage.getItem('twist-lang'); } catch (e) {} const L = (q || s || ((navigator.language || 'en').toLowerCase().startsWith('zh') ? 'zh' : 'en')) === 'zh' ? 'zh' : 'en';
+  const set = l => { document.documentElement.lang = l === 'zh' ? 'zh-Hans' : 'en'; document.title = l === 'zh' ? '扭曲的流星' : 'Twisted meteors'; for (const b of document.querySelectorAll('.lang button')) b.setAttribute('aria-pressed', b.dataset.l === l); for (const a of document.querySelectorAll('.cards a')) a.href = a.getAttribute('href').split('?')[0] + '?lang=' + l; try { localStorage.setItem('twist-lang', l); } catch (e) {} };
+  set(L); for (const b of document.querySelectorAll('.lang button')) b.onclick = () => set(b.dataset.l); }
+</script></body></html>

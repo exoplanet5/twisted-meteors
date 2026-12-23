@@ -1,0 +1,2 @@
+#!/bin/zsh
+cd "$(dirname "$0")/src" && exec "${PY:-$HOME/.venvs/astro313/bin/python}" -m twist.cli "${@/#lab\//../lab/}"

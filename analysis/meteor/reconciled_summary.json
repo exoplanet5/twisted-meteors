@@ -1,0 +1,3124 @@
+{
+ "_about": {
+  "what": "One ridge per streak merged from methods A and B, its period, frequency and amplitude, and tests of its regularity. Made by reconcile.py; the ridges are in ridge_<key>.csv.",
+  "units": "arcsec, arcmin, Hz, s, km, m, m/s, m/s^2, px as named; all errors are 1 sigma; null = no limit",
+  "coordinates": "s_arcsec and t_s in the CSV files are counted from the first visible point of timeaxis_<key>.csv, along the streak in star coordinates and in nominal time (constant speed, begin height 97 km); frequencies counted in nominal time are about 1 % higher than freq_hz, which includes the expected loss of speed. Offsets are horizontal on the sky to within 5 deg, positive towards decreasing azimuth, with a quadratic removed. Rows are 1 px apart; the errors of neighbouring rows are correlated over about 4 px.",
+  "freq_hz": "mean over the measured ridge = omega_arcsec_s / (60 period_arcmin). omega_arcsec_s is the mean angular rate over the measured ridge (not the mid-streak value of timeaxis_summary.json), median of the joint Monte Carlo",
+  "freq_err_hz": "freq_err_from_period_hz and freq_err_from_omega_hz in quadrature. The period part allows for a wave of finite coherence; freq_err_from_omega_hz is mostly a common factor for all four streaks (begin height)",
+  "duration_s": "time covered by the measured ridge, so that cycles = freq_hz x duration_s; visible_duration_s is the whole visible streak",
+  "amp_arcsec": "semi-amplitude of the best sinusoid of constant period and amplitude; amp_start_arcsec and amp_end_arcsec come from a fit with exponentially changing amplitude and mean something only where amp_change_dlnL exceeds about 2; amp_err_arcsec includes half the spread of three estimators",
+  "q": "quality factor of a randomly driven resonator on top of random tilt, in the time coordinate",
+  "motion": "what the wave would mean if the light source itself moved sideways at its range: semi-amplitude, peak speed, peak acceleration",
+  "p_random_tilt_peak": "share of random series (one-axis tilt spectrum with the best-fitting knee, measured noise) whose strongest sinusoid explains at least the observed share of the variance; p_random_tilt_likelihood_ratio: same for the likelihood ratio resonator / random tilt. Random tilt is stationary in time, or in angle where the name ends in _angle (pattern at rest, swept by the line of sight). A p equal to 1 / (number of trials + 1) is an upper limit"
+ },
+ "6194": {
+  "freq_hz": 17.23,
+  "freq_err_hz": 0.8417,
+  "freq_err_from_period_hz": 0.5184,
+  "freq_err_from_omega_hz": 0.6631,
+  "freq_err_from_period_if_strictly_periodic_hz": 0.1474,
+  "period_arcmin": 34.61,
+  "period_err_arcmin": 0.9196,
+  "period_err_if_strictly_periodic_arcmin": 0.2349,
+  "period_px": 41.74,
+  "amp_arcsec": 20.76,
+  "amp_err_arcsec": 2.206,
+  "amp_px": 0.4068,
+  "amp_start_arcsec": 9.075,
+  "amp_end_arcsec": 36.86,
+  "amp_change_dlnL": 4.599,
+  "rms_arcsec": 16.08,
+  "rms_noise_removed_arcsec": 15.61,
+  "variance_explained_by_sinusoid": 0.8129,
+  "cycles": 7.091,
+  "duration_s": 0.4116,
+  "duration_err_s": 0.01584,
+  "visible_duration_s": 0.548,
+  "visible_duration_err_s": 0.0392,
+  "ridge_length_deg": 4.09,
+  "omega_arcsec_s": 35780.0,
+  "omega_err": 1378.0,
+  "omega_start_arcsec_s": 33770.0,
+  "omega_end_arcsec_s": 38880.0,
+  "omega_mid_streak_arcsec_s": 35500.0,
+  "range_km": 143.9,
+  "range_err_km": 5.156,
+  "elev_deg": 35.62,
+  "elev_apparent_deg": 35.64,
+  "q_best": 17.27,
+  "q_lo68": 9.163,
+  "q_hi68": 46.26,
+  "q_lo95": 5.502,
+  "q_hi95": 216.7,
+  "bic_random_tilt": 558.7,
+  "bic_best_narrow_band": 518.2,
+  "delta_bic": 40.5,
+  "delta_bic_angle": 44.47,
+  "random_tilt_best_knee_hz": 17.53,
+  "random_tilt_best_knee_cycles_per_arcmin": 0.02908,
+  "p_random_tilt_peak": 0.0001175,
+  "p_random_tilt_peak_with_as_many_cycles": 7.5e-06,
+  "p_random_tilt_likelihood_ratio": 0.0002,
+  "p_random_tilt_peak_angle": 7.5e-06,
+  "p_random_tilt_likelihood_ratio_angle": 0.0002,
+  "broadband_rest_rms_arcsec": 10.45,
+  "motion_amp_m": 14.47,
+  "motion_speed_m_s": 1568.0,
+  "motion_accel_m_s2": 169600.0,
+  "motion_amp_m_err": 1.619,
+  "motion_speed_m_s_err": 173.7,
+  "motion_accel_m_s2_err": 21880.0,
+  "path_per_cycle_km": 2.037,
+  "height_per_cycle_km": 2.013,
+  "median_offset_error_arcsec": 3.113
+ },
+ "4861": {
+  "freq_hz": 16.71,
+  "freq_err_hz": 1.249,
+  "freq_err_from_period_hz": 0.916,
+  "freq_err_from_omega_hz": 0.8485,
+  "freq_err_from_period_if_strictly_periodic_hz": 0.3245,
+  "period_arcmin": 9.576,
+  "period_err_arcmin": 0.1164,
+  "period_err_if_strictly_periodic_arcmin": 0.1101,
+  "period_px": 13.17,
+  "amp_arcsec": 10.55,
+  "amp_err_arcsec": 1.678,
+  "amp_px": 0.2687,
+  "amp_start_arcsec": 12.43,
+  "amp_end_arcsec": 6.291,
+  "amp_change_dlnL": 0.445,
+  "rms_arcsec": 9.521,
+  "rms_noise_removed_arcsec": 8.294,
+  "variance_explained_by_sinusoid": 0.6161,
+  "cycles": 8.127,
+  "duration_s": 0.4864,
+  "duration_err_s": 0.0247,
+  "visible_duration_s": 0.561,
+  "visible_duration_err_s": 0.0375,
+  "ridge_length_deg": 1.297,
+  "omega_arcsec_s": 9599.0,
+  "omega_err": 488.7,
+  "omega_start_arcsec_s": 8533.0,
+  "omega_end_arcsec_s": 11000.0,
+  "omega_mid_streak_arcsec_s": 9645.0,
+  "range_km": 133.7,
+  "range_err_km": 4.317,
+  "elev_deg": 40.84,
+  "elev_apparent_deg": 40.87,
+  "q_best": 6.457,
+  "q_lo68": 3.791,
+  "q_hi68": 13.3,
+  "q_lo95": 2.369,
+  "q_hi95": 46.39,
+  "bic_random_tilt": 275.7,
+  "bic_best_narrow_band": 258.6,
+  "delta_bic": 17.17,
+  "delta_bic_angle": 27.85,
+  "random_tilt_best_knee_hz": 17.12,
+  "random_tilt_best_knee_cycles_per_arcmin": 0.1063,
+  "p_random_tilt_peak": 0.05802,
+  "p_random_tilt_peak_with_as_many_cycles": 0.009232,
+  "p_random_tilt_likelihood_ratio": 0.0003,
+  "p_random_tilt_peak_angle": 0.002927,
+  "p_random_tilt_likelihood_ratio_angle": 0.0002,
+  "broadband_rest_rms_arcsec": 5.658,
+  "motion_amp_m": 6.836,
+  "motion_speed_m_s": 715.6,
+  "motion_accel_m_s2": 74800.0,
+  "motion_amp_m_err": 1.107,
+  "motion_speed_m_s_err": 123.9,
+  "motion_accel_m_s2_err": 15900.0,
+  "path_per_cycle_km": 2.124,
+  "height_per_cycle_km": 1.671,
+  "median_offset_error_arcsec": 4.509
+ },
+ "1dx": {
+  "freq_hz": 19.91,
+  "freq_err_hz": 0.6618,
+  "freq_err_from_period_hz": 0.2173,
+  "freq_err_from_omega_hz": 0.6251,
+  "freq_err_from_period_if_strictly_periodic_hz": 0.04236,
+  "period_arcmin": 12.55,
+  "period_err_arcmin": 0.142,
+  "period_err_if_strictly_periodic_arcmin": 0.03182,
+  "period_px": 43.26,
+  "amp_arcsec": 20.11,
+  "amp_err_arcsec": 1.276,
+  "amp_px": 1.168,
+  "amp_start_arcsec": 11.45,
+  "amp_end_arcsec": 32.67,
+  "amp_change_dlnL": 15.57,
+  "rms_arcsec": 15.66,
+  "rms_noise_removed_arcsec": 15.46,
+  "variance_explained_by_sinusoid": 0.8218,
+  "cycles": 11.9,
+  "duration_s": 0.5978,
+  "duration_err_s": 0.01877,
+  "visible_duration_s": 0.687,
+  "visible_duration_err_s": 0.0294,
+  "ridge_length_deg": 2.49,
+  "omega_arcsec_s": 14990.0,
+  "omega_err": 471.4,
+  "omega_start_arcsec_s": 15400.0,
+  "omega_end_arcsec_s": 14930.0,
+  "omega_mid_streak_arcsec_s": 15100.0,
+  "range_km": 454.3,
+  "range_err_km": 12.38,
+  "elev_deg": 8.872,
+  "elev_apparent_deg": 8.976,
+  "q_best": 68.2,
+  "q_lo68": 34.53,
+  "q_hi68": 203.0,
+  "q_lo95": 20.12,
+  "q_hi95": 1033.0,
+  "bic_random_tilt": 868.5,
+  "bic_best_narrow_band": 740.5,
+  "delta_bic": 128.1,
+  "delta_bic_angle": 126.9,
+  "random_tilt_best_knee_hz": 19.9,
+  "random_tilt_best_knee_cycles_per_arcmin": 0.07868,
+  "p_random_tilt_peak": 2.5e-06,
+  "p_random_tilt_peak_with_as_many_cycles": 2.5e-06,
+  "p_random_tilt_likelihood_ratio": 0.0004998,
+  "p_random_tilt_peak_angle": 2.5e-06,
+  "p_random_tilt_likelihood_ratio_angle": 0.0004998,
+  "broadband_rest_rms_arcsec": 5.705,
+  "motion_amp_m": 44.26,
+  "motion_speed_m_s": 5539.0,
+  "motion_accel_m_s2": 693200.0,
+  "motion_amp_m_err": 3.023,
+  "motion_speed_m_s_err": 362.1,
+  "motion_accel_m_s2_err": 53570.0,
+  "path_per_cycle_km": 1.759,
+  "height_per_cycle_km": 1.48,
+  "median_offset_error_arcsec": 2.245
+ },
+ "spiral": {
+  "freq_hz": 19.31,
+  "freq_err_hz": 0.5795,
+  "freq_err_from_period_hz": 0.1078,
+  "freq_err_from_omega_hz": 0.5693,
+  "freq_err_from_period_if_strictly_periodic_hz": 0.03722,
+  "period_arcmin": 10.5,
+  "period_err_arcmin": 0.04614,
+  "period_err_if_strictly_periodic_arcmin": 0.01817,
+  "period_px": 36.27,
+  "amp_arcsec": 27.9,
+  "amp_err_arcsec": 1.32,
+  "amp_px": 1.65,
+  "amp_start_arcsec": 33.65,
+  "amp_end_arcsec": 22.6,
+  "amp_change_dlnL": 3.716,
+  "rms_arcsec": 21.49,
+  "rms_noise_removed_arcsec": 21.42,
+  "variance_explained_by_sinusoid": 0.8423,
+  "cycles": 12.79,
+  "duration_s": 0.6623,
+  "duration_err_s": 0.01952,
+  "visible_duration_s": 0.714,
+  "visible_duration_err_s": 0.0265,
+  "ridge_length_deg": 2.238,
+  "omega_arcsec_s": 12160.0,
+  "omega_err": 359.0,
+  "omega_start_arcsec_s": 12460.0,
+  "omega_end_arcsec_s": 12070.0,
+  "omega_mid_streak_arcsec_s": 12200.0,
+  "range_km": 551.8,
+  "range_err_km": 13.96,
+  "elev_deg": 6.518,
+  "elev_apparent_deg": 6.654,
+  "q_best": 232.5,
+  "q_lo68": 79.66,
+  "q_hi68": 985.3,
+  "q_lo95": 35.73,
+  "q_hi95": null,
+  "bic_random_tilt": 846.9,
+  "bic_best_narrow_band": 717.6,
+  "delta_bic": 129.3,
+  "delta_bic_angle": 134.3,
+  "random_tilt_best_knee_hz": 19.02,
+  "random_tilt_best_knee_cycles_per_arcmin": 0.09331,
+  "p_random_tilt_peak": 2.5e-06,
+  "p_random_tilt_peak_with_as_many_cycles": 2.5e-06,
+  "p_random_tilt_likelihood_ratio": 0.0004998,
+  "p_random_tilt_peak_angle": 2.5e-06,
+  "p_random_tilt_likelihood_ratio_angle": 0.0004998,
+  "broadband_rest_rms_arcsec": 10.32,
+  "motion_amp_m": 74.66,
+  "motion_speed_m_s": 9059.0,
+  "motion_accel_m_s2": 1099000.0,
+  "motion_amp_m_err": 3.939,
+  "motion_speed_m_s_err": 450.5,
+  "motion_accel_m_s2_err": 66810.0,
+  "path_per_cycle_km": 1.819,
+  "height_per_cycle_km": 1.516,
+  "median_offset_error_arcsec": 1.194
+ },
+ "tests": {
+  "A_against_B": {
+   "6194": {
+    "rows_merged": 297,
+    "rows_both": 219,
+    "rows_only_A": 7,
+    "rows_only_B": 71,
+    "outliers_removed_from_A": [
+     118.0
+    ],
+    "single_steps": {
+     "n": 240,
+     "corr": 0.9772,
+     "mean_diff_arcsec": -0.9157,
+     "rms_diff_arcsec": 3.323,
+     "rms_diff_over_quoted_errors": 0.4602,
+     "n_beyond_2p5_sigma": 0,
+     "l_px_beyond_2p5_sigma": []
+    },
+    "after_smoothing_A_to_the_resolution_of_B": {
+     "corr": 0.9899,
+     "rms_diff_arcsec": 2.226,
+     "rms_diff_px": 0.04353
+    },
+    "A_amplitude_factor_lost_to_blur": 0.9956,
+    "arcsec_scale_of_A_over_time_axis": 1.0,
+    "arcsec_scale_of_B_over_time_axis": 1.001,
+    "own_rows": {
+     "A": {
+      "amp": 20.57,
+      "P": 2075.0,
+      "rms": 15.87
+     },
+     "B": {
+      "amp": 21.24,
+      "P": 2093.0,
+      "rms": 16.21
+     }
+    },
+    "common_rows": {
+     "A": {
+      "amp": 20.54,
+      "amp_corrected": 20.63,
+      "P": 2090.0
+     },
+     "B": {
+      "amp": 20.97,
+      "P": 2090.0
+     },
+     "phase_diff_deg": 0.2305
+    },
+    "merged": {
+     "amp": 20.76,
+     "P": 2077.0,
+     "rms": 16.08,
+     "R2": 0.8129,
+     "median_err": 3.113
+    },
+    "third_estimator_C": {
+     "C_minus_B": {
+      "corr": 0.9838,
+      "rms_arcsec": 2.914
+     },
+     "C_minus_A": {
+      "corr": 0.9799,
+      "rms_arcsec": 3.161
+     },
+     "amp_linear_light": 19.58,
+     "amp_srgb_values": 19.38,
+     "P_linear_light": 2084.0,
+     "P_srgb_values": 2084.0,
+     "ridge_change_rms_arcsec": 0.5399,
+     "pixel_grid": {
+      "wave_px": 41.74,
+      "nearest_beat": "none up to order 12 per axis within half a resolution element"
+     }
+    },
+    "blur_test_recovered_share_of_a_known_wave": {
+     "line_width_px": 0.628,
+     "period_px": 41.58,
+     "A": 0.9946,
+     "C": 0.9727,
+     "formula_A": 0.9955,
+     "formula_C": 0.972
+    },
+    "amplitude_on_common_rows_corrected_for_blur": {
+     "A": 20.63,
+     "B": 20.97,
+     "C": 20.13
+    }
+   },
+   "4861": {
+    "rows_merged": 108,
+    "rows_both": 82,
+    "rows_only_A": 0,
+    "rows_only_B": 26,
+    "outliers_removed_from_A": [],
+    "single_steps": {
+     "n": 88,
+     "corr": 0.8435,
+     "mean_diff_arcsec": 1.628,
+     "rms_diff_arcsec": 5.433,
+     "rms_diff_over_quoted_errors": 0.8577,
+     "n_beyond_2p5_sigma": 1,
+     "l_px_beyond_2p5_sigma": [
+      76
+     ]
+    },
+    "after_smoothing_A_to_the_resolution_of_B": {
+     "corr": 0.9209,
+     "rms_diff_arcsec": 3.911,
+     "rms_diff_px": 0.09966
+    },
+    "A_amplitude_factor_lost_to_blur": 0.894,
+    "arcsec_scale_of_A_over_time_axis": 1.0,
+    "arcsec_scale_of_B_over_time_axis": 1.0,
+    "own_rows": {
+     "A": {
+      "amp": 8.853,
+      "P": 575.9,
+      "rms": 9.424
+     },
+     "B": {
+      "amp": 10.61,
+      "P": 575.3,
+      "rms": 9.566
+     }
+    },
+    "common_rows": {
+     "A": {
+      "amp": 8.853,
+      "amp_corrected": 9.902,
+      "P": 575.9
+     },
+     "B": {
+      "amp": 10.43,
+      "P": 580.0
+     },
+     "phase_diff_deg": -16.64
+    },
+    "merged": {
+     "amp": 10.55,
+     "P": 574.5,
+     "rms": 9.521,
+     "R2": 0.6161,
+     "median_err": 4.509
+    },
+    "third_estimator_C": {
+     "C_minus_B": {
+      "corr": 0.9067,
+      "rms_arcsec": 4.598
+     },
+     "C_minus_A": {
+      "corr": 0.8575,
+      "rms_arcsec": 4.967
+     },
+     "amp_linear_light": 7.268,
+     "amp_srgb_values": 7.26,
+     "P_linear_light": 575.9,
+     "P_srgb_values": 576.2,
+     "ridge_change_rms_arcsec": 2.201,
+     "pixel_grid": {
+      "wave_px": 13.17,
+      "nearest_beat": "order 15: (9,6) of the colour mosaic",
+      "beat_px": 12.86,
+      "beat_is_harmonic": 3,
+      "fundamental_px": 38.59,
+      "amp_arcsec_at_fundamental_and_lower_harmonics": [
+       2.61,
+       0.98
+      ],
+      "amp_arcsec_of_the_wave": 10.55
+     }
+    },
+    "blur_test_recovered_share_of_a_known_wave": {
+     "line_width_px": 0.9935,
+     "period_px": 13.17,
+     "A": 0.8933,
+     "C": 0.701,
+     "formula_A": 0.8937,
+     "formula_C": 0.6964
+    },
+    "amplitude_on_common_rows_corrected_for_blur": {
+     "A": 9.902,
+     "B": 10.43,
+     "C": 10.37
+    }
+   },
+   "1dx": {
+    "rows_merged": 516,
+    "rows_both": 418,
+    "rows_only_A": 0,
+    "rows_only_B": 98,
+    "outliers_removed_from_A": [],
+    "single_steps": {
+     "n": 435,
+     "corr": 0.9661,
+     "mean_diff_arcsec": -1.659,
+     "rms_diff_arcsec": 4.265,
+     "rms_diff_over_quoted_errors": 0.8567,
+     "n_beyond_2p5_sigma": 3,
+     "l_px_beyond_2p5_sigma": [
+      173,
+      175,
+      525
+     ]
+    },
+    "after_smoothing_A_to_the_resolution_of_B": {
+     "corr": 0.9865,
+     "rms_diff_arcsec": 2.71,
+     "rms_diff_px": 0.1574
+    },
+    "A_amplitude_factor_lost_to_blur": 0.9832,
+    "arcsec_scale_of_A_over_time_axis": 0.9895,
+    "arcsec_scale_of_B_over_time_axis": 1.001,
+    "own_rows": {
+     "A": {
+      "amp": 21.54,
+      "P": 751.0,
+      "rms": 16.42
+     },
+     "B": {
+      "amp": 20.02,
+      "P": 753.4,
+      "rms": 15.64
+     }
+    },
+    "common_rows": {
+     "A": {
+      "amp": 21.54,
+      "amp_corrected": 21.9,
+      "P": 751.0
+     },
+     "B": {
+      "amp": 22.15,
+      "P": 751.7
+     },
+     "phase_diff_deg": -2.749
+    },
+    "merged": {
+     "amp": 20.11,
+     "P": 753.0,
+     "rms": 15.66,
+     "R2": 0.8218,
+     "median_err": 2.245
+    },
+    "third_estimator_C": {
+     "C_minus_B": {
+      "corr": 0.9874,
+      "rms_arcsec": 2.508
+     },
+     "C_minus_A": {
+      "corr": 0.9666,
+      "rms_arcsec": 4.191
+     },
+     "amp_linear_light": 20.86,
+     "amp_srgb_values": 20.81,
+     "P_linear_light": 753.6,
+     "P_srgb_values": 753.6,
+     "ridge_change_rms_arcsec": 0.5751,
+     "pixel_grid": {
+      "wave_px": 43.26,
+      "nearest_beat": "none up to order 12 per axis within half a resolution element"
+     }
+    },
+    "blur_test_recovered_share_of_a_known_wave": {
+     "line_width_px": 1.269,
+     "period_px": 43.28,
+     "A": 0.9833,
+     "C": 0.963,
+     "formula_A": 0.9832,
+     "formula_C": 0.9617
+    },
+    "amplitude_on_common_rows_corrected_for_blur": {
+     "A": 21.9,
+     "B": 22.15,
+     "C": 21.67
+    }
+   },
+   "spiral": {
+    "rows_merged": 465,
+    "rows_both": 399,
+    "rows_only_A": 0,
+    "rows_only_B": 66,
+    "outliers_removed_from_A": [],
+    "single_steps": {
+     "n": 414,
+     "corr": 0.9887,
+     "mean_diff_arcsec": 1.428,
+     "rms_diff_arcsec": 3.27,
+     "rms_diff_over_quoted_errors": 0.9797,
+     "n_beyond_2p5_sigma": 7,
+     "l_px_beyond_2p5_sigma": [
+      66,
+      183,
+      229,
+      383,
+      410,
+      478,
+      480
+     ]
+    },
+    "after_smoothing_A_to_the_resolution_of_B": {
+     "corr": 0.9971,
+     "rms_diff_arcsec": 1.7,
+     "rms_diff_px": 0.1006
+    },
+    "A_amplitude_factor_lost_to_blur": 0.978,
+    "arcsec_scale_of_A_over_time_axis": 0.9825,
+    "arcsec_scale_of_B_over_time_axis": 1.002,
+    "own_rows": {
+     "A": {
+      "amp": 28.03,
+      "P": 630.4,
+      "rms": 21.55
+     },
+     "B": {
+      "amp": 27.76,
+      "P": 629.7,
+      "rms": 21.36
+     }
+    },
+    "common_rows": {
+     "A": {
+      "amp": 28.03,
+      "amp_corrected": 28.66,
+      "P": 630.4
+     },
+     "B": {
+      "amp": 28.3,
+      "P": 630.1
+     },
+     "phase_diff_deg": 0.9521
+    },
+    "merged": {
+     "amp": 27.9,
+     "P": 629.8,
+     "rms": 21.49,
+     "R2": 0.8423,
+     "median_err": 1.194
+    },
+    "third_estimator_C": {
+     "C_minus_B": {
+      "corr": 0.9924,
+      "rms_arcsec": 2.654
+     },
+     "C_minus_A": {
+      "corr": 0.9889,
+      "rms_arcsec": 3.218
+     },
+     "amp_linear_light": 27.57,
+     "amp_srgb_values": 27.41,
+     "P_linear_light": 630.2,
+     "P_srgb_values": 630.0,
+     "ridge_change_rms_arcsec": 0.5387,
+     "pixel_grid": {
+      "wave_px": 36.28,
+      "nearest_beat": "none up to order 12 per axis within half a resolution element"
+     }
+    },
+    "blur_test_recovered_share_of_a_known_wave": {
+     "line_width_px": 1.218,
+     "period_px": 36.28,
+     "A": 0.9777,
+     "C": 0.9502,
+     "formula_A": 0.978,
+     "formula_C": 0.9477
+    },
+    "amplitude_on_common_rows_corrected_for_blur": {
+     "A": 28.66,
+     "B": 28.3,
+     "C": 29.01
+    }
+   }
+  },
+  "narrow_band_against_random_tilt": {
+   "6194": {
+    "models_in_time": {
+     "random tilt": {
+      "lnL": -266.4,
+      "k": 6,
+      "BIC": 558.7
+     },
+     "resonator": {
+      "lnL": -244.0,
+      "k": 7,
+      "BIC": 518.2
+     },
+     "resonator + random tilt": {
+      "lnL": -244.0,
+      "k": 9,
+      "BIC": 526.9
+     },
+     "sinusoid": {
+      "lnL": -264.3,
+      "k": 7,
+      "BIC": 558.9
+     },
+     "sinusoid, growing or decaying": {
+      "lnL": -260.5,
+      "k": 8,
+      "BIC": 555.5
+     },
+     "sinusoid + random tilt": {
+      "lnL": -246.7,
+      "k": 9,
+      "BIC": 532.2
+     },
+     "sinusoid, growing or decaying, + random tilt": {
+      "lnL": -242.1,
+      "k": 10,
+      "BIC": 527.3
+     }
+    },
+    "models_in_angle": {
+     "random tilt": {
+      "lnL": -265.7,
+      "k": 6,
+      "BIC": 557.3
+     },
+     "resonator": {
+      "lnL": -241.3,
+      "k": 7,
+      "BIC": 512.8
+     },
+     "resonator + random tilt": {
+      "lnL": -241.3,
+      "k": 9,
+      "BIC": 521.4
+     },
+     "sinusoid": {
+      "lnL": -255.0,
+      "k": 7,
+      "BIC": 540.2
+     },
+     "sinusoid, growing or decaying": {
+      "lnL": -248.5,
+      "k": 8,
+      "BIC": 531.6
+     },
+     "sinusoid + random tilt": {
+      "lnL": -240.5,
+      "k": 9,
+      "BIC": 520.0
+     },
+     "sinusoid, growing or decaying, + random tilt": {
+      "lnL": -235.5,
+      "k": 10,
+      "BIC": 514.3
+     }
+    },
+    "samples": 75,
+    "quality_factor_time": {
+     "best": 17.27,
+     "range68": [
+      9.163,
+      46.26
+     ],
+     "range95": [
+      5.502,
+      216.7
+     ],
+     "grid": [
+      1.5,
+      2.412,
+      3.879,
+      6.238,
+      10.03,
+      16.13,
+      17.27,
+      25.94,
+      41.71,
+      67.08,
+      107.9,
+      173.5,
+      279.0,
+      448.6,
+      721.4,
+      1160.0,
+      1866.0,
+      3000.0
+     ],
+     "dlnL": [
+      -12.26,
+      -7.188,
+      -3.534,
+      -1.341,
+      -0.3022,
+      -0.003453,
+      0.0,
+      -0.1095,
+      -0.4139,
+      -0.8092,
+      -1.246,
+      -1.702,
+      -2.167,
+      -2.637,
+      -3.109,
+      -3.582,
+      -4.056,
+      -4.531
+     ]
+    },
+    "quality_factor_angle": {
+     "best": 22.32,
+     "range68": [
+      11.42,
+      63.69
+     ],
+     "range95": [
+      6.555,
+      311.6
+     ]
+    },
+    "monte_carlo": {
+     "time": {
+      "observed": {
+       "R2": 0.7673,
+       "f": 17.57,
+       "cycles": 7.135,
+       "amplitude": 19.97
+      },
+      "knee_hz": 17.53,
+      "sd": 20.5,
+      "best_knee": {
+       "n": 400000,
+       "n_R2": 46,
+       "n_R2_and_as_many_cycles": 2,
+       "n_amplitude": 2868,
+       "p_R2": 0.0001175,
+       "p_R2_and_as_many_cycles": 7.5e-06,
+       "p_amplitude": 0.007172,
+       "median_R2": 0.2948,
+       "largest_R2": 0.854,
+       "median_cycles": 4.522
+      },
+      "knee_scan": {
+       "x 0.25": {
+        "n": 40000,
+        "n_R2": 13,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 0.00035,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.1798,
+        "largest_R2": 0.8201,
+        "median_cycles": 3.22,
+        "dlnL": -16.23
+       },
+       "x 0.5": {
+        "n": 40000,
+        "n_R2": 323,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 532,
+        "p_R2": 0.0081,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.01332,
+        "median_R2": 0.3386,
+        "largest_R2": 0.8968,
+        "median_cycles": 3.462,
+        "dlnL": -9.748
+       },
+       "x 0.7": {
+        "n": 40000,
+        "n_R2": 68,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 497,
+        "p_R2": 0.001725,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.01245,
+        "median_R2": 0.3344,
+        "largest_R2": 0.902,
+        "median_cycles": 3.968,
+        "dlnL": -5.291
+       },
+       "x 1.4": {
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 149,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.00375,
+        "median_R2": 0.2528,
+        "largest_R2": 0.7245,
+        "median_cycles": 5.046,
+        "dlnL": -5.811
+       },
+       "x 2": {
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 61,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.00155,
+        "median_R2": 0.2123,
+        "largest_R2": 0.6633,
+        "median_cycles": 5.508,
+        "dlnL": -15.9
+       },
+       "x 4": {
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 11,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.0003,
+        "median_R2": 0.1567,
+        "largest_R2": 0.5211,
+        "median_cycles": 6.145,
+        "dlnL": -36.35
+       }
+      },
+      "other_spectra": {
+       "smooth knee": {
+        "lnL": -274.7,
+        "BIC": 575.3,
+        "p": [
+         -2.553,
+         3.409,
+         2.708
+        ],
+        "n": 40000,
+        "n_R2": 25,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 3676,
+        "p_R2": 0.00065,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.09192,
+        "median_R2": 0.2935,
+        "largest_R2": 0.8476,
+        "median_cycles": 3.77
+       },
+       "outer scale": {
+        "lnL": -263.6,
+        "BIC": 557.4,
+        "p": [
+         -2.55,
+         2.622,
+         2.871,
+         2.783
+        ],
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 28,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.000725,
+        "median_R2": 0.2946,
+        "largest_R2": 0.7515,
+        "median_cycles": 5.178
+       },
+       "outer scale, along": {
+        "lnL": -259.1,
+        "BIC": 548.5,
+        "p": [
+         -2.551,
+         2.423,
+         2.859,
+         2.403
+        ],
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 3,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.0001,
+        "median_R2": 0.2962,
+        "largest_R2": 0.7273,
+        "median_cycles": 6.101
+       },
+       "free slopes": {
+        "lnL": -244.3,
+        "BIC": 523.2,
+        "p": [
+         -0.03085,
+         2.678,
+         2.923,
+         5.506,
+         11.5
+        ],
+        "n": 40000,
+        "n_R2": 2810,
+        "n_R2_and_as_many_cycles": 2808,
+        "n_amplitude": 6860,
+        "p_R2": 0.07027,
+        "p_R2_and_as_many_cycles": 0.07022,
+        "p_amplitude": 0.1715,
+        "median_R2": 0.5359,
+        "largest_R2": 0.941,
+        "median_cycles": 7.311
+       }
+      },
+      "likelihood_ratio": {
+       "observed_dlnL": 22.34,
+       "n": 5000,
+       "n_as_large": 0,
+       "p": 0.0002,
+       "null_median": 1.905,
+       "null_99": 6.715,
+       "null_max": 10.87,
+       "observed_best": [
+        18.19,
+        25.0
+       ],
+       "null_Q_16_50_84": [
+        0.7,
+        1.0,
+        1.5
+       ]
+      }
+     },
+     "angle": {
+      "observed": {
+       "R2": 0.8165,
+       "f": 17.46,
+       "cycles": 7.091,
+       "amplitude": 20.6
+      },
+      "knee_hz": 17.58,
+      "sd": 19.99,
+      "best_knee": {
+       "n": 400000,
+       "n_R2": 2,
+       "n_R2_and_as_many_cycles": 0,
+       "n_amplitude": 1331,
+       "p_R2": 7.5e-06,
+       "p_R2_and_as_many_cycles": 2.5e-06,
+       "p_amplitude": 0.00333,
+       "median_R2": 0.2908,
+       "largest_R2": 0.8507,
+       "median_cycles": 4.511
+      },
+      "likelihood_ratio": {
+       "observed_dlnL": 24.27,
+       "n": 5000,
+       "n_as_large": 0,
+       "p": 0.0002,
+       "null_median": 1.877,
+       "null_99": 6.315,
+       "null_max": 18.2,
+       "observed_best": [
+        17.57,
+        25.0
+       ],
+       "null_Q_16_50_84": [
+        0.7,
+        1.0,
+        1.5
+       ]
+      }
+     }
+    },
+    "robustness": {
+     "samples shifted by 1 px": {
+      "n": 74,
+      "dBIC_random_tilt_minus_best": 38.88,
+      "best": "res",
+      "f_hz": 17.81,
+      "Q_plain_resonator": 16.69,
+      "ln_ratio_time_to_angle_finite": -2.315,
+      "ln_ratio_time_to_angle_strict": -5.566
+     },
+     "samples shifted by 2 px": {
+      "n": 74,
+      "dBIC_random_tilt_minus_best": 38.6,
+      "best": "res",
+      "f_hz": 17.84,
+      "Q_plain_resonator": 15.2,
+      "ln_ratio_time_to_angle_finite": -2.246,
+      "ln_ratio_time_to_angle_strict": -5.561
+     },
+     "samples shifted by 3 px": {
+      "n": 74,
+      "dBIC_random_tilt_minus_best": 39.95,
+      "best": "res",
+      "f_hz": 17.81,
+      "Q_plain_resonator": 16.15,
+      "ln_ratio_time_to_angle_finite": -2.449,
+      "ln_ratio_time_to_angle_strict": -5.982
+     },
+     "noise halved": {
+      "n": 75,
+      "dBIC_random_tilt_minus_best": 33.54,
+      "best": "res",
+      "f_hz": 17.64,
+      "Q_plain_resonator": 13.24,
+      "ln_ratio_time_to_angle_finite": -2.087,
+      "ln_ratio_time_to_angle_strict": -8.897
+     },
+     "B alone": {
+      "n": 73,
+      "dBIC_random_tilt_minus_best": 51.32,
+      "best": "res",
+      "f_hz": 17.48,
+      "Q_plain_resonator": 34.22,
+      "ln_ratio_time_to_angle_finite": -1.7,
+      "ln_ratio_time_to_angle_strict": -4.058
+     },
+     "C alone": {
+      "n": 58,
+      "dBIC_random_tilt_minus_best": 49.14,
+      "best": "res",
+      "f_hz": 17.65,
+      "Q_plain_resonator": 21.46,
+      "ln_ratio_time_to_angle_finite": -3.042,
+      "ln_ratio_time_to_angle_strict": -9.115
+     }
+    }
+   },
+   "4861": {
+    "models_in_time": {
+     "random tilt": {
+      "lnL": -127.1,
+      "k": 6,
+      "BIC": 275.7
+     },
+     "resonator": {
+      "lnL": -116.7,
+      "k": 7,
+      "BIC": 258.6
+     },
+     "resonator + random tilt": {
+      "lnL": -116.7,
+      "k": 9,
+      "BIC": 265.7
+     },
+     "sinusoid": {
+      "lnL": -118.4,
+      "k": 7,
+      "BIC": 261.8
+     },
+     "sinusoid, growing or decaying": {
+      "lnL": -117.8,
+      "k": 8,
+      "BIC": 264.3
+     },
+     "sinusoid + random tilt": {
+      "lnL": -116.8,
+      "k": 9,
+      "BIC": 265.8
+     },
+     "sinusoid, growing or decaying, + random tilt": {
+      "lnL": -116.3,
+      "k": 10,
+      "BIC": 268.5
+     }
+    },
+    "models_in_angle": {
+     "random tilt": {
+      "lnL": -127.4,
+      "k": 6,
+      "BIC": 276.3
+     },
+     "resonator": {
+      "lnL": -116.1,
+      "k": 7,
+      "BIC": 257.3
+     },
+     "resonator + random tilt": {
+      "lnL": -115.8,
+      "k": 9,
+      "BIC": 263.8
+     },
+     "sinusoid": {
+      "lnL": -111.7,
+      "k": 7,
+      "BIC": 248.4
+     },
+     "sinusoid, growing or decaying": {
+      "lnL": -111.7,
+      "k": 8,
+      "BIC": 252.0
+     },
+     "sinusoid + random tilt": {
+      "lnL": -111.5,
+      "k": 9,
+      "BIC": 255.2
+     },
+     "sinusoid, growing or decaying, + random tilt": {
+      "lnL": -111.5,
+      "k": 10,
+      "BIC": 258.8
+     }
+    },
+    "samples": 36,
+    "quality_factor_time": {
+     "best": 6.457,
+     "range68": [
+      3.791,
+      13.3
+     ],
+     "range95": [
+      2.369,
+      46.39
+     ],
+     "grid": [
+      1.5,
+      2.412,
+      3.879,
+      6.238,
+      6.457,
+      10.03,
+      16.13,
+      25.94,
+      41.71,
+      67.08,
+      107.9,
+      173.5,
+      279.0,
+      448.6,
+      721.4,
+      1160.0,
+      1866.0,
+      3000.0
+     ],
+     "dlnL": [
+      -4.26,
+      -1.828,
+      -0.4324,
+      -0.001975,
+      0.0,
+      -0.2063,
+      -0.7003,
+      -1.235,
+      -1.798,
+      -2.344,
+      -2.871,
+      -3.38,
+      -3.878,
+      -4.368,
+      -4.852,
+      -5.333,
+      -5.812,
+      -6.289
+     ]
+    },
+    "quality_factor_angle": {
+     "best": 3000.0,
+     "range68": [
+      93.58,
+      null
+     ],
+     "range95": [
+      3.79,
+      null
+     ]
+    },
+    "monte_carlo": {
+     "time": {
+      "observed": {
+       "R2": 0.4609,
+       "f": 16.57,
+       "cycles": 7.853,
+       "amplitude": 9.007
+      },
+      "knee_hz": 17.12,
+      "sd": 9.892,
+      "best_knee": {
+       "n": 400000,
+       "n_R2": 23207,
+       "n_R2_and_as_many_cycles": 3692,
+       "n_amplitude": 16736,
+       "p_R2": 0.05802,
+       "p_R2_and_as_many_cycles": 0.009232,
+       "p_amplitude": 0.04184,
+       "median_R2": 0.2807,
+       "largest_R2": 0.8377,
+       "median_cycles": 5.073
+      },
+      "knee_scan": {
+       "x 0.25": {
+        "n": 40000,
+        "n_R2": 1742,
+        "n_R2_and_as_many_cycles": 37,
+        "n_amplitude": 70,
+        "p_R2": 0.04357,
+        "p_R2_and_as_many_cycles": 0.00095,
+        "p_amplitude": 0.001775,
+        "median_R2": 0.217,
+        "largest_R2": 0.8536,
+        "median_cycles": 3.793,
+        "dlnL": -14.32
+       },
+       "x 0.5": {
+        "n": 40000,
+        "n_R2": 6255,
+        "n_R2_and_as_many_cycles": 33,
+        "n_amplitude": 2160,
+        "p_R2": 0.1564,
+        "p_R2_and_as_many_cycles": 0.00085,
+        "p_amplitude": 0.05402,
+        "median_R2": 0.3057,
+        "largest_R2": 0.8798,
+        "median_cycles": 3.812,
+        "dlnL": -7.847
+       },
+       "x 0.7": {
+        "n": 40000,
+        "n_R2": 4417,
+        "n_R2_and_as_many_cycles": 128,
+        "n_amplitude": 2152,
+        "p_R2": 0.1104,
+        "p_R2_and_as_many_cycles": 0.003225,
+        "p_amplitude": 0.05382,
+        "median_R2": 0.301,
+        "largest_R2": 0.834,
+        "median_cycles": 4.369,
+        "dlnL": -3.761
+       },
+       "x 1.4": {
+        "n": 40000,
+        "n_R2": 1011,
+        "n_R2_and_as_many_cycles": 199,
+        "n_amplitude": 1203,
+        "p_R2": 0.0253,
+        "p_R2_and_as_many_cycles": 0.005,
+        "p_amplitude": 0.0301,
+        "median_R2": 0.2557,
+        "largest_R2": 0.7554,
+        "median_cycles": 5.738,
+        "dlnL": -2.453
+       },
+       "x 2": {
+        "n": 40000,
+        "n_R2": 510,
+        "n_R2_and_as_many_cycles": 102,
+        "n_amplitude": 948,
+        "p_R2": 0.01277,
+        "p_R2_and_as_many_cycles": 0.002575,
+        "p_amplitude": 0.02372,
+        "median_R2": 0.235,
+        "largest_R2": 0.7045,
+        "median_cycles": 6.267,
+        "dlnL": -5.46
+       },
+       "x 4": {
+        "n": 40000,
+        "n_R2": 439,
+        "n_R2_and_as_many_cycles": 129,
+        "n_amplitude": 1351,
+        "p_R2": 0.011,
+        "p_R2_and_as_many_cycles": 0.00325,
+        "p_amplitude": 0.0338,
+        "median_R2": 0.2361,
+        "largest_R2": 0.7142,
+        "median_cycles": 6.654,
+        "dlnL": -4.886
+       }
+      },
+      "other_spectra": {
+       "smooth knee": {
+        "lnL": -131.1,
+        "BIC": 283.7,
+        "p": [
+         -2.184,
+         2.361,
+         3.154
+        ],
+        "n": 40000,
+        "n_R2": 2014,
+        "n_R2_and_as_many_cycles": 108,
+        "n_amplitude": 1885,
+        "p_R2": 0.05037,
+        "p_R2_and_as_many_cycles": 0.002725,
+        "p_amplitude": 0.04715,
+        "median_R2": 0.2646,
+        "largest_R2": 0.7611,
+        "median_cycles": 4.643
+       },
+       "outer scale": {
+        "lnL": -124.7,
+        "BIC": 274.4,
+        "p": [
+         -2.186,
+         1.96,
+         2.821,
+         2.862
+        ],
+        "n": 40000,
+        "n_R2": 2024,
+        "n_R2_and_as_many_cycles": 645,
+        "n_amplitude": 861,
+        "p_R2": 0.05062,
+        "p_R2_and_as_many_cycles": 0.01615,
+        "p_amplitude": 0.02155,
+        "median_R2": 0.2861,
+        "largest_R2": 0.7479,
+        "median_cycles": 5.842
+       },
+       "outer scale, along": {
+        "lnL": -122.9,
+        "BIC": 270.8,
+        "p": [
+         -2.188,
+         1.903,
+         2.797,
+         2.0
+        ],
+        "n": 40000,
+        "n_R2": 2595,
+        "n_R2_and_as_many_cycles": 1099,
+        "n_amplitude": 1264,
+        "p_R2": 0.0649,
+        "p_R2_and_as_many_cycles": 0.0275,
+        "p_amplitude": 0.03162,
+        "median_R2": 0.2997,
+        "largest_R2": 0.7743,
+        "median_cycles": 6.22
+       },
+       "free slopes": {
+        "lnL": -116.8,
+        "BIC": 262.2,
+        "p": [
+         0.2882,
+         2.12,
+         2.978,
+         2.15,
+         13.21
+        ],
+        "n": 40000,
+        "n_R2": 11765,
+        "n_R2_and_as_many_cycles": 11159,
+        "n_amplitude": 13188,
+        "p_R2": 0.2941,
+        "p_R2_and_as_many_cycles": 0.279,
+        "p_amplitude": 0.3297,
+        "median_R2": 0.3918,
+        "largest_R2": 0.9006,
+        "median_cycles": 8.24
+       }
+      },
+      "likelihood_ratio": {
+       "observed_dlnL": 10.36,
+       "n": 20000,
+       "n_as_large": 5,
+       "p": 0.0003,
+       "null_median": 1.636,
+       "null_99": 5.728,
+       "null_max": 12.42,
+       "observed_best": [
+        17.74,
+        7.0
+       ],
+       "null_Q_16_50_84": [
+        0.7,
+        1.0,
+        1.5
+       ]
+      }
+     },
+     "angle": {
+      "observed": {
+       "R2": 0.6248,
+       "f": 16.8,
+       "cycles": 7.967,
+       "amplitude": 10.49
+      },
+      "knee_hz": 17.17,
+      "sd": 9.884,
+      "best_knee": {
+       "n": 400000,
+       "n_R2": 1170,
+       "n_R2_and_as_many_cycles": 98,
+       "n_amplitude": 3052,
+       "p_R2": 0.002927,
+       "p_R2_and_as_many_cycles": 0.0002475,
+       "p_amplitude": 0.007632,
+       "median_R2": 0.2798,
+       "largest_R2": 0.8142,
+       "median_cycles": 5.087
+      },
+      "likelihood_ratio": {
+       "observed_dlnL": 10.2,
+       "n": 20000,
+       "n_as_large": 3,
+       "p": 0.0002,
+       "null_median": 1.628,
+       "null_99": 5.846,
+       "null_max": 11.07,
+       "observed_best": [
+        17.21,
+        7.0
+       ],
+       "null_Q_16_50_84": [
+        0.7,
+        1.0,
+        1.5
+       ]
+      }
+     }
+    },
+    "robustness": {
+     "samples shifted by 1 px": {
+      "n": 36,
+      "dBIC_random_tilt_minus_best": 15.71,
+      "best": "res",
+      "f_hz": 16.55,
+      "Q_plain_resonator": 6.173,
+      "ln_ratio_time_to_angle_finite": -1.169,
+      "ln_ratio_time_to_angle_strict": -4.795
+     },
+     "samples shifted by 2 px": {
+      "n": 36,
+      "dBIC_random_tilt_minus_best": 15.43,
+      "best": "res",
+      "f_hz": 16.65,
+      "Q_plain_resonator": 5.809,
+      "ln_ratio_time_to_angle_finite": -0.8776,
+      "ln_ratio_time_to_angle_strict": -4.899
+     },
+     "noise halved": {
+      "n": 36,
+      "dBIC_random_tilt_minus_best": 20.33,
+      "best": "res",
+      "f_hz": 16.57,
+      "Q_plain_resonator": 5.453,
+      "ln_ratio_time_to_angle_finite": 1.097,
+      "ln_ratio_time_to_angle_strict": -6.172
+     },
+     "B alone": {
+      "n": 37,
+      "dBIC_random_tilt_minus_best": 18.12,
+      "best": "res",
+      "f_hz": 16.59,
+      "Q_plain_resonator": 5.255,
+      "ln_ratio_time_to_angle_finite": 0.08206,
+      "ln_ratio_time_to_angle_strict": -5.25
+     },
+     "C alone": {
+      "n": 27,
+      "dBIC_random_tilt_minus_best": 2.262,
+      "best": "res",
+      "f_hz": 16.07,
+      "Q_plain_resonator": 3.225,
+      "ln_ratio_time_to_angle_finite": -2.878,
+      "ln_ratio_time_to_angle_strict": -5.462
+     }
+    }
+   },
+   "1dx": {
+    "models_in_time": {
+     "random tilt": {
+      "lnL": -419.7,
+      "k": 6,
+      "BIC": 868.5
+     },
+     "resonator": {
+      "lnL": -353.2,
+      "k": 7,
+      "BIC": 740.5
+     },
+     "resonator + random tilt": {
+      "lnL": -353.2,
+      "k": 9,
+      "BIC": 750.2
+     },
+     "sinusoid": {
+      "lnL": -420.1,
+      "k": 7,
+      "BIC": 874.3
+     },
+     "sinusoid, growing or decaying": {
+      "lnL": -384.5,
+      "k": 8,
+      "BIC": 807.9
+     },
+     "sinusoid + random tilt": {
+      "lnL": -369.4,
+      "k": 9,
+      "BIC": 782.5
+     },
+     "sinusoid, growing or decaying, + random tilt": {
+      "lnL": -353.8,
+      "k": 10,
+      "BIC": 756.2
+     }
+    },
+    "models_in_angle": {
+     "random tilt": {
+      "lnL": -419.9,
+      "k": 6,
+      "BIC": 869.0
+     },
+     "resonator": {
+      "lnL": -354.0,
+      "k": 7,
+      "BIC": 742.1
+     },
+     "resonator + random tilt": {
+      "lnL": -354.0,
+      "k": 9,
+      "BIC": 751.8
+     },
+     "sinusoid": {
+      "lnL": -429.1,
+      "k": 7,
+      "BIC": 892.3
+     },
+     "sinusoid, growing or decaying": {
+      "lnL": -399.7,
+      "k": 8,
+      "BIC": 838.3
+     },
+     "sinusoid + random tilt": {
+      "lnL": -373.8,
+      "k": 9,
+      "BIC": 791.3
+     },
+     "sinusoid, growing or decaying, + random tilt": {
+      "lnL": -360.5,
+      "k": 10,
+      "BIC": 769.6
+     }
+    },
+    "samples": 129,
+    "quality_factor_time": {
+     "best": 68.2,
+     "range68": [
+      34.53,
+      203.0
+     ],
+     "range95": [
+      20.12,
+      1033.0
+     ],
+     "grid": [
+      1.5,
+      2.412,
+      3.879,
+      6.238,
+      10.03,
+      16.13,
+      25.94,
+      41.71,
+      67.08,
+      68.2,
+      107.9,
+      173.5,
+      279.0,
+      448.6,
+      721.4,
+      1160.0,
+      1866.0,
+      3000.0
+     ],
+     "dlnL": [
+      -44.85,
+      -31.64,
+      -20.49,
+      -11.97,
+      -6.208,
+      -2.752,
+      -0.9617,
+      -0.1952,
+      -0.000131,
+      0.0,
+      -0.1104,
+      -0.3816,
+      -0.7396,
+      -1.146,
+      -1.58,
+      -2.03,
+      -2.49,
+      -2.955
+     ]
+    },
+    "quality_factor_angle": {
+     "best": 63.35,
+     "range68": [
+      32.51,
+      187.7
+     ],
+     "range95": [
+      19.02,
+      945.0
+     ]
+    },
+    "monte_carlo": {
+     "time": {
+      "observed": {
+       "R2": 0.8435,
+       "f": 20.12,
+       "cycles": 11.82,
+       "amplitude": 20.46
+      },
+      "knee_hz": 19.9,
+      "sd": 17.85,
+      "best_knee": {
+       "n": 400000,
+       "n_R2": 0,
+       "n_R2_and_as_many_cycles": 0,
+       "n_amplitude": 37,
+       "p_R2": 2.5e-06,
+       "p_R2_and_as_many_cycles": 2.5e-06,
+       "p_amplitude": 9.5e-05,
+       "median_R2": 0.2258,
+       "largest_R2": 0.7315,
+       "median_cycles": 5.13
+      },
+      "knee_scan": {
+       "x 0.25": {
+        "n": 40000,
+        "n_R2": 51,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 26,
+        "p_R2": 0.0013,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.000675,
+        "median_R2": 0.3117,
+        "largest_R2": 0.9025,
+        "median_cycles": 3.236,
+        "dlnL": -26.93
+       },
+       "x 0.5": {
+        "n": 40000,
+        "n_R2": 1,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 26,
+        "p_R2": 5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.000675,
+        "median_R2": 0.3126,
+        "largest_R2": 0.8585,
+        "median_cycles": 4.181,
+        "dlnL": -16.07
+       },
+       "x 0.7": {
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 10,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.000275,
+        "median_R2": 0.2707,
+        "largest_R2": 0.7428,
+        "median_cycles": 4.693,
+        "dlnL": -8.716
+       },
+       "x 1.4": {
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.1901,
+        "largest_R2": 0.6237,
+        "median_cycles": 5.363,
+        "dlnL": -18.27
+       },
+       "x 2": {
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 1,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 5e-05,
+        "median_R2": 0.1581,
+        "largest_R2": 0.5951,
+        "median_cycles": 5.638,
+        "dlnL": -44.22
+       },
+       "x 4": {
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.1152,
+        "largest_R2": 0.4436,
+        "median_cycles": 5.835,
+        "dlnL": -90.26
+       }
+      },
+      "other_spectra": {
+       "smooth knee": {
+        "lnL": -437.6,
+        "BIC": 904.4,
+        "p": [
+         -2.884,
+         3.554,
+         2.549
+        ],
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 7776,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.1944,
+        "median_R2": 0.2807,
+        "largest_R2": 0.8331,
+        "median_cycles": 3.906
+       },
+       "outer scale": {
+        "lnL": -415.9,
+        "BIC": 865.8,
+        "p": [
+         -2.887,
+         2.518,
+         2.988,
+         2.586
+        ],
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.2204,
+        "largest_R2": 0.6474,
+        "median_cycles": 6.662
+       },
+       "outer scale, along": {
+        "lnL": -408.5,
+        "BIC": 851.1,
+        "p": [
+         -2.886,
+         2.303,
+         2.983,
+         2.354
+        ],
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.2178,
+        "largest_R2": 0.5671,
+        "median_cycles": 9.3
+       },
+       "free slopes": {
+        "lnL": -356.4,
+        "BIC": 751.6,
+        "p": [
+         0.06231,
+         2.529,
+         3.02,
+         8.872,
+         29.16
+        ],
+        "n": 40000,
+        "n_R2": 1042,
+        "n_R2_and_as_many_cycles": 1042,
+        "n_amplitude": 2806,
+        "p_R2": 0.02607,
+        "p_R2_and_as_many_cycles": 0.02607,
+        "p_amplitude": 0.07017,
+        "median_R2": 0.5614,
+        "largest_R2": 0.9629,
+        "median_cycles": 11.66
+       }
+      },
+      "likelihood_ratio": {
+       "observed_dlnL": 66.54,
+       "n": 2000,
+       "n_as_large": 0,
+       "p": 0.0004998,
+       "null_median": 1.682,
+       "null_99": 5.932,
+       "null_max": 8.725,
+       "observed_best": [
+        20.11,
+        60.0
+       ],
+       "null_Q_16_50_84": [
+        0.7,
+        0.7,
+        1.0
+       ]
+      }
+     },
+     "angle": {
+      "observed": {
+       "R2": 0.8204,
+       "f": 20.12,
+       "cycles": 11.82,
+       "amplitude": 20.18
+      },
+      "knee_hz": 19.88,
+      "sd": 17.93,
+      "best_knee": {
+       "n": 400000,
+       "n_R2": 0,
+       "n_R2_and_as_many_cycles": 0,
+       "n_amplitude": 44,
+       "p_R2": 2.5e-06,
+       "p_R2_and_as_many_cycles": 2.5e-06,
+       "p_amplitude": 0.0001125,
+       "median_R2": 0.2261,
+       "largest_R2": 0.7679,
+       "median_cycles": 5.138
+      },
+      "likelihood_ratio": {
+       "observed_dlnL": 65.91,
+       "n": 2000,
+       "n_as_large": 0,
+       "p": 0.0004998,
+       "null_median": 1.711,
+       "null_99": 6.16,
+       "null_max": 10.38,
+       "observed_best": [
+        20.11,
+        60.0
+       ],
+       "null_Q_16_50_84": [
+        0.7,
+        0.7,
+        1.0
+       ]
+      }
+     }
+    },
+    "robustness": {
+     "samples shifted by 1 px": {
+      "n": 129,
+      "dBIC_random_tilt_minus_best": 129.2,
+      "best": "res",
+      "f_hz": 20.14,
+      "Q_plain_resonator": 60.18,
+      "ln_ratio_time_to_angle_finite": 0.5798,
+      "ln_ratio_time_to_angle_strict": 6.362
+     },
+     "samples shifted by 2 px": {
+      "n": 129,
+      "dBIC_random_tilt_minus_best": 134.8,
+      "best": "res",
+      "f_hz": 20.15,
+      "Q_plain_resonator": 61.37,
+      "ln_ratio_time_to_angle_finite": 0.5794,
+      "ln_ratio_time_to_angle_strict": 6.236
+     },
+     "samples shifted by 3 px": {
+      "n": 129,
+      "dBIC_random_tilt_minus_best": 136.8,
+      "best": "res",
+      "f_hz": 20.15,
+      "Q_plain_resonator": 58.33,
+      "ln_ratio_time_to_angle_finite": 0.539,
+      "ln_ratio_time_to_angle_strict": 5.869
+     },
+     "noise halved": {
+      "n": 129,
+      "dBIC_random_tilt_minus_best": 109.7,
+      "best": "res",
+      "f_hz": 20.12,
+      "Q_plain_resonator": 55.12,
+      "ln_ratio_time_to_angle_finite": 0.6216,
+      "ln_ratio_time_to_angle_strict": 7.398
+     },
+     "B alone": {
+      "n": 130,
+      "dBIC_random_tilt_minus_best": 112.4,
+      "best": "res",
+      "f_hz": 20.12,
+      "Q_plain_resonator": 51.18,
+      "ln_ratio_time_to_angle_finite": 0.6344,
+      "ln_ratio_time_to_angle_strict": 6.682
+     },
+     "C alone": {
+      "n": 104,
+      "dBIC_random_tilt_minus_best": 129.1,
+      "best": "res",
+      "f_hz": 20.12,
+      "Q_plain_resonator": 78.11,
+      "ln_ratio_time_to_angle_finite": 1.009,
+      "ln_ratio_time_to_angle_strict": 7.825
+     }
+    }
+   },
+   "spiral": {
+    "models_in_time": {
+     "random tilt": {
+      "lnL": -409.2,
+      "k": 6,
+      "BIC": 846.9
+     },
+     "resonator": {
+      "lnL": -355.1,
+      "k": 7,
+      "BIC": 743.5
+     },
+     "resonator + random tilt": {
+      "lnL": -341.8,
+      "k": 9,
+      "BIC": 726.5
+     },
+     "sinusoid": {
+      "lnL": -420.2,
+      "k": 7,
+      "BIC": 873.7
+     },
+     "sinusoid, growing or decaying": {
+      "lnL": -415.6,
+      "k": 8,
+      "BIC": 869.4
+     },
+     "sinusoid + random tilt": {
+      "lnL": -338.7,
+      "k": 9,
+      "BIC": 720.2
+     },
+     "sinusoid, growing or decaying, + random tilt": {
+      "lnL": -335.0,
+      "k": 10,
+      "BIC": 717.6
+     }
+    },
+    "models_in_angle": {
+     "random tilt": {
+      "lnL": -408.8,
+      "k": 6,
+      "BIC": 846.3
+     },
+     "resonator": {
+      "lnL": -354.9,
+      "k": 7,
+      "BIC": 743.2
+     },
+     "resonator + random tilt": {
+      "lnL": -340.5,
+      "k": 9,
+      "BIC": 723.8
+     },
+     "sinusoid": {
+      "lnL": -416.7,
+      "k": 7,
+      "BIC": 866.7
+     },
+     "sinusoid, growing or decaying": {
+      "lnL": -412.3,
+      "k": 8,
+      "BIC": 862.7
+     },
+     "sinusoid + random tilt": {
+      "lnL": -335.5,
+      "k": 9,
+      "BIC": 713.8
+     },
+     "sinusoid, growing or decaying, + random tilt": {
+      "lnL": -332.1,
+      "k": 10,
+      "BIC": 711.9
+     }
+    },
+    "samples": 117,
+    "quality_factor_time": {
+     "best": 232.5,
+     "range68": [
+      79.66,
+      985.3
+     ],
+     "range95": [
+      35.73,
+      null
+     ],
+     "grid": [
+      1.5,
+      2.412,
+      3.879,
+      6.238,
+      10.03,
+      16.13,
+      25.94,
+      41.71,
+      67.08,
+      107.9,
+      173.5,
+      232.5,
+      279.0,
+      448.6,
+      721.4,
+      1160.0,
+      1866.0,
+      3000.0
+     ],
+     "dlnL": [
+      -41.13,
+      -27.7,
+      -18.84,
+      -11.63,
+      -8.058,
+      -4.876,
+      -2.79,
+      -1.499,
+      -0.6584,
+      -0.2203,
+      -0.02867,
+      0.0,
+      -0.01021,
+      -0.1175,
+      -0.3196,
+      -0.5945,
+      -0.9237,
+      -1.294
+     ]
+    },
+    "quality_factor_angle": {
+     "best": 448.6,
+     "range68": [
+      133.2,
+      2863.0
+     ],
+     "range95": [
+      49.42,
+      null
+     ]
+    },
+    "monte_carlo": {
+     "time": {
+      "observed": {
+       "R2": 0.8318,
+       "f": 19.5,
+       "cycles": 12.8,
+       "amplitude": 27.66
+      },
+      "knee_hz": 19.02,
+      "sd": 22.2,
+      "best_knee": {
+       "n": 400000,
+       "n_R2": 0,
+       "n_R2_and_as_many_cycles": 0,
+       "n_amplitude": 8,
+       "p_R2": 2.5e-06,
+       "p_R2_and_as_many_cycles": 2.5e-06,
+       "p_amplitude": 2.25e-05,
+       "median_R2": 0.2211,
+       "largest_R2": 0.7392,
+       "median_cycles": 5.172
+      },
+      "knee_scan": {
+       "x 0.25": {
+        "n": 40000,
+        "n_R2": 146,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 7,
+        "p_R2": 0.003675,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.0002,
+        "median_R2": 0.3415,
+        "largest_R2": 0.9211,
+        "median_cycles": 3.284,
+        "dlnL": -33.75
+       },
+       "x 0.5": {
+        "n": 40000,
+        "n_R2": 1,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.312,
+        "largest_R2": 0.8395,
+        "median_cycles": 4.279,
+        "dlnL": -16.17
+       },
+       "x 0.7": {
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.2657,
+        "largest_R2": 0.7641,
+        "median_cycles": 4.74,
+        "dlnL": -9.38
+       },
+       "x 1.4": {
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.1851,
+        "largest_R2": 0.5691,
+        "median_cycles": 5.415,
+        "dlnL": -25.64
+       },
+       "x 2": {
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.1544,
+        "largest_R2": 0.5385,
+        "median_cycles": 5.593,
+        "dlnL": -56.78
+       },
+       "x 4": {
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.114,
+        "largest_R2": 0.4262,
+        "median_cycles": 5.841,
+        "dlnL": -98.55
+       }
+      },
+      "other_spectra": {
+       "smooth knee": {
+        "lnL": -430.1,
+        "BIC": 888.8,
+        "p": [
+         -3.521,
+         3.944,
+         2.34
+        ],
+        "n": 40000,
+        "n_R2": 3,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 10885,
+        "p_R2": 0.0001,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.2721,
+        "median_R2": 0.2873,
+        "largest_R2": 0.8956,
+        "median_cycles": 3.817
+       },
+       "outer scale": {
+        "lnL": -406.3,
+        "BIC": 846.0,
+        "p": [
+         -3.518,
+         2.779,
+         2.95,
+         2.167
+        ],
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.2189,
+        "largest_R2": 0.6378,
+        "median_cycles": 6.445
+       },
+       "outer scale, along": {
+        "lnL": -402.5,
+        "BIC": 838.3,
+        "p": [
+         -3.52,
+         2.657,
+         2.944,
+         1.687
+        ],
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 0,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 2.5e-05,
+        "median_R2": 0.2218,
+        "largest_R2": 0.6048,
+        "median_cycles": 7.901
+       },
+       "free slopes": {
+        "lnL": -350.0,
+        "BIC": 738.2,
+        "p": [
+         0.6008,
+         2.918,
+         2.996,
+         1.805,
+         31.81
+        ],
+        "n": 40000,
+        "n_R2": 0,
+        "n_R2_and_as_many_cycles": 0,
+        "n_amplitude": 227,
+        "p_R2": 2.5e-05,
+        "p_R2_and_as_many_cycles": 2.5e-05,
+        "p_amplitude": 0.0057,
+        "median_R2": 0.3569,
+        "largest_R2": 0.8152,
+        "median_cycles": 11.31
+       }
+      },
+      "likelihood_ratio": {
+       "observed_dlnL": 53.66,
+       "n": 2000,
+       "n_as_large": 0,
+       "p": 0.0004998,
+       "null_median": 1.53,
+       "null_99": 5.587,
+       "null_max": 13.87,
+       "observed_best": [
+        18.81,
+        12.0
+       ],
+       "null_Q_16_50_84": [
+        0.7,
+        0.7,
+        1.0
+       ]
+      }
+     },
+     "angle": {
+      "observed": {
+       "R2": 0.8417,
+       "f": 19.5,
+       "cycles": 12.8,
+       "amplitude": 27.83
+      },
+      "knee_hz": 19.08,
+      "sd": 22.1,
+      "best_knee": {
+       "n": 400000,
+       "n_R2": 0,
+       "n_R2_and_as_many_cycles": 0,
+       "n_amplitude": 0,
+       "p_R2": 2.5e-06,
+       "p_R2_and_as_many_cycles": 2.5e-06,
+       "p_amplitude": 2.5e-06,
+       "median_R2": 0.221,
+       "largest_R2": 0.7183,
+       "median_cycles": 5.17
+      },
+      "likelihood_ratio": {
+       "observed_dlnL": 53.5,
+       "n": 2000,
+       "n_as_large": 0,
+       "p": 0.0004998,
+       "null_median": 1.547,
+       "null_99": 5.331,
+       "null_max": 9.398,
+       "observed_best": [
+        18.81,
+        12.0
+       ],
+       "null_Q_16_50_84": [
+        0.7,
+        0.7,
+        1.0
+       ]
+      }
+     }
+    },
+    "robustness": {
+     "samples shifted by 1 px": {
+      "n": 116,
+      "dBIC_random_tilt_minus_best": 125.8,
+      "best": "sinenv+tilt",
+      "f_hz": 19.54,
+      "Q_plain_resonator": 13.67,
+      "ln_ratio_time_to_angle_finite": -0.8969,
+      "ln_ratio_time_to_angle_strict": -1.794
+     },
+     "samples shifted by 2 px": {
+      "n": 116,
+      "dBIC_random_tilt_minus_best": 138.7,
+      "best": "sinenv+tilt",
+      "f_hz": 19.54,
+      "Q_plain_resonator": 13.3,
+      "ln_ratio_time_to_angle_finite": -0.9721,
+      "ln_ratio_time_to_angle_strict": -1.961
+     },
+     "samples shifted by 3 px": {
+      "n": 116,
+      "dBIC_random_tilt_minus_best": 140.5,
+      "best": "sinenv+tilt",
+      "f_hz": 19.53,
+      "Q_plain_resonator": 13.3,
+      "ln_ratio_time_to_angle_finite": -1.337,
+      "ln_ratio_time_to_angle_strict": -2.804
+     },
+     "noise halved": {
+      "n": 117,
+      "dBIC_random_tilt_minus_best": 114.8,
+      "best": "sinenv+tilt",
+      "f_hz": 19.52,
+      "Q_plain_resonator": 12.92,
+      "ln_ratio_time_to_angle_finite": -1.309,
+      "ln_ratio_time_to_angle_strict": -2.726
+     },
+     "B alone": {
+      "n": 117,
+      "dBIC_random_tilt_minus_best": 137.6,
+      "best": "sinenv+tilt",
+      "f_hz": 19.54,
+      "Q_plain_resonator": 12.74,
+      "ln_ratio_time_to_angle_finite": -0.9742,
+      "ln_ratio_time_to_angle_strict": -1.952
+     },
+     "C alone": {
+      "n": 94,
+      "dBIC_random_tilt_minus_best": 126.8,
+      "best": "sinenv+tilt",
+      "f_hz": 19.49,
+      "Q_plain_resonator": 14.52,
+      "ln_ratio_time_to_angle_finite": -0.6,
+      "ln_ratio_time_to_angle_strict": -2.051
+     }
+    }
+   }
+  },
+  "equal_frequency_against_equal_angular_period": {
+   "note": "Two pairs, each with one camera and similar elevation. fixed_layer = pattern of fixed size at a fixed height in the air (angular period proportional to sin of the elevation); equal_height_step = same change of the meteor's height per cycle (layers of fixed thickness at the meteor). ln_likelihood_ratio: positive favours equal frequency; both laws get the same free natural scatter with the prior named. The variants differ in the coherence allowed for the wave and in the share of the begin-height variance common to all meteors.",
+   "default": {
+    "6194 / 4861": {
+     "period_ratio": 3.614,
+     "rate_ratio": 3.729,
+     "rate_ratio_rel_err": 0.05572,
+     "sin_elevation_ratio": 0.8906,
+     "ln_frequency_ratio": 0.03117,
+     "ln_frequency_ratio_err": 0.08376,
+     "ln_period_ratio": 1.285,
+     "ln_period_ratio_err": 0.02922,
+     "chi2_equal_frequency": 0.1385,
+     "chi2_equal_angular_period": 1933.0,
+     "chi2_fixed_layer": 2298.0,
+     "ln_height_step_ratio": 0.1865,
+     "chi2_equal_height_step_per_cycle": 4.956,
+     "scatter_needed_equal_angular_period": 0.9083,
+     "ln_likelihood_ratio_frequency_to_angle": {
+      "log-uniform 0.01-1": 4.335,
+      "half-normal 0.3": 4.175,
+      "half-normal 0.1": 10.13
+     },
+     "ln_likelihood_ratio_frequency_to_layer": {
+      "log-uniform 0.01-1": 4.538,
+      "half-normal 0.3": 4.489,
+      "half-normal 0.1": 10.99
+     },
+     "slope_dlnP_dlnomega": 0.9763,
+     "slope_err": 0.06298,
+     "chance_of_such_agreement_for_unrelated_periods": 0.1112
+    },
+    "1dx / spiral": {
+     "period_ratio": 1.196,
+     "rate_ratio": 1.234,
+     "rate_ratio_rel_err": 0.03439,
+     "sin_elevation_ratio": 1.347,
+     "ln_frequency_ratio": 0.0313,
+     "ln_frequency_ratio_err": 0.03651,
+     "ln_period_ratio": 0.1787,
+     "ln_period_ratio_err": 0.01214,
+     "chi2_equal_frequency": 0.7349,
+     "chi2_equal_angular_period": 216.7,
+     "chi2_fixed_layer": 95.85,
+     "ln_height_step_ratio": -0.02453,
+     "chi2_equal_height_step_per_cycle": 0.4514,
+     "scatter_needed_equal_angular_period": 0.1261,
+     "ln_likelihood_ratio_frequency_to_angle": {
+      "log-uniform 0.01-1": 1.821,
+      "half-normal 0.3": 0.8985,
+      "half-normal 0.1": 1.68
+     },
+     "ln_likelihood_ratio_frequency_to_layer": {
+      "log-uniform 0.01-1": 1.372,
+      "half-normal 0.3": 0.6027,
+      "half-normal 0.1": 1.078
+     },
+     "slope_dlnP_dlnomega": 0.851,
+     "slope_err": 0.1511,
+     "chance_of_such_agreement_for_unrelated_periods": 0.02474
+    },
+    "both pairs": {
+     "chi2_equal_frequency": 0.8734,
+     "chi2_equal_angular_period": 2150.0,
+     "dof": 2,
+     "ln_likelihood_ratio_frequency_to_angle_common_scatter": {
+      "log-uniform 0.01-1": 6.773,
+      "half-normal 0.3": 5.945,
+      "half-normal 0.1": 11.77
+     }
+    }
+   },
+   "variants": {
+    "finite coherence, shared part of the begin height 0": {
+     "6194 / 4861": {
+      "chi2_equal_frequency": 0.1208,
+      "chi2_equal_angular_period": 1933.0,
+      "chi2_fixed_layer": 2298.0,
+      "chi2_equal_height_step_per_cycle": 4.398,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 4.302,
+       "half-normal 0.3": 4.155,
+       "half-normal 0.1": 10.1
+      }
+     },
+     "1dx / spiral": {
+      "chi2_equal_frequency": 0.4716,
+      "chi2_equal_angular_period": 216.7,
+      "chi2_fixed_layer": 95.85,
+      "chi2_equal_height_step_per_cycle": 0.3005,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 1.773,
+       "half-normal 0.3": 0.8707,
+       "half-normal 0.1": 1.639
+      }
+     },
+     "both pairs": {
+      "chi2_equal_frequency": 0.5923,
+      "chi2_equal_angular_period": 2150.0,
+      "ln_likelihood_ratio_frequency_to_angle_common_scatter": {
+       "log-uniform 0.01-1": 6.676,
+       "half-normal 0.3": 5.875,
+       "half-normal 0.1": 11.69
+      }
+     }
+    },
+    "finite coherence, shared part of the begin height 1": {
+     "6194 / 4861": {
+      "chi2_equal_frequency": 0.1646,
+      "chi2_equal_angular_period": 1933.0,
+      "chi2_fixed_layer": 2298.0,
+      "chi2_equal_height_step_per_cycle": 5.649,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 4.369,
+       "half-normal 0.3": 4.195,
+       "half-normal 0.1": 10.16
+      }
+     },
+     "1dx / spiral": {
+      "chi2_equal_frequency": 1.677,
+      "chi2_equal_angular_period": 216.7,
+      "chi2_fixed_layer": 95.85,
+      "chi2_equal_height_step_per_cycle": 0.9407,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 1.846,
+       "half-normal 0.3": 0.9193,
+       "half-normal 0.1": 1.71
+      }
+     },
+     "both pairs": {
+      "chi2_equal_frequency": 1.841,
+      "chi2_equal_angular_period": 2150.0,
+      "ln_likelihood_ratio_frequency_to_angle_common_scatter": {
+       "log-uniform 0.01-1": 6.841,
+       "half-normal 0.3": 6.003,
+       "half-normal 0.1": 11.84
+      }
+     }
+    },
+    "plain coherence, shared part of the begin height 0.5": {
+     "6194 / 4861": {
+      "chi2_equal_frequency": 0.1385,
+      "chi2_equal_angular_period": 1980.0,
+      "chi2_fixed_layer": 2353.0,
+      "chi2_equal_height_step_per_cycle": 4.957,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 4.335,
+       "half-normal 0.3": 4.175,
+       "half-normal 0.1": 10.13
+      }
+     },
+     "1dx / spiral": {
+      "chi2_equal_frequency": 0.5588,
+      "chi2_equal_angular_period": 55.33,
+      "chi2_fixed_layer": 24.47,
+      "chi2_equal_height_step_per_cycle": 0.3432,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 1.767,
+       "half-normal 0.3": 0.8709,
+       "half-normal 0.1": 1.626
+      }
+     },
+     "both pairs": {
+      "chi2_equal_frequency": 0.6973,
+      "chi2_equal_angular_period": 2035.0,
+      "ln_likelihood_ratio_frequency_to_angle_common_scatter": {
+       "log-uniform 0.01-1": 6.729,
+       "half-normal 0.3": 5.916,
+       "half-normal 0.1": 11.74
+      }
+     }
+    },
+    "plain coherence, shared part of the begin height 0": {
+     "6194 / 4861": {
+      "chi2_equal_frequency": 0.1208,
+      "chi2_equal_angular_period": 1980.0,
+      "chi2_fixed_layer": 2353.0,
+      "chi2_equal_height_step_per_cycle": 4.399,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 4.302,
+       "half-normal 0.3": 4.155,
+       "half-normal 0.1": 10.1
+      }
+     },
+     "1dx / spiral": {
+      "chi2_equal_frequency": 0.3898,
+      "chi2_equal_angular_period": 55.33,
+      "chi2_fixed_layer": 24.47,
+      "chi2_equal_height_step_per_cycle": 0.2484,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 1.72,
+       "half-normal 0.3": 0.8446,
+       "half-normal 0.1": 1.587
+      }
+     },
+     "both pairs": {
+      "chi2_equal_frequency": 0.5106,
+      "chi2_equal_angular_period": 2035.0,
+      "ln_likelihood_ratio_frequency_to_angle_common_scatter": {
+       "log-uniform 0.01-1": 6.634,
+       "half-normal 0.3": 5.848,
+       "half-normal 0.1": 11.66
+      }
+     }
+    },
+    "plain coherence, shared part of the begin height 1": {
+     "6194 / 4861": {
+      "chi2_equal_frequency": 0.1647,
+      "chi2_equal_angular_period": 1980.0,
+      "chi2_fixed_layer": 2353.0,
+      "chi2_equal_height_step_per_cycle": 5.65,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 4.369,
+       "half-normal 0.3": 4.195,
+       "half-normal 0.1": 10.16
+      }
+     },
+     "1dx / spiral": {
+      "chi2_equal_frequency": 1.012,
+      "chi2_equal_angular_period": 55.33,
+      "chi2_fixed_layer": 24.47,
+      "chi2_equal_height_step_per_cycle": 0.5678,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 1.805,
+       "half-normal 0.3": 0.8948,
+       "half-normal 0.1": 1.661
+      }
+     },
+     "both pairs": {
+      "chi2_equal_frequency": 1.177,
+      "chi2_equal_angular_period": 2035.0,
+      "ln_likelihood_ratio_frequency_to_angle_common_scatter": {
+       "log-uniform 0.01-1": 6.813,
+       "half-normal 0.3": 5.98,
+       "half-normal 0.1": 11.81
+      }
+     }
+    },
+    "strict coherence, shared part of the begin height 0.5": {
+     "6194 / 4861": {
+      "chi2_equal_frequency": 0.2733,
+      "chi2_equal_angular_period": 9255.0,
+      "chi2_fixed_layer": 11000.0,
+      "chi2_equal_height_step_per_cycle": 9.779,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 4.513,
+       "half-normal 0.3": 4.277,
+       "half-normal 0.1": 10.3
+      }
+     },
+     "1dx / spiral": {
+      "chi2_equal_frequency": 0.8225,
+      "chi2_equal_angular_period": 3388.0,
+      "chi2_fixed_layer": 1499.0,
+      "chi2_equal_height_step_per_cycle": 0.5052,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 1.84,
+       "half-normal 0.3": 0.9081,
+       "half-normal 0.1": 1.698
+      }
+     },
+     "both pairs": {
+      "chi2_equal_frequency": 1.096,
+      "chi2_equal_angular_period": 12640.0,
+      "ln_likelihood_ratio_frequency_to_angle_common_scatter": {
+       "log-uniform 0.01-1": 7.009,
+       "half-normal 0.3": 6.117,
+       "half-normal 0.1": 11.99
+      }
+     }
+    },
+    "strict coherence, shared part of the begin height 0": {
+     "6194 / 4861": {
+      "chi2_equal_frequency": 0.2148,
+      "chi2_equal_angular_period": 9255.0,
+      "chi2_fixed_layer": 11000.0,
+      "chi2_equal_height_step_per_cycle": 7.822,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 4.455,
+       "half-normal 0.3": 4.246,
+       "half-normal 0.1": 10.25
+      }
+     },
+     "1dx / spiral": {
+      "chi2_equal_frequency": 0.5076,
+      "chi2_equal_angular_period": 3388.0,
+      "chi2_fixed_layer": 1499.0,
+      "chi2_equal_height_step_per_cycle": 0.3234,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 1.792,
+       "half-normal 0.3": 0.88,
+       "half-normal 0.1": 1.657
+      }
+     },
+     "both pairs": {
+      "chi2_equal_frequency": 0.7224,
+      "chi2_equal_angular_period": 12640.0,
+      "ln_likelihood_ratio_frequency_to_angle_common_scatter": {
+       "log-uniform 0.01-1": 6.88,
+       "half-normal 0.3": 6.025,
+       "half-normal 0.1": 11.88
+      }
+     }
+    },
+    "strict coherence, shared part of the begin height 1": {
+     "6194 / 4861": {
+      "chi2_equal_frequency": 0.3761,
+      "chi2_equal_angular_period": 9255.0,
+      "chi2_fixed_layer": 11000.0,
+      "chi2_equal_height_step_per_cycle": 12.9,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 4.567,
+       "half-normal 0.3": 4.307,
+       "half-normal 0.1": 10.34
+      }
+     },
+     "1dx / spiral": {
+      "chi2_equal_frequency": 2.155,
+      "chi2_equal_angular_period": 3388.0,
+      "chi2_fixed_layer": 1499.0,
+      "chi2_equal_height_step_per_cycle": 1.209,
+      "ln_likelihood_ratio_frequency_to_angle": {
+       "log-uniform 0.01-1": 1.854,
+       "half-normal 0.3": 0.9261,
+       "half-normal 0.1": 1.723
+      }
+     },
+     "both pairs": {
+      "chi2_equal_frequency": 2.531,
+      "chi2_equal_angular_period": 12640.0,
+      "ln_likelihood_ratio_frequency_to_angle_common_scatter": {
+       "log-uniform 0.01-1": 7.088,
+       "half-normal 0.3": 6.188,
+       "half-normal 0.1": 12.07
+      }
+     }
+    }
+   }
+  },
+  "along_the_streaks": {
+   "note": "ln_likelihood_ratio: positive favours a constant frequency, negative a constant angular period along each streak; averaged over 80 random time axes including deceleration",
+   "sums": {
+    "finite coherence": {
+     "ln_likelihood_ratio_frequency_to_angle": {
+      "6194": -1.784,
+      "4861": -0.9252,
+      "1dx": 1.019,
+      "spiral": -2.522
+     },
+     "sum": -4.212,
+     "chi2_change_of_period_equal_frequency": 3.79,
+     "chi2_change_of_period_equal_angle": 2.467,
+     "dof": 4,
+     "z_equal_frequency": {
+      "6194": -0.8199,
+      "4861": -0.6197,
+      "1dx": -0.5231,
+      "spiral": 1.569
+     },
+     "z_equal_angle": {
+      "6194": -0.397,
+      "4861": -0.6793,
+      "1dx": -1.343,
+      "spiral": 0.2138
+     }
+    },
+    "strict coherence": {
+     "ln_likelihood_ratio_frequency_to_angle": {
+      "6194": -4.284,
+      "4861": -4.385,
+      "1dx": 12.28,
+      "spiral": -4.808
+     },
+     "sum": -1.201,
+     "chi2_change_of_period_equal_frequency": 18.23,
+     "chi2_change_of_period_equal_angle": 22.42,
+     "dof": 4,
+     "z_equal_frequency": {
+      "6194": -2.045,
+      "4861": -2.079,
+      "1dx": -1.094,
+      "spiral": 2.92
+     },
+     "z_equal_angle": {
+      "6194": -1.15,
+      "4861": -1.062,
+      "1dx": -4.45,
+      "spiral": 0.4125
+     }
+    }
+   },
+   "single_streaks": {
+    "6194": {
+     "observed_change": -0.06288,
+     "predicted_equal_frequency": 0.1186,
+     "predicted_equal_frequency_err": 0.01808,
+     "predicted_fixed_layer": -0.09446,
+     "models": {
+      "res+tilt": {
+       "lnL_nominal_axis": -244.0,
+       "lnL_angle": -241.3,
+       "lnL_layer": -240.1,
+       "lnL_time_mean_over_axes": -243.1,
+       "lnL_time_best_axis": -242.3,
+       "ln_ratio_time_to_angle": -1.784,
+       "expected_if_equal_angle": {
+        "median": 0.004532,
+        "err": 0.1698,
+        "p_two_sided": 0.6088
+       },
+       "expected_if_equal_frequency": {
+        "median": 0.1192,
+        "err": 0.2221,
+        "p_two_sided": 0.3675
+       }
+      },
+      "sinenv+tilt": {
+       "lnL_nominal_axis": -242.1,
+       "lnL_angle": -235.5,
+       "lnL_layer": -234.4,
+       "lnL_time_mean_over_axes": -239.8,
+       "lnL_time_best_axis": -238.4,
+       "ln_ratio_time_to_angle": -4.284,
+       "expected_if_equal_angle": {
+        "median": -0.001332,
+        "err": 0.05351,
+        "p_two_sided": 0.2338
+       },
+       "expected_if_equal_frequency": {
+        "median": 0.1106,
+        "err": 0.08482,
+        "p_two_sided": 0.04375
+       }
+      }
+     }
+    },
+    "4861": {
+     "observed_change": -0.09902,
+     "predicted_equal_frequency": 0.2553,
+     "predicted_equal_frequency_err": 0.02331,
+     "predicted_fixed_layer": -0.02531,
+     "models": {
+      "res+tilt": {
+       "lnL_nominal_axis": -116.7,
+       "lnL_angle": -115.8,
+       "lnL_layer": -115.6,
+       "lnL_time_mean_over_axes": -116.7,
+       "lnL_time_best_axis": -116.7,
+       "ln_ratio_time_to_angle": -0.9252,
+       "expected_if_equal_angle": {
+        "median": 0.000416,
+        "err": 0.1464,
+        "p_two_sided": 0.4425
+       },
+       "expected_if_equal_frequency": {
+        "median": 0.2225,
+        "err": 0.5188,
+        "p_two_sided": 0.4425
+       }
+      },
+      "sinenv+tilt": {
+       "lnL_nominal_axis": -116.3,
+       "lnL_angle": -111.5,
+       "lnL_layer": -111.3,
+       "lnL_time_mean_over_axes": -115.9,
+       "lnL_time_best_axis": -115.0,
+       "ln_ratio_time_to_angle": -4.385,
+       "expected_if_equal_angle": {
+        "median": 0.0006177,
+        "err": 0.09384,
+        "p_two_sided": 0.2712
+       },
+       "expected_if_equal_frequency": {
+        "median": 0.2678,
+        "err": 0.1765,
+        "p_two_sided": 0.03875
+       }
+      }
+     }
+    },
+    "1dx": {
+     "observed_change": -0.08732,
+     "predicted_equal_frequency": -0.05944,
+     "predicted_equal_frequency_err": 0.01775,
+     "predicted_fixed_layer": -0.2377,
+     "models": {
+      "res+tilt": {
+       "lnL_nominal_axis": -353.2,
+       "lnL_angle": -354.0,
+       "lnL_layer": -362.2,
+       "lnL_time_mean_over_axes": -353.0,
+       "lnL_time_best_axis": -352.9,
+       "ln_ratio_time_to_angle": 1.019,
+       "expected_if_equal_angle": {
+        "median": 0.002589,
+        "err": 0.06696,
+        "p_two_sided": 0.23
+       },
+       "expected_if_equal_frequency": {
+        "median": -0.05335,
+        "err": 0.06493,
+        "p_two_sided": 0.5663
+       }
+      },
+      "sinenv+tilt": {
+       "lnL_nominal_axis": -353.8,
+       "lnL_angle": -360.5,
+       "lnL_layer": -378.5,
+       "lnL_time_mean_over_axes": -348.2,
+       "lnL_time_best_axis": -347.2,
+       "ln_ratio_time_to_angle": 12.28,
+       "expected_if_equal_angle": {
+        "median": 0.000464,
+        "err": 0.01973,
+        "p_two_sided": 0.0
+       },
+       "expected_if_equal_frequency": {
+        "median": -0.06021,
+        "err": 0.02478,
+        "p_two_sided": 0.27
+       }
+      }
+     }
+    },
+    "spiral": {
+     "observed_change": 0.006172,
+     "predicted_equal_frequency": -0.06058,
+     "predicted_equal_frequency_err": 0.01815,
+     "predicted_fixed_layer": -0.2821,
+     "models": {
+      "res+tilt": {
+       "lnL_nominal_axis": -341.8,
+       "lnL_angle": -340.5,
+       "lnL_layer": -359.2,
+       "lnL_time_mean_over_axes": -343.0,
+       "lnL_time_best_axis": -341.7,
+       "ln_ratio_time_to_angle": -2.522,
+       "expected_if_equal_angle": {
+        "median": 6.916e-05,
+        "err": 0.02854,
+        "p_two_sided": 0.795
+       },
+       "expected_if_equal_frequency": {
+        "median": -0.05533,
+        "err": 0.03921,
+        "p_two_sided": 0.2037
+       }
+      },
+      "sinenv+tilt": {
+       "lnL_nominal_axis": -335.0,
+       "lnL_angle": -332.1,
+       "lnL_layer": -383.2,
+       "lnL_time_mean_over_axes": -337.0,
+       "lnL_time_best_axis": -334.8,
+       "ln_ratio_time_to_angle": -4.808,
+       "expected_if_equal_angle": {
+        "median": 0.0006851,
+        "err": 0.0133,
+        "p_two_sided": 0.6937
+       },
+       "expected_if_equal_frequency": {
+        "median": -0.05387,
+        "err": 0.02056,
+        "p_two_sided": 0.00125
+       }
+      }
+     }
+    }
+   }
+  },
+  "both_together_ln_likelihood_ratio_frequency_to_angle": {
+   "log-uniform 0.01-1": 2.561,
+   "half-normal 0.3": 1.733,
+   "half-normal 0.1": 7.561
+  },
+  "one_camera_against_the_other": {
+   "finite coherence, shared part of the begin height 0.5": {
+    "f_6D": 17.07,
+    "f_6D_rel_err": 0.04321,
+    "f_1DX": 19.57,
+    "f_1DX_rel_err": 0.02572,
+    "ratio_1DX_to_6D": 1.146,
+    "ln_ratio_err": 0.04174,
+    "sigma": 3.27,
+    "chi2_two_frequencies": 0.8502,
+    "dof": 2
+   },
+   "finite coherence, shared part of the begin height 0": {
+    "f_6D": 17.07,
+    "f_6D_rel_err": 0.04074,
+    "f_1DX": 19.58,
+    "f_1DX_rel_err": 0.0223,
+    "ratio_1DX_to_6D": 1.147,
+    "ln_ratio_err": 0.04654,
+    "sigma": 2.953,
+    "chi2_two_frequencies": 0.5725,
+    "dof": 2
+   },
+   "finite coherence, shared part of the begin height 1": {
+    "f_6D": 17.05,
+    "f_6D_rel_err": 0.045,
+    "f_1DX": 19.52,
+    "f_1DX_rel_err": 0.02873,
+    "ratio_1DX_to_6D": 1.145,
+    "ln_ratio_err": 0.03606,
+    "sigma": 3.754,
+    "chi2_two_frequencies": 1.824,
+    "dof": 2
+   },
+   "plain coherence, shared part of the begin height 0.5": {
+    "f_6D": 17.08,
+    "f_6D_rel_err": 0.04321,
+    "f_1DX": 19.65,
+    "f_1DX_rel_err": 0.02771,
+    "ratio_1DX_to_6D": 1.151,
+    "ln_ratio_err": 0.04285,
+    "sigma": 3.279,
+    "chi2_two_frequencies": 0.6796,
+    "dof": 2
+   },
+   "plain coherence, shared part of the begin height 0": {
+    "f_6D": 17.07,
+    "f_6D_rel_err": 0.04074,
+    "f_1DX": 19.64,
+    "f_1DX_rel_err": 0.0246,
+    "ratio_1DX_to_6D": 1.151,
+    "ln_ratio_err": 0.04762,
+    "sigma": 2.946,
+    "chi2_two_frequencies": 0.4941,
+    "dof": 2
+   },
+   "plain coherence, shared part of the begin height 1": {
+    "f_6D": 17.07,
+    "f_6D_rel_err": 0.04503,
+    "f_1DX": 19.68,
+    "f_1DX_rel_err": 0.03051,
+    "ratio_1DX_to_6D": 1.153,
+    "ln_ratio_err": 0.03705,
+    "sigma": 3.84,
+    "chi2_two_frequencies": 1.166,
+    "dof": 2
+   },
+   "strict coherence, shared part of the begin height 0.5": {
+    "f_6D": 17.05,
+    "f_6D_rel_err": 0.03505,
+    "f_1DX": 19.59,
+    "f_1DX_rel_err": 0.02512,
+    "ratio_1DX_to_6D": 1.148,
+    "ln_ratio_err": 0.03269,
+    "sigma": 4.234,
+    "chi2_two_frequencies": 1.046,
+    "dof": 2
+   },
+   "strict coherence, shared part of the begin height 0": {
+    "f_6D": 17.05,
+    "f_6D_rel_err": 0.03167,
+    "f_1DX": 19.6,
+    "f_1DX_rel_err": 0.02158,
+    "ratio_1DX_to_6D": 1.15,
+    "ln_ratio_err": 0.03841,
+    "sigma": 3.631,
+    "chi2_two_frequencies": 0.6851,
+    "dof": 2
+   },
+   "strict coherence, shared part of the begin height 1": {
+    "f_6D": 17.04,
+    "f_6D_rel_err": 0.03728,
+    "f_1DX": 19.55,
+    "f_1DX_rel_err": 0.02825,
+    "ratio_1DX_to_6D": 1.148,
+    "ln_ratio_err": 0.02515,
+    "sigma": 5.476,
+    "chi2_two_frequencies": 2.482,
+    "dof": 2
+   }
+  },
+  "one_frequency_for_all_four": {
+   "finite coherence, shared part of the begin height 0.5": {
+    "chi2_one_frequency": 11.54,
+    "dof": 3,
+    "frequency_hz": 19.16,
+    "frequency_rel_err": 0.02491,
+    "chi2_one_angular_period": 2233.0
+   },
+   "finite coherence, shared part of the begin height 0": {
+    "chi2_one_frequency": 9.295,
+    "dof": 3,
+    "frequency_hz": 18.97,
+    "frequency_rel_err": 0.01952,
+    "chi2_one_angular_period": 2233.0
+   },
+   "finite coherence, shared part of the begin height 1": {
+    "chi2_one_frequency": 15.92,
+    "dof": 3,
+    "frequency_hz": 19.42,
+    "frequency_rel_err": 0.0287,
+    "chi2_one_angular_period": 2233.0
+   },
+   "plain coherence, shared part of the begin height 0.5": {
+    "chi2_one_frequency": 11.43,
+    "dof": 3,
+    "frequency_hz": 19.11,
+    "frequency_rel_err": 0.02635,
+    "chi2_one_angular_period": 2040.0
+   },
+   "plain coherence, shared part of the begin height 0": {
+    "chi2_one_frequency": 9.172,
+    "dof": 3,
+    "frequency_hz": 18.92,
+    "frequency_rel_err": 0.02105,
+    "chi2_one_angular_period": 2040.0
+   },
+   "plain coherence, shared part of the begin height 1": {
+    "chi2_one_frequency": 15.91,
+    "dof": 3,
+    "frequency_hz": 19.4,
+    "frequency_rel_err": 0.03028,
+    "chi2_one_angular_period": 2040.0
+   },
+   "strict coherence, shared part of the begin height 0.5": {
+    "chi2_one_frequency": 18.97,
+    "dof": 3,
+    "frequency_hz": 19.0,
+    "frequency_rel_err": 0.02406,
+    "chi2_one_angular_period": 30510.0
+   },
+   "strict coherence, shared part of the begin height 0": {
+    "chi2_one_frequency": 13.87,
+    "dof": 3,
+    "frequency_hz": 18.75,
+    "frequency_rel_err": 0.01779,
+    "chi2_one_angular_period": 30510.0
+   },
+   "strict coherence, shared part of the begin height 1": {
+    "chi2_one_frequency": 32.46,
+    "dof": 3,
+    "frequency_hz": 19.47,
+    "frequency_rel_err": 0.02824,
+    "chi2_one_angular_period": 30510.0
+   }
+  }
+ }
+}

@@ -1,0 +1,1212 @@
+{
+ "description": "Clock of four wavy meteor streaks, 2013-12-13 UT. Times count from the first visible point. Nominal values use a begin height of 97 km; *_mc blocks hold the Monte Carlo distribution (sigma = half the 16-84 % interval).",
+ "assumptions": {
+  "shower": "Geminids",
+  "begin_height_km": {
+   "mean": 97.0,
+   "sigma": 3.0
+  },
+  "vg_sigma_km_s": 0.5,
+  "end_speed_loss_km_s_uniform": [
+   0.0,
+   2.5
+  ],
+  "radiant_systematic_deg": 0.15,
+  "n_mc": 4000
+ },
+ "literature": {
+  "radiant_drift_speed": "Moorhead et al. 2021 MNRAS (arXiv:2205.15423) Table 1, Global Meteor Network, 1279 Geminids: lam-lam_sun = 207.995 - 0.092 d, beta = 10.466 - 0.103 d deg, vg = 33.881 + 0.088 d km/s, d = lam_sun - 262.2",
+  "radiant_dispersion": "same paper, Table 2: mixture of two Rayleigh laws, 0.26 and 0.53 deg (weight of the second 0.35), median 0.38 deg",
+  "other_radiants": "CAMS (Jenniskens et al. 2016) 113.5 +32.3 vg 33.8 at 261.7; EN131212 fireball 113.19 +32.43 at 261.378, entry speed 35.75 +- 0.06 km/s (Spurny & Borovicka 2026, arXiv:2602.16396)",
+  "begin_height": "video, limiting mag +5.5: 100.8 +- 2.2 km, almost independent of mass (Koten et al. 2004 A&A 428, 683, 68 Geminids); fireballs and video: 101 +- 2 km (<0.1 g), 99 +- 4 km (>0.1 g) (Henych et al., arXiv:2512.14516); less sensitive image orthicon, mag 0 to +2: 91-94 km (Millman, Cook & Hemenway, Image-orthicon spectra of Geminids in 1969, doi:10.1017/S0252921100049010, Table 3)",
+  "end_height": "84.9 +- 4.3 km for peak mag -0.3 to +4.6 (Koten et al. 2004); 82-85 km for mag 0 to +2 (Millman et al.); about 80 to 66 km for 0.1-0.4 g, falling to ~40-50 km above 10 g (Spurny & Borovicka 2026, Fig. 10, read off the plot)"
+ },
+ "site_and_clock_of_1dx": "1D X site from the photograph itself: the ridge line of _44P8490-2.jpg (star-calibrated altitude/azimuth, 77-102 deg azimuth) was compared with the horizon computed from the Copernicus GLO-30 terrain model for 5260 ridge positions between 40.640-40.720 N, 117.14-117.33 E. One position fits: 40.6942 N 117.1790 E, eye ~377 m (on the Great Wall between Gubeikou and Jinshanling, 5 km west of the position assumed in the brief), rms 0.07 deg with NO free angular offset. Clock offset (true minus camera): -1.0 min from the refraction pattern of the stars alone (-0.6 to -2.1 min for other plausible air pressures and temperatures), -1.2 min from the whole skyline, -1.07 (altitude) and -0.74 min (azimuth) from the 22.6 km distant range alone; adopted -1.0 +- 0.2 min (true time = camera time - 1.0 min).",
+ "streaks": {
+  "6194": {
+   "utc_mid_exposure": "2013-12-13T18:47:18.120",
+   "site_lat_lon_h": [
+    40.3,
+    117.0,
+    600.0
+   ],
+   "exposure_s": 8.0,
+   "streak_px": {
+    "begin": [
+     3674.0,
+     1021.9
+    ],
+    "end": [
+     4060.7,
+     1006.3
+    ],
+    "begin_full_frame": [
+     3674.0,
+     1021.9
+    ],
+    "end_full_frame": [
+     4060.7,
+     1006.3
+    ],
+    "end_sigma_px": [
+     25.0,
+     8.0
+    ],
+    "ridge_rms_about_line_px": 0.31,
+    "line_direction_sigma_deg": 0.021,
+    "tone_curve_effect": {
+     "direction_deg": -0.0166,
+     "begin_px": -2.0,
+     "end_px": 9.0
+    }
+   },
+   "sky": {
+    "begin_radec_deg": [
+     78.91,
+     5.728
+    ],
+    "end_radec_deg": [
+     75.03,
+     2.007
+    ],
+    "length_deg": 5.369,
+    "scale_along_arcsec_per_px": 50.0,
+    "scale_across_arcsec_per_px": 51.15
+   },
+   "geminid_test": {
+    "solar_longitude_deg": 261.731,
+    "geocentric_radiant_deg": [
+     113.19,
+     32.38
+    ],
+    "vg_km_s": 33.84,
+    "apparent_radiant_deg": [
+     114.04,
+     32.6
+    ],
+    "zenith_attraction_deg": 0.23,
+    "diurnal_aberration_deg": 0.58,
+    "radiant_zenith_distance_at_meteor_deg": 8.5,
+    "miss_deg": -0.159,
+    "miss_sigma_measurement_deg": 0.015,
+    "miss_uncorrected_deg": -0.348,
+    "chance_probability": 0.0025,
+    "fraction_of_geminids_with_larger_miss": 0.66,
+    "likelihood_ratio_geminid_vs_random": 126.0,
+    "probability_geminid_for_prior_odds_5_to_1": 0.9984,
+    "other_shower_miss_deg": {
+     "Monocerotids": 12.3,
+     "sigma-Hydrids": 32.3,
+     "Dec. Leonis Minorids": 14.0,
+     "Comae Berenicids": 25.0,
+     "Puppid-Velids": 62.1
+    }
+   },
+   "mid_streak": {
+    "omega_arcsec_per_s": 35764.0,
+    "omega_mc": {
+     "median": 35495.0,
+     "sigma": 1361.2,
+     "p16": 34173.0,
+     "p84": 36896.0,
+     "p2_5": 32938.0,
+     "p97_5": 38410.0
+    },
+    "omega_px_per_s": 715.0,
+    "ms_per_px": 1.398,
+    "range_km": 145.1,
+    "range_mc": {
+     "median": 145.1,
+     "sigma": 5.21,
+     "p16": 139.9,
+     "p84": 150.3,
+     "p2_5": 135.0,
+     "p97_5": 155.4
+    },
+    "height_km": 87.1,
+    "alt_true_deg": 36.07,
+    "alt_mc": {
+     "median": 36.06,
+     "sigma": 0.532,
+     "p16": 35.53,
+     "p84": 36.6,
+     "p2_5": 35.1,
+     "p97_5": 37.02
+    },
+    "alt_apparent_deg": 36.09,
+    "az_deg": 239.5,
+    "airmass": 1.69,
+    "theta_from_radiant_deg": 44.99,
+    "theta_mc": {
+     "median": 45.01,
+     "sigma": 0.342,
+     "p16": 44.66,
+     "p84": 45.35,
+     "p2_5": 44.2,
+     "p97_5": 45.75
+    }
+   },
+   "omega_begin_end_arcsec_per_s": [
+    32433,
+    39129
+   ],
+   "duration_s": 0.542,
+   "duration_mc": {
+    "median": 0.548,
+    "sigma": 0.0392,
+    "p16": 0.509,
+    "p84": 0.587,
+    "p2_5": 0.473,
+    "p97_5": 0.627
+   },
+   "range_begin_end_km": [
+    152.3,
+    138.7
+   ],
+   "height_begin_end_km": [
+    97.0,
+    77.9
+   ],
+   "end_height_mc": {
+    "median": 78.0,
+    "sigma": 2.72,
+    "p16": 75.2,
+    "p84": 80.7,
+    "p2_5": 72.5,
+    "p97_5": 83.4
+   },
+   "path_length_km": 19.3,
+   "entry_speed_km_s": 35.58,
+   "entry_speed_mc": {
+    "median": 35.58,
+    "sigma": 0.478,
+    "p16": 35.11,
+    "p84": 36.06,
+    "p2_5": 34.65,
+    "p97_5": 36.5
+   },
+   "alt_true_begin_end_deg": [
+    38.73,
+    33.38
+   ],
+   "alt_apparent_begin_end_deg": [
+    38.75,
+    33.41
+   ],
+   "az_begin_end_deg": [
+    239.2,
+    239.78
+   ],
+   "sub_meteor_point_mid": [
+    39.765,
+    115.837
+   ],
+   "error_budget": {
+    "site": {
+     "omega_mid_percent": 0.99,
+     "duration_percent": 0.99
+    },
+    "clock": {
+     "omega_mid_percent": 0.33,
+     "duration_percent": 0.33
+    },
+    "begin_height": {
+     "omega_mid_percent": 3.0,
+     "duration_percent": 3.02
+    },
+    "speed": {
+     "omega_mid_percent": 1.29,
+     "duration_percent": 1.29
+    },
+    "radiant": {
+     "omega_mid_percent": 0.54,
+     "duration_percent": 0.57
+    },
+    "ends": {
+     "omega_mid_percent": 1.44,
+     "duration_percent": 6.29
+    },
+    "deceleration": {
+     "omega_mid_percent": 0.61,
+     "duration_percent": 0.62
+    }
+   },
+   "begin_height_scaling": {
+    "H_begin_km": [
+     90,
+     97,
+     104
+    ],
+    "omega_mid": [
+     38536,
+     35764,
+     33368
+    ],
+    "duration_s": [
+     0.503,
+     0.542,
+     0.581
+    ],
+    "H_end_km": [
+     72.3,
+     77.9,
+     83.6
+    ]
+   },
+   "earth_model": {
+    "sphere_vs_wgs84_percent": {
+     "omega_mid": 0.002,
+     "range": -0.001
+    },
+    "sphere_minus_wgs84_end_height_km": 0.0,
+    "flat_earth_begin_range_error_percent": 1.773
+   },
+   "brightness_approx": {
+    "peak_abs_magnitude": -1.8,
+    "sigma": 0.7,
+    "is_only_a_faint_limit": false,
+    "height_of_peak_km": 83.0,
+    "n_stars": 1544
+   }
+  },
+  "4861": {
+   "utc_mid_exposure": "2013-12-13T14:59:53.630",
+   "site_lat_lon_h": [
+    40.3,
+    117.0,
+    600.0
+   ],
+   "exposure_s": 8.0,
+   "streak_px": {
+    "begin": [
+     110.7,
+     1601.1
+    ],
+    "end": [
+     44.0,
+     1704.4
+    ],
+    "begin_full_frame": [
+     110.7,
+     1601.1
+    ],
+    "end_full_frame": [
+     44.0,
+     1704.4
+    ],
+    "end_sigma_px": [
+     4.0,
+     4.0
+    ],
+    "ridge_rms_about_line_px": 0.21,
+    "line_direction_sigma_deg": 0.075,
+    "tone_curve_effect": {
+     "direction_deg": 0.0099,
+     "begin_px": -2.0,
+     "end_px": 2.0
+    }
+   },
+   "sky": {
+    "begin_radec_deg": [
+     121.424,
+     27.346
+    ],
+    "end_radec_deg": [
+     122.82,
+     26.526
+    ],
+    "length_deg": 1.491,
+    "scale_along_arcsec_per_px": 43.63,
+    "scale_across_arcsec_per_px": 39.24
+   },
+   "geminid_test": {
+    "solar_longitude_deg": 261.571,
+    "geocentric_radiant_deg": [
+     113.02,
+     32.41
+    ],
+    "vg_km_s": 33.83,
+    "apparent_radiant_deg": [
+     112.42,
+     32.61
+    ],
+    "zenith_attraction_deg": 1.0,
+    "diurnal_aberration_deg": 0.46,
+    "radiant_zenith_distance_at_meteor_deg": 38.1,
+    "miss_deg": 0.516,
+    "miss_sigma_measurement_deg": 0.013,
+    "miss_uncorrected_deg": 0.588,
+    "chance_probability": 0.033,
+    "fraction_of_geminids_with_larger_miss": 0.18,
+    "likelihood_ratio_geminid_vs_random": 11.4,
+    "probability_geminid_for_prior_odds_5_to_1": 0.9828,
+    "other_shower_miss_deg": {
+     "Monocerotids": 26.2,
+     "sigma-Hydrids": 17.5,
+     "Dec. Leonis Minorids": 24.4,
+     "Comae Berenicids": 25.3,
+     "Puppid-Velids": 52.2
+    }
+   },
+   "mid_streak": {
+    "omega_arcsec_per_s": 9766.0,
+    "omega_mc": {
+     "median": 9645.0,
+     "sigma": 489.3,
+     "p16": 9160.0,
+     "p84": 10138.0,
+     "p2_5": 8687.0,
+     "p97_5": 10706.0
+    },
+    "omega_px_per_s": 224.0,
+    "ms_per_px": 4.467,
+    "range_km": 133.3,
+    "range_mc": {
+     "median": 133.5,
+     "sigma": 4.54,
+     "p16": 129.0,
+     "p84": 138.1,
+     "p2_5": 124.8,
+     "p97_5": 142.5
+    },
+    "height_km": 88.5,
+    "alt_true_deg": 40.83,
+    "alt_mc": {
+     "median": 40.81,
+     "sigma": 0.53,
+     "p16": 40.31,
+     "p84": 41.37,
+     "p2_5": 39.97,
+     "p97_5": 41.69
+    },
+    "alt_apparent_deg": 40.85,
+    "az_deg": 87.08,
+    "airmass": 1.53,
+    "theta_from_radiant_deg": 10.15,
+    "theta_mc": {
+     "median": 10.14,
+     "sigma": 0.392,
+     "p16": 9.75,
+     "p84": 10.54,
+     "p2_5": 9.25,
+     "p97_5": 11.04
+    }
+   },
+   "omega_begin_end_arcsec_per_s": [
+    8381,
+    11217
+   ],
+   "duration_s": 0.553,
+   "duration_mc": {
+    "median": 0.561,
+    "sigma": 0.0375,
+    "p16": 0.525,
+    "p84": 0.6,
+    "p2_5": 0.489,
+    "p97_5": 0.64
+   },
+   "range_begin_end_km": [
+    143.9,
+    124.4
+   ],
+   "height_begin_end_km": [
+    97.0,
+    81.4
+   ],
+   "end_height_mc": {
+    "median": 81.4,
+    "sigma": 2.65,
+    "p16": 78.8,
+    "p84": 84.1,
+    "p2_5": 76.2,
+    "p97_5": 86.8
+   },
+   "path_length_km": 19.8,
+   "entry_speed_km_s": 35.82,
+   "entry_speed_mc": {
+    "median": 35.82,
+    "sigma": 0.478,
+    "p16": 35.35,
+    "p84": 36.3,
+    "p2_5": 34.89,
+    "p97_5": 36.75
+   },
+   "alt_true_begin_end_deg": [
+    41.58,
+    40.09
+   ],
+   "alt_apparent_begin_end_deg": [
+    41.6,
+    40.11
+   ],
+   "az_begin_end_deg": [
+    87.04,
+    87.12
+   ],
+   "sub_meteor_point_mid": [
+    40.34,
+    118.17
+   ],
+   "error_budget": {
+    "site": {
+     "omega_mid_percent": 0.7,
+     "duration_percent": 0.69
+    },
+    "clock": {
+     "omega_mid_percent": 0.3,
+     "duration_percent": 0.3
+    },
+    "begin_height": {
+     "omega_mid_percent": 3.02,
+     "duration_percent": 3.04
+    },
+    "speed": {
+     "omega_mid_percent": 1.12,
+     "duration_percent": 1.11
+    },
+    "radiant": {
+     "omega_mid_percent": 3.65,
+     "duration_percent": 3.81
+    },
+    "ends": {
+     "omega_mid_percent": 0.62,
+     "duration_percent": 4.33
+    },
+    "deceleration": {
+     "omega_mid_percent": 0.78,
+     "duration_percent": 0.72
+    }
+   },
+   "begin_height_scaling": {
+    "H_begin_km": [
+     90,
+     97,
+     104
+    ],
+    "omega_mid": [
+     10528,
+     9766,
+     9107
+    ],
+    "duration_s": [
+     0.513,
+     0.553,
+     0.593
+    ],
+    "H_end_km": [
+     75.5,
+     81.4,
+     87.3
+    ]
+   },
+   "earth_model": {
+    "sphere_vs_wgs84_percent": {
+     "omega_mid": 0.006,
+     "range": -0.002
+    },
+    "sphere_minus_wgs84_end_height_km": 0.001,
+    "flat_earth_begin_range_error_percent": 1.564
+   },
+   "brightness_approx": {
+    "peak_abs_magnitude": -0.2,
+    "sigma": 0.7,
+    "is_only_a_faint_limit": false,
+    "height_of_peak_km": 90.0,
+    "n_stars": 502
+   }
+  },
+  "1dx": {
+   "utc_mid_exposure": "2013-12-13T20:39:51.640",
+   "site_lat_lon_h": [
+    40.6942,
+    117.179,
+    378.0
+   ],
+   "exposure_s": 6.0,
+   "streak_px": {
+    "begin": [
+     3304.5,
+     834.0
+    ],
+    "end": [
+     3297.1,
+     1428.0
+    ],
+    "begin_full_frame": [
+     3304.5,
+     834.0
+    ],
+    "end_full_frame": [
+     3297.1,
+     1428.0
+    ],
+    "end_sigma_px": [
+     20.0,
+     5.0
+    ],
+    "ridge_rms_about_line_px": 0.88,
+    "line_direction_sigma_deg": 0.031,
+    "tone_curve_effect": {
+     "direction_deg": 0.0037,
+     "begin_px": -1.0,
+     "end_px": 0.0
+    }
+   },
+   "sky": {
+    "begin_radec_deg": [
+     229.715,
+     4.523
+    ],
+    "end_radec_deg": [
+     232.016,
+     2.801
+    ],
+    "length_deg": 2.87,
+    "scale_along_arcsec_per_px": 17.4,
+    "scale_across_arcsec_per_px": 17.22
+   },
+   "geminid_test": {
+    "solar_longitude_deg": 261.811,
+    "geocentric_radiant_deg": [
+     113.27,
+     32.36
+    ],
+    "vg_km_s": 33.85,
+    "apparent_radiant_deg": [
+     114.73,
+     32.93
+    ],
+    "zenith_attraction_deg": 0.87,
+    "diurnal_aberration_deg": 0.49,
+    "radiant_zenith_distance_at_meteor_deg": 32.7,
+    "miss_deg": 0.042,
+    "miss_sigma_measurement_deg": 0.029,
+    "miss_uncorrected_deg": -0.112,
+    "chance_probability": 0.00049,
+    "fraction_of_geminids_with_larger_miss": 0.91,
+    "likelihood_ratio_geminid_vs_random": 187.0,
+    "probability_geminid_for_prior_odds_5_to_1": 0.9989,
+    "other_shower_miss_deg": {
+     "Monocerotids": 17.5,
+     "sigma-Hydrids": 32.6,
+     "Dec. Leonis Minorids": 5.9,
+     "Comae Berenicids": 14.5,
+     "Puppid-Velids": 73.1
+    }
+   },
+   "mid_streak": {
+    "omega_arcsec_per_s": 15196.0,
+    "omega_mc": {
+     "median": 15100.0,
+     "sigma": 466.6,
+     "p16": 14643.0,
+     "p84": 15576.0,
+     "p2_5": 14231.0,
+     "p97_5": 16051.0
+    },
+    "omega_px_per_s": 873.0,
+    "ms_per_px": 1.145,
+    "range_km": 453.2,
+    "range_mc": {
+     "median": 453.1,
+     "sigma": 12.3,
+     "p16": 441.2,
+     "p84": 465.8,
+     "p2_5": 428.7,
+     "p97_5": 477.6
+    },
+    "height_km": 86.9,
+    "alt_true_deg": 9.02,
+    "alt_mc": {
+     "median": 9.02,
+     "sigma": 0.037,
+     "p16": 8.99,
+     "p84": 9.06,
+     "p2_5": 8.95,
+     "p97_5": 9.1
+    },
+    "alt_apparent_deg": 9.12,
+    "az_deg": 93.0,
+    "airmass": 6.08,
+    "theta_from_radiant_deg": 109.52,
+    "theta_mc": {
+     "median": 109.52,
+     "sigma": 0.344,
+     "p16": 109.18,
+     "p84": 109.86,
+     "p2_5": 108.75,
+     "p97_5": 110.28
+    }
+   },
+   "omega_begin_end_arcsec_per_s": [
+    15457,
+    14918
+   ],
+   "duration_s": 0.68,
+   "duration_mc": {
+    "median": 0.687,
+    "sigma": 0.0294,
+    "p16": 0.658,
+    "p84": 0.716,
+    "p2_5": 0.633,
+    "p97_5": 0.743
+   },
+   "range_begin_end_km": [
+    449.4,
+    457.4
+   ],
+   "height_begin_end_km": [
+    97.0,
+    76.7
+   ],
+   "end_height_mc": {
+    "median": 76.7,
+    "sigma": 2.54,
+    "p16": 74.3,
+    "p84": 79.3,
+    "p2_5": 71.8,
+    "p97_5": 81.7
+   },
+   "path_length_km": 24.1,
+   "entry_speed_km_s": 35.43,
+   "entry_speed_mc": {
+    "median": 35.43,
+    "sigma": 0.467,
+    "p16": 34.95,
+    "p84": 35.89,
+    "p2_5": 34.49,
+    "p97_5": 36.37
+   },
+   "alt_true_begin_end_deg": [
+    10.46,
+    7.59
+   ],
+   "alt_apparent_begin_end_deg": [
+    10.54,
+    7.71
+   ],
+   "az_begin_end_deg": [
+    93.1,
+    92.9
+   ],
+   "sub_meteor_point_mid": [
+    40.368,
+    122.378
+   ],
+   "error_budget": {
+    "site": {
+     "omega_mid_percent": 0.0,
+     "duration_percent": 0.0
+    },
+    "clock": {
+     "omega_mid_percent": 0.25,
+     "duration_percent": 0.25
+    },
+    "begin_height": {
+     "omega_mid_percent": 2.63,
+     "duration_percent": 2.64
+    },
+    "speed": {
+     "omega_mid_percent": 1.29,
+     "duration_percent": 1.29
+    },
+    "radiant": {
+     "omega_mid_percent": 0.25,
+     "duration_percent": 0.24
+    },
+    "ends": {
+     "omega_mid_percent": 0.62,
+     "duration_percent": 2.96
+    },
+    "deceleration": {
+     "omega_mid_percent": 0.52,
+     "duration_percent": 0.59
+    }
+   },
+   "begin_height_scaling": {
+    "H_begin_km": [
+     90,
+     97,
+     104
+    ],
+    "omega_mid": [
+     16224,
+     15196,
+     14304
+    ],
+    "duration_s": [
+     0.637,
+     0.68,
+     0.723
+    ],
+    "H_end_km": [
+     71.0,
+     76.7,
+     82.5
+    ]
+   },
+   "earth_model": {
+    "sphere_vs_wgs84_percent": {
+     "omega_mid": 0.032,
+     "range": -0.033
+    },
+    "sphere_minus_wgs84_end_height_km": 0.009,
+    "flat_earth_begin_range_error_percent": 18.952
+   },
+   "brightness_approx": {
+    "peak_abs_magnitude": -1.1,
+    "sigma": 1.0,
+    "is_only_a_faint_limit": true,
+    "height_of_peak_km": 84.0,
+    "n_stars": 367
+   }
+  },
+  "spiral": {
+   "utc_mid_exposure": "2013-12-13T20:39:21.240",
+   "site_lat_lon_h": [
+    40.6942,
+    117.179,
+    378.0
+   ],
+   "exposure_s": 6.0,
+   "streak_px": {
+    "begin": [
+     451.5,
+     151.1
+    ],
+    "end": [
+     491.8,
+     649.5
+    ],
+    "begin_full_frame": [
+     494.0,
+     1506.1
+    ],
+    "end_full_frame": [
+     534.2,
+     2004.5
+    ],
+    "end_sigma_px": [
+     12.0,
+     5.0
+    ],
+    "ridge_rms_about_line_px": 1.2,
+    "line_direction_sigma_deg": 0.057,
+    "tone_curve_effect": {
+     "direction_deg": 0.0001,
+     "begin_px": 1.0,
+     "end_px": 0.0
+    }
+   },
+   "sky": {
+    "begin_radec_deg": [
+     240.518,
+     13.105
+    ],
+    "end_radec_deg": [
+     242.314,
+     11.451
+    ],
+    "length_deg": 2.411,
+    "scale_along_arcsec_per_px": 17.35,
+    "scale_across_arcsec_per_px": 16.91
+   },
+   "geminid_test": {
+    "solar_longitude_deg": 261.81,
+    "geocentric_radiant_deg": [
+     113.27,
+     32.36
+    ],
+    "vg_km_s": 33.85,
+    "apparent_radiant_deg": [
+     114.73,
+     32.97
+    ],
+    "zenith_attraction_deg": 0.89,
+    "diurnal_aberration_deg": 0.48,
+    "radiant_zenith_distance_at_meteor_deg": 33.5,
+    "miss_deg": 0.156,
+    "miss_sigma_measurement_deg": 0.053,
+    "miss_uncorrected_deg": 0.304,
+    "chance_probability": 0.0019,
+    "fraction_of_geminids_with_larger_miss": 0.67,
+    "likelihood_ratio_geminid_vs_random": 165.0,
+    "probability_geminid_for_prior_odds_5_to_1": 0.9988,
+    "other_shower_miss_deg": {
+     "Monocerotids": 11.9,
+     "sigma-Hydrids": 32.3,
+     "Dec. Leonis Minorids": 14.6,
+     "Comae Berenicids": 25.8,
+     "Puppid-Velids": 62.0
+    }
+   },
+   "mid_streak": {
+    "omega_arcsec_per_s": 12276.0,
+    "omega_mc": {
+     "median": 12201.0,
+     "sigma": 355.7,
+     "p16": 11856.0,
+     "p84": 12567.0,
+     "p2_5": 11543.0,
+     "p97_5": 12927.0
+    },
+    "omega_px_per_s": 707.0,
+    "ms_per_px": 1.414,
+    "range_km": 552.0,
+    "range_mc": {
+     "median": 551.9,
+     "sigma": 13.82,
+     "p16": 538.5,
+     "p84": 566.1,
+     "p2_5": 524.6,
+     "p97_5": 579.6
+    },
+    "height_km": 86.7,
+    "alt_true_deg": 6.55,
+    "alt_mc": {
+     "median": 6.55,
+     "sigma": 0.038,
+     "p16": 6.51,
+     "p84": 6.59,
+     "p2_5": 6.47,
+     "p97_5": 6.63
+    },
+    "alt_apparent_deg": 6.69,
+    "az_deg": 79.47,
+    "airmass": 8.04,
+    "theta_from_radiant_deg": 111.96,
+    "theta_mc": {
+     "median": 111.97,
+     "sigma": 0.346,
+     "p16": 111.62,
+     "p84": 112.31,
+     "p2_5": 111.2,
+     "p97_5": 112.74
+    }
+   },
+   "omega_begin_end_arcsec_per_s": [
+    12479,
+    12062
+   ],
+   "duration_s": 0.707,
+   "duration_mc": {
+    "median": 0.714,
+    "sigma": 0.0265,
+    "p16": 0.687,
+    "p84": 0.74,
+    "p2_5": 0.664,
+    "p97_5": 0.765
+   },
+   "range_begin_end_km": [
+    547.5,
+    556.9
+   ],
+   "height_begin_end_km": [
+    97.0,
+    76.1
+   ],
+   "end_height_mc": {
+    "median": 76.1,
+    "sigma": 2.52,
+    "p16": 73.7,
+    "p84": 78.7,
+    "p2_5": 71.2,
+    "p97_5": 81.1
+   },
+   "path_length_km": 25.1,
+   "entry_speed_km_s": 35.42,
+   "entry_speed_mc": {
+    "median": 35.43,
+    "sigma": 0.467,
+    "p16": 34.95,
+    "p84": 35.89,
+    "p2_5": 34.49,
+    "p97_5": 36.36
+   },
+   "alt_true_begin_end_deg": [
+    7.76,
+    5.35
+   ],
+   "alt_apparent_begin_end_deg": [
+    7.87,
+    5.51
+   ],
+   "az_begin_end_deg": [
+    79.41,
+    79.53
+   ],
+   "sub_meteor_point_mid": [
+    41.411,
+    123.555
+   ],
+   "error_budget": {
+    "site": {
+     "omega_mid_percent": 0.0,
+     "duration_percent": 0.0
+    },
+    "clock": {
+     "omega_mid_percent": 0.3,
+     "duration_percent": 0.3
+    },
+    "begin_height": {
+     "omega_mid_percent": 2.46,
+     "duration_percent": 2.47
+    },
+    "speed": {
+     "omega_mid_percent": 1.29,
+     "duration_percent": 1.29
+    },
+    "radiant": {
+     "omega_mid_percent": 0.28,
+     "duration_percent": 0.27
+    },
+    "ends": {
+     "omega_mid_percent": 0.43,
+     "duration_percent": 2.27
+    },
+    "deceleration": {
+     "omega_mid_percent": 0.5,
+     "duration_percent": 0.57
+    }
+   },
+   "begin_height_scaling": {
+    "H_begin_km": [
+     90,
+     97,
+     104
+    ],
+    "omega_mid": [
+     13052,
+     12276,
+     11600
+    ],
+    "duration_s": [
+     0.665,
+     0.707,
+     0.748
+    ],
+    "H_end_km": [
+     70.3,
+     76.1,
+     82.0
+    ]
+   },
+   "earth_model": {
+    "sphere_vs_wgs84_percent": {
+     "omega_mid": 0.045,
+     "range": -0.046
+    },
+    "sphere_minus_wgs84_end_height_km": 0.012,
+    "flat_earth_begin_range_error_percent": 31.286
+   },
+   "brightness_approx": {
+    "peak_abs_magnitude": -2.2,
+    "sigma": 0.7,
+    "is_only_a_faint_limit": false,
+    "height_of_peak_km": 84.0,
+    "n_stars": 61
+   }
+  }
+ },
+ "elevation_check_1dx": {
+  "ridge": {
+   "streak_low_end_px": [
+    3297.1,
+    1428.0
+   ],
+   "ridge_px": [
+    3297,
+    2541
+   ],
+   "angular_distance_deg": 5.33,
+   "ridge_apparent_alt_from_stars_deg": 2.39,
+   "ridge_az_deg": 92.62,
+   "ridge_alt_from_terrain_model_deg": 2.37,
+   "ridge_distance_km": 2.0,
+   "streak_low_end_apparent_alt_from_ridge_deg": 7.7,
+   "streak_low_end_apparent_alt_from_stars_deg": 7.71
+  },
+  "site_error": {
+   "alt_true_begin_mid_end_solved_site": [
+    10.46,
+    9.03,
+    7.59
+   ],
+   "alt_true_begin_mid_end_nominal_site_and_camera_clock": [
+    10.69,
+    9.26,
+    7.83
+   ],
+   "omega_mid_nominal_site": 15473,
+   "d_alt_mid_per_deg_latitude": -0.05,
+   "d_alt_mid_per_deg_longitude": 0.76,
+   "d_alt_mid_per_clock_minute": 0.19,
+   "if_site_were_only_known_to_0p3_deg_and_clock_to_1_min": {
+    "alt_mid_range_deg": [
+     8.6,
+     9.46
+    ],
+    "omega_mid_range": [
+     14751,
+     15648
+    ]
+   }
+  }
+ },
+ "spiral_solution": {
+  "crop_offset_px": [
+   42.45,
+   1355.0
+  ],
+  "crop_offset_sigma_px": [
+   2.2,
+   2.6
+  ],
+  "scale": "1.0001 +- 0.0001 (unscaled crop)",
+  "exposure_mid_minus_1dx_mid_s": {
+   "value": -30.4,
+   "sigma": 4.0
+  },
+  "evidence": "228 stars common to both frames fit a pure sidereal shift to 0.28 px per axis; with the pointing left free the projection geometry alone puts the crop at (45+-3, 1338+-14) px and gives a camera rotation of (0.08+-0.07, 0.01+-0.02, 0.004+-0.005) deg relative to the 1D X frame, i.e. the camera did not move between the two exposures; the crop's own plate solution agrees with the shifted 1D X camera to 0.004-0.014 deg; star trails give an exposure of 5.7 s (6 s).",
+  "rate_if_time_were_unknown": {
+   "columns": [
+    "alt_mid_deg",
+    "omega_mid_arcsec_per_s",
+    "duration_s",
+    "range_km"
+   ],
+   "rows": [
+    [
+     3.3,
+     9318,
+     0.932,
+     727
+    ],
+    [
+     4.41,
+     10286,
+     0.844,
+     659
+    ],
+    [
+     5.53,
+     11304,
+     0.768,
+     599
+    ],
+    [
+     6.65,
+     12367,
+     0.702,
+     548
+    ],
+    [
+     7.77,
+     13466,
+     0.645,
+     503
+    ],
+    [
+     8.9,
+     14596,
+     0.595,
+     464
+    ],
+    [
+     10.03,
+     15751,
+     0.551,
+     430
+    ],
+    [
+     11.16,
+     16927,
+     0.513,
+     400
+    ],
+    [
+     12.29,
+     18118,
+     0.479,
+     374
+    ],
+    [
+     13.43,
+     19322,
+     0.449,
+     351
+    ],
+    [
+     14.57,
+     20535,
+     0.423,
+     330
+    ],
+    [
+     15.7,
+     21755,
+     0.399,
+     312
+    ],
+    [
+     16.84,
+     22977,
+     0.378,
+     295
+    ],
+    [
+     17.98,
+     24202,
+     0.359,
+     280
+    ],
+    [
+     19.12,
+     25426,
+     0.341,
+     267
+    ],
+    [
+     20.27,
+     26647,
+     0.326,
+     254
+    ],
+    [
+     21.41,
+     27864,
+     0.312,
+     243
+    ],
+    [
+     22.54,
+     29075,
+     0.299,
+     233
+    ]
+   ]
+  }
+ },
+ "camera_facts": {
+  "eos6d": "stars are not trailed (0.0 px against 2.2 px expected in 8 s on a fixed tripod): the camera followed the sky in both frames; pointing changed by 10 deg between them",
+  "eos1dx": "stars are trailed by 5.0 px (5.15 px expected for 6 s): fixed tripod",
+  "supplied_wcs": "error of the supplied plate solutions along the streaks (separation from the full-frame camera models used here): c6194 0.18 deg (begin) to 0.50 deg (end) and streak length 6 % too short; c4861 0.26-0.29 deg; c1dx 0.009 deg; cspiral 0.004-0.014 deg",
+  "star_fit": {
+   "6194": {
+    "n": 1517,
+    "rms_px": 0.258,
+    "median_px": 0.179
+   },
+   "4861": {
+    "n": 1572,
+    "rms_px": 0.281,
+    "median_px": 0.203
+   },
+   "1dx": {
+    "n": 411,
+    "rms_px": 0.739,
+    "median_px": 0.333
+   }
+  }
+ }
+}

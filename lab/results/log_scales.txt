@@ -1,0 +1,34 @@
+
+clear night, windy | 85 mm, 9 deg: recorded wiggle 1.07" rms; wind and sweep equal at 119 m distance
+         0-10 m dist      19 m  L0  55.4 m l0  3.5 mm  wind  6.0 sweep    1.3 m/s  eddies  0.55 m =  101.7'  beat  11.2 Hz  passes in   89 ms, lives   1.6 s  0.42" (16%)
+       10-100 m dist     243 m  L0 260.4 m l0  4.9 mm  wind  9.8 sweep   16.7 m/s  eddies  1.29 m =   18.3'  beat  15.0 Hz  passes in   67 ms, lives   4.5 s  0.68" (41%)
+     100-1000 m dist    1634 m  L0 146.8 m l0  9.1 mm  wind 16.4 sweep  112.5 m/s  eddies  5.28 m =   11.1'  beat  21.5 Hz  passes in   46 ms, lives  25.2 s  0.62" (34%)
+    1000-5000 m dist   12896 m  L0  25.0 m l0 24.8 mm  wind 21.1 sweep  887.7 m/s  eddies 23.53 m =    6.3'  beat  37.7 Hz  passes in   27 ms, lives 224.4 s  0.29" (7%)
+   5000-20000 m dist   58713 m  L0  25.0 m l0 79.3 mm  wind 41.0 sweep 4041.4 m/s  eddies 81.64 m =    4.8'  beat  49.5 Hz  passes in   20 ms, lives 1094.1 s  0.17" (3%)
+
+clear night, windy | 24 mm, 36 deg: recorded wiggle 0.62" rms; wind and sweep equal at 60 m distance
+         0-10 m dist       5 m  L0  55.4 m l0  3.5 mm  wind  6.0 sweep    0.8 m/s  eddies  0.33 m =  230.5'  beat  18.4 Hz  passes in   54 ms, lives   1.2 s  0.27" (19%)
+       10-100 m dist      65 m  L0 260.4 m l0  4.9 mm  wind  9.8 sweep   10.2 m/s  eddies  0.79 m =   42.3'  beat  17.8 Hz  passes in   56 ms, lives   3.2 s  0.41" (43%)
+     100-1000 m dist     436 m  L0 146.5 m l0  9.1 mm  wind 16.4 sweep   68.6 m/s  eddies  3.76 m =   29.7'  beat  18.7 Hz  passes in   53 ms, lives  20.2 s  0.34" (30%)
+    1000-5000 m dist    3462 m  L0  25.0 m l0 24.9 mm  wind 21.2 sweep  544.9 m/s  eddies 20.42 m =   20.3'  beat  26.7 Hz  passes in   37 ms, lives 204.3 s  0.16" (6%)
+   5000-20000 m dist   16162 m  L0  25.0 m l0 79.9 mm  wind 40.9 sweep 2544.0 m/s  eddies 73.53 m =   15.6'  beat  34.6 Hz  passes in   29 ms, lives 1024.8 s  0.09" (2%)
+
+warm lake, freezing air | 85 mm, 9 deg: recorded wiggle 2.65" rms; wind and sweep equal at 82 m distance
+         0-10 m dist      13 m  L0  33.3 m l0  5.0 mm  wind  5.2 sweep    0.9 m/s  eddies  0.51 m =  139.6'  beat  10.4 Hz  passes in   96 ms, lives   2.4 s  1.90" (51%)
+       10-100 m dist     184 m  L0 244.6 m l0  6.6 mm  wind  5.8 sweep   12.6 m/s  eddies  1.07 m =   20.1'  beat  13.0 Hz  passes in   77 ms, lives   5.8 s  1.47" (31%)
+     100-1000 m dist    1790 m  L0 1091.4 m l0  8.0 mm  wind  6.8 sweep  123.2 m/s  eddies  6.03 m =   11.6'  beat  20.5 Hz  passes in   49 ms, lives  23.4 s  1.06" (16%)
+    1000-5000 m dist   12564 m  L0  33.3 m l0 24.7 mm  wind  9.9 sweep  864.8 m/s  eddies 25.19 m =    6.9'  beat  34.3 Hz  passes in   29 ms, lives 233.6 s  0.31" (1%)
+   5000-20000 m dist   58713 m  L0  25.0 m l0 79.3 mm  wind 29.3 sweep 4041.4 m/s  eddies 81.64 m =    4.8'  beat  49.5 Hz  passes in   20 ms, lives 1094.1 s  0.17" (0%)
+
+warm lake, freezing air | 24 mm, 36 deg: recorded wiggle 1.68" rms; wind and sweep equal at 36 m distance
+         0-10 m dist       3 m  L0  33.3 m l0  5.0 mm  wind  5.2 sweep    0.5 m/s  eddies  0.29 m =  297.0'  beat  18.2 Hz  passes in   55 ms, lives   1.7 s  1.25" (55%)
+       10-100 m dist      49 m  L0 244.6 m l0  6.6 mm  wind  5.8 sweep    7.7 m/s  eddies  0.56 m =   39.5'  beat  17.2 Hz  passes in   58 ms, lives   3.8 s  0.94" (31%)
+     100-1000 m dist     477 m  L0 1091.1 m l0  8.0 mm  wind  6.8 sweep   75.1 m/s  eddies  4.20 m =   30.2'  beat  18.0 Hz  passes in   56 ms, lives  18.4 s  0.58" (12%)
+    1000-5000 m dist    3372 m  L0  33.3 m l0 24.7 mm  wind  9.9 sweep  530.8 m/s  eddies 21.43 m =   21.8'  beat  24.8 Hz  passes in   40 ms, lives 209.9 s  0.17" (1%)
+   5000-20000 m dist   16162 m  L0  25.0 m l0 79.9 mm  wind 29.2 sweep 2544.0 m/s  eddies 73.53 m =   15.6'  beat  34.6 Hz  passes in   29 ms, lives 1024.8 s  0.09" (0%)
+clear night, windy | 85 mm, 9 deg: lowest 10 m, air alone: two thirds of the motion between 0.9 and 26 Hz (x30), hump at 16 Hz; all air as recorded: 4.9 to 60 Hz (x12); a streak records 2.1 to 134 Hz
+clear night, windy | 24 mm, 36 deg: lowest 10 m, air alone: two thirds of the motion between 3.2 and 193 Hz (x60), hump at 132 Hz; all air as recorded: 5.4 to 59 Hz (x11); a streak records 2.1 to 92 Hz
+warm lake, freezing air | 85 mm, 9 deg: lowest 10 m, air alone: two thirds of the motion between 1.0 and 23 Hz (x24), hump at 14 Hz; all air as recorded: 4.0 to 37 Hz (x9); a streak records 2.1 to 134 Hz
+warm lake, freezing air | 24 mm, 36 deg: lowest 10 m, air alone: two thirds of the motion between 3.2 and 164 Hz (x51), hump at 113 Hz; all air as recorded: 5.1 to 57 Hz (x11); a streak records 2.1 to 92 Hz
+
+kappa 1.02e-06 per K; Q needed for a 25" swing: 0.01 m: 0.189 K m, 0.1 m: 1.89 K m, 1 m: 18.9 K m, 10 m: 189 K m, 100 m: 1.89e+03 K m

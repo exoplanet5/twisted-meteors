@@ -1,0 +1,2013 @@
+{
+ "task": "X1: adversarial check of the claim that the stars of 1dx and spiral carry the shake of the meteor streaks",
+ "script": "attack_stars.py",
+ "conventions": "pixels 0-based, x right, y down; h, v = picture-horizontal, -vertical; widths are gaussian sigma in px; A = sine amplitude, rms = A/sqrt(2); start/end = first/last moment of the exposure; chi2 values are nominal",
+ "measurements": {
+  "widths": {
+   "1dx G": {
+    "n_stars": 843,
+    "start_h": 0.9409,
+    "start_v": 0.9316,
+    "end_h": 1.411,
+    "end_v": 0.941,
+    "err": [
+     0.01484,
+     0.01625,
+     0.01848,
+     0.01764
+    ]
+   },
+   "spiral G": {
+    "n_stars": 77,
+    "start_h": 1.89,
+    "start_v": 1.058,
+    "end_h": 1.494,
+    "end_v": 0.9497,
+    "err": [
+     0.05459,
+     0.04254,
+     0.04741,
+     0.04951
+    ]
+   },
+   "1dx R": {
+    "n_stars": 1096,
+    "start_h": 0.8434,
+    "start_v": 0.7924,
+    "end_h": 1.375,
+    "end_v": 0.7986,
+    "err": [
+     0.01515,
+     0.02068,
+     0.02816,
+     0.01462
+    ]
+   },
+   "spiral R": {
+    "n_stars": 101,
+    "start_h": 1.9,
+    "start_v": 0.8833,
+    "end_h": 1.439,
+    "end_v": 0.9019,
+    "err": [
+     0.04498,
+     0.03467,
+     0.04797,
+     0.04088
+    ]
+   },
+   "1dx B": {
+    "n_stars": 361,
+    "start_h": 1.071,
+    "start_v": 1.104,
+    "end_h": 1.519,
+    "end_v": 1.055,
+    "err": [
+     0.02912,
+     0.03528,
+     0.02988,
+     0.03458
+    ]
+   },
+   "spiral B": {
+    "n_stars": 60,
+    "start_h": 1.869,
+    "start_v": 1.102,
+    "end_h": 1.54,
+    "end_v": 1.017,
+    "err": [
+     0.02986,
+     0.05174,
+     0.07311,
+     0.06751
+    ]
+   },
+   "1dx G, values not linearised": {
+    "n_stars": 835,
+    "start_h": 1.029,
+    "start_v": 1.013,
+    "end_h": 1.516,
+    "end_v": 0.9498,
+    "err": [
+     0.01462,
+     0.01211,
+     0.01659,
+     0.01517
+    ]
+   },
+   "spiral G, values not linearised": {
+    "n_stars": 77,
+    "start_h": 1.976,
+    "start_v": 1.032,
+    "end_h": 1.665,
+    "end_v": 1.026,
+    "err": [
+     0.04569,
+     0.03936,
+     0.04894,
+     0.09615
+    ]
+   },
+   "1dx, area of the spiral crop": {
+    "n_stars": 117,
+    "start_h": 1.063,
+    "start_v": 1.111,
+    "end_h": 1.528,
+    "end_v": 1.036,
+    "err": [
+     0.04228,
+     0.05526,
+     0.03783,
+     0.05935
+    ]
+   },
+   "1dx x < 1300": {
+    "n_stars": 332,
+    "start_h": 0.9579,
+    "start_v": 1.025,
+    "end_h": 1.458,
+    "end_v": 0.9925,
+    "err": [
+     0.03389,
+     0.03294,
+     0.02606,
+     0.04012
+    ]
+   },
+   "1dx x 1300-2600": {
+    "n_stars": 172,
+    "start_h": 0.8984,
+    "start_v": 0.8215,
+    "end_h": 1.406,
+    "end_v": 0.8895,
+    "err": [
+     0.02307,
+     0.04266,
+     0.03516,
+     0.06502
+    ]
+   },
+   "1dx x 2600-3900": {
+    "n_stars": 138,
+    "start_h": 0.8993,
+    "start_v": 0.8304,
+    "end_h": 1.371,
+    "end_v": 0.8154,
+    "err": [
+     0.03655,
+     0.04276,
+     0.02931,
+     0.02849
+    ]
+   },
+   "1dx x > 3900": {
+    "n_stars": 201,
+    "start_h": 0.9897,
+    "start_v": 0.9052,
+    "end_h": 1.383,
+    "end_v": 0.9651,
+    "err": [
+     0.0195,
+     0.03989,
+     0.03551,
+     0.02445
+    ]
+   },
+   "1dx within 1000 px of the axis": {
+    "n_stars": 93,
+    "start_h": 1.013,
+    "start_v": 0.9197,
+    "end_h": 1.477,
+    "end_v": 0.7729,
+    "err": [
+     0.04967,
+     0.06603,
+     0.06952,
+     0.03845
+    ]
+   },
+   "1dx more than 1900 px from the axis": {
+    "n_stars": 426,
+    "start_h": 0.9711,
+    "start_v": 1.003,
+    "end_h": 1.383,
+    "end_v": 0.9881,
+    "err": [
+     0.02027,
+     0.02296,
+     0.01861,
+     0.02485
+    ]
+   },
+   "1dx altitude 5.5 deg": {
+    "n_stars": 202,
+    "start_h": 1.037,
+    "start_v": 0.9535,
+    "end_h": 1.507,
+    "end_v": 0.94,
+    "err": [
+     0.02547,
+     0.06246,
+     0.03699,
+     0.05057
+    ]
+   },
+   "1dx altitude 8.3 deg": {
+    "n_stars": 149,
+    "start_h": 1.002,
+    "start_v": 1.016,
+    "end_h": 1.412,
+    "end_v": 0.8927,
+    "err": [
+     0.03057,
+     0.04168,
+     0.05171,
+     0.04419
+    ]
+   },
+   "1dx altitude 10.8 deg": {
+    "n_stars": 204,
+    "start_h": 0.9173,
+    "start_v": 0.9137,
+    "end_h": 1.387,
+    "end_v": 0.9151,
+    "err": [
+     0.02258,
+     0.04027,
+     0.02863,
+     0.03784
+    ]
+   },
+   "1dx altitude 13.4 deg": {
+    "n_stars": 283,
+    "start_h": 0.8995,
+    "start_v": 0.8859,
+    "end_h": 1.382,
+    "end_v": 0.9397,
+    "err": [
+     0.01275,
+     0.02263,
+     0.04133,
+     0.03919
+    ]
+   },
+   "1dx peak value 0-150": {
+    "n_stars": 197,
+    "start_h": 1.094,
+    "start_v": 1.167,
+    "end_h": 1.557,
+    "end_v": 1.06,
+    "err": [
+     0.04855,
+     0.03351,
+     0.05452,
+     0.03957
+    ]
+   },
+   "1dx peak value 150-180": {
+    "n_stars": 218,
+    "start_h": 0.9959,
+    "start_v": 0.9522,
+    "end_h": 1.39,
+    "end_v": 1.006,
+    "err": [
+     0.03731,
+     0.05145,
+     0.03765,
+     0.04301
+    ]
+   },
+   "1dx peak value 180-205": {
+    "n_stars": 213,
+    "start_h": 0.9251,
+    "start_v": 0.9213,
+    "end_h": 1.431,
+    "end_v": 0.9643,
+    "err": [
+     0.02359,
+     0.03261,
+     0.03212,
+     0.0221
+    ]
+   },
+   "1dx peak value 205-228": {
+    "n_stars": 215,
+    "start_h": 0.8664,
+    "start_v": 0.864,
+    "end_h": 1.34,
+    "end_v": 0.8646,
+    "err": [
+     0.02712,
+     0.03571,
+     0.03251,
+     0.03773
+    ]
+   },
+   "spiral left half": {
+    "n_stars": 37,
+    "start_h": 2.026,
+    "start_v": 1.136,
+    "end_h": 1.609,
+    "end_v": 1.055,
+    "err": [
+     0.0381,
+     0.07369,
+     0.04223,
+     0.07839
+    ]
+   },
+   "spiral right half": {
+    "n_stars": 40,
+    "start_h": 1.769,
+    "start_v": 0.9457,
+    "end_h": 1.345,
+    "end_v": 0.8223,
+    "err": [
+     0.03912,
+     0.05356,
+     0.06554,
+     0.03841
+    ]
+   }
+  },
+  "null": {
+   "1dx G": {
+    "n_stars": 843,
+    "angle_90": {
+     "re": 4.979,
+     "im": 0.8787,
+     "err": 2.898
+    },
+    "angle_150": {
+     "re": 13.8,
+     "im": 37.19,
+     "err": 3.135
+    },
+    "angle_165": {
+     "re": 11.58,
+     "im": 46.47,
+     "err": 3.083
+    }
+   },
+   "spiral G": {
+    "n_stars": 77,
+    "angle_90": {
+     "re": -1.196,
+     "im": -7.381,
+     "err": 6.333
+    },
+    "angle_150": {
+     "re": -25.0,
+     "im": -34.86,
+     "err": 5.775
+    },
+    "angle_165": {
+     "re": -35.14,
+     "im": -31.1,
+     "err": 5.954
+    }
+   },
+   "1dx R": {
+    "n_stars": 1096,
+    "angle_90": {
+     "re": 2.963,
+     "im": 3.317,
+     "err": 3.519
+    },
+    "angle_150": {
+     "re": 10.29,
+     "im": 47.79,
+     "err": 3.675
+    },
+    "angle_165": {
+     "re": 13.83,
+     "im": 57.84,
+     "err": 3.658
+    }
+   },
+   "spiral R": {
+    "n_stars": 101,
+    "angle_90": {
+     "re": -22.18,
+     "im": -4.821,
+     "err": 6.348
+    },
+    "angle_150": {
+     "re": -43.73,
+     "im": -36.13,
+     "err": 5.324
+    },
+    "angle_165": {
+     "re": -45.74,
+     "im": -42.56,
+     "err": 5.064
+    }
+   },
+   "1dx B": {
+    "n_stars": 361,
+    "angle_90": {
+     "re": 2.277,
+     "im": -0.6728,
+     "err": 4.86
+    },
+    "angle_150": {
+     "re": 10.63,
+     "im": 26.98,
+     "err": 5.23
+    },
+    "angle_165": {
+     "re": 1.986,
+     "im": 36.19,
+     "err": 5.283
+    }
+   },
+   "spiral B": {
+    "n_stars": 60,
+    "angle_90": {
+     "re": 2.916,
+     "im": -9.197,
+     "err": 7.775
+    },
+    "angle_150": {
+     "re": -19.38,
+     "im": -31.88,
+     "err": 7.257
+    },
+    "angle_165": {
+     "re": -30.79,
+     "im": -30.73,
+     "err": 6.771
+    }
+   },
+   "1dx left low": {
+    "n_stars": 150,
+    "angle_90": {
+     "re": -3.904,
+     "im": -0.2945,
+     "err": 7.255
+    },
+    "angle_150": {
+     "re": 23.37,
+     "im": 29.56,
+     "err": 8.143
+    },
+    "angle_165": {
+     "re": 18.84,
+     "im": 45.24,
+     "err": 8.071
+    }
+   },
+   "1dx left high": {
+    "n_stars": 182,
+    "angle_90": {
+     "re": 11.93,
+     "im": 2.609,
+     "err": 5.659
+    },
+    "angle_150": {
+     "re": 11.06,
+     "im": 39.9,
+     "err": 5.743
+    },
+    "angle_165": {
+     "re": 7.833,
+     "im": 44.91,
+     "err": 5.874
+    }
+   },
+   "1dx middle low": {
+    "n_stars": 115,
+    "angle_90": {
+     "re": 9.33,
+     "im": 1.171,
+     "err": 9.207
+    },
+    "angle_150": {
+     "re": 8.446,
+     "im": 32.09,
+     "err": 9.768
+    },
+    "angle_165": {
+     "re": 4.248,
+     "im": 37.64,
+     "err": 8.97
+    }
+   },
+   "1dx middle high": {
+    "n_stars": 193,
+    "angle_90": {
+     "re": -0.1437,
+     "im": -1.916,
+     "err": 5.899
+    },
+    "angle_150": {
+     "re": 16.24,
+     "im": 44.08,
+     "err": 6.436
+    },
+    "angle_165": {
+     "re": 18.98,
+     "im": 60.35,
+     "err": 6.089
+    }
+   },
+   "1dx right low": {
+    "n_stars": 75,
+    "angle_90": {
+     "re": 9.466,
+     "im": 0.326,
+     "err": 10.84
+    },
+    "angle_150": {
+     "re": 9.309,
+     "im": 27.6,
+     "err": 10.27
+    },
+    "angle_165": {
+     "re": 1.137,
+     "im": 29.59,
+     "err": 12.19
+    }
+   },
+   "1dx right high": {
+    "n_stars": 128,
+    "angle_90": {
+     "re": 4.646,
+     "im": 9.154,
+     "err": 6.73
+    },
+    "angle_150": {
+     "re": 10.71,
+     "im": 38.51,
+     "err": 7.424
+    },
+    "angle_165": {
+     "re": 8.506,
+     "im": 42.24,
+     "err": 7.474
+    }
+   },
+   "1dx within 800 px of the axis": {
+    "n_stars": 61,
+    "angle_90": {
+     "re": 7.337,
+     "im": 4.159,
+     "err": 11.53
+    },
+    "angle_150": {
+     "re": -3.735,
+     "im": 42.6,
+     "err": 12.25
+    },
+    "angle_165": {
+     "re": -4.298,
+     "im": 34.28,
+     "err": 10.88
+    }
+   },
+   "1dx altitude below 7": {
+    "n_stars": 207,
+    "angle_90": {
+     "re": 12.03,
+     "im": 0.8745,
+     "err": 6.613
+    },
+    "angle_150": {
+     "re": 19.0,
+     "im": 36.41,
+     "err": 6.83
+    },
+    "angle_165": {
+     "re": 13.35,
+     "im": 34.05,
+     "err": 7.194
+    }
+   },
+   "1dx altitude above 12": {
+    "n_stars": 283,
+    "angle_90": {
+     "re": 8.295,
+     "im": 6.274,
+     "err": 4.595
+    },
+    "angle_150": {
+     "re": 12.32,
+     "im": 42.29,
+     "err": 4.645
+    },
+    "angle_165": {
+     "re": 12.07,
+     "im": 52.14,
+     "err": 4.794
+    }
+   },
+   "1dx peak below 160": {
+    "n_stars": 281,
+    "angle_90": {
+     "re": -4.104,
+     "im": -2.998,
+     "err": 6.039
+    },
+    "angle_150": {
+     "re": 18.39,
+     "im": 23.43,
+     "err": 6.229
+    },
+    "angle_165": {
+     "re": 0.3453,
+     "im": 28.47,
+     "err": 6.873
+    }
+   },
+   "1dx peak 205-228": {
+    "n_stars": 215,
+    "angle_90": {
+     "re": 5.025,
+     "im": -4.724,
+     "err": 4.985
+    },
+    "angle_150": {
+     "re": 18.28,
+     "im": 41.66,
+     "err": 5.377
+    },
+    "angle_165": {
+     "re": 17.18,
+     "im": 53.48,
+     "err": 5.108
+    }
+   },
+   "exposure_s_from_the_vertical_projection": {
+    "1dx G": 5.873,
+    "1dx R": 5.929,
+    "1dx G not linearised": 6.271,
+    "spiral G": 6.015
+   },
+   "vertical_over_horizontal_change_of_variance_1dx": {
+    "value": 0.01891,
+    "err": 0.06238,
+    "note": "equal motion in both directions gives about 1.0 in the synthetic pictures (stage mimic)"
+   }
+  },
+  "streak": {
+   "1dx": {
+    "wiggle_rms_px": 0.8971,
+    "wiggle_rms_arcsec": 15.43,
+    "rows": 443,
+    "n_stars": 78,
+    "k_rad_per_px": [
+     0.3,
+     0.45,
+     0.6,
+     0.75,
+     0.9,
+     1.05,
+     1.2,
+     1.35,
+     1.5
+    ],
+    "star_over_trail_and_streak_profile_horizontal": [
+     0.9976,
+     0.9795,
+     0.9335,
+     0.8621,
+     0.7839,
+     0.7082,
+     0.6278,
+     0.5419,
+     0.479
+    ],
+    "vertical": [
+     1.015,
+     1.016,
+     0.9957,
+     0.9675,
+     0.967,
+     1.014,
+     1.082,
+     1.058,
+     -0.6207
+    ],
+    "extra_variance_horizontal_px2": [
+     0.4879,
+     0.08686
+    ],
+    "extra_variance_vertical_px2": [
+     0.07312,
+     0.112
+    ],
+    "extra_rms_horizontal_arcsec": 12.01,
+    "transfer_horizontal_at_k_1p2_1p4_1p6_1p8": [
+     0.1235,
+     0.05815,
+     0.02746,
+     0.012
+    ]
+   },
+   "spiral": {
+    "wiggle_rms_px": 1.247,
+    "wiggle_rms_arcsec": 21.07,
+    "rows": 419,
+    "n_stars": 66,
+    "k_rad_per_px": [
+     0.3,
+     0.45,
+     0.6,
+     0.75,
+     0.9,
+     1.05,
+     1.2,
+     1.35,
+     1.5
+    ],
+    "star_over_trail_and_streak_profile_horizontal": [
+     0.9437,
+     0.876,
+     0.7884,
+     0.6867,
+     0.5691,
+     0.4151,
+     0.1807,
+     -0.2031,
+     -0.8449
+    ],
+    "vertical": [
+     1.001,
+     1.005,
+     1.018,
+     1.049,
+     1.105,
+     1.189,
+     1.286,
+     1.367,
+     1.323
+    ],
+    "extra_variance_horizontal_px2": [
+     1.097,
+     0.06666
+    ],
+    "extra_variance_vertical_px2": [
+     -0.209,
+     0.0851
+    ],
+    "extra_rms_horizontal_arcsec": 17.7,
+    "transfer_horizontal_at_k_1p2_1p4_1p6_1p8": [
+     0.0282,
+     -0.03021,
+     -0.04924,
+     -0.04021
+    ]
+   },
+   "transfer_at_k_1p2_1p4_1p6_1p8": {
+    "1dx same area": {
+     "horizontal": [
+      0.1429,
+      0.08397,
+      0.04911,
+      0.03058
+     ],
+     "vertical": [
+      0.7058,
+      0.3281,
+      0.1063,
+      -0.003593
+     ],
+     "err": 0.01066
+    },
+    "spiral": {
+     "horizontal": [
+      0.02724,
+      -0.03004,
+      -0.04824,
+      -0.03867
+     ],
+     "vertical": [
+      0.759,
+      0.3725,
+      0.12,
+      -0.003858
+     ],
+     "err": 0.008572
+    }
+   }
+  },
+  "sat": {
+   "COSMOS 676": {
+    "sigma_across_px": 1.281,
+    "err": 0.09781,
+    "peak_over_pixel_noise": 0.854
+   },
+   "SL-14 R/B": {
+    "sigma_across_px": 1.258,
+    "err": 0.137,
+    "peak_over_pixel_noise": 0.8576
+   },
+   "stars, peak value 115-160": {
+    "n_stars": 34,
+    "sigma_y_without_trail_px": 1.688,
+    "err": 0.07633
+   },
+   "stars, peak value 160-180": {
+    "n_stars": 27,
+    "sigma_y_without_trail_px": 1.552,
+    "err": 0.08116
+   },
+   "stars, peak value 180-205": {
+    "n_stars": 56,
+    "sigma_y_without_trail_px": 1.465,
+    "err": 0.0584
+   },
+   "stars, peak value 205-235": {
+    "n_stars": 110,
+    "sigma_y_without_trail_px": 1.321,
+    "err": 0.03207
+   }
+  },
+  "air": {
+   "aperture_mm": 70.83,
+   "dn_dT_per_K": -1.123e-06,
+   "common_path_m": {
+    "1dx, 24.8 deg wide": 0.1639,
+    "spiral crop, 6 deg wide": 0.6792
+   },
+   "plume_at_the_lens": {
+    "21 arcsec": {
+     "path_times_horizontal_gradient_K": 90.65,
+     "difference_across_the_aperture_K": {
+      "0.05 m path": 128.4,
+      "0.16 m path": 40.13,
+      "0.3 m path": 21.4,
+      "0.68 m path": 9.442
+     }
+    },
+    "28 arcsec": {
+     "path_times_horizontal_gradient_K": 120.9,
+     "difference_across_the_aperture_K": {
+      "0.05 m path": 171.2,
+      "0.16 m path": 53.51,
+      "0.3 m path": 28.54,
+      "0.68 m path": 12.59
+     }
+    }
+   },
+   "turbulence": {
+    "1dx: rms 14 arcsec": {
+     "r0_on_the_line_of_sight_mm": 1.814,
+     "seeing_fwhm_arcsec": 61.04,
+     "zenith_seeing_arcsec_at_airmass_7": 18.99,
+     "instantaneous_image_fwhm_arcsec": 48.34,
+     "streak_profile_fwhm_arcsec": 32.68
+    },
+    "spiral: rms 20 arcsec": {
+     "r0_on_the_line_of_sight_mm": 1.182,
+     "seeing_fwhm_arcsec": 93.65,
+     "zenith_seeing_arcsec_at_airmass_7": 29.14,
+     "instantaneous_image_fwhm_arcsec": 77.13,
+     "streak_profile_fwhm_arcsec": 43.94
+    }
+   },
+   "one_axis_motion_arcsec_rms_for_zenith_seeing_1_2_4_arcsec_at_airmass_7": [
+    1.204,
+    2.145,
+    3.823
+   ]
+  },
+  "pair": {
+   "numbers_fitted": 168,
+   "G srgb": {
+    "n_stars": [
+     138,
+     81
+    ],
+    "chi2": 285.1,
+    "A_1dx_px": [
+     0.4675,
+     1.095,
+     1.618
+    ],
+    "A_spiral_px": [
+     1.71,
+     1.898,
+     1.173
+    ],
+    "rms_1dx_px": 0.8201,
+    "rms_spiral_px": 1.147,
+    "rms_1dx_arcsec": 14.1,
+    "rms_spiral_arcsec": 19.39,
+    "common_direction_deg_below_picture_horizontal": 8.46,
+    "chi2_free_direction": 225.1,
+    "with_6p36_s": {
+     "A_1dx_px": [
+      0.5876,
+      1.002,
+      1.61
+     ],
+     "A_spiral_px": [
+      1.706,
+      1.836,
+      1.209
+     ],
+     "chi2": 333.7
+    }
+   },
+   "R srgb": {
+    "n_stars": [
+     153,
+     102
+    ],
+    "chi2": 664.0,
+    "A_1dx_px": [
+     0.3465,
+     1.245,
+     1.699
+    ],
+    "A_spiral_px": [
+     1.822,
+     2.04,
+     1.265
+    ],
+    "rms_1dx_px": 0.8713,
+    "rms_spiral_px": 1.23,
+    "rms_1dx_arcsec": 14.99,
+    "rms_spiral_arcsec": 20.79,
+    "common_direction_deg_below_picture_horizontal": 11.67,
+    "chi2_free_direction": 518.1,
+    "with_6p36_s": {
+     "A_1dx_px": [
+      0.547,
+      1.135,
+      1.718
+     ],
+     "A_spiral_px": [
+      1.841,
+      1.951,
+      1.312
+     ],
+     "chi2": 671.9
+    }
+   },
+   "B srgb": {
+    "n_stars": [
+     91,
+     61
+    ],
+    "chi2": 164.5,
+    "A_1dx_px": [
+     0.8059,
+     1.107,
+     1.752
+    ],
+    "A_spiral_px": [
+     1.637,
+     1.943,
+     1.258
+    ],
+    "rms_1dx_px": 0.9078,
+    "rms_spiral_px": 1.158,
+    "rms_1dx_arcsec": 15.61,
+    "rms_spiral_arcsec": 19.56,
+    "common_direction_deg_below_picture_horizontal": 4.723,
+    "chi2_free_direction": 156.0,
+    "with_6p36_s": {
+     "A_1dx_px": [
+      0.7791,
+      1.055,
+      1.7
+     ],
+     "A_spiral_px": [
+      1.647,
+      1.857,
+      1.286
+     ],
+     "chi2": 171.7
+    }
+   },
+   "G raw": {
+    "n_stars": [
+     136,
+     81
+    ],
+    "chi2": 229.2,
+    "A_1dx_px": [
+     0.8568,
+     1.409,
+     1.62
+    ],
+    "A_spiral_px": [
+     1.817,
+     2.197,
+     1.297
+    ],
+    "rms_1dx_px": 0.9439,
+    "rms_spiral_px": 1.279,
+    "rms_1dx_arcsec": 16.24,
+    "rms_spiral_arcsec": 21.61,
+    "common_direction_deg_below_picture_horizontal": 9.252,
+    "chi2_free_direction": 184.7,
+    "with_6p36_s": {
+     "A_1dx_px": [
+      0.9704,
+      1.315,
+      1.646
+     ],
+     "A_spiral_px": [
+      1.847,
+      2.087,
+      1.368
+     ],
+     "chi2": 228.3
+    }
+   },
+   "direction_deg_below_picture_horizontal": {
+    "1dx": 9.202,
+    "spiral": 8.362,
+    "err": [
+     5.53,
+     1.854
+    ],
+    "chi2": 225.0
+   },
+   "seconds_from_spiral_to_1dx": {
+    "value": 33.33,
+    "err": 0.0844,
+    "common_stars": 39,
+    "residual_px": [
+     0.3435,
+     0.381
+    ]
+   },
+   "bootstrap_err_A_px": [
+    0.3069,
+    0.09417,
+    0.1022,
+    0.07637,
+    0.06681,
+    0.07199
+   ],
+   "bootstrap_err_rms_px": [
+    0.05173,
+    0.02249
+   ],
+   "chi2_static_image_in_both": 2070.0,
+   "chi2_sine_3_bins": 285.1,
+   "chi2_random_gaussian_3_bins": 588.5,
+   "slow_drift_instead_of_shake": {
+    "nodes_4": {
+     "chi2_drift": 516.9,
+     "chi2_shake": 254.8
+    },
+    "nodes_6": {
+     "chi2_drift": 175.3,
+     "chi2_shake": 196.2,
+     "drift_1dx_px": [
+      0.1864,
+      0.2176,
+      -0.3063,
+      0.02837,
+      1.818,
+      -3.443
+     ],
+     "drift_spiral_px": [
+      -1.226,
+      2.724,
+      -2.299,
+      0.3052,
+      1.345,
+      -2.433
+     ],
+     "rms_px": [
+      0.95,
+      1.293
+     ]
+    }
+   },
+   "on_off_1dx_streak_amplitude": {
+    "10%": {
+     "chi2": 570.5,
+     "from_s": 4.2,
+     "amplitude_px": 1.24
+    },
+    "20%": {
+     "chi2": 462.4,
+     "from_s": 4.2,
+     "amplitude_px": 1.24
+    },
+    "35%": {
+     "chi2": 364.0,
+     "from_s": 3.6,
+     "amplitude_px": 1.24
+    },
+    "50%": {
+     "chi2": 315.9,
+     "from_s": 3.0,
+     "amplitude_px": 1.24
+    },
+    "65%": {
+     "chi2": 344.4,
+     "from_s": 2.1,
+     "amplitude_px": 1.24
+    },
+    "80%": {
+     "chi2": 471.7,
+     "from_s": 1.2,
+     "amplitude_px": 1.24
+    },
+    "90%": {
+     "chi2": 584.7,
+     "from_s": 0.6,
+     "amplitude_px": 1.24
+    },
+    "100%": {
+     "chi2": 658.0,
+     "from_s": 0.0,
+     "amplitude_px": 1.24
+    }
+   },
+   "on_off_1dx_amplitude_free": {
+    "10%": {
+     "chi2": 400.7,
+     "from_s": 4.2,
+     "amplitude_px": 2.87
+    },
+    "20%": {
+     "chi2": 350.2,
+     "from_s": 3.6,
+     "amplitude_px": 2.298
+    },
+    "35%": {
+     "chi2": 316.8,
+     "from_s": 3.6,
+     "amplitude_px": 1.64
+    },
+    "50%": {
+     "chi2": 295.4,
+     "from_s": 3.0,
+     "amplitude_px": 1.445
+    },
+    "65%": {
+     "chi2": 336.2,
+     "from_s": 2.1,
+     "amplitude_px": 1.35
+    },
+    "80%": {
+     "chi2": 471.7,
+     "from_s": 1.2,
+     "amplitude_px": 1.249
+    },
+    "90%": {
+     "chi2": 578.5,
+     "from_s": 0.6,
+     "amplitude_px": 1.156
+    },
+    "100%": {
+     "chi2": 633.9,
+     "from_s": 0.0,
+     "amplitude_px": 1.076
+    }
+   },
+   "on_off_spiral_streak_amplitude": {
+    "10%": {
+     "chi2": 1402.0,
+     "from_s": 1.2,
+     "amplitude_px": 1.7
+    },
+    "20%": {
+     "chi2": 1115.0,
+     "from_s": 1.2,
+     "amplitude_px": 1.7
+    },
+    "35%": {
+     "chi2": 795.5,
+     "from_s": 1.2,
+     "amplitude_px": 1.7
+    },
+    "50%": {
+     "chi2": 604.2,
+     "from_s": 0.9,
+     "amplitude_px": 1.7
+    },
+    "65%": {
+     "chi2": 445.3,
+     "from_s": 0.6,
+     "amplitude_px": 1.7
+    },
+    "80%": {
+     "chi2": 332.6,
+     "from_s": 0.0,
+     "amplitude_px": 1.7
+    },
+    "90%": {
+     "chi2": 312.3,
+     "from_s": 0.0,
+     "amplitude_px": 1.7
+    },
+    "100%": {
+     "chi2": 833.1,
+     "from_s": 0.0,
+     "amplitude_px": 1.7
+    }
+   },
+   "on_off_spiral_amplitude_free": {
+    "10%": {
+     "chi2": 1271.0,
+     "from_s": 1.8,
+     "amplitude_px": 2.797
+    },
+    "20%": {
+     "chi2": 982.4,
+     "from_s": 1.8,
+     "amplitude_px": 2.554
+    },
+    "35%": {
+     "chi2": 694.9,
+     "from_s": 1.2,
+     "amplitude_px": 2.129
+    },
+    "50%": {
+     "chi2": 552.6,
+     "from_s": 0.9,
+     "amplitude_px": 1.928
+    },
+    "65%": {
+     "chi2": 425.4,
+     "from_s": 0.6,
+     "amplitude_px": 1.809
+    },
+    "80%": {
+     "chi2": 331.0,
+     "from_s": 0.0,
+     "amplitude_px": 1.724
+    },
+    "90%": {
+     "chi2": 302.1,
+     "from_s": 0.0,
+     "amplitude_px": 1.751
+    },
+    "100%": {
+     "chi2": 828.5,
+     "from_s": 0.0,
+     "amplitude_px": 1.665
+    }
+   }
+  },
+  "process": {
+   "as published": {
+    "start_h": 1.063,
+    "start_v": 1.111,
+    "end_h": 1.528,
+    "end_v": 1.036
+   },
+   "JPEG 4:2:0 quality 85": {
+    "start_h": 1.036,
+    "start_v": 1.055,
+    "end_h": 1.518,
+    "end_v": 1.119
+   },
+   "JPEG 4:2:0 quality 50": {
+    "start_h": 1.093,
+    "start_v": 1.15,
+    "end_h": 1.578,
+    "end_v": 1.017
+   },
+   "more clarity (40 px, +1)": {
+    "start_h": 1.057,
+    "start_v": 1.266,
+    "end_h": 1.591,
+    "end_v": 1.232
+   },
+   "sharpening (1 px, +1.5)": {
+    "start_h": 0.9182,
+    "start_v": 0.6975,
+    "end_h": 1.36,
+    "end_v": 0.7556
+   },
+   "blur 0.7 px": {
+    "start_h": 1.261,
+    "start_v": 1.278,
+    "end_h": 1.611,
+    "end_v": 1.227
+   },
+   "gamma 0.7": {
+    "start_h": 1.18,
+    "start_v": 1.135,
+    "end_h": 1.556,
+    "end_v": 1.058
+   },
+   "gamma 1.5": {
+    "start_h": 0.9922,
+    "start_v": 1.054,
+    "end_h": 1.408,
+    "end_v": 1.003
+   },
+   "target: spiral": {
+    "start_h": 1.89,
+    "start_v": 1.058,
+    "end_h": 1.494,
+    "end_v": 0.9497
+   }
+  },
+  "wide": {
+   "pointing": {
+    "centre_6194": [
+     97.33,
+     6.76
+    ],
+    "centre_4861": [
+     92.2,
+     4.997
+    ],
+    "shift_ra_dec_deg": [
+     5.13,
+     1.763
+    ],
+    "sky_turned_deg": 57.01
+   },
+   "6194 transfer along over across the diurnal direction": {
+    "n_stars": 1147,
+    "trail_if_not_tracked_px": 2.18,
+    "direction_deg": -42.11,
+    "at_k": {
+     "0.8": {
+      "measured": 0.984,
+      "err": 0.004446,
+      "fixed_camera": 0.878
+     },
+     "1.2": {
+      "measured": 0.9683,
+      "err": 0.007581,
+      "fixed_camera": 0.7382
+     },
+     "1.6": {
+      "measured": 0.9419,
+      "err": 0.009864,
+      "fixed_camera": 0.5648
+     }
+    }
+   },
+   "6194 G elongation common to the frame": {
+    "var_x_minus_var_y_px2": -0.1691,
+    "two_cov_px2": -0.02746,
+    "err": 0.002623,
+    "size_px2": 0.1713,
+    "direction_deg": 94.61,
+    "mean_variance_px2": 0.5826,
+    "mean_variance_by_peak_value": {
+     "70-120": 0.7345,
+     "120-170": 0.4487,
+     "170-225": 0.3675
+    }
+   },
+   "6194 R elongation common to the frame": {
+    "var_x_minus_var_y_px2": -0.1469,
+    "two_cov_px2": -0.02693,
+    "err": 0.002423,
+    "size_px2": 0.1493,
+    "direction_deg": 95.2,
+    "mean_variance_px2": 0.5992,
+    "mean_variance_by_peak_value": {
+     "70-120": 0.6941,
+     "120-170": 0.5313,
+     "170-225": 0.4646
+    }
+   },
+   "6194 B elongation common to the frame": {
+    "var_x_minus_var_y_px2": -0.26,
+    "two_cov_px2": -0.02916,
+    "err": 0.003499,
+    "size_px2": 0.2617,
+    "direction_deg": 93.2,
+    "mean_variance_px2": 0.6269,
+    "mean_variance_by_peak_value": {
+     "70-120": 1.049,
+     "120-170": 0.5764,
+     "170-225": 0.205
+    }
+   },
+   "4861 transfer along over across the diurnal direction": {
+    "n_stars": 2079,
+    "trail_if_not_tracked_px": 2.223,
+    "direction_deg": -36.66,
+    "at_k": {
+     "0.8": {
+      "measured": 1.012,
+      "err": 0.004973,
+      "fixed_camera": 0.8734
+     },
+     "1.2": {
+      "measured": 1.025,
+      "err": 0.007584,
+      "fixed_camera": 0.7289
+     },
+     "1.6": {
+      "measured": 1.048,
+      "err": 0.01128,
+      "fixed_camera": 0.5503
+     }
+    }
+   },
+   "4861 G elongation common to the frame": {
+    "var_x_minus_var_y_px2": -0.1156,
+    "two_cov_px2": 0.01382,
+    "err": 0.003987,
+    "size_px2": 0.1164,
+    "direction_deg": 86.59,
+    "mean_variance_px2": 0.737,
+    "mean_variance_by_peak_value": {
+     "70-120": 1.094,
+     "120-170": 0.4638,
+     "170-225": 0.2722
+    }
+   },
+   "4861 R elongation common to the frame": {
+    "var_x_minus_var_y_px2": -0.09841,
+    "two_cov_px2": 0.01311,
+    "err": 0.003686,
+    "size_px2": 0.09928,
+    "direction_deg": 86.21,
+    "mean_variance_px2": 0.7636,
+    "mean_variance_by_peak_value": {
+     "70-120": 1.02,
+     "120-170": 0.5945,
+     "170-225": 0.4502
+    }
+   },
+   "4861 B elongation common to the frame": {
+    "var_x_minus_var_y_px2": -0.2104,
+    "two_cov_px2": 0.00531,
+    "err": 0.005313,
+    "size_px2": 0.2105,
+    "direction_deg": 89.28,
+    "mean_variance_px2": 0.6288,
+    "mean_variance_by_peak_value": {
+     "70-120": 1.533,
+     "120-170": 0.9008,
+     "170-225": 0.1067
+    }
+   },
+   "expected_from_the_wiggle_over_the_whole_exposure": {
+    "6194": "0.084 px^2 along 88 deg",
+    "4861": "0.036 px^2 along 33 deg"
+   }
+  },
+  "mimic": {
+   "static, round image | s-curve": {
+    "n_stars": 1366,
+    "start_h": 0.8959,
+    "start_v": 0.9046,
+    "end_h": 0.9003,
+    "end_v": 0.9069,
+    "null_im_90": 1.953,
+    "null_im_165": 0.06395,
+    "null_err": 2.211,
+    "exposure_from_vertical_projection_s": 5.875,
+    "transfer_horizontal_k_1p6": 0.07599
+   },
+   "static, round image | compress": {
+    "n_stars": 1431,
+    "start_h": 0.8852,
+    "start_v": 0.8904,
+    "end_h": 0.8886,
+    "end_v": 0.8906,
+    "null_im_90": 0.3825,
+    "null_im_165": 0.4574,
+    "null_err": 2.159,
+    "exposure_from_vertical_projection_s": 5.804,
+    "transfer_horizontal_k_1p6": 0.08099
+   },
+   "static, coma growing to the edge | s-curve": {
+    "n_stars": 1349,
+    "start_h": 0.9446,
+    "start_v": 0.8656,
+    "end_h": 0.9242,
+    "end_v": 0.8433,
+    "null_im_90": 3.192,
+    "null_im_165": 0.283,
+    "null_err": 2.235,
+    "exposure_from_vertical_projection_s": 5.868,
+    "transfer_horizontal_k_1p6": 0.06715
+   },
+   "static, coma growing to the edge | compress": {
+    "n_stars": 1408,
+    "start_h": 0.9291,
+    "start_v": 0.8517,
+    "end_h": 0.9134,
+    "end_v": 0.8304,
+    "null_im_90": 2.542,
+    "null_im_165": -0.4381,
+    "null_err": 2.198,
+    "exposure_from_vertical_projection_s": 5.813,
+    "transfer_horizontal_k_1p6": 0.07419
+   },
+   "static, coma of a decentred lens, tail up | s-curve": {
+    "n_stars": 1375,
+    "start_h": 0.8959,
+    "start_v": 1.16,
+    "end_h": 0.844,
+    "end_v": 1.074,
+    "null_im_90": 1.934,
+    "null_im_165": 1.227,
+    "null_err": 2.061,
+    "exposure_from_vertical_projection_s": 5.833,
+    "transfer_horizontal_k_1p6": 0.07471
+   },
+   "static, coma of a decentred lens, tail up | compress": {
+    "n_stars": 1453,
+    "start_h": 0.8802,
+    "start_v": 1.152,
+    "end_h": 0.8268,
+    "end_v": 1.041,
+    "null_im_90": 1.449,
+    "null_im_165": 1.052,
+    "null_err": 2.014,
+    "exposure_from_vertical_projection_s": 5.759,
+    "transfer_horizontal_k_1p6": 0.07938
+   },
+   "static, coma of a decentred lens, tail along the trail | s-curve": {
+    "n_stars": 1333,
+    "start_h": 0.9798,
+    "start_v": 1.052,
+    "end_h": 0.9165,
+    "end_v": 0.9397,
+    "null_im_90": 1.789,
+    "null_im_165": 3.292,
+    "null_err": 2.141,
+    "exposure_from_vertical_projection_s": 5.816,
+    "transfer_horizontal_k_1p6": 0.06013
+   },
+   "static, coma of a decentred lens, tail along the trail | compress": {
+    "n_stars": 1409,
+    "start_h": 0.9697,
+    "start_v": 1.043,
+    "end_h": 0.8969,
+    "end_v": 0.9165,
+    "null_im_90": 0.8064,
+    "null_im_165": 2.561,
+    "null_err": 2.098,
+    "exposure_from_vertical_projection_s": 5.759,
+    "transfer_horizontal_k_1p6": 0.06469
+   },
+   "static, coma of a decentred lens, tail to the right | s-curve": {
+    "n_stars": 1397,
+    "start_h": 1.13,
+    "start_v": 0.9001,
+    "end_h": 1.103,
+    "end_v": 0.8265,
+    "null_im_90": 0.1243,
+    "null_im_165": 3.179,
+    "null_err": 1.99,
+    "exposure_from_vertical_projection_s": 5.855,
+    "transfer_horizontal_k_1p6": 0.0331
+   },
+   "static, coma of a decentred lens, tail to the right | compress": {
+    "n_stars": 1470,
+    "start_h": 1.127,
+    "start_v": 0.8956,
+    "end_h": 1.083,
+    "end_v": 0.8141,
+    "null_im_90": -1.266,
+    "null_im_165": 2.415,
+    "null_err": 1.915,
+    "exposure_from_vertical_projection_s": 5.819,
+    "transfer_horizontal_k_1p6": 0.03746
+   },
+   "static, defocus disc | s-curve": {
+    "n_stars": 1493,
+    "start_h": 1.14,
+    "start_v": 1.161,
+    "end_h": 1.144,
+    "end_v": 1.149,
+    "null_im_90": 0.5415,
+    "null_im_165": 0.6776,
+    "null_err": 1.897,
+    "exposure_from_vertical_projection_s": 5.767,
+    "transfer_horizontal_k_1p6": 0.04422
+   },
+   "static, defocus disc | compress": {
+    "n_stars": 1578,
+    "start_h": 1.128,
+    "start_v": 1.149,
+    "end_h": 1.135,
+    "end_v": 1.132,
+    "null_im_90": -1.141,
+    "null_im_165": 1.011,
+    "null_err": 1.835,
+    "exposure_from_vertical_projection_s": 5.724,
+    "transfer_horizontal_k_1p6": 0.0473
+   },
+   "static, astigmatism growing to the edge | s-curve": {
+    "n_stars": 1444,
+    "start_h": 1.274,
+    "start_v": 1.033,
+    "end_h": 1.28,
+    "end_v": 1.024,
+    "null_im_90": 1.474,
+    "null_im_165": 0.3244,
+    "null_err": 1.852,
+    "exposure_from_vertical_projection_s": 5.87,
+    "transfer_horizontal_k_1p6": 0.02527
+   },
+   "static, astigmatism growing to the edge | compress": {
+    "n_stars": 1523,
+    "start_h": 1.257,
+    "start_v": 1.014,
+    "end_h": 1.262,
+    "end_v": 0.9986,
+    "null_im_90": -0.2723,
+    "null_im_165": 1.016,
+    "null_err": 1.774,
+    "exposure_from_vertical_projection_s": 5.827,
+    "transfer_horizontal_k_1p6": 0.02734
+   },
+   "horizontal sine 0.5/1.1/1.5 px | s-curve": {
+    "n_stars": 1438,
+    "start_h": 0.9172,
+    "start_v": 0.9249,
+    "end_h": 1.408,
+    "end_v": 0.9289,
+    "null_im_90": 0.8336,
+    "null_im_165": 65.9,
+    "null_err": 1.99,
+    "exposure_from_vertical_projection_s": 5.85,
+    "transfer_horizontal_k_1p6": 0.04188
+   },
+   "horizontal sine 0.5/1.1/1.5 px | compress": {
+    "n_stars": 1522,
+    "start_h": 0.9025,
+    "start_v": 0.9193,
+    "end_h": 1.395,
+    "end_v": 0.9104,
+    "null_im_90": -1.084,
+    "null_im_165": 67.74,
+    "null_err": 1.897,
+    "exposure_from_vertical_projection_s": 5.806,
+    "transfer_horizontal_k_1p6": 0.04418
+   },
+   "horizontal sine 1.7/1.9/1.2 px | s-curve": {
+    "n_stars": 1499,
+    "start_h": 1.728,
+    "start_v": 0.8766,
+    "end_h": 1.315,
+    "end_v": 0.8438,
+    "null_im_90": 0.3858,
+    "null_im_165": -40.69,
+    "null_err": 1.706,
+    "exposure_from_vertical_projection_s": 5.862,
+    "transfer_horizontal_k_1p6": -0.02381
+   },
+   "horizontal sine 1.7/1.9/1.2 px | compress": {
+    "n_stars": 1566,
+    "start_h": 1.719,
+    "start_v": 0.8678,
+    "end_h": 1.305,
+    "end_v": 0.8398,
+    "null_im_90": 0.2888,
+    "null_im_165": -41.69,
+    "null_err": 1.639,
+    "exposure_from_vertical_projection_s": 5.835,
+    "transfer_horizontal_k_1p6": -0.02428
+   },
+   "random motion, equal in x and y, rms as 0.5/1.1/1.5 px sine | s-curve": {
+    "n_stars": 1430,
+    "start_h": 0.9804,
+    "start_v": 0.9004,
+    "end_h": 1.286,
+    "end_v": 1.405,
+    "null_im_90": 49.95,
+    "null_im_165": 51.55,
+    "null_err": 2.064,
+    "exposure_from_vertical_projection_s": 5.587,
+    "transfer_horizontal_k_1p6": 0.04879
+   },
+   "random motion, equal in x and y, rms as 0.5/1.1/1.5 px sine | compress": {
+    "n_stars": 1494,
+    "start_h": 0.9682,
+    "start_v": 0.8959,
+    "end_h": 1.271,
+    "end_v": 1.38,
+    "null_im_90": 48.92,
+    "null_im_165": 52.15,
+    "null_err": 1.992,
+    "exposure_from_vertical_projection_s": 5.512,
+    "transfer_horizontal_k_1p6": 0.05248
+   },
+   "random horizontal motion, rms as 1.7/1.9/1.2 px sine | s-curve": {
+    "n_stars": 1471,
+    "start_h": 1.515,
+    "start_v": 0.8863,
+    "end_h": 1.259,
+    "end_v": 0.8514,
+    "null_im_90": -0.4634,
+    "null_im_165": -22.84,
+    "null_err": 1.929,
+    "exposure_from_vertical_projection_s": 5.859,
+    "transfer_horizontal_k_1p6": 0.005383
+   },
+   "random horizontal motion, rms as 1.7/1.9/1.2 px sine | compress": {
+    "n_stars": 1526,
+    "start_h": 1.508,
+    "start_v": 0.8789,
+    "end_h": 1.244,
+    "end_v": 0.8442,
+    "null_im_90": -0.904,
+    "null_im_165": -23.59,
+    "null_err": 1.871,
+    "exposure_from_vertical_projection_s": 5.821,
+    "transfer_horizontal_k_1p6": 0.006006
+   },
+   "pair test, tone curves s-curve and s-curve": {
+    "true_px": [
+     0.5,
+     1.1,
+     1.5,
+     1.7,
+     1.9,
+     1.2
+    ],
+    "found_px": [
+     0.5176,
+     0.995,
+     1.455,
+     1.682,
+     1.807,
+     1.206
+    ]
+   },
+   "pair test, tone curves s-curve and compress": {
+    "true_px": [
+     0.5,
+     1.1,
+     1.5,
+     1.7,
+     1.9,
+     1.2
+    ],
+    "found_px": [
+     0.5073,
+     0.995,
+     1.453,
+     1.674,
+     1.795,
+     1.205
+    ]
+   }
+  },
+  "ground": {
+   "synthetic": {
+    "equal blur in x and y": {
+     "0": 0.1415,
+     "1": 0.2357,
+     "2": 0.3645,
+     "3": 0.111,
+     "4": 0.3233,
+     "5": 0.2899
+    },
+    "with the shake of the stars (0.6/1.08/1.63 px)": {
+     "0": 1.037,
+     "1": 1.236,
+     "2": 1.187,
+     "3": 1.362,
+     "4": 1.197,
+     "5": 1.054
+    }
+   },
+   "towers, mean of RGB": {
+    "walls_median_sigma_px": 1.315,
+    "tops_median_sigma_px": 0.758,
+    "pieces": [
+     14,
+     29
+    ],
+    "variance_difference_px2": 1.363,
+    "err": 0.3206
+   },
+   "skyline, mean of RGB": {
+    "pieces": 811,
+    "vertical_blur_variance_px2": 1.332,
+    "horizontal_minus_vertical_px2": 1.02,
+    "err": 0.1831
+   },
+   "skyline, wall and towers only (x 4540-4995), mean of RGB": {
+    "pieces": 66,
+    "vertical_blur_variance_px2": 0.6255,
+    "horizontal_minus_vertical_px2": 1.329,
+    "err": 0.3321
+   },
+   "skyline, distant mountains only (x 3690-4530), mean of RGB": {
+    "pieces": 209,
+    "vertical_blur_variance_px2": 1.618,
+    "horizontal_minus_vertical_px2": 0.4056,
+    "err": 0.4619
+   },
+   "towers, G": {
+    "walls_median_sigma_px": 1.185,
+    "tops_median_sigma_px": 0.7266,
+    "pieces": [
+     14,
+     29
+    ],
+    "variance_difference_px2": 0.97,
+    "err": 0.2466
+   },
+   "skyline, G": {
+    "pieces": 740,
+    "vertical_blur_variance_px2": 1.083,
+    "horizontal_minus_vertical_px2": 0.9549,
+    "err": 0.1848
+   },
+   "skyline, wall and towers only (x 4540-4995), G": {
+    "pieces": 68,
+    "vertical_blur_variance_px2": 0.5696,
+    "horizontal_minus_vertical_px2": 0.9301,
+    "err": 0.2421
+   },
+   "skyline, distant mountains only (x 3690-4530), G": {
+    "pieces": 140,
+    "vertical_blur_variance_px2": 1.303,
+    "horizontal_minus_vertical_px2": 0.9884,
+    "err": 0.5801
+   },
+   "towers, R": {
+    "walls_median_sigma_px": 1.391,
+    "tops_median_sigma_px": 0.7819,
+    "pieces": [
+     14,
+     29
+    ],
+    "variance_difference_px2": 1.541,
+    "err": 0.3871
+   },
+   "skyline, R": {
+    "pieces": 737,
+    "vertical_blur_variance_px2": 1.206,
+    "horizontal_minus_vertical_px2": 0.9469,
+    "err": 0.1892
+   },
+   "skyline, wall and towers only (x 4540-4995), R": {
+    "pieces": 64,
+    "vertical_blur_variance_px2": 0.729,
+    "horizontal_minus_vertical_px2": 1.161,
+    "err": 0.406
+   },
+   "skyline, distant mountains only (x 3690-4530), R": {
+    "pieces": 128,
+    "vertical_blur_variance_px2": 1.282,
+    "horizontal_minus_vertical_px2": 0.8837,
+    "err": 0.3317
+   },
+   "third tower with a ruined top, B": {
+    "walls_sigma_px": [
+     0.6828,
+     1.042,
+     1.43,
+     3.155,
+     1.182,
+     1.022
+    ],
+    "top_sigma_px": [
+     1.283,
+     0.7903,
+     1.336,
+     1.628,
+     1.279
+    ]
+   }
+  }
+ },
+ "verdicts": [
+  {
+   "claim": "stars of 1dx and spiral show an extra horizontal displacement of about the size of the streak wiggle",
+   "verdict": "confirmed",
+   "right_value": "1dx 14.1 arcsec rms (variants 12-16) against 15.4 for my own wiggle; spiral 19.4 (18-22) against 21.1",
+   "evidence": "pair test with the lens image completely free: chi2 2070 without shake, 285 with it, for 168 numbers. Star image / (trail x streak profile): horizontal extra variance 0.49+-0.09 and 1.10+-0.07 px^2"
+  },
+  {
+   "claim": "1dx star image 0.96 x 0.98 px at the start, 1.44 x 0.97 px at the end (horizontal x vertical sigma)",
+   "verdict": "confirmed",
+   "right_value": "0.94 x 0.93 -> 1.41 x 0.94 px",
+   "evidence": "own gradient method, 843 stars; red 0.84 x 0.79 -> 1.38 x 0.80, blue 1.07 x 1.10 -> 1.52 x 1.05, values not linearised 1.03 x 1.01 -> 1.52 x 0.95"
+  },
+  {
+   "claim": "spiral star image 1.85 x 1.00 px at the start, 1.49 x 1.05 px at the end",
+   "verdict": "confirmed",
+   "right_value": "1.89 x 1.06 -> 1.49 x 0.95 px",
+   "evidence": "77 stars; red 1.90 x 0.88 -> 1.44 x 0.90, blue 1.87 x 1.10 -> 1.54 x 1.02"
+  },
+  {
+   "claim": "no lens fault can do this",
+   "verdict": "confirmed",
+   "right_value": "null test (any static image gives 0): horizontal 1dx +46.5+-3.1, spiral -31.1+-6.0; vertical 1dx +0.9+-2.9 (all x 0.001)",
+   "evidence": "opposite sign on the same pixels of the same lens 33 s apart. 14 synthetic pictures with static faults (round, coma growing outwards, coma of a decentred lens in 3 directions, defocus, astigmatism; 2 wrong tone curves, clarity, sharpening, JPEG) give at most 3.3 and an end-minus-start width of at most 0.07 px"
+  },
+  {
+   "claim": "slow clock: 1dx 0.4, 1.1, 1.4 px; spiral 1.7, 1.9, 1.2 px at 0-2, 2-4, 4-6 s",
+   "verdict": "confirmed (last 1dx value 0.2 px higher)",
+   "right_value": "1dx 0.5+-0.3, 1.1+-0.1, 1.6+-0.1 px; spiral 1.71+-0.08, 1.90+-0.07, 1.17+-0.07 px",
+   "evidence": "pair test, errors from a bootstrap over the stars; on two synthetic pictures the method returns the true amplitudes within 0.11 px"
+  },
+  {
+   "claim": "duration: 1dx 35-65 %, spiral 80 % of the exposure at the streak amplitude",
+   "verdict": "confirmed for 1dx; spiral 80-90 %",
+   "right_value": "1dx 35-65 % (later part); spiral 80-90 % (from the start)",
+   "evidence": "chi2 1dx 10% 570, 20% 462, 35% 364, 50% 316, 65% 344, 80% 472, 90% 585, 100% 658; spiral 10% 1402, 20% 1115, 35% 796, 50% 604, 65% 445, 80% 333, 90% 312, 100% 833. If the amplitude is free, 20 % with 2.3 px is only just excluded for 1dx"
+  },
+  {
+   "claim": "common to the whole field",
+   "verdict": "confirmed for strength and time history; phase: cannot tell",
+   "right_value": "growth of the horizontal variance during the 1dx exposure 0.93-1.21 px^2 in 6 parts of the field (typical error 0.15)",
+   "evidence": "a star image is a time average: it cannot show whether two stars moved in step. The D / field-angle argument (0.16 m) therefore does not follow from the star images"
+  },
+  {
+   "claim": "equally strong at 5.5 and 13 deg altitude (ratio 0.89+-0.14)",
+   "verdict": "confirmed",
+   "right_value": "ratio 1.09+-0.16; proportionality to airmass would give 2.2",
+   "evidence": "own widths in altitude bands, altitudes from the plate solution, site and corrected time"
+  },
+  {
+   "claim": "independent of brightness, tone curve and colour channel",
+   "verdict": "confirmed",
+   "right_value": "growth of the variance 0.94-1.23 px^2 in four brightness classes; R, G, B 1.18, 1.11, 1.16 px^2",
+   "evidence": "further tone, clarity, sharpening, blur or 4:2:0 JPEG steps on the real 1dx picture change both widths alike and never give the spiral shape (stage process)"
+  },
+  {
+   "claim": "direction of the shake: 1dx +5+-3, spiral 0+-4 deg below picture-horizontal",
+   "verdict": "1dx confirmed, spiral corrected",
+   "right_value": "1dx +9+-6, spiral +8+-2 deg",
+   "evidence": "pair test with a free direction for each picture; channels give a common 5-12 deg. The true horizontal lies 1-3 deg on the other side of the picture axis"
+  },
+  {
+   "claim": "the stars show the same oscillation (19-20 Hz) as the streak",
+   "verdict": "cannot tell",
+   "right_value": "the frequency is not measured by the star images",
+   "evidence": "a slow drift with 4 nodes fails (chi2 517 against 255), but a zigzag of +-2-3 px within the exposure (6 nodes, about 0.4 Hz) fits as well as a fast shake (175 against 196)"
+  },
+  {
+   "claim": "new: kind of motion in spiral",
+   "verdict": "new result",
+   "right_value": "two-peaked: fits a steady sine, not gaussian random jitter (a zigzag drift could also do it)",
+   "evidence": "transfer at 1.6 rad/px -0.048+-0.009 against +0.005 for random and -0.024 for sinusoidal synthetic motion; pair test chi2 588 random, 285 sine"
+  },
+  {
+   "claim": "blur of foreground edges is inconclusive",
+   "verdict": "corrected: the ground shares the horizontal blur",
+   "right_value": "skyline of 1dx: horizontal minus vertical blur variance 1.02+-0.18 (RGB), 0.95+-0.18 (G), 0.95+-0.19 (R) px^2; controls 0.24+-0.09 with equal blur, 1.18+-0.11 with the shake of the stars",
+   "evidence": "811 pieces of the whole skyline without selection; tower walls sigma 1.31 px, flat tops 0.76 px. Weak points: distant mountains alone 0.41+-0.46, and a third tower with a ruined top shows no difference. Causes beyond the towers are excluded at about 3 sigma"
+  },
+  {
+   "claim": "turbulence at any height",
+   "verdict": "refuted as the cause",
+   "right_value": "vertical over horizontal change of variance 0.02+-0.06; turbulence gives about 1",
+   "evidence": "the motion would need r0 = 1.8 and 1.2 mm (zenith seeing 19 and 29 arcsec) and would smear the instantaneous image to 48 and 77 arcsec; the streaks are 33 and 44 arcsec wide. Horizontal layers bend light vertically, which is not seen"
+  },
+  {
+   "claim": "warm plume or heater at the lens",
+   "verdict": "not excluded by the star images alone, but needs implausible air",
+   "right_value": "path x horizontal temperature gradient of 91 K (1dx) and 121 K (spiral): 40 K across the 71 mm aperture for 0.16 m of path, 13 K for 0.68 m (spiral crop)",
+   "evidence": "the difference would have to change sign every 26 ms and be even over the aperture, or the streak would be blurred. A plume is the only air effect that bends light mainly sideways"
+  },
+  {
+   "claim": "the 24 mm camera followed the sky",
+   "verdict": "confirmed",
+   "right_value": "star transfer along / across the diurnal direction 0.942+-0.010 (6194) and 1.048+-0.011 (4861); a fixed camera gives 0.56 and 0.55",
+   "evidence": "the frame centres differ by 5.1 deg in right ascension while the sky turned 57 deg"
+  },
+  {
+   "claim": "the 24 mm stars cannot decide",
+   "verdict": "confirmed",
+   "right_value": "elongation along picture-vertical 6194 0.17, 4861 0.12 px^2 (G); the wiggle would add 0.084 and 0.036 px^2",
+   "evidence": "it depends on colour (B 0.26, R 0.15 in 6194), so a lens or sensor part exists; the image size (variance, G) changes from 1.1 to 0.3 px^2 with brightness in 4861 alone, far more than the signal"
+  },
+  {
+   "claim": "exposure 5.85-6.10 s from the star trails (against 6.40+-0.09 s from the satellites)",
+   "verdict": "corrected: the star value is biased low",
+   "right_value": "readings 5.87 (1dx G), 5.93 (R), 6.27 s (G not linearised); true value about 6.0-6.3 s",
+   "evidence": "synthetic pictures with exactly 6.0 s are read as 5.72-5.88 s because of the tone curve. The nominal 6 s step of the 1/3-stop series is 2^(8/3) = 6.35 s (my inference, not checked for this camera)"
+  },
+  {
+   "claim": "spiral taken 33 s before 1dx",
+   "verdict": "confirmed",
+   "right_value": "33.3+-0.1 s for the crop position (41, 1357)",
+   "evidence": "shift of 39 common stars divided by the diurnal rate"
+  },
+  {
+   "claim": "COSMOS 676 trail 2.6 sigma wider than the stars (possible vertical motion)",
+   "verdict": "explained, no vertical motion needed",
+   "right_value": "trail 1.28+-0.10 px; stars 1.32 px when bright, 1.69 px when faint",
+   "evidence": "faint images are broader in this picture (noise reduction). The same factor turns the 0.99 px of the bright stars in the earlier report into 1.27 px, the width of the trail, whose peak is only as high as the pixel noise"
+  }
+ ],
+ "alternatives_not_considered": [
+  "slow zigzag motion of the camera by 2-3 px within the exposure instead of a fast shake: not excluded by the star images (but still a common horizontal motion of stars and ground)",
+  "coma of a decentred lens element, the same all over the field: passes the whole-field check, excluded only by the opposite behaviour of the two pictures and by the null test",
+  "mirror or shutter shock of the same exposure as the driver: disfavoured, because the shake grows during 1dx and does not decay during the first 4 s of spiral; the driver (wind, steps, engine) is unknown",
+  "plants moving in the wind could blur parts of the skyline sideways; the masonry towers show the same blur",
+  "24 mm pictures: anti-alias filter of the sensor or a tilted lens as the source of the constant vertical elongation",
+  "tone curve as the source of the disagreement about the exposure time"
+ ],
+ "not_checked": [
+  "the real Lightroom and camera tone curves (only two assumed curves and the inverse sRGB curve were tested)",
+  "distances of the towers and mountains",
+  "phase of the motion at different places of the field",
+  "the crop position of spiral (taken from the earlier round)",
+  "the static corrugation limits and the frequencies of the streaks"
+ ]
+}

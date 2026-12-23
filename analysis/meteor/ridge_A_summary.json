@@ -1,0 +1,4481 @@
+{
+ "_about": {
+  "script": "ridge_A.py",
+  "method": "local Gaussian + linear background fits on independent 1 px steps along the streak; statistical errors scaled by a Monte Carlo test on real blank sky, systematic floor added",
+  "csv_columns": "s_arcsec: distance along the axis from the visible start nearer the radiant; x_px, y_px: measured ridge, full frame, 0-based; off_arcsec and off_R/G/B: offset along n = (-u_y, u_x) after the quadratic trend of the luminance ridge was removed; off_err_arcsec: 1 sigma; flux: Gaussian area in linear-light units x px (per px of length); sigma_px: fitted Gaussian width. NaN = masked star or no significant ridge",
+  "pixel_scales": "own plate solutions (Hipparcos); the supplied c6194.wcs is wrong near the streak because four of its star matches are false",
+  "spiral_epoch": "differential refraction in spiral_meteor.jpg fits 2013-12-13 20:38.5 UTC +- 0.5 min (statistical; site and standard refraction assumed), 2.3 min before the 1dx frame; it is an unscaled crop with the same focal length in px (11947 +- 3 against 11942)"
+ },
+ "6194": {
+  "file": "IMG_6194.JPG",
+  "axis": {
+   "start_px": [
+    3743.9723,
+    1019.0336
+   ],
+   "end_px": [
+    4056.7244,
+    1006.5791
+   ],
+   "u": [
+    0.99920803,
+    -0.039790888
+   ],
+   "n": [
+    0.039790888,
+    0.99920803
+   ]
+  },
+  "geometry": {
+   "scale_along_arcsec_per_px": [
+    50.79,
+    48.62
+   ],
+   "scale_across_arcsec_per_px": [
+    51.53,
+    50.37
+   ],
+   "radiant_distance_deg": [
+    42.77,
+    47.1
+   ],
+   "altitude_deg": [
+    37.39,
+    33.08
+   ],
+   "azimuth_deg": [
+    239.2,
+    239.7
+   ],
+   "streak_tilt_from_vertical_deg": 5.261,
+   "plus_n_component_up": -0.09169,
+   "plus_n_component_to_growing_azimuth": -0.9958,
+   "sky_start_end": {
+    "frame": "ICRS RA, Dec (deg)",
+    "start": [
+     78.188548,
+     5.0440218
+    ],
+    "end": [
+     75.065694,
+     2.0457213
+    ]
+   },
+   "note": "the streak runs almost vertically down, so the offsets are almost purely horizontal (azimuthal)"
+  },
+  "visible": {
+   "length_deg": 4.325,
+   "length_deg_45px_mean": 4.6,
+   "start_45px_mean_s_arcmin": -7.622,
+   "length_px": 313.0,
+   "criterion": "15 px running mean > 4 sigma of parallel blank strips",
+   "steps": 314,
+   "steps_with_ridge": 249,
+   "ridge_range_arcmin": [
+    6.768,
+    252.2
+   ]
+  },
+  "errors": {
+   "mc_factor": {
+    "L": 0.5555,
+    "R": 0.5921,
+    "G": 0.5431,
+    "B": 0.6505
+   },
+   "error_autocorrelation_lag1_4": [
+    0.5888,
+    0.2269,
+    0.008511,
+    -0.03521
+   ],
+   "systematic_floor_px": 0.04,
+   "median_err_arcsec": 2.145,
+   "median_err_px": 0.04207,
+   "high_frequency_scatter_px": 0.03046
+  },
+  "trend": {
+   "formula": "off_raw = c0 + c1*s + c2*s^2 (arcsec, s = s_arcsec); already subtracted from off_arcsec, off_R, off_G, off_B; fitted together with the sinusoid",
+   "c0": -4.8805606,
+   "c1": 0.0010595753,
+   "c2": -7.3417989e-08,
+   "sagitta_arcsec": -1.99,
+   "great_circle_c2_from_lens_model": 1.185e-08,
+   "great_circle_sagitta_arcsec": 0.3211
+  },
+  "wave": {
+   "rms_offset_arcsec": 15.84,
+   "rms_offset_weighted_arcsec": 15.99,
+   "rms_offset_px": 0.3114,
+   "sinusoid_semi_amplitude_arcsec": 20.46,
+   "sinusoid_semi_amplitude_err": 1.927,
+   "sinusoid_semi_amplitude_px": 0.4012,
+   "sinusoid_semi_amplitude_px_err": 0.0378,
+   "period_arcmin": 34.54,
+   "period_68pct_arcmin": [
+    34.32,
+    34.78
+   ],
+   "period_95pct_arcmin": [
+    34.15,
+    35.01
+   ],
+   "period_px": 41.66,
+   "variance_explained": 0.767,
+   "rms_after_sinusoid_arcsec": 8.23,
+   "intrinsic_misfit_arcsec": 7.023,
+   "cycles_over_ridge": 7.104,
+   "cycles_with_significant_wave": 6.82,
+   "peak_to_peak_local_max_arcsec": 56.79,
+   "rednoise_p_value": 0.002494,
+   "rednoise_lag1": 0.9425,
+   "components_after_prewhitening": [
+    {
+     "period_arcmin": 34.54,
+     "amplitude_arcsec": 20.46
+    },
+    {
+     "period_arcmin": 44.52,
+     "amplitude_arcsec": 4.09
+    },
+    {
+     "period_arcmin": 30.6,
+     "amplitude_arcsec": 4.25
+    },
+    {
+     "period_arcmin": 21.79,
+     "amplitude_arcsec": 3.57
+    }
+   ],
+   "extrema_s_arcmin_offset_arcsec": [
+    [
+     39.01,
+     24.67
+    ],
+    [
+     52.25,
+     -17.85
+    ],
+    [
+     67.8,
+     13.92
+    ],
+    [
+     86.22,
+     -20.93
+    ],
+    [
+     103.5,
+     12.72
+    ],
+    [
+     118.5,
+     -9.11
+    ],
+    [
+     135.7,
+     17.6
+    ],
+    [
+     156.5,
+     -15.85
+    ],
+    [
+     173.2,
+     35.14
+    ],
+    [
+     190.4,
+     -27.02
+    ],
+    [
+     209.4,
+     22.23
+    ],
+    [
+     225.5,
+     -20.6
+    ],
+    [
+     241.1,
+     28.49
+    ]
+   ],
+   "half_periods_arcmin": [
+    13.24,
+    15.54,
+    18.42,
+    17.27,
+    14.97,
+    17.27,
+    20.73,
+    16.7,
+    17.27,
+    19.0,
+    16.12,
+    15.54
+   ],
+   "second_harmonic_ratio": 0.0426
+  },
+  "along_streak": {
+   "thirds": {
+    "start": {
+     "s_range_arcmin": [
+      6.768,
+      88.57
+     ],
+     "n": 76,
+     "amplitude_arcsec": 16.52,
+     "amplitude_err": 1.609,
+     "amplitude_px": 0.3218,
+     "period_arcmin": 35.55,
+     "period_err": 1.445,
+     "period_px": 42.32,
+     "rms_offset_arcsec": 15.08
+    },
+    "middle": {
+     "s_range_arcmin": [
+      88.57,
+      170.4
+     ],
+     "n": 82,
+     "amplitude_arcsec": 14.33,
+     "amplitude_err": 2.277,
+     "amplitude_px": 0.2809,
+     "period_arcmin": 34.31,
+     "period_err": 1.038,
+     "period_px": 41.33,
+     "rms_offset_arcsec": 10.05
+    },
+    "end": {
+     "s_range_arcmin": [
+      170.4,
+      252.2
+     ],
+     "n": 91,
+     "amplitude_arcsec": 27.22,
+     "amplitude_err": 1.616,
+     "amplitude_px": 0.5379,
+     "period_arcmin": 33.26,
+     "period_err": 0.6255,
+     "period_px": 40.69,
+     "rms_offset_arcsec": 20.01
+    }
+   },
+   "chirp_fit": {
+    "period_start_arcmin": 35.49,
+    "period_mid_arcmin": 34.63,
+    "period_end_arcmin": 33.82,
+    "rel_period_change": -0.04841,
+    "rel_period_change_err": 0.05971,
+    "amplitude_start_arcsec": 11.29,
+    "amplitude_mid_arcsec": 20.06,
+    "amplitude_end_arcsec": 28.82,
+    "amplitude_ratio_slope": 0.437,
+    "amplitude_ratio_slope_err": 0.1697,
+    "rms_residual_arcsec": 7.509
+   },
+   "predicted_rel_period_change_if_constant_frequency_and_speed": 0.154,
+   "variance_explained_by_period_law": {
+    "constant_angular_period": 0.8071,
+    "constant_temporal_frequency": 0.7755
+   },
+   "local": {
+    "s_arcmin": [
+     0.0,
+     2.879,
+     5.757,
+     8.636,
+     11.51,
+     14.39,
+     17.27,
+     20.15,
+     23.03,
+     25.91,
+     28.79,
+     31.67,
+     34.54,
+     37.42,
+     40.3,
+     43.18,
+     46.06,
+     48.94,
+     51.82,
+     54.69,
+     57.57,
+     60.45,
+     63.33,
+     66.21,
+     69.09,
+     71.97,
+     74.84,
+     77.72,
+     80.6,
+     83.48,
+     86.36,
+     89.24,
+     92.12,
+     95.0,
+     97.87,
+     100.8,
+     103.6,
+     106.5,
+     109.4,
+     112.3,
+     115.1,
+     118.0,
+     120.9,
+     123.8,
+     126.7,
+     129.5,
+     132.4,
+     135.3,
+     138.2,
+     141.1,
+     143.9,
+     146.8,
+     149.7,
+     152.6,
+     155.4,
+     158.3,
+     161.2,
+     164.1,
+     167.0,
+     169.8,
+     172.7,
+     175.6,
+     178.5,
+     181.4,
+     184.2,
+     187.1,
+     190.0,
+     192.9,
+     195.7,
+     198.6,
+     201.5,
+     204.4,
+     207.3,
+     210.1,
+     213.0,
+     215.9,
+     218.8,
+     221.7,
+     224.5,
+     227.4,
+     230.3,
+     233.2,
+     236.0,
+     238.9,
+     241.8,
+     244.7,
+     247.6,
+     250.4
+    ],
+    "amplitude_arcsec": [
+     11.12,
+     11.57,
+     12.02,
+     12.48,
+     12.93,
+     13.39,
+     13.84,
+     14.29,
+     14.73,
+     15.16,
+     15.57,
+     15.95,
+     16.3,
+     16.61,
+     16.87,
+     17.09,
+     17.25,
+     17.37,
+     17.43,
+     17.44,
+     17.4,
+     17.32,
+     17.2,
+     17.05,
+     16.87,
+     16.66,
+     16.43,
+     16.17,
+     15.89,
+     15.58,
+     15.26,
+     14.93,
+     14.61,
+     14.29,
+     14.0,
+     13.74,
+     13.52,
+     13.34,
+     13.21,
+     13.15,
+     13.15,
+     13.24,
+     13.42,
+     13.69,
+     14.08,
+     14.59,
+     15.23,
+     15.99,
+     16.88,
+     17.9,
+     19.03,
+     20.26,
+     21.55,
+     22.85,
+     24.11,
+     25.26,
+     26.26,
+     27.07,
+     27.68,
+     28.08,
+     28.31,
+     28.4,
+     28.37,
+     28.25,
+     28.08,
+     27.85,
+     27.57,
+     27.25,
+     26.9,
+     26.52,
+     26.13,
+     25.74,
+     25.38,
+     25.05,
+     24.76,
+     24.53,
+     24.37,
+     24.29,
+     24.3,
+     24.41,
+     24.63,
+     24.95,
+     25.37,
+     25.87,
+     26.44,
+     27.05,
+     27.67,
+     28.29
+    ],
+    "period_arcmin": [
+     39.7,
+     39.63,
+     39.46,
+     39.22,
+     38.91,
+     38.53,
+     38.08,
+     37.59,
+     37.08,
+     36.56,
+     36.07,
+     35.62,
+     35.21,
+     34.86,
+     34.57,
+     34.32,
+     34.12,
+     33.95,
+     33.82,
+     33.72,
+     33.65,
+     33.62,
+     33.62,
+     33.66,
+     33.73,
+     33.84,
+     33.97,
+     34.12,
+     34.25,
+     34.37,
+     34.46,
+     34.51,
+     34.52,
+     34.49,
+     34.44,
+     34.37,
+     34.29,
+     34.2,
+     34.12,
+     34.06,
+     34.03,
+     34.03,
+     34.1,
+     34.22,
+     34.39,
+     34.59,
+     34.81,
+     35.02,
+     35.21,
+     35.36,
+     35.47,
+     35.55,
+     35.6,
+     35.63,
+     35.64,
+     35.64,
+     35.64,
+     35.64,
+     35.64,
+     35.64,
+     35.64,
+     35.62,
+     35.57,
+     35.5,
+     35.4,
+     35.28,
+     35.15,
+     35.01,
+     34.88,
+     34.74,
+     34.61,
+     34.46,
+     34.31,
+     34.14,
+     33.95,
+     33.75,
+     33.54,
+     33.35,
+     33.2,
+     33.09,
+     33.05,
+     33.08,
+     33.17,
+     33.31,
+     33.48,
+     33.67,
+     33.86,
+     33.95
+    ],
+    "significant": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "brightness": {
+   "note": "dlnF = ln(flux) minus a local cubic (Gaussian window, sigma = P); phase 0 = largest offset towards +n, phase grows along the flight; flux in sRGB-inverted units",
+   "photometric_slope_from_stars": [
+    1.54,
+    0.15
+   ],
+   "L": {
+    "n": 232,
+    "rms_dlnF": 0.2241,
+    "P": {
+     "rel_amplitude": 0.06365,
+     "err": 0.04186,
+     "phase_deg": -169.0,
+     "phase_err_deg": 37.68
+    },
+    "P/2": {
+     "rel_amplitude": 0.01979,
+     "err": 0.02611,
+     "phase_deg": -85.23,
+     "phase_err_deg": 75.57
+    },
+    "2P": {
+     "rel_amplitude": 0.01307,
+     "err": 0.04534,
+     "phase_deg": 110.8,
+     "phase_err_deg": 180.0
+    }
+   },
+   "L_without_last_20pct": {
+    "P": {
+     "rel_amplitude": 0.0507,
+     "err": 0.03766,
+     "phase_deg": 66.93,
+     "phase_err_deg": 42.56
+    },
+    "P/2": {
+     "rel_amplitude": 0.02231,
+     "err": 0.02978,
+     "phase_deg": -114.7,
+     "phase_err_deg": 76.48
+    },
+    "2P": {
+     "rel_amplitude": 0.07993,
+     "err": 0.04732,
+     "phase_deg": -68.6,
+     "phase_err_deg": 33.92
+    }
+   },
+   "R": {
+    "n": 229,
+    "rms_dlnF": 0.2384,
+    "P": {
+     "rel_amplitude": 0.07891,
+     "err": 0.05105,
+     "phase_deg": -170.1,
+     "phase_err_deg": 37.07
+    },
+    "P/2": {
+     "rel_amplitude": 0.04226,
+     "err": 0.03175,
+     "phase_deg": -112.2,
+     "phase_err_deg": 43.05
+    },
+    "2P": {
+     "rel_amplitude": 0.04072,
+     "err": 0.05436,
+     "phase_deg": 87.04,
+     "phase_err_deg": 76.48
+    }
+   },
+   "G": {
+    "n": 232,
+    "rms_dlnF": 0.2277,
+    "P": {
+     "rel_amplitude": 0.06011,
+     "err": 0.04157,
+     "phase_deg": -170.0,
+     "phase_err_deg": 39.62
+    },
+    "P/2": {
+     "rel_amplitude": 0.01765,
+     "err": 0.02618,
+     "phase_deg": -71.12,
+     "phase_err_deg": 84.97
+    },
+    "2P": {
+     "rel_amplitude": 0.008391,
+     "err": 0.04496,
+     "phase_deg": 119.7,
+     "phase_err_deg": 180.0
+    }
+   },
+   "B": {
+    "n": 227,
+    "rms_dlnF": 0.2248,
+    "P": {
+     "rel_amplitude": 0.05427,
+     "err": 0.03761,
+     "phase_deg": -165.1,
+     "phase_err_deg": 39.71
+    },
+    "P/2": {
+     "rel_amplitude": 0.01417,
+     "err": 0.0274,
+     "phase_deg": 42.21,
+     "phase_err_deg": 110.7
+    },
+    "2P": {
+     "rel_amplitude": 0.004704,
+     "err": 0.03774,
+     "phase_deg": -139.8,
+     "phase_err_deg": 180.0
+    }
+   }
+  },
+  "colour": {
+   "per_channel": {
+    "R": {
+     "amplitude_arcsec": 20.81,
+     "period_arcmin": 34.67,
+     "median_err_arcsec": 2.183
+    },
+    "G": {
+     "amplitude_arcsec": 20.5,
+     "period_arcmin": 34.48,
+     "median_err_arcsec": 2.147
+    },
+    "B": {
+     "amplitude_arcsec": 21.37,
+     "period_arcmin": 34.73,
+     "median_err_arcsec": 2.255
+    }
+   },
+   "n_steps": 240,
+   "R-G": {
+    "shift_arcsec": -1.296,
+    "shift_err": 0.4529,
+    "rel_amplitude_diff": -0.007746,
+    "rel_amplitude_diff_err": 0.02931,
+    "quadrature": 0.002929,
+    "quadrature_err": 0.02651,
+    "rms_diff_arcsec": 3.182,
+    "expected_noise_arcsec": 3.045
+   },
+   "B-G": {
+    "shift_arcsec": -0.84,
+    "shift_err": 0.318,
+    "rel_amplitude_diff": 0.02584,
+    "rel_amplitude_diff_err": 0.01824,
+    "quadrature": 0.003473,
+    "quadrature_err": 0.03317,
+    "rms_diff_arcsec": 3.129,
+    "expected_noise_arcsec": 3.097
+   },
+   "B-R": {
+    "shift_arcsec": 0.4732,
+    "shift_err": 0.5074,
+    "rel_amplitude_diff": 0.03376,
+    "rel_amplitude_diff_err": 0.03967,
+    "quadrature": 0.0001952,
+    "quadrature_err": 0.0533,
+    "rms_diff_arcsec": 3.93,
+    "expected_noise_arcsec": 3.116
+   }
+  },
+  "control_mock_camera": {
+   "EA_straight": {
+    "residual_rms_px": 0.03137,
+    "amplitude_at_wave_period_px": {
+     "L": 0.005627,
+     "R": 0.05974,
+     "G": 0.003263,
+     "B": 0.03447
+    },
+    "true_amplitude_px": 0.0,
+    "strongest_artefact_px": 0.04008,
+    "strongest_artefact_period_px": 49.96,
+    "spurious_flux_modulation_at_P": 0.005377,
+    "spurious_flux_modulation_at_half_P": 0.001149
+   },
+   "EA_wave": {
+    "residual_rms_px": 0.03126,
+    "amplitude_at_wave_period_px": {
+     "L": 0.3929,
+     "R": 0.4198,
+     "G": 0.3883,
+     "B": 0.3842
+    },
+    "true_amplitude_px": 0.3963,
+    "strongest_artefact_px": 0.02669,
+    "strongest_artefact_period_px": 246.7,
+    "spurious_flux_modulation_at_P": 0.005496,
+    "spurious_flux_modulation_at_half_P": 0.006421
+   },
+   "BIL_straight": {
+    "residual_rms_px": 0.1214,
+    "amplitude_at_wave_period_px": {
+     "L": 0.007882,
+     "R": 0.06219,
+     "G": 0.003552,
+     "B": 0.02867
+    },
+    "true_amplitude_px": 0.0,
+    "strongest_artefact_px": 0.05818,
+    "strongest_artefact_period_px": 50.27,
+    "spurious_flux_modulation_at_P": 0.0004868,
+    "spurious_flux_modulation_at_half_P": 0.001983
+   },
+   "BIL_wave": {
+    "residual_rms_px": 0.1242,
+    "amplitude_at_wave_period_px": {
+     "L": 0.3968,
+     "R": 0.4137,
+     "G": 0.3939,
+     "B": 0.3929
+    },
+    "true_amplitude_px": 0.3963,
+    "strongest_artefact_px": 0.03494,
+    "strongest_artefact_period_px": 51.24,
+    "spurious_flux_modulation_at_P": 0.009571,
+    "spurious_flux_modulation_at_half_P": 0.006853
+   },
+   "mosaic_phase_scan_straight": {
+    "variants": 12,
+    "largest_amplitude_near_P_px": 0.01357,
+    "median_rms_px": 0.043,
+    "largest_rms_px": 0.1123
+   },
+   "mosaic_beat_periods_px": {
+    "(0,1)/2": 50.26,
+    "(0,2)/2": 25.13,
+    "(0,3)/2": 16.75,
+    "(0,4)/2": 12.57,
+    "(0,5)/2": 10.05,
+    "(0,6)/2": 8.377,
+    "(0,7)/2": 7.18,
+    "(0,8)/2": 6.283
+   }
+  },
+  "tone_curve_sensitivity": {
+   "gamma": {
+    "amplitude_arcsec": 20.61,
+    "period_arcmin": 34.57,
+    "mean_shift_arcsec": -0.003314,
+    "rms_change_arcsec": 0.9666,
+    "flux_modulation_P": {
+     "rel_amplitude": 0.07692,
+     "err": 0.03233,
+     "phase_deg": -168.1,
+     "phase_err_deg": 24.09
+    },
+    "median_sigma_px": 0.6982
+   },
+   "shoulder": {
+    "amplitude_arcsec": 20.55,
+    "period_arcmin": 34.55,
+    "mean_shift_arcsec": -0.006479,
+    "rms_change_arcsec": 0.3155,
+    "flux_modulation_P": {
+     "rel_amplitude": 0.1052,
+     "err": 0.04067,
+     "phase_deg": -164.5,
+     "phase_err_deg": 22.16
+    },
+    "median_sigma_px": 0.6135
+   }
+  },
+  "centre_estimator_amplitudes_arcsec": {
+   "gauss": 21.39,
+   "first_moment_2px": 21.34,
+   "first_moment_3px": 21.38,
+   "moffat": 21.65
+  },
+  "injection_test": {
+   "true_amplitude_px": 0.4012,
+   "recovered_over_true_start_middle_end": [
+    [
+     1.001,
+     1.004,
+     0.9907
+    ],
+    [
+     0.9558,
+     1.006,
+     1.089
+    ]
+   ]
+  },
+  "derived_with_assumptions": {
+   "assume": "Geminid, 35 km/s, no deceleration, height 82 / 90 / 98 km at mid streak, straight path from the radiant; longitudinal amplitude: if the brightness modulation at P (corrected with the photometric slope) came only from image motion along the streak",
+   "range_km": [
+    140.5,
+    154.0,
+    167.5
+   ],
+   "angular_speed_deg_s": [
+    10.09,
+    9.203,
+    8.461
+   ],
+   "implied_frequency_hz": [
+    17.52,
+    15.98,
+    14.7
+   ],
+   "implied_longitudinal_amplitude_arcsec": 13.63,
+   "implied_longitudinal_amplitude_err": 9.064,
+   "expected_flux_modulation_if_longitudinal_equals_transverse": 0.06201
+  }
+ },
+ "4861": {
+  "file": "IMG_4861_left_edge_nearly_undetectable.JPG",
+  "axis": {
+   "start_px": [
+    112.35821,
+    1598.5707
+   ],
+   "end_px": [
+    43.425609,
+    1705.2351
+   ],
+   "u": [
+    -0.54277638,
+    0.83987725
+   ],
+   "n": [
+    -0.83987725,
+    -0.54277638
+   ]
+  },
+  "geometry": {
+   "scale_along_arcsec_per_px": [
+    43.99,
+    43.28
+   ],
+   "scale_across_arcsec_per_px": [
+    38.86,
+    38.5
+   ],
+   "radiant_distance_deg": [
+    8.434,
+    9.969
+   ],
+   "altitude_deg": [
+    41.81,
+    40.27
+   ],
+   "azimuth_deg": [
+    87.43,
+    87.49
+   ],
+   "streak_tilt_from_vertical_deg": 1.587,
+   "plus_n_component_up": -0.02769,
+   "plus_n_component_to_growing_azimuth": -0.9996,
+   "sky_start_end": {
+    "frame": "ICRS RA, Dec (deg)",
+    "start": [
+     121.38922,
+     27.364081
+    ],
+    "end": [
+     122.83185,
+     26.517925
+    ]
+   },
+   "note": "the streak runs almost vertically down, so the offsets are almost purely horizontal (azimuthal)"
+  },
+  "visible": {
+   "length_deg": 1.539,
+   "length_deg_45px_mean": 1.685,
+   "start_45px_mean_s_arcmin": -4.4,
+   "length_px": 127.0,
+   "criterion": "15 px running mean > 4 sigma of parallel blank strips",
+   "steps": 128,
+   "steps_with_ridge": 88,
+   "ridge_range_arcmin": [
+    8.059,
+    80.09
+   ]
+  },
+  "errors": {
+   "mc_factor": {
+    "L": 0.5336,
+    "R": 0.6105,
+    "G": 0.6867,
+    "B": 0.5314
+   },
+   "error_autocorrelation_lag1_4": [
+    0.4666,
+    0.2393,
+    0.08576,
+    0.04719
+   ],
+   "systematic_floor_px": 0.12,
+   "median_err_arcsec": 5.015,
+   "median_err_px": 0.1298,
+   "high_frequency_scatter_px": 0.1066
+  },
+  "trend": {
+   "formula": "off_raw = c0 + c1*s + c2*s^2 (arcsec, s = s_arcsec); already subtracted from off_arcsec, off_R, off_G, off_B; fitted together with the sinusoid",
+   "c0": -5.2299602,
+   "c1": 0.0051950111,
+   "c2": -1.0186404e-06,
+   "sagitta_arcsec": -2.378,
+   "great_circle_c2_from_lens_model": 5.604e-08,
+   "great_circle_sagitta_arcsec": 0.1309
+  },
+  "wave": {
+   "rms_offset_arcsec": 9.352,
+   "rms_offset_weighted_arcsec": 9.285,
+   "rms_offset_px": 0.2416,
+   "sinusoid_semi_amplitude_arcsec": 8.733,
+   "sinusoid_semi_amplitude_err": 1.375,
+   "sinusoid_semi_amplitude_px": 0.2258,
+   "sinusoid_semi_amplitude_px_err": 0.03556,
+   "period_arcmin": 9.601,
+   "period_68pct_arcmin": [
+    9.482,
+    9.72
+   ],
+   "period_95pct_arcmin": [
+    9.362,
+    9.838
+   ],
+   "period_px": 13.2,
+   "variance_explained": 0.4345,
+   "rms_after_sinusoid_arcsec": 7.079,
+   "intrinsic_misfit_arcsec": 4.436,
+   "cycles_over_ridge": 7.503,
+   "cycles_with_significant_wave": 1.431,
+   "peak_to_peak_local_max_arcsec": 27.79,
+   "rednoise_p_value": 0.02244,
+   "rednoise_lag1": 0.6831,
+   "components_after_prewhitening": [
+    {
+     "period_arcmin": 9.6,
+     "amplitude_arcsec": 8.73
+    },
+    {
+     "period_arcmin": 18.33,
+     "amplitude_arcsec": 4.36
+    },
+    {
+     "period_arcmin": 5.93,
+     "amplitude_arcsec": 3.2
+    },
+    {
+     "period_arcmin": 41.05,
+     "amplitude_arcsec": 2.9
+    }
+   ],
+   "extrema_s_arcmin_offset_arcsec": [
+    [
+     9.819,
+     14.18
+    ],
+    [
+     13.02,
+     -10.13
+    ],
+    [
+     16.38,
+     14.54
+    ],
+    [
+     25.5,
+     -12.96
+    ],
+    [
+     28.7,
+     8.5
+    ],
+    [
+     42.3,
+     -14.55
+    ],
+    [
+     47.1,
+     17.15
+    ],
+    [
+     52.54,
+     -10.16
+    ],
+    [
+     55.9,
+     9.068
+    ],
+    [
+     61.82,
+     -14.05
+    ],
+    [
+     65.34,
+     8.053
+    ],
+    [
+     71.74,
+     -7.802
+    ],
+    [
+     74.14,
+     8.657
+    ],
+    [
+     79.1,
+     -14.13
+    ]
+   ],
+   "half_periods_arcmin": [
+    3.2,
+    3.36,
+    9.121,
+    3.2,
+    13.6,
+    4.8,
+    5.44,
+    3.36,
+    5.92,
+    3.52,
+    6.4,
+    2.4,
+    4.96
+   ],
+   "second_harmonic_ratio": 0.2702
+  },
+  "along_streak": {
+   "thirds": {
+    "start": {
+     "s_range_arcmin": [
+      8.059,
+      32.07
+     ],
+     "n": 33,
+     "amplitude_arcsec": 10.13,
+     "amplitude_err": 1.407,
+     "amplitude_px": 0.2613,
+     "period_arcmin": 11.55,
+     "period_err": 0.5232,
+     "period_px": 15.81,
+     "rms_offset_arcsec": 10.28
+    },
+    "middle": {
+     "s_range_arcmin": [
+      32.07,
+      56.08
+     ],
+     "n": 22,
+     "amplitude_arcsec": 13.42,
+     "amplitude_err": 0.7683,
+     "amplitude_px": 0.347,
+     "period_arcmin": 9.948,
+     "period_err": 0.3005,
+     "period_px": 13.68,
+     "rms_offset_arcsec": 9.856
+    },
+    "end": {
+     "s_range_arcmin": [
+      56.08,
+      80.09
+     ],
+     "n": 33,
+     "amplitude_arcsec": 7.835,
+     "amplitude_err": 1.047,
+     "amplitude_px": 0.203,
+     "period_arcmin": 9.059,
+     "period_err": 0.3383,
+     "period_px": 12.5,
+     "rms_offset_arcsec": 7.878
+    }
+   },
+   "chirp_fit": {
+    "period_start_arcmin": 10.24,
+    "period_mid_arcmin": 9.577,
+    "period_end_arcmin": 8.995,
+    "rel_period_change": -0.1295,
+    "rel_period_change_err": 0.1521,
+    "amplitude_start_arcsec": 8.791,
+    "amplitude_mid_arcsec": 8.995,
+    "amplitude_end_arcsec": 9.199,
+    "amplitude_ratio_slope": 0.02271,
+    "amplitude_ratio_slope_err": 0.423,
+    "rms_residual_arcsec": 6.933
+   },
+   "predicted_rel_period_change_if_constant_frequency_and_speed": 0.2961,
+   "variance_explained_by_period_law": {
+    "constant_angular_period": 0.4347,
+    "constant_temporal_frequency": 0.3182
+   },
+   "local": {
+    "s_arcmin": [
+     0.0,
+     0.8,
+     1.6,
+     2.4,
+     3.2,
+     4.0,
+     4.8,
+     5.6,
+     6.4,
+     7.2,
+     8.0,
+     8.801,
+     9.601,
+     10.4,
+     11.2,
+     12.0,
+     12.8,
+     13.6,
+     14.4,
+     15.2,
+     16.0,
+     16.8,
+     17.6,
+     18.4,
+     19.2,
+     20.0,
+     20.8,
+     21.6,
+     22.4,
+     23.2,
+     24.0,
+     24.8,
+     25.6,
+     26.4,
+     27.2,
+     28.0,
+     28.8,
+     29.6,
+     30.4,
+     31.2,
+     32.0,
+     32.8,
+     33.6,
+     34.4,
+     35.2,
+     36.0,
+     36.8,
+     37.6,
+     38.4,
+     39.2,
+     40.0,
+     40.8,
+     41.6,
+     42.4,
+     43.2,
+     44.0,
+     44.8,
+     45.6,
+     46.4,
+     47.2,
+     48.0,
+     48.8,
+     49.6,
+     50.4,
+     51.2,
+     52.0,
+     52.8,
+     53.6,
+     54.4,
+     55.2,
+     56.0,
+     56.8,
+     57.6,
+     58.4,
+     59.2,
+     60.0,
+     60.8,
+     61.6,
+     62.4,
+     63.2,
+     64.0,
+     64.8,
+     65.6,
+     66.4,
+     67.2,
+     68.0,
+     68.8,
+     69.6,
+     70.4,
+     71.2,
+     72.0,
+     72.8,
+     73.6,
+     74.4,
+     75.2,
+     76.0,
+     76.8,
+     77.6,
+     78.4,
+     79.2,
+     80.0
+    ],
+    "amplitude_arcsec": [
+     12.41,
+     11.69,
+     11.01,
+     10.38,
+     9.822,
+     9.365,
+     9.028,
+     8.825,
+     8.759,
+     8.822,
+     8.993,
+     9.243,
+     9.538,
+     9.843,
+     10.13,
+     10.37,
+     10.54,
+     10.63,
+     10.63,
+     10.54,
+     10.34,
+     10.06,
+     9.698,
+     9.279,
+     8.824,
+     8.362,
+     7.929,
+     7.558,
+     7.28,
+     7.114,
+     7.064,
+     7.115,
+     7.245,
+     7.426,
+     7.64,
+     7.874,
+     8.122,
+     8.381,
+     8.653,
+     8.944,
+     9.275,
+     9.673,
+     10.16,
+     10.74,
+     11.37,
+     12.0,
+     12.55,
+     13.0,
+     13.34,
+     13.59,
+     13.76,
+     13.86,
+     13.89,
+     13.86,
+     13.75,
+     13.59,
+     13.38,
+     13.11,
+     12.8,
+     12.46,
+     12.08,
+     11.67,
+     11.25,
+     10.83,
+     10.42,
+     10.03,
+     9.665,
+     9.334,
+     9.039,
+     8.779,
+     8.557,
+     8.371,
+     8.219,
+     8.098,
+     8.003,
+     7.927,
+     7.864,
+     7.806,
+     7.749,
+     7.689,
+     7.625,
+     7.556,
+     7.484,
+     7.409,
+     7.335,
+     7.264,
+     7.201,
+     7.153,
+     7.128,
+     7.136,
+     7.186,
+     7.281,
+     7.422,
+     7.6,
+     7.805,
+     8.022,
+     8.237,
+     8.44,
+     8.622,
+     8.781,
+     8.917
+    ],
+    "period_arcmin": [
+     9.023,
+     8.947,
+     8.787,
+     8.62,
+     8.456,
+     8.312,
+     8.207,
+     8.157,
+     8.171,
+     8.248,
+     8.375,
+     8.535,
+     8.71,
+     8.884,
+     9.048,
+     9.198,
+     9.336,
+     9.466,
+     9.595,
+     9.732,
+     9.889,
+     10.08,
+     10.31,
+     10.6,
+     10.96,
+     11.38,
+     11.85,
+     12.31,
+     12.65,
+     12.78,
+     12.64,
+     12.29,
+     11.83,
+     11.33,
+     10.86,
+     10.45,
+     10.08,
+     9.753,
+     9.45,
+     9.169,
+     8.92,
+     8.726,
+     8.607,
+     8.569,
+     8.595,
+     8.658,
+     8.735,
+     8.818,
+     8.909,
+     9.01,
+     9.118,
+     9.227,
+     9.328,
+     9.415,
+     9.487,
+     9.545,
+     9.592,
+     9.629,
+     9.655,
+     9.669,
+     9.671,
+     9.66,
+     9.64,
+     9.612,
+     9.582,
+     9.553,
+     9.528,
+     9.507,
+     9.493,
+     9.487,
+     9.49,
+     9.504,
+     9.528,
+     9.562,
+     9.602,
+     9.641,
+     9.674,
+     9.697,
+     9.705,
+     9.699,
+     9.678,
+     9.644,
+     9.597,
+     9.538,
+     9.465,
+     9.379,
+     9.283,
+     9.182,
+     9.085,
+     9.004,
+     8.949,
+     8.927,
+     8.938,
+     8.976,
+     9.03,
+     9.088,
+     9.14,
+     9.178,
+     9.199,
+     9.203,
+     9.201
+    ],
+    "significant": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   }
+  },
+  "brightness": {
+   "note": "dlnF = ln(flux) minus a local cubic (Gaussian window, sigma = P); phase 0 = largest offset towards +n, phase grows along the flight; flux in sRGB-inverted units",
+   "photometric_slope_from_stars": [
+    1.54,
+    0.5
+   ],
+   "L": {
+    "n": 85,
+    "rms_dlnF": 0.1854,
+    "P": {
+     "rel_amplitude": 0.1042,
+     "err": 0.0424,
+     "phase_deg": 129.1,
+     "phase_err_deg": 23.33
+    },
+    "P/2": {
+     "rel_amplitude": 0.08474,
+     "err": 0.03387,
+     "phase_deg": 42.31,
+     "phase_err_deg": 22.9
+    },
+    "2P": {
+     "rel_amplitude": 0.04493,
+     "err": 0.03977,
+     "phase_deg": 2.076,
+     "phase_err_deg": 50.72
+    }
+   },
+   "L_without_last_20pct": {
+    "P": {
+     "rel_amplitude": 0.09983,
+     "err": 0.04848,
+     "phase_deg": 133.0,
+     "phase_err_deg": 27.82
+    },
+    "P/2": {
+     "rel_amplitude": 0.07823,
+     "err": 0.03875,
+     "phase_deg": 42.75,
+     "phase_err_deg": 28.38
+    },
+    "2P": {
+     "rel_amplitude": 0.05704,
+     "err": 0.04794,
+     "phase_deg": -0.2716,
+     "phase_err_deg": 48.16
+    }
+   },
+   "R": {
+    "n": 73,
+    "rms_dlnF": 0.1805,
+    "P": {
+     "rel_amplitude": 0.1144,
+     "err": 0.04584,
+     "phase_deg": 118.4,
+     "phase_err_deg": 22.96
+    },
+    "P/2": {
+     "rel_amplitude": 0.08354,
+     "err": 0.03807,
+     "phase_deg": 90.67,
+     "phase_err_deg": 26.11
+    },
+    "2P": {
+     "rel_amplitude": 0.08486,
+     "err": 0.04419,
+     "phase_deg": 28.17,
+     "phase_err_deg": 29.84
+    }
+   },
+   "G": {
+    "n": 81,
+    "rms_dlnF": 0.1864,
+    "P": {
+     "rel_amplitude": 0.1009,
+     "err": 0.04273,
+     "phase_deg": 132.3,
+     "phase_err_deg": 24.26
+    },
+    "P/2": {
+     "rel_amplitude": 0.09068,
+     "err": 0.03494,
+     "phase_deg": 29.43,
+     "phase_err_deg": 22.08
+    },
+    "2P": {
+     "rel_amplitude": 0.04484,
+     "err": 0.04421,
+     "phase_deg": -3.23,
+     "phase_err_deg": 56.5
+    }
+   },
+   "B": {
+    "n": 85,
+    "rms_dlnF": 0.2098,
+    "P": {
+     "rel_amplitude": 0.1494,
+     "err": 0.05108,
+     "phase_deg": 121.4,
+     "phase_err_deg": 19.59
+    },
+    "P/2": {
+     "rel_amplitude": 0.08386,
+     "err": 0.03987,
+     "phase_deg": 77.56,
+     "phase_err_deg": 27.24
+    },
+    "2P": {
+     "rel_amplitude": 0.03305,
+     "err": 0.05206,
+     "phase_deg": 68.45,
+     "phase_err_deg": 90.27
+    }
+   }
+  },
+  "colour": {
+   "per_channel": {
+    "R": {
+     "amplitude_arcsec": 10.41,
+     "period_arcmin": 9.657,
+     "median_err_arcsec": 5.338
+    },
+    "G": {
+     "amplitude_arcsec": 8.353,
+     "period_arcmin": 9.62,
+     "median_err_arcsec": 5.307
+    },
+    "B": {
+     "amplitude_arcsec": 9.302,
+     "period_arcmin": 9.629,
+     "median_err_arcsec": 4.93
+    }
+   },
+   "n_steps": 82,
+   "R-G": {
+    "shift_arcsec": 3.449,
+    "shift_err": 0.4422,
+    "rel_amplitude_diff": 0.1781,
+    "rel_amplitude_diff_err": 0.06311,
+    "quadrature": -0.02896,
+    "quadrature_err": 0.06064,
+    "rms_diff_arcsec": 3.577,
+    "expected_noise_arcsec": 7.45
+   },
+   "B-G": {
+    "shift_arcsec": 3.79,
+    "shift_err": 0.4198,
+    "rel_amplitude_diff": 0.1268,
+    "rel_amplitude_diff_err": 0.08579,
+    "quadrature": 0.02821,
+    "quadrature_err": 0.05153,
+    "rms_diff_arcsec": 3.679,
+    "expected_noise_arcsec": 7.166
+   },
+   "B-R": {
+    "shift_arcsec": 0.3719,
+    "shift_err": 0.2953,
+    "rel_amplitude_diff": -0.05929,
+    "rel_amplitude_diff_err": 0.04019,
+    "quadrature": 0.05996,
+    "quadrature_err": 0.05024,
+    "rms_diff_arcsec": 2.698,
+    "expected_noise_arcsec": 7.257
+   }
+  },
+  "control_mock_camera": {
+   "EA_straight": {
+    "residual_rms_px": 0.06375,
+    "amplitude_at_wave_period_px": {
+     "L": 0.017,
+     "R": 0.02665,
+     "G": 0.01389,
+     "B": 0.01932
+    },
+    "true_amplitude_px": 0.0,
+    "strongest_artefact_px": 0.0305,
+    "strongest_artefact_period_px": 6.837,
+    "spurious_flux_modulation_at_P": 0.01091,
+    "spurious_flux_modulation_at_half_P": 0.01972
+   },
+   "EA_wave": {
+    "residual_rms_px": 0.04931,
+    "amplitude_at_wave_period_px": {
+     "L": 0.225,
+     "R": 0.2158,
+     "G": 0.2273,
+     "B": 0.2244
+    },
+    "true_amplitude_px": 0.2261,
+    "strongest_artefact_px": 0.02991,
+    "strongest_artefact_period_px": 82.55,
+    "spurious_flux_modulation_at_P": 0.0137,
+    "spurious_flux_modulation_at_half_P": 0.01528
+   },
+   "BIL_straight": {
+    "residual_rms_px": 0.072,
+    "amplitude_at_wave_period_px": {
+     "L": 0.01326,
+     "R": 0.01881,
+     "G": 0.01193,
+     "B": 0.01339
+    },
+    "true_amplitude_px": 0.0,
+    "strongest_artefact_px": 0.04891,
+    "strongest_artefact_period_px": 6.751,
+    "spurious_flux_modulation_at_P": 0.007379,
+    "spurious_flux_modulation_at_half_P": 0.001266
+   },
+   "BIL_wave": {
+    "residual_rms_px": 0.07654,
+    "amplitude_at_wave_period_px": {
+     "L": 0.2361,
+     "R": 0.2353,
+     "G": 0.237,
+     "B": 0.2306
+    },
+    "true_amplitude_px": 0.2261,
+    "strongest_artefact_px": 0.03434,
+    "strongest_artefact_period_px": 4.5,
+    "spurious_flux_modulation_at_P": 0.003113,
+    "spurious_flux_modulation_at_half_P": 0.007727
+   },
+   "mosaic_phase_scan_straight": {
+    "variants": 12,
+    "largest_amplitude_near_P_px": 0.02632,
+    "median_rms_px": 0.08681,
+    "largest_rms_px": 0.1169
+   },
+   "mosaic_beat_periods_px": {
+    "(1,1)/2": 6.732,
+    "(2,1)/2": 8.141,
+    "(3,2)/2": 38.89,
+    "(4,3)/2": 5.738,
+    "(5,3)/2": 10.3,
+    "(6,4)/2": 19.45,
+    "(7,5)/2": 5.001,
+    "(8,5)/2": 14.0
+   }
+  },
+  "tone_curve_sensitivity": {
+   "gamma": {
+    "amplitude_arcsec": 8.843,
+    "period_arcmin": 9.606,
+    "mean_shift_arcsec": 0.2394,
+    "rms_change_arcsec": 1.601,
+    "flux_modulation_P": {
+     "rel_amplitude": 0.06624,
+     "err": 0.02718,
+     "phase_deg": 139.6,
+     "phase_err_deg": 23.51
+    },
+    "median_sigma_px": 1.037
+   },
+   "shoulder": {
+    "amplitude_arcsec": 8.758,
+    "period_arcmin": 9.601,
+    "mean_shift_arcsec": 0.02361,
+    "rms_change_arcsec": 0.1131,
+    "flux_modulation_P": {
+     "rel_amplitude": 0.09349,
+     "err": 0.03202,
+     "phase_deg": 137.8,
+     "phase_err_deg": 19.62
+    },
+    "median_sigma_px": 0.9852
+   }
+  },
+  "centre_estimator_amplitudes_arcsec": {
+   "gauss": 8.991,
+   "first_moment_2px": 7.828,
+   "first_moment_3px": 6.054,
+   "moffat": 8.917
+  },
+  "injection_test": {
+   "true_amplitude_px": 0.2258,
+   "recovered_over_true_start_middle_end": [
+    [
+     1.237,
+     1.033,
+     1.637
+    ],
+    [
+     0.8943,
+     0.9975,
+     3.305
+    ]
+   ]
+  },
+  "derived_with_assumptions": {
+   "assume": "Geminid, 35 km/s, no deceleration, height 82 / 90 / 98 km at mid streak, straight path from the radiant; longitudinal amplitude: if the brightness modulation at P (corrected with the photometric slope) came only from image motion along the streak",
+   "range_km": [
+    123.9,
+    135.9,
+    147.9
+   ],
+   "angular_speed_deg_s": [
+    2.595,
+    2.366,
+    2.175
+   ],
+   "implied_frequency_hz": [
+    16.22,
+    14.79,
+    13.59
+   ],
+   "implied_longitudinal_amplitude_arcsec": 6.2,
+   "implied_longitudinal_amplitude_err": 3.229,
+   "expected_flux_modulation_if_longitudinal_equals_transverse": 0.09526
+  }
+ },
+ "1dx": {
+  "file": "_44P8490-2.jpg",
+  "axis": {
+   "start_px": [
+    3304.0563,
+    879.00467
+   ],
+   "end_px": [
+    3296.8044,
+    1438.9577
+   ],
+   "u": [
+    -0.012949788,
+    0.99991615
+   ],
+   "n": [
+    -0.99991615,
+    -0.012949788
+   ]
+  },
+  "geometry": {
+   "scale_along_arcsec_per_px": [
+    17.19,
+    17.24
+   ],
+   "scale_across_arcsec_per_px": [
+    17.2,
+    17.23
+   ],
+   "radiant_distance_deg": [
+    109.4,
+    112.1
+   ],
+   "altitude_deg": [
+    10.56,
+    7.887
+   ],
+   "azimuth_deg": [
+    93.29,
+    93.1
+   ],
+   "streak_tilt_from_vertical_deg": 3.897,
+   "plus_n_component_up": 0.06797,
+   "plus_n_component_to_growing_azimuth": -0.9977,
+   "sky_start_end": {
+    "frame": "apparent azimuth, altitude (deg)",
+    "start": [
+     93.286724,
+     10.560277
+    ],
+    "end": [
+     93.102005,
+     7.8874487
+    ]
+   },
+   "note": "the streak runs almost vertically down, so the offsets are almost purely horizontal (azimuthal)"
+  },
+  "visible": {
+   "length_deg": 2.679,
+   "length_deg_45px_mean": 2.722,
+   "start_45px_mean_s_arcmin": -1.433,
+   "length_px": 560.0,
+   "criterion": "15 px running mean > 4 sigma of parallel blank strips",
+   "steps": 561,
+   "steps_with_ridge": 435,
+   "ridge_range_arcmin": [
+    11.46,
+    155.0
+   ]
+  },
+  "errors": {
+   "mc_factor": {
+    "L": 1.089,
+    "R": 1.035,
+    "G": 1.081,
+    "B": 1.206
+   },
+   "error_autocorrelation_lag1_4": [
+    0.2109,
+    -0.07165,
+    0.1015,
+    0.07035
+   ],
+   "systematic_floor_px": 0.03,
+   "median_err_arcsec": 3.125,
+   "median_err_px": 0.1814,
+   "high_frequency_scatter_px": 0.1471
+  },
+  "trend": {
+   "formula": "off_raw = c0 + c1*s + c2*s^2 (arcsec, s = s_arcsec); already subtracted from off_arcsec, off_R, off_G, off_B; fitted together with the sinusoid",
+   "c0": 8.034047,
+   "c1": -0.0033137018,
+   "c2": 2.9239079e-07,
+   "sagitta_arcsec": 2.711,
+   "great_circle_c2_from_lens_model": 2.654e-08,
+   "great_circle_sagitta_arcsec": 0.246
+  },
+  "wave": {
+   "rms_offset_arcsec": 16.17,
+   "rms_offset_weighted_arcsec": 16.39,
+   "rms_offset_px": 0.939,
+   "sinusoid_semi_amplitude_arcsec": 21.42,
+   "sinusoid_semi_amplitude_err": 1.525,
+   "sinusoid_semi_amplitude_px": 1.244,
+   "sinusoid_semi_amplitude_px_err": 0.08858,
+   "period_arcmin": 12.39,
+   "period_68pct_arcmin": [
+    12.35,
+    12.43
+   ],
+   "period_95pct_arcmin": [
+    12.3,
+    12.46
+   ],
+   "period_px": 43.13,
+   "variance_explained": 0.8244,
+   "rms_after_sinusoid_arcsec": 7.339,
+   "intrinsic_misfit_arcsec": 5.656,
+   "cycles_over_ridge": 11.59,
+   "cycles_with_significant_wave": 11.03,
+   "peak_to_peak_local_max_arcsec": 62.71,
+   "rednoise_p_value": 0.002494,
+   "rednoise_lag1": 0.9339,
+   "components_after_prewhitening": [
+    {
+     "period_arcmin": 12.39,
+     "amplitude_arcsec": 21.42
+    },
+    {
+     "period_arcmin": 11.48,
+     "amplitude_arcsec": 5.69
+    },
+    {
+     "period_arcmin": 14.27,
+     "amplitude_arcsec": 3.31
+    },
+    {
+     "period_arcmin": 16.53,
+     "amplitude_arcsec": 2.75
+    }
+   ],
+   "extrema_s_arcmin_offset_arcsec": [
+    [
+     14.56,
+     4.808
+    ],
+    [
+     21.37,
+     -11.8
+    ],
+    [
+     26.53,
+     16.81
+    ],
+    [
+     32.52,
+     -15.7
+    ],
+    [
+     39.95,
+     17.84
+    ],
+    [
+     45.94,
+     -24.61
+    ],
+    [
+     51.51,
+     17.83
+    ],
+    [
+     58.32,
+     -18.87
+    ],
+    [
+     64.52,
+     22.81
+    ],
+    [
+     71.33,
+     -21.99
+    ],
+    [
+     77.93,
+     21.71
+    ],
+    [
+     83.71,
+     -17.18
+    ],
+    [
+     89.7,
+     18.48
+    ],
+    [
+     95.69,
+     -20.77
+    ],
+    [
+     102.1,
+     27.71
+    ],
+    [
+     108.9,
+     -25.56
+    ],
+    [
+     114.7,
+     21.15
+    ],
+    [
+     120.0,
+     -16.96
+    ],
+    [
+     126.6,
+     22.32
+    ],
+    [
+     132.2,
+     -27.8
+    ],
+    [
+     138.8,
+     30.66
+    ],
+    [
+     144.8,
+     -30.18
+    ],
+    [
+     150.8,
+     34.27
+    ]
+   ],
+   "half_periods_arcmin": [
+    6.812,
+    5.161,
+    5.986,
+    7.431,
+    5.986,
+    5.574,
+    6.812,
+    6.193,
+    6.812,
+    6.606,
+    5.78,
+    5.986,
+    5.986,
+    6.399,
+    6.812,
+    5.78,
+    5.367,
+    6.606,
+    5.574,
+    6.606,
+    5.986,
+    5.986
+   ],
+   "second_harmonic_ratio": 0.02103
+  },
+  "along_streak": {
+   "thirds": {
+    "start": {
+     "s_range_arcmin": [
+      11.46,
+      59.31
+     ],
+     "n": 118,
+     "amplitude_arcsec": 16.16,
+     "amplitude_err": 1.475,
+     "amplitude_px": 0.9393,
+     "period_arcmin": 12.63,
+     "period_err": 0.1778,
+     "period_px": 44.03,
+     "rms_offset_arcsec": 13.35
+    },
+    "middle": {
+     "s_range_arcmin": [
+      59.31,
+      107.2
+     ],
+     "n": 151,
+     "amplitude_arcsec": 20.31,
+     "amplitude_err": 0.9102,
+     "amplitude_px": 1.18,
+     "period_arcmin": 12.34,
+     "period_err": 0.07973,
+     "period_px": 42.97,
+     "rms_offset_arcsec": 14.52
+    },
+    "end": {
+     "s_range_arcmin": [
+      107.2,
+      155.0
+     ],
+     "n": 166,
+     "amplitude_arcsec": 25.74,
+     "amplitude_err": 1.718,
+     "amplitude_px": 1.494,
+     "period_arcmin": 11.99,
+     "period_err": 0.1208,
+     "period_px": 41.73,
+     "rms_offset_arcsec": 19.1
+    }
+   },
+   "chirp_fit": {
+    "period_start_arcmin": 13.11,
+    "period_mid_arcmin": 12.43,
+    "period_end_arcmin": 11.82,
+    "rel_period_change": -0.1035,
+    "rel_period_change_err": 0.0203,
+    "amplitude_start_arcsec": 11.83,
+    "amplitude_mid_arcsec": 21.02,
+    "amplitude_end_arcsec": 30.22,
+    "amplitude_ratio_slope": 0.4374,
+    "amplitude_ratio_slope_err": 0.09615,
+    "rms_residual_arcsec": 5.507
+   },
+   "predicted_rel_period_change_if_constant_frequency_and_speed": -0.0312,
+   "variance_explained_by_period_law": {
+    "constant_angular_period": 0.8911,
+    "constant_temporal_frequency": 0.901
+   },
+   "local": {
+    "s_arcmin": [
+     0.0,
+     1.032,
+     2.064,
+     3.096,
+     4.129,
+     5.161,
+     6.193,
+     7.225,
+     8.257,
+     9.289,
+     10.32,
+     11.35,
+     12.39,
+     13.42,
+     14.45,
+     15.48,
+     16.51,
+     17.55,
+     18.58,
+     19.61,
+     20.64,
+     21.67,
+     22.71,
+     23.74,
+     24.77,
+     25.8,
+     26.84,
+     27.87,
+     28.9,
+     29.93,
+     30.96,
+     32.0,
+     33.03,
+     34.06,
+     35.09,
+     36.12,
+     37.16,
+     38.19,
+     39.22,
+     40.25,
+     41.29,
+     42.32,
+     43.35,
+     44.38,
+     45.41,
+     46.45,
+     47.48,
+     48.51,
+     49.54,
+     50.57,
+     51.61,
+     52.64,
+     53.67,
+     54.7,
+     55.74,
+     56.77,
+     57.8,
+     58.83,
+     59.86,
+     60.9,
+     61.93,
+     62.96,
+     63.99,
+     65.02,
+     66.06,
+     67.09,
+     68.12,
+     69.15,
+     70.19,
+     71.22,
+     72.25,
+     73.28,
+     74.31,
+     75.35,
+     76.38,
+     77.41,
+     78.44,
+     79.47,
+     80.51,
+     81.54,
+     82.57,
+     83.6,
+     84.63,
+     85.67,
+     86.7,
+     87.73,
+     88.76,
+     89.8,
+     90.83,
+     91.86,
+     92.89,
+     93.92,
+     94.96,
+     95.99,
+     97.02,
+     98.05,
+     99.08,
+     100.1,
+     101.1,
+     102.2,
+     103.2,
+     104.2,
+     105.3,
+     106.3,
+     107.3,
+     108.4,
+     109.4,
+     110.4,
+     111.5,
+     112.5,
+     113.5,
+     114.6,
+     115.6,
+     116.6,
+     117.7,
+     118.7,
+     119.7,
+     120.8,
+     121.8,
+     122.8,
+     123.9,
+     124.9,
+     125.9,
+     127.0,
+     128.0,
+     129.0,
+     130.0,
+     131.1,
+     132.1,
+     133.1,
+     134.2,
+     135.2,
+     136.2,
+     137.3,
+     138.3,
+     139.3,
+     140.4,
+     141.4,
+     142.4,
+     143.5,
+     144.5,
+     145.5,
+     146.6,
+     147.6,
+     148.6,
+     149.7,
+     150.7,
+     151.7,
+     152.8,
+     153.8,
+     154.8
+    ],
+    "amplitude_arcsec": [
+     10.53,
+     10.94,
+     11.36,
+     11.79,
+     12.22,
+     12.64,
+     13.04,
+     13.42,
+     13.78,
+     14.11,
+     14.42,
+     14.72,
+     14.99,
+     15.24,
+     15.47,
+     15.67,
+     15.84,
+     15.98,
+     16.08,
+     16.15,
+     16.18,
+     16.18,
+     16.14,
+     16.08,
+     15.99,
+     15.89,
+     15.78,
+     15.67,
+     15.58,
+     15.5,
+     15.46,
+     15.46,
+     15.5,
+     15.58,
+     15.7,
+     15.87,
+     16.06,
+     16.28,
+     16.52,
+     16.77,
+     17.01,
+     17.25,
+     17.47,
+     17.67,
+     17.84,
+     17.98,
+     18.09,
+     18.18,
+     18.23,
+     18.27,
+     18.29,
+     18.31,
+     18.32,
+     18.34,
+     18.38,
+     18.44,
+     18.53,
+     18.64,
+     18.8,
+     18.98,
+     19.18,
+     19.41,
+     19.63,
+     19.85,
+     20.04,
+     20.19,
+     20.29,
+     20.34,
+     20.34,
+     20.3,
+     20.23,
+     20.13,
+     20.01,
+     19.88,
+     19.73,
+     19.58,
+     19.43,
+     19.28,
+     19.14,
+     19.01,
+     18.9,
+     18.83,
+     18.79,
+     18.8,
+     18.85,
+     18.94,
+     19.08,
+     19.27,
+     19.5,
+     19.78,
+     20.08,
+     20.41,
+     20.75,
+     21.09,
+     21.43,
+     21.76,
+     22.06,
+     22.33,
+     22.56,
+     22.74,
+     22.88,
+     22.96,
+     22.98,
+     22.95,
+     22.87,
+     22.74,
+     22.56,
+     22.35,
+     22.1,
+     21.85,
+     21.59,
+     21.35,
+     21.14,
+     20.98,
+     20.87,
+     20.83,
+     20.88,
+     21.01,
+     21.24,
+     21.55,
+     21.94,
+     22.39,
+     22.89,
+     23.44,
+     24.01,
+     24.6,
+     25.2,
+     25.79,
+     26.36,
+     26.91,
+     27.42,
+     27.91,
+     28.35,
+     28.76,
+     29.14,
+     29.48,
+     29.78,
+     30.06,
+     30.29,
+     30.5,
+     30.67,
+     30.82,
+     30.95,
+     31.06,
+     31.15,
+     31.22,
+     31.28,
+     31.32,
+     31.35,
+     31.36,
+     31.34
+    ],
+    "period_arcmin": [
+     12.18,
+     12.2,
+     12.25,
+     12.3,
+     12.36,
+     12.43,
+     12.49,
+     12.54,
+     12.59,
+     12.61,
+     12.63,
+     12.63,
+     12.62,
+     12.6,
+     12.58,
+     12.55,
+     12.53,
+     12.51,
+     12.49,
+     12.48,
+     12.47,
+     12.45,
+     12.44,
+     12.42,
+     12.39,
+     12.37,
+     12.34,
+     12.31,
+     12.29,
+     12.29,
+     12.3,
+     12.34,
+     12.4,
+     12.48,
+     12.58,
+     12.69,
+     12.8,
+     12.91,
+     13.0,
+     13.06,
+     13.11,
+     13.13,
+     13.13,
+     13.12,
+     13.1,
+     13.06,
+     13.02,
+     12.98,
+     12.94,
+     12.91,
+     12.89,
+     12.87,
+     12.86,
+     12.86,
+     12.86,
+     12.88,
+     12.89,
+     12.91,
+     12.94,
+     12.96,
+     12.98,
+     13.0,
+     13.0,
+     12.99,
+     12.96,
+     12.93,
+     12.88,
+     12.83,
+     12.78,
+     12.73,
+     12.68,
+     12.63,
+     12.58,
+     12.54,
+     12.49,
+     12.44,
+     12.39,
+     12.33,
+     12.28,
+     12.23,
+     12.18,
+     12.14,
+     12.12,
+     12.1,
+     12.1,
+     12.11,
+     12.12,
+     12.15,
+     12.18,
+     12.23,
+     12.27,
+     12.33,
+     12.38,
+     12.43,
+     12.48,
+     12.53,
+     12.58,
+     12.61,
+     12.65,
+     12.67,
+     12.68,
+     12.68,
+     12.67,
+     12.64,
+     12.61,
+     12.56,
+     12.49,
+     12.42,
+     12.33,
+     12.24,
+     12.15,
+     12.05,
+     11.96,
+     11.89,
+     11.82,
+     11.77,
+     11.74,
+     11.73,
+     11.74,
+     11.77,
+     11.81,
+     11.86,
+     11.92,
+     11.97,
+     12.02,
+     12.06,
+     12.1,
+     12.14,
+     12.17,
+     12.18,
+     12.2,
+     12.21,
+     12.21,
+     12.21,
+     12.21,
+     12.22,
+     12.22,
+     12.22,
+     12.22,
+     12.23,
+     12.23,
+     12.23,
+     12.24,
+     12.24,
+     12.25,
+     12.26,
+     12.27,
+     12.28,
+     12.29,
+     12.29,
+     12.3
+    ],
+    "significant": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "brightness": {
+   "note": "dlnF = ln(flux) minus a local cubic (Gaussian window, sigma = P); phase 0 = largest offset towards +n, phase grows along the flight; flux in sRGB-inverted units",
+   "photometric_slope_from_stars": [
+    0.89,
+    0.03
+   ],
+   "L": {
+    "n": 378,
+    "rms_dlnF": 0.1433,
+    "P": {
+     "rel_amplitude": 0.03871,
+     "err": 0.01739,
+     "phase_deg": -160.1,
+     "phase_err_deg": 25.75
+    },
+    "P/2": {
+     "rel_amplitude": 0.02089,
+     "err": 0.01374,
+     "phase_deg": 160.6,
+     "phase_err_deg": 37.67
+    },
+    "2P": {
+     "rel_amplitude": 0.03833,
+     "err": 0.01671,
+     "phase_deg": -173.6,
+     "phase_err_deg": 24.98
+    }
+   },
+   "L_without_last_20pct": {
+    "P": {
+     "rel_amplitude": 0.05214,
+     "err": 0.02091,
+     "phase_deg": -172.3,
+     "phase_err_deg": 22.98
+    },
+    "P/2": {
+     "rel_amplitude": 0.02558,
+     "err": 0.0156,
+     "phase_deg": 123.6,
+     "phase_err_deg": 34.94
+    },
+    "2P": {
+     "rel_amplitude": 0.03984,
+     "err": 0.02017,
+     "phase_deg": -167.0,
+     "phase_err_deg": 29.01
+    }
+   },
+   "R": {
+    "n": 321,
+    "rms_dlnF": 0.2037,
+    "P": {
+     "rel_amplitude": 0.07228,
+     "err": 0.03402,
+     "phase_deg": -155.4,
+     "phase_err_deg": 26.97
+    },
+    "P/2": {
+     "rel_amplitude": 0.02207,
+     "err": 0.03165,
+     "phase_deg": -91.66,
+     "phase_err_deg": 82.16
+    },
+    "2P": {
+     "rel_amplitude": 0.02718,
+     "err": 0.03309,
+     "phase_deg": 179.3,
+     "phase_err_deg": 69.76
+    }
+   },
+   "G": {
+    "n": 402,
+    "rms_dlnF": 0.152,
+    "P": {
+     "rel_amplitude": 0.0305,
+     "err": 0.01621,
+     "phase_deg": -152.0,
+     "phase_err_deg": 30.45
+    },
+    "P/2": {
+     "rel_amplitude": 0.02376,
+     "err": 0.01377,
+     "phase_deg": 145.7,
+     "phase_err_deg": 33.21
+    },
+    "2P": {
+     "rel_amplitude": 0.03833,
+     "err": 0.01552,
+     "phase_deg": -170.0,
+     "phase_err_deg": 23.2
+    }
+   },
+   "B": {
+    "n": 88,
+    "rms_dlnF": 0.08839,
+    "P": {
+     "rel_amplitude": 0.02004,
+     "err": 0.008773,
+     "phase_deg": -153.5,
+     "phase_err_deg": 25.08
+    },
+    "P/2": {
+     "rel_amplitude": 0.0137,
+     "err": 0.01334,
+     "phase_deg": -171.4,
+     "phase_err_deg": 55.79
+    },
+    "2P": {
+     "rel_amplitude": 0.008816,
+     "err": 0.01047,
+     "phase_deg": 135.5,
+     "phase_err_deg": 68.02
+    }
+   }
+  },
+  "colour": {
+   "per_channel": {
+    "R": {
+     "amplitude_arcsec": 23.44,
+     "period_arcmin": 12.29,
+     "median_err_arcsec": 3.133
+    },
+    "G": {
+     "amplitude_arcsec": 21.3,
+     "period_arcmin": 12.35,
+     "median_err_arcsec": 2.774
+    },
+    "B": {
+     "amplitude_arcsec": 20.6,
+     "period_arcmin": 12.38,
+     "median_err_arcsec": 8.64
+    }
+   },
+   "n_steps": 309,
+   "R-G": {
+    "shift_arcsec": 2.824,
+    "shift_err": 0.4227,
+    "rel_amplitude_diff": 0.06803,
+    "rel_amplitude_diff_err": 0.02471,
+    "quadrature": 0.04234,
+    "quadrature_err": 0.02148,
+    "rms_diff_arcsec": 4.093,
+    "expected_noise_arcsec": 4.054
+   },
+   "B-G": {
+    "shift_arcsec": 0.4267,
+    "shift_err": 0.3064,
+    "rel_amplitude_diff": 0.01711,
+    "rel_amplitude_diff_err": 0.02025,
+    "quadrature": -0.008219,
+    "quadrature_err": 0.01396,
+    "rms_diff_arcsec": 4.023,
+    "expected_noise_arcsec": 9.094
+   },
+   "B-R": {
+    "shift_arcsec": -2.249,
+    "shift_err": 0.2625,
+    "rel_amplitude_diff": -0.05477,
+    "rel_amplitude_diff_err": 0.02236,
+    "quadrature": -0.03589,
+    "quadrature_err": 0.02288,
+    "rms_diff_arcsec": 4.419,
+    "expected_noise_arcsec": 9.337
+   }
+  },
+  "control_mock_camera": {
+   "EA_straight": {
+    "residual_rms_px": 0.02323,
+    "amplitude_at_wave_period_px": {
+     "L": 0.001197,
+     "R": 0.003277,
+     "G": 0.001707,
+     "B": 0.006915
+    },
+    "true_amplitude_px": 0.0,
+    "strongest_artefact_px": 0.02694,
+    "strongest_artefact_period_px": 154.2,
+    "spurious_flux_modulation_at_P": 0.0009495,
+    "spurious_flux_modulation_at_half_P": 0.0002094
+   },
+   "EA_wave": {
+    "residual_rms_px": 0.02524,
+    "amplitude_at_wave_period_px": {
+     "L": 1.21,
+     "R": 1.215,
+     "G": 1.207,
+     "B": 1.223
+    },
+    "true_amplitude_px": 1.215,
+    "strongest_artefact_px": 0.01065,
+    "strongest_artefact_period_px": 19.45,
+    "spurious_flux_modulation_at_P": 0.001146,
+    "spurious_flux_modulation_at_half_P": 0.0008641
+   },
+   "BIL_straight": {
+    "residual_rms_px": 0.05378,
+    "amplitude_at_wave_period_px": {
+     "L": 0.002416,
+     "R": 0.005869,
+     "G": 0.001976,
+     "B": 0.002361
+    },
+    "true_amplitude_px": 0.0,
+    "strongest_artefact_px": 0.03625,
+    "strongest_artefact_period_px": 157.3,
+    "spurious_flux_modulation_at_P": 0.001066,
+    "spurious_flux_modulation_at_half_P": 0.00192
+   },
+   "BIL_wave": {
+    "residual_rms_px": 0.05412,
+    "amplitude_at_wave_period_px": {
+     "L": 1.215,
+     "R": 1.218,
+     "G": 1.214,
+     "B": 1.234
+    },
+    "true_amplitude_px": 1.215,
+    "strongest_artefact_px": 0.01337,
+    "strongest_artefact_period_px": 13.2,
+    "spurious_flux_modulation_at_P": 0.0004602,
+    "spurious_flux_modulation_at_half_P": 0.00179
+   },
+   "mosaic_beat_periods_px": {
+    "(1,0)/2": 154.4,
+    "(2,0)/2": 77.22,
+    "(3,0)/2": 51.48,
+    "(4,0)/2": 38.61,
+    "(5,0)/2": 30.89,
+    "(6,0)/2": 25.74,
+    "(7,0)/2": 22.06,
+    "(8,0)/2": 19.31
+   }
+  },
+  "tone_curve_sensitivity": {
+   "gamma": {
+    "amplitude_arcsec": 21.84,
+    "period_arcmin": 12.34,
+    "mean_shift_arcsec": -0.01564,
+    "rms_change_arcsec": 1.232,
+    "flux_modulation_P": {
+     "rel_amplitude": 0.035,
+     "err": 0.01631,
+     "phase_deg": 179.2,
+     "phase_err_deg": 26.69
+    },
+    "median_sigma_px": 1.353
+   },
+   "shoulder": {
+    "amplitude_arcsec": 22.03,
+    "period_arcmin": 12.35,
+    "mean_shift_arcsec": 1.057,
+    "rms_change_arcsec": 2.285,
+    "flux_modulation_P": {
+     "rel_amplitude": 0.04348,
+     "err": 0.01799,
+     "phase_deg": -111.0,
+     "phase_err_deg": 23.71
+    },
+    "median_sigma_px": 0.9846
+   }
+  },
+  "centre_estimator_amplitudes_arcsec": {
+   "gauss": 20.91,
+   "first_moment_2px": 20.95,
+   "first_moment_3px": 20.27,
+   "moffat": 21.23
+  },
+  "injection_test": {
+   "true_amplitude_px": 1.244,
+   "recovered_over_true_start_middle_end": [
+    [
+     0.9587,
+     0.966,
+     1.052
+    ],
+    [
+     0.997,
+     0.9946,
+     0.9842
+    ]
+   ]
+  },
+  "derived_with_assumptions": {
+   "assume": "Geminid, 35 km/s, no deceleration, height 82 / 90 / 98 km at mid streak, straight path from the radiant; longitudinal amplitude: if the brightness modulation at P (corrected with the photometric slope) came only from image motion along the streak",
+   "range_km": [
+    432.5,
+    468.2,
+    503.0
+   ],
+   "angular_speed_deg_s": [
+    4.33,
+    4.001,
+    3.724
+   ],
+   "implied_frequency_hz": [
+    20.98,
+    19.38,
+    18.04
+   ],
+   "implied_longitudinal_amplitude_arcsec": 5.144,
+   "implied_longitudinal_amplitude_err": 2.318,
+   "expected_flux_modulation_if_longitudinal_equals_transverse": 0.1811
+  }
+ },
+ "spiral": {
+  "file": "spiral_meteor.jpg",
+  "axis": {
+   "start_px": [
+    452.66871,
+    165.05696
+   ],
+   "end_px": [
+    491.89416,
+    652.48118
+   ],
+   "u": [
+    0.080215647,
+    0.99677753
+   ],
+   "n": [
+    -0.99677753,
+    0.080215647
+   ]
+  },
+  "geometry": {
+   "scale_along_arcsec_per_px": [
+    17.05,
+    17.06
+   ],
+   "scale_across_arcsec_per_px": [
+    16.9,
+    16.91
+   ],
+   "radiant_distance_deg": [
+    111.9,
+    114.3
+   ],
+   "altitude_deg": [
+    7.697,
+    5.383
+   ],
+   "azimuth_deg": [
+    79.32,
+    79.44
+   ],
+   "streak_tilt_from_vertical_deg": 2.991,
+   "plus_n_component_up": -0.05218,
+   "plus_n_component_to_growing_azimuth": -0.9986,
+   "sky_start_end": {
+    "frame": "apparent azimuth, altitude (deg)",
+    "start": [
+     79.321077,
+     7.6972627
+    ],
+    "end": [
+     79.44288,
+     5.3833736
+    ]
+   },
+   "note": "the streak runs almost vertically down, so the offsets are almost purely horizontal (azimuthal)"
+  },
+  "visible": {
+   "length_deg": 2.317,
+   "length_deg_45px_mean": 2.421,
+   "start_45px_mean_s_arcmin": -3.694,
+   "length_px": 489.0,
+   "criterion": "15 px running mean > 4 sigma of parallel blank strips",
+   "steps": 490,
+   "steps_with_ridge": 416,
+   "ridge_range_arcmin": [
+    4.831,
+    135.9
+   ]
+  },
+  "errors": {
+   "mc_factor": {
+    "L": 0.9945,
+    "R": 1.062,
+    "G": 1.001,
+    "B": 0.8716
+   },
+   "error_autocorrelation_lag1_4": [
+    0.1788,
+    -0.09317,
+    0.06064,
+    0.02618
+   ],
+   "systematic_floor_px": 0.03,
+   "median_err_arcsec": 1.225,
+   "median_err_px": 0.07246,
+   "high_frequency_scatter_px": 0.08828
+  },
+  "trend": {
+   "formula": "off_raw = c0 + c1*s + c2*s^2 (arcsec, s = s_arcsec); already subtracted from off_arcsec, off_R, off_G, off_B; fitted together with the sinusoid",
+   "c0": -9.1639868,
+   "c1": 0.0049319948,
+   "c2": -5.437218e-07,
+   "sagitta_arcsec": -4.203,
+   "great_circle_c2_from_lens_model": -8.476e-08,
+   "great_circle_sagitta_arcsec": -0.6552
+  },
+  "wave": {
+   "rms_offset_arcsec": 21.46,
+   "rms_offset_weighted_arcsec": 21.51,
+   "rms_offset_px": 1.269,
+   "sinusoid_semi_amplitude_arcsec": 28.07,
+   "sinusoid_semi_amplitude_err": 1.411,
+   "sinusoid_semi_amplitude_px": 1.66,
+   "sinusoid_semi_amplitude_px_err": 0.08345,
+   "period_arcmin": 10.32,
+   "period_68pct_arcmin": [
+    10.29,
+    10.35
+   ],
+   "period_95pct_arcmin": [
+    10.27,
+    10.38
+   ],
+   "period_px": 36.3,
+   "variance_explained": 0.851,
+   "rms_after_sinusoid_arcsec": 8.315,
+   "intrinsic_misfit_arcsec": 7.987,
+   "cycles_over_ridge": 12.7,
+   "cycles_with_significant_wave": 12.64,
+   "peak_to_peak_local_max_arcsec": 68.2,
+   "rednoise_p_value": 0.002494,
+   "rednoise_lag1": 0.966,
+   "components_after_prewhitening": [
+    {
+     "period_arcmin": 10.32,
+     "amplitude_arcsec": 28.07
+    },
+    {
+     "period_arcmin": 35.05,
+     "amplitude_arcsec": 6.74
+    },
+    {
+     "period_arcmin": 13.92,
+     "amplitude_arcsec": 6.54
+    },
+    {
+     "period_arcmin": 66.39,
+     "amplitude_arcsec": 3.63
+    }
+   ],
+   "extrema_s_arcmin_offset_arcsec": [
+    [
+     11.71,
+     -18.78
+    ],
+    [
+     16.7,
+     31.49
+    ],
+    [
+     22.03,
+     -30.15
+    ],
+    [
+     27.19,
+     30.65
+    ],
+    [
+     32.7,
+     -35.89
+    ],
+    [
+     37.86,
+     36.94
+    ],
+    [
+     42.85,
+     -15.48
+    ],
+    [
+     47.49,
+     19.63
+    ],
+    [
+     52.65,
+     -30.46
+    ],
+    [
+     57.98,
+     18.92
+    ],
+    [
+     63.31,
+     -44.69
+    ],
+    [
+     68.65,
+     29.57
+    ],
+    [
+     73.81,
+     -33.32
+    ],
+    [
+     78.97,
+     41.61
+    ],
+    [
+     84.3,
+     -17.83
+    ],
+    [
+     88.77,
+     26.67
+    ],
+    [
+     93.93,
+     -28.65
+    ],
+    [
+     99.09,
+     25.86
+    ],
+    [
+     104.3,
+     -33.98
+    ],
+    [
+     109.8,
+     41.19
+    ],
+    [
+     115.3,
+     -22.06
+    ],
+    [
+     119.9,
+     23.51
+    ],
+    [
+     125.8,
+     -22.44
+    ],
+    [
+     130.2,
+     4.727
+    ]
+   ],
+   "half_periods_arcmin": [
+    4.988,
+    5.332,
+    5.16,
+    5.504,
+    5.16,
+    4.988,
+    4.644,
+    5.16,
+    5.332,
+    5.332,
+    5.332,
+    5.16,
+    5.16,
+    5.332,
+    4.472,
+    5.16,
+    5.16,
+    5.16,
+    5.504,
+    5.504,
+    4.644,
+    5.848,
+    4.472
+   ],
+   "second_harmonic_ratio": 0.03214
+  },
+  "along_streak": {
+   "thirds": {
+    "start": {
+     "s_range_arcmin": [
+      4.831,
+      48.52
+     ],
+     "n": 130,
+     "amplitude_arcsec": 28.74,
+     "amplitude_err": 1.927,
+     "amplitude_px": 1.7,
+     "period_arcmin": 10.54,
+     "period_err": 0.1156,
+     "period_px": 37.07,
+     "rms_offset_arcsec": 21.7
+    },
+    "middle": {
+     "s_range_arcmin": [
+      48.52,
+      92.21
+     ],
+     "n": 148,
+     "amplitude_arcsec": 29.08,
+     "amplitude_err": 2.529,
+     "amplitude_px": 1.72,
+     "period_arcmin": 10.4,
+     "period_err": 0.0965,
+     "period_px": 36.58,
+     "rms_offset_arcsec": 22.42
+    },
+    "end": {
+     "s_range_arcmin": [
+      92.21,
+      135.9
+     ],
+     "n": 138,
+     "amplitude_arcsec": 26.39,
+     "amplitude_err": 2.511,
+     "amplitude_px": 1.561,
+     "period_arcmin": 10.51,
+     "period_err": 0.1242,
+     "period_px": 36.98,
+     "rms_offset_arcsec": 19.99
+    }
+   },
+   "chirp_fit": {
+    "period_start_arcmin": 10.26,
+    "period_mid_arcmin": 10.32,
+    "period_end_arcmin": 10.38,
+    "rel_period_change": 0.01237,
+    "rel_period_change_err": 0.03074,
+    "amplitude_start_arcsec": 31.45,
+    "amplitude_mid_arcsec": 28.17,
+    "amplitude_end_arcsec": 24.89,
+    "amplitude_ratio_slope": -0.1164,
+    "amplitude_ratio_slope_err": 0.1555,
+    "rms_residual_arcsec": 8.244
+   },
+   "predicted_rel_period_change_if_constant_frequency_and_speed": -0.03202,
+   "variance_explained_by_period_law": {
+    "constant_angular_period": 0.8541,
+    "constant_temporal_frequency": 0.8449
+   },
+   "local": {
+    "s_arcmin": [
+     0.0,
+     0.8601,
+     1.72,
+     2.58,
+     3.44,
+     4.3,
+     5.16,
+     6.02,
+     6.88,
+     7.74,
+     8.601,
+     9.461,
+     10.32,
+     11.18,
+     12.04,
+     12.9,
+     13.76,
+     14.62,
+     15.48,
+     16.34,
+     17.2,
+     18.06,
+     18.92,
+     19.78,
+     20.64,
+     21.5,
+     22.36,
+     23.22,
+     24.08,
+     24.94,
+     25.8,
+     26.66,
+     27.52,
+     28.38,
+     29.24,
+     30.1,
+     30.96,
+     31.82,
+     32.68,
+     33.54,
+     34.4,
+     35.26,
+     36.12,
+     36.98,
+     37.84,
+     38.7,
+     39.56,
+     40.42,
+     41.28,
+     42.14,
+     43.0,
+     43.86,
+     44.72,
+     45.58,
+     46.44,
+     47.3,
+     48.16,
+     49.02,
+     49.88,
+     50.74,
+     51.6,
+     52.46,
+     53.32,
+     54.18,
+     55.04,
+     55.9,
+     56.76,
+     57.62,
+     58.48,
+     59.34,
+     60.2,
+     61.06,
+     61.92,
+     62.78,
+     63.64,
+     64.5,
+     65.36,
+     66.22,
+     67.08,
+     67.94,
+     68.8,
+     69.66,
+     70.52,
+     71.38,
+     72.24,
+     73.1,
+     73.96,
+     74.82,
+     75.68,
+     76.54,
+     77.4,
+     78.26,
+     79.12,
+     79.99,
+     80.85,
+     81.71,
+     82.57,
+     83.43,
+     84.29,
+     85.15,
+     86.01,
+     86.87,
+     87.73,
+     88.59,
+     89.45,
+     90.31,
+     91.17,
+     92.03,
+     92.89,
+     93.75,
+     94.61,
+     95.47,
+     96.33,
+     97.19,
+     98.05,
+     98.91,
+     99.77,
+     100.6,
+     101.5,
+     102.3,
+     103.2,
+     104.1,
+     104.9,
+     105.8,
+     106.6,
+     107.5,
+     108.4,
+     109.2,
+     110.1,
+     110.9,
+     111.8,
+     112.7,
+     113.5,
+     114.4,
+     115.2,
+     116.1,
+     117.0,
+     117.8,
+     118.7,
+     119.5,
+     120.4,
+     121.3,
+     122.1,
+     123.0,
+     123.8,
+     124.7,
+     125.6,
+     126.4,
+     127.3,
+     128.1,
+     129.0,
+     129.9,
+     130.7,
+     131.6,
+     132.4,
+     133.3,
+     134.2,
+     135.0,
+     135.9
+    ],
+    "amplitude_arcsec": [
+     23.87,
+     24.46,
+     24.95,
+     25.37,
+     25.73,
+     26.05,
+     26.33,
+     26.6,
+     26.85,
+     27.1,
+     27.35,
+     27.6,
+     27.84,
+     28.08,
+     28.32,
+     28.56,
+     28.81,
+     29.06,
+     29.32,
+     29.58,
+     29.86,
+     30.13,
+     30.4,
+     30.66,
+     30.91,
+     31.16,
+     31.39,
+     31.61,
+     31.83,
+     32.04,
+     32.25,
+     32.44,
+     32.62,
+     32.78,
+     32.91,
+     32.98,
+     32.98,
+     32.91,
+     32.74,
+     32.46,
+     32.08,
+     31.6,
+     31.02,
+     30.34,
+     29.58,
+     28.75,
+     27.87,
+     26.98,
+     26.11,
+     25.29,
+     24.56,
+     23.95,
+     23.47,
+     23.13,
+     22.93,
+     22.88,
+     22.95,
+     23.15,
+     23.44,
+     23.83,
+     24.29,
+     24.81,
+     25.36,
+     25.95,
+     26.56,
+     27.18,
+     27.81,
+     28.46,
+     29.11,
+     29.75,
+     30.37,
+     30.97,
+     31.52,
+     32.02,
+     32.46,
+     32.84,
+     33.16,
+     33.43,
+     33.65,
+     33.83,
+     33.96,
+     34.05,
+     34.1,
+     34.09,
+     34.04,
+     33.92,
+     33.74,
+     33.5,
+     33.18,
+     32.79,
+     32.32,
+     31.78,
+     31.17,
+     30.51,
+     29.82,
+     29.11,
+     28.42,
+     27.78,
+     27.21,
+     26.73,
+     26.34,
+     26.05,
+     25.87,
+     25.78,
+     25.77,
+     25.85,
+     25.99,
+     26.19,
+     26.43,
+     26.69,
+     26.98,
+     27.29,
+     27.6,
+     27.93,
+     28.26,
+     28.61,
+     28.96,
+     29.33,
+     29.7,
+     30.07,
+     30.43,
+     30.76,
+     31.06,
+     31.29,
+     31.44,
+     31.47,
+     31.37,
+     31.12,
+     30.72,
+     30.18,
+     29.53,
+     28.81,
+     28.05,
+     27.28,
+     26.53,
+     25.79,
+     25.08,
+     24.4,
+     23.74,
+     23.11,
+     22.5,
+     21.91,
+     21.35,
+     20.8,
+     20.28,
+     19.78,
+     19.3,
+     18.86,
+     18.44,
+     18.04,
+     17.67,
+     17.32,
+     16.99,
+     16.68,
+     16.37,
+     16.08,
+     15.8,
+     15.54,
+     15.31
+    ],
+    "period_arcmin": [
+     10.99,
+     10.91,
+     10.77,
+     10.67,
+     10.59,
+     10.52,
+     10.47,
+     10.43,
+     10.4,
+     10.38,
+     10.35,
+     10.33,
+     10.32,
+     10.31,
+     10.3,
+     10.3,
+     10.3,
+     10.31,
+     10.32,
+     10.33,
+     10.34,
+     10.35,
+     10.36,
+     10.37,
+     10.37,
+     10.38,
+     10.38,
+     10.38,
+     10.39,
+     10.39,
+     10.4,
+     10.42,
+     10.44,
+     10.46,
+     10.49,
+     10.51,
+     10.54,
+     10.55,
+     10.56,
+     10.56,
+     10.55,
+     10.53,
+     10.5,
+     10.47,
+     10.42,
+     10.35,
+     10.27,
+     10.18,
+     10.07,
+     9.971,
+     9.878,
+     9.803,
+     9.751,
+     9.726,
+     9.725,
+     9.746,
+     9.783,
+     9.834,
+     9.896,
+     9.965,
+     10.04,
+     10.11,
+     10.19,
+     10.25,
+     10.32,
+     10.37,
+     10.43,
+     10.48,
+     10.52,
+     10.57,
+     10.61,
+     10.64,
+     10.67,
+     10.68,
+     10.68,
+     10.67,
+     10.65,
+     10.63,
+     10.6,
+     10.57,
+     10.54,
+     10.52,
+     10.49,
+     10.47,
+     10.45,
+     10.44,
+     10.42,
+     10.41,
+     10.4,
+     10.39,
+     10.38,
+     10.36,
+     10.33,
+     10.29,
+     10.24,
+     10.19,
+     10.13,
+     10.07,
+     10.02,
+     9.978,
+     9.947,
+     9.929,
+     9.922,
+     9.925,
+     9.939,
+     9.96,
+     9.989,
+     10.02,
+     10.05,
+     10.08,
+     10.11,
+     10.14,
+     10.16,
+     10.18,
+     10.21,
+     10.25,
+     10.3,
+     10.37,
+     10.45,
+     10.54,
+     10.64,
+     10.73,
+     10.8,
+     10.85,
+     10.87,
+     10.86,
+     10.83,
+     10.79,
+     10.74,
+     10.69,
+     10.65,
+     10.61,
+     10.58,
+     10.56,
+     10.54,
+     10.53,
+     10.51,
+     10.5,
+     10.49,
+     10.47,
+     10.46,
+     10.45,
+     10.44,
+     10.42,
+     10.41,
+     10.4,
+     10.39,
+     10.38,
+     10.37,
+     10.36,
+     10.36,
+     10.35,
+     10.34,
+     10.33,
+     10.32,
+     10.3,
+     10.29,
+     10.28,
+     10.28
+    ],
+    "significant": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "brightness": {
+   "note": "dlnF = ln(flux) minus a local cubic (Gaussian window, sigma = P); phase 0 = largest offset towards +n, phase grows along the flight; flux in sRGB-inverted units",
+   "photometric_slope_from_stars": [
+    0.82,
+    0.06
+   ],
+   "L": {
+    "n": 396,
+    "rms_dlnF": 0.1711,
+    "P": {
+     "rel_amplitude": 0.07585,
+     "err": 0.0166,
+     "phase_deg": -126.8,
+     "phase_err_deg": 12.54
+    },
+    "P/2": {
+     "rel_amplitude": 0.05056,
+     "err": 0.01437,
+     "phase_deg": 148.3,
+     "phase_err_deg": 16.29
+    },
+    "2P": {
+     "rel_amplitude": 0.02302,
+     "err": 0.015,
+     "phase_deg": 103.7,
+     "phase_err_deg": 37.33
+    }
+   },
+   "L_without_last_20pct": {
+    "P": {
+     "rel_amplitude": 0.0464,
+     "err": 0.01239,
+     "phase_deg": -139.9,
+     "phase_err_deg": 15.29
+    },
+    "P/2": {
+     "rel_amplitude": 0.05056,
+     "err": 0.01335,
+     "phase_deg": 143.8,
+     "phase_err_deg": 15.13
+    },
+    "2P": {
+     "rel_amplitude": 0.02308,
+     "err": 0.01184,
+     "phase_deg": 81.29,
+     "phase_err_deg": 29.39
+    }
+   },
+   "R": {
+    "n": 379,
+    "rms_dlnF": 0.1663,
+    "P": {
+     "rel_amplitude": 0.08419,
+     "err": 0.01546,
+     "phase_deg": -153.5,
+     "phase_err_deg": 10.52
+    },
+    "P/2": {
+     "rel_amplitude": 0.05358,
+     "err": 0.01424,
+     "phase_deg": 121.1,
+     "phase_err_deg": 15.23
+    },
+    "2P": {
+     "rel_amplitude": 0.06247,
+     "err": 0.01533,
+     "phase_deg": 123.5,
+     "phase_err_deg": 14.06
+    }
+   },
+   "G": {
+    "n": 397,
+    "rms_dlnF": 0.1786,
+    "P": {
+     "rel_amplitude": 0.07932,
+     "err": 0.01847,
+     "phase_deg": -121.7,
+     "phase_err_deg": 13.34
+    },
+    "P/2": {
+     "rel_amplitude": 0.04893,
+     "err": 0.01505,
+     "phase_deg": 152.6,
+     "phase_err_deg": 17.62
+    },
+    "2P": {
+     "rel_amplitude": 0.01531,
+     "err": 0.01765,
+     "phase_deg": 77.83,
+     "phase_err_deg": 66.03
+    }
+   },
+   "B": {
+    "n": 406,
+    "rms_dlnF": 0.1695,
+    "P": {
+     "rel_amplitude": 0.0394,
+     "err": 0.01842,
+     "phase_deg": -117.7,
+     "phase_err_deg": 26.79
+    },
+    "P/2": {
+     "rel_amplitude": 0.06872,
+     "err": 0.01588,
+     "phase_deg": 154.1,
+     "phase_err_deg": 13.24
+    },
+    "2P": {
+     "rel_amplitude": 0.04366,
+     "err": 0.02089,
+     "phase_deg": 129.5,
+     "phase_err_deg": 27.42
+    }
+   }
+  },
+  "colour": {
+   "per_channel": {
+    "R": {
+     "amplitude_arcsec": 28.74,
+     "period_arcmin": 10.33,
+     "median_err_arcsec": 1.507
+    },
+    "G": {
+     "amplitude_arcsec": 27.96,
+     "period_arcmin": 10.33,
+     "median_err_arcsec": 1.18
+    },
+    "B": {
+     "amplitude_arcsec": 29.0,
+     "period_arcmin": 10.33,
+     "median_err_arcsec": 1.307
+    }
+   },
+   "n_steps": 398,
+   "R-G": {
+    "shift_arcsec": -1.193,
+    "shift_err": 0.2061,
+    "rel_amplitude_diff": 0.01455,
+    "rel_amplitude_diff_err": 0.01173,
+    "quadrature": 0.02535,
+    "quadrature_err": 0.006196,
+    "rms_diff_arcsec": 1.514,
+    "expected_noise_arcsec": 1.895
+   },
+   "B-G": {
+    "shift_arcsec": -0.2471,
+    "shift_err": 0.1069,
+    "rel_amplitude_diff": 0.03239,
+    "rel_amplitude_diff_err": 0.005262,
+    "quadrature": 0.01305,
+    "quadrature_err": 0.004615,
+    "rms_diff_arcsec": 1.128,
+    "expected_noise_arcsec": 1.74
+   },
+   "B-R": {
+    "shift_arcsec": 0.8971,
+    "shift_err": 0.1877,
+    "rel_amplitude_diff": 0.01883,
+    "rel_amplitude_diff_err": 0.009075,
+    "quadrature": -0.01072,
+    "quadrature_err": 0.005815,
+    "rms_diff_arcsec": 1.256,
+    "expected_noise_arcsec": 1.987
+   }
+  },
+  "control_mock_camera": {
+   "EA_straight": {
+    "residual_rms_px": 0.02213,
+    "amplitude_at_wave_period_px": {
+     "L": 0.0007567,
+     "R": 0.002606,
+     "G": 0.001813,
+     "B": 0.004101
+    },
+    "true_amplitude_px": 0.0,
+    "strongest_artefact_px": 0.02823,
+    "strongest_artefact_period_px": 24.95,
+    "spurious_flux_modulation_at_P": 0.001172,
+    "spurious_flux_modulation_at_half_P": 0.001294
+   },
+   "EA_wave": {
+    "residual_rms_px": 0.026,
+    "amplitude_at_wave_period_px": {
+     "L": 1.641,
+     "R": 1.643,
+     "G": 1.641,
+     "B": 1.644
+    },
+    "true_amplitude_px": 1.654,
+    "strongest_artefact_px": 0.01312,
+    "strongest_artefact_period_px": 36.42,
+    "spurious_flux_modulation_at_P": 0.002811,
+    "spurious_flux_modulation_at_half_P": 0.000569
+   },
+   "BIL_straight": {
+    "residual_rms_px": 0.06458,
+    "amplitude_at_wave_period_px": {
+     "L": 0.001492,
+     "R": 0.001537,
+     "G": 0.002172,
+     "B": 0.002294
+    },
+    "true_amplitude_px": 0.0,
+    "strongest_artefact_px": 0.03874,
+    "strongest_artefact_period_px": 24.91,
+    "spurious_flux_modulation_at_P": 0.001942,
+    "spurious_flux_modulation_at_half_P": 0.0008439
+   },
+   "BIL_wave": {
+    "residual_rms_px": 0.06795,
+    "amplitude_at_wave_period_px": {
+     "L": 1.649,
+     "R": 1.648,
+     "G": 1.649,
+     "B": 1.653
+    },
+    "true_amplitude_px": 1.654,
+    "strongest_artefact_px": 0.01405,
+    "strongest_artefact_period_px": 10.18,
+    "spurious_flux_modulation_at_P": 0.001315,
+    "spurious_flux_modulation_at_half_P": 0.003792
+   },
+   "mosaic_beat_periods_px": {
+    "(1,0)/2": 24.93,
+    "(2,0)/2": 12.47,
+    "(3,0)/2": 8.311,
+    "(4,0)/2": 6.233,
+    "(-8,1)/2": 5.633,
+    "(-9,1)/2": 7.277
+   }
+  },
+  "tone_curve_sensitivity": {
+   "gamma": {
+    "amplitude_arcsec": 27.51,
+    "period_arcmin": 10.32,
+    "mean_shift_arcsec": 0.2429,
+    "rms_change_arcsec": 0.8783,
+    "flux_modulation_P": {
+     "rel_amplitude": 0.05997,
+     "err": 0.01655,
+     "phase_deg": -122.7,
+     "phase_err_deg": 15.82
+    },
+    "median_sigma_px": 1.36
+   },
+   "shoulder": {
+    "amplitude_arcsec": 29.04,
+    "period_arcmin": 10.33,
+    "mean_shift_arcsec": -0.3678,
+    "rms_change_arcsec": 1.147,
+    "flux_modulation_P": {
+     "rel_amplitude": 0.1322,
+     "err": 0.03185,
+     "phase_deg": -118.2,
+     "phase_err_deg": 13.81
+    },
+    "median_sigma_px": 1.011
+   }
+  },
+  "centre_estimator_amplitudes_arcsec": {
+   "gauss": 28.15,
+   "first_moment_2px": 28.15,
+   "first_moment_3px": 26.44,
+   "moffat": 28.58
+  },
+  "injection_test": {
+   "true_amplitude_px": 1.66,
+   "recovered_over_true_start_middle_end": [
+    [
+     0.9921,
+     1.005,
+     0.9969
+    ],
+    [
+     1.005,
+     1.0,
+     0.9973
+    ]
+   ]
+  },
+  "derived_with_assumptions": {
+   "assume": "Geminid, 35 km/s, no deceleration, height 82 / 90 / 98 km at mid streak, straight path from the radiant; longitudinal amplitude: if the brightness modulation at P (corrected with the photometric slope) came only from image motion along the streak",
+   "range_km": [
+    532.8,
+    573.3,
+    612.7
+   ],
+   "angular_speed_deg_s": [
+    3.461,
+    3.216,
+    3.01
+   ],
+   "implied_frequency_hz": [
+    20.12,
+    18.7,
+    17.5
+   ],
+   "implied_longitudinal_amplitude_arcsec": 9.117,
+   "implied_longitudinal_amplitude_err": 2.103,
+   "expected_flux_modulation_if_longitudinal_equals_transverse": 0.2848
+  }
+ }
+}
