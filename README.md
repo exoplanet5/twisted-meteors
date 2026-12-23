@@ -46,5 +46,9 @@ placeholders in both); `report/find_untranslated.py` lists chart labels that are
 
 The measurement scripts in `analysis/` keep their results here. `reconcile.py`, `ridge_B.py`, `stars_control.py`, `satellite.py`, `attack_satellite.py` and `attack_stars.py` also read star catalogues, orbit lists or intermediate files from a temporary folder of the original session; if that is gone, they must be fetched again.
 
+## Licence
+Code, text, simulation results and pages: MIT, see `LICENSE`. The photographs and the cut-outs made from them (in `report/assets/`, the pages and the
+diagnostic plots in `analysis/` and `notes/`) are not covered; they remain with their photographers.
+
 ## Data credits
 Orbits: Space-Track.org. Soundings: NOAA IGRA, University of Wyoming. Reanalysis: ERA5 via Open-Meteo. Stars: Gaia, Tycho-2.
