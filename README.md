@@ -41,6 +41,9 @@ Each page holds both texts: `body.html` (English) and `body.zh.html` (Chinese) i
 `report/zh.json` and `lab/page/zh.json` by `report/i18n.js`. After editing a text, change both files and run `report/check_i18n.py` (same structure and
 placeholders in both); `report/find_untranslated.py` lists chart labels that are still English.
 
+The explanatory diagrams of the case study are drawn by `report/illus.js`. Its strip-chart recorder is built by `node report/recorder/build.mjs`
+into `report/recorder.json` (this step needs the Anatomy isometric kit; the page build itself only reads the JSON).
+
 ## Rerun
 `./rebuild.sh` runs the checks and all simulations of the case study and rebuilds its page (about half a minute). It does not repeat the measurements. `./rebuild.sh lab` does the same for the general study.
 
@@ -49,6 +52,7 @@ The measurement scripts in `analysis/` keep their results here. `reconcile.py`, 
 ## Licence
 Code, text, simulation results and pages: MIT, see `LICENSE`. The photographs and the cut-outs made from them (in `report/assets/`, the pages and the
 diagnostic plots in `analysis/` and `notes/`) are not covered; they remain with their photographers.
+The report page and `report/recorder.json` include the Anatomy isometric drawing kit (MIT, Copyright (c) 2026 Ryan).
 
 ## Data credits
 Orbits: Space-Track.org. Soundings: NOAA IGRA, University of Wyoming. Reanalysis: ERA5 via Open-Meteo. Stars: Gaia, Tycho-2.

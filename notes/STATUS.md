@@ -44,3 +44,13 @@ T1 = mount ringing at 9.3 Hz, T2 = turbulence plus a weak 72 Hz line.
 - Both pages are bilingual (EN / 中文): edit `body.html` AND `body.zh.html`, then `report/check_i18n.py`. Chart labels: `zh.json` files.
 - Public repository `exoplanet5/twisted-meteors`, GitHub Pages from `main` (root). Originals (`twisted_meteors_images/`, `satellite_trails_fits/`) are deliberately NOT in it.
 - FITS-header files (`analysis/wcs/*.wcs`) are fixed-length: never run a text replace of different length on them.
+
+## Report page made figure-first, 24 Dec 2026
+- At the user's request ("more figures, less words"): 20 figures instead of 12, visible text cut by 44 %. No result, number or verdict changed.
+- Every old paragraph and caption is kept word for word in a collapsed "Details and cautions" block under its section; the visible text above it is a short summary.
+  When a result changes, edit both the summary and the block.
+- The recorder idea now comes before the five tests; the causes table follows them under its own heading.
+- New diagrams are drawn by `report/illus.js` (labels through `zh.json`). They are schematic unless their caption says "measured" or "simulated".
+  The grid "what each test says" is a summary written by hand from the five test sections: keep it in step with them.
+- The isometric recorder: `node report/recorder/build.mjs` writes `report/recorder.json` (needs the Anatomy kit in `~/.claude/skills/anatomy`);
+  `report/recorder_live.js` moves it. `build.py` only reads the JSON, so `./rebuild.sh` does not need node.

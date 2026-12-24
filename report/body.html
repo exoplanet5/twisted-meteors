@@ -1,69 +1,105 @@
 <h1>Twisted meteors: air or camera?</h1>
 <p class="sub">A test of the idea that turbulent air bends the image of a meteor, with four photographs, one satellite frame, weather balloons from those nights and a turbulence model.</p>
 <div class="answer">
-<p>In the two 85 mm photographs (A and B) the twist is an apparent effect, as proposed, but the air did not cause it. The camera was swinging sideways, about 20 times a second. The stars in both frames carry the same sideways smear, and so does the skyline in one of them. In the two 24 mm photographs (C and D) the camera is also the likeliest cause, but the stars cannot confirm it.</p>
-<p>With these lenses, turbulence moves a meteor's image by {{air_min}} to {{air_max}} arcseconds (rms). The waves measured here are {{rms_min}} to {{rms_max}}. Air does bend streaks visibly at long focal lengths: from roughly 200 mm near the horizon, and 400 mm or more higher up. It accounts for the fine wiggle in one of the two satellite trails.</p>
+<p>The twist is an apparent effect, as proposed, but the air did not make it. In the two 85 mm photographs (A and B) the camera was swinging sideways about 20 times a second: the stars carry the same sideways smear, and in A the skyline does too. In the two 24 mm photographs (C and D) the camera is also the likeliest cause, but the stars cannot confirm it.</p>
+<p>With these lenses turbulence moves a meteor's image by {{air_min}} to {{air_max}}″ (rms); the waves measured are {{rms_min}} to {{rms_max}}″. Air does bend streaks at long focal lengths, from roughly 200 mm near the horizon, and it accounts for the fine wiggle in one of the two satellite trails.</p>
 <p style="font-size:16px">A later general study asks when air <em>can</em> twist a meteor: <a href="../lab/index.html">TwistLab</a>. It corrects two points here, marked below.</p>
 </div>
-<div class="scroll wide"><table class="cards"><thead><tr><th>Picture</th><th>What bent the streak</th><th>How sure</th></tr></thead><tbody>
-<tr><td>Meteor A, <code>_44P8490-2.jpg</code></td><td>Camera swinging sideways, {{f_1dx}} Hz</td><td>High. Stars and skyline are smeared the same way, by about the same amount.</td></tr>
-<tr><td>Meteor B, <code>spiral_meteor.jpg</code></td><td>Same camera, {{f_spiral}} Hz</td><td>High, for the same reason. Its star images even have two peaks, as a steady swing leaves.</td></tr>
-<tr><td>Meteor C, <code>IMG_6194.JPG</code></td><td>Most likely camera vibration, {{f_6194}} Hz</td><td>Moderate. The open air is far too weak, but the stars in this frame cannot confirm a swing.</td></tr>
-<tr><td>Meteor D, <code>IMG_4861…JPG</code></td><td>Probably the same as C, {{f_4861}} Hz</td><td>Low. The wave is only a quarter of a pixel.</td></tr>
-<tr><td>Satellite trail T1</td><td>Telescope mount ringing at 9.3 Hz after a jolt, plus air</td><td>High for the ringing. What jolted the mount is unknown.</td></tr>
-<tr><td>Satellite trail T2</td><td>Air, plus a weak 72 Hz vibration</td><td>Moderate to high. Turbulence fits the spectrum; a little wind shake cannot be ruled out.</td></tr>
+<figure class="wide"><div id="il-suspects" class="xs"></div><div class="four sus">
+<div class="k-ink"><h4><b>1</b>At the meteor</h4><p>Spiral flight: excluded for a solid body. Glowing gas thrown off by a spinning body stays open for C and D.</p></div>
+<div class="k-air"><h4><b>2</b>In the open air</h4><p>Turbulence: {{air_min}} to {{air_max}}″, irregular. Regular layers: a swing of up to 8″. Too small for all four.</p></div>
+<div class="k-air"><h4><b>3</b>At the lens</h4><p>Warm air rising across the lens. Implausible for A and B, not excluded for C and D.</p></div>
+<div class="k-cam"><h4><b>4</b>At the camera</h4><p>A tripod or mount ringing at 5 to 50 Hz, 1 to about 100″. Shown for A and B, likeliest for C and D.</p></div>
+</div><figcaption>Light from a meteor passes four places where a twist can be made. Not to scale. The waves in the photographs are {{rms_min}} to {{rms_max}}″ rms.</figcaption></figure>
+<div class="scroll wide"><table class="cards"><thead><tr><th>Picture</th><th>Measured wiggle</th><th>What bent the streak</th><th>How sure</th></tr></thead><tbody>
+<tr><td>Meteor A, <code>_44P8490-2.jpg</code></td><td class="sp" data-k="1dx"></td><td>Camera swinging sideways, {{f_1dx}} Hz</td><td><i class="conf" data-c="3"></i>High. Stars and skyline are smeared the same way, by about the same amount.</td></tr>
+<tr><td>Meteor B, <code>spiral_meteor.jpg</code></td><td class="sp" data-k="spiral"></td><td>Same camera, {{f_spiral}} Hz</td><td><i class="conf" data-c="3"></i>High, for the same reason. Its star images even have two peaks, as a steady swing leaves.</td></tr>
+<tr><td>Meteor C, <code>IMG_6194.JPG</code></td><td class="sp" data-k="6194"></td><td>Most likely camera vibration, {{f_6194}} Hz</td><td><i class="conf" data-c="2"></i>Moderate. The open air is far too weak, but the stars in this frame cannot confirm a swing.</td></tr>
+<tr><td>Meteor D, <code>IMG_4861…JPG</code></td><td class="sp" data-k="4861"></td><td>Probably the same as C, {{f_4861}} Hz</td><td><i class="conf" data-c="1"></i>Low. The wave is only a quarter of a pixel.</td></tr>
+<tr><td>Satellite trail T1</td><td class="sp" data-k="T1"></td><td>Telescope mount ringing at 9.3 Hz after a jolt, plus air</td><td><i class="conf" data-c="3"></i>High for the ringing. What jolted the mount is unknown.</td></tr>
+<tr><td>Satellite trail T2</td><td class="sp" data-k="T2"></td><td>Air, plus a weak 72 Hz vibration</td><td><i class="conf" data-c="2.5"></i>Moderate to high. Turbulence fits the spectrum; a little wind shake cannot be ruled out.</td></tr>
 </tbody></table></div>
+<p class="fine">Traces show the measured sideways offset along each streak; meteors and satellite trails are on different scales. Dots: how sure, from low (one) to high (three).</p>
 
 <h2>The waves</h2>
-<p>Each panel shows a streak cut out of the photograph, straightened, and stretched so that time runs from left to right. Below it is the sideways offset measured from the pixels. All four meteors are Geminids: their paths point back to the shower's radiant. That fixes their speed and direction, so position along the streak can be turned into time. Sizes are rms values, as for guiding errors, unless the text says otherwise. For a regular wave the swing to one side is 1.4 times the rms, and the width from peak to peak 2.8 times.</p>
+<p>Each streak is cut out, straightened and stretched so that time runs from left to right; below it is the sideways offset measured from the pixels. All four meteors are Geminids, which fixes their speed and turns position along the streak into time.</p>
 <figure class="wide"><div class="two">
 <div><h4>Meteor A: 1D X, 85 mm f/1.2, {{alt_1dx}}° up, {{rng_1dx}} km away</h4><div id="m-1dx"></div></div>
 <div><h4>Meteor B: same camera, 33 s earlier, {{alt_spiral}}° up</h4><div id="m-spiral"></div></div>
 <div><h4>Meteor C: 6D, 24 mm lens, {{alt_6194}}° up, {{rng_6194}} km away</h4><div id="m-6194"></div></div>
 <div><h4>Meteor D: same camera, almost 4 hours earlier</h4><div id="m-4861"></div></div>
 </div><div class="legend"><span><i class="ln bg-ink"></i>measured offset with its error</span><span><i class="ln bg-cam"></i>best single wave with changing strength</span></div>
-<figcaption>All four charts share the same time and offset scales. In the pictures the sideways direction is magnified, by up to {{magn}} times. The short bright marks beside the streaks are stars; gaps in the lines are places that could not be measured. What is left beside the wave is irregular, at most 6 to 10″, reading errors included; normal air would supply 0.6 to 1.5″ of it. Meteor D is the "nearly undetectable" one.</figcaption></figure>
+<figcaption>The four charts share the same time and offset scales. The pictures are magnified sideways, by up to {{magn}} times. Sizes on this page are rms values unless the text says otherwise.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
+<p>Each panel shows a streak cut out of the photograph, straightened, and stretched so that time runs from left to right. Below it is the sideways offset measured from the pixels. All four meteors are Geminids: their paths point back to the shower's radiant. That fixes their speed and direction, so position along the streak can be turned into time. Sizes are rms values, as for guiding errors, unless the text says otherwise. For a regular wave the swing to one side is 1.4 times the rms, and the width from peak to peak 2.8 times.</p>
+<p>All four charts share the same time and offset scales. In the pictures the sideways direction is magnified, by up to {{magn}} times. The short bright marks beside the streaks are stars; gaps in the lines are places that could not be measured. What is left beside the wave is irregular, at most 6 to 10″, reading errors included; normal air would supply 0.6 to 1.5″ of it. Meteor D is the "nearly undetectable" one.</p>
+</details>
+
+<h2>A streak is a strip-chart recorder</h2>
+<p>A light that crosses the field at speed ω draws whatever moves the image, as a pen draws on moving paper:</p>
+<div class="eq">sideways offset at distance x = air + camera + source, all at time t = x / ω, smoothed by the lens blur</div>
+<figure class="wide"><div id="il-recorder"></div></figure>
+<p>A motion at <i>f</i> hertz becomes a wave of length ω / <i>f</i> on the sky. The streak can show it only if at least one or two waves fit along it, and if a wave is longer than the blur. That leaves a window of frequencies for every kind of light source.</p>
+<figure class="wide"><div id="window"></div><figcaption>Meteors and low satellites record the range in which tripods and mounts ring. A star on a fixed tripod drifts too slowly to draw a wave; the same swing only makes it wider. This is why the twist seems to belong to the meteor alone.</figcaption></figure>
 
 <h2>Five tests that separate air from camera</h2>
+<p>Each test asks one question of each photograph. The grid gives the answers; the sections below give the evidence.</p>
+<figure class="wide"><div id="il-score"></div><figcaption>No single test settles C and D: for them only the size excludes the open air, and the stars cannot confirm a swing.</figcaption></figure>
 <h3>1. Size: the waves are too large for air</h3>
+<p>A turbulence model, run in the exact geometry of each meteor, covers excellent to very bad nights and the air the balloons measured. Even an unusually large air wiggle on the worst of them falls short by a factor of {{short_min}} to {{short_max}}. To match, the model needs {{need_min}} to {{need_max}}″ of seeing overhead; the December median nearby is about 2″.</p>
+<figure class="wide"><div id="size"></div><figcaption>Blue bars: what turbulence can do. Dots: what was measured. Air alone reaches the measured size only for satellite trail T2.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
 <p>I built a turbulence model from standard seeing theory and ran it in the exact geometry of each meteor: aperture, height above the horizon, distance and speed. It covers excellent to very bad nights and the air measured by the weather balloons released from Beijing before and after the pictures. Even an unusually large air wiggle on the worst of these nights falls short by a factor of {{short_min}} to {{short_max}}.</p>
 <p>To match, this model needs {{need_min}} to {{need_max}}″ of seeing overhead. A limit that needs no model is lower but still out of reach. Turbulence cannot move an image by more than it blurs it in a long exposure, and that alone demands 12 to 27″. The December median at Xinglong, a large observatory in the same mountains, is about 2″ <a href="#s-zhang">[1]</a>.</p>
-<figure class="wide"><div id="size"></div><figcaption>For the satellite trails the bar covers 2 to 4″ seeing along the line of sight (1.6 to 3.2″ overhead). Air alone reaches the measured size of T2; T1 needs something more. A second model, written separately, gave the same numbers within 10 %. Its harshest stress test, 8″ seeing with every unfavourable choice at once, still fell short by 2.5 to 3 for the meteors.</figcaption></figure>
+<p>For the satellite trails the bar covers 2 to 4″ seeing along the line of sight (1.6 to 3.2″ overhead). Air alone reaches the measured size of T2; T1 needs something more. A second model, written separately, gave the same numbers within 10 %. Its harshest stress test, 8″ seeing with every unfavourable choice at once, still fell short by 2.5 to 3 for the meteors.</p>
+</details>
 
 <h3>2. The stars are smeared too</h3>
+<p>The stars are exposed for the full six seconds and drift about five pixels on a fixed tripod, so each star image is a slow clock. In both 85 mm frames the stars are widened sideways, and only sideways, by about as much as the meteor's wave: 14″ against 15″ in A, 19″ against 21″ in B. The skyline in A is blurred the same way.</p>
+<figure class="wide"><div id="il-stars"></div><figcaption>Simulated star images for a 6 s exposure at 85 mm, one pixel = 17″. The drift direction is chosen for clarity. A swinging camera widens the trail sideways and leaves two ridges, because it is slowest at the two ends of its swing; air widens a star equally in all directions.</figcaption></figure>
+<figure class="wide"><div id="stars"></div><figcaption>Measured: the swing of the stars in each third of the exposure (orange) against the meteor's swing (grey) and the worst turbulence tried (blue). Vertical bars show the range over processing choices.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
 <p>A meteor lasts less than a second, but the stars are exposed for the full six. On a fixed tripod each star drifts by about five pixels, so its image is a slow clock. In both 85 mm frames the star images are widened sideways, and only sideways. The widening is about as large as the meteor's wave: 14″ against 15″ in A, and 19″ against 21″ in B. It grows through frame A and lasts for most of frame B. In A it is equally strong in every part of the field; B shows too few stars to tell. In B the star images even have two peaks, because a swinging camera is slowest at the two ends of its swing.</p>
 <p>The ground took part as well. The skyline in frame A is blurred sideways by about as much as the stars, a 3 to 4 sigma result. So the motion was in the camera, or in air closer than the towers, and not in the sky beyond.</p>
-<figure class="wide"><div id="stars"></div><figcaption>Vertical bars show the range over processing choices. The blue band is the turbulence on the meteor's line of sight. The same air would widen the stars by 10 to 12″, but equally in all directions. A lens fault would look the same in both frames, which show the same stars on nearly the same pixels 33 s apart. It does not.</figcaption></figure>
+<p>Vertical bars show the range over processing choices. The blue band is the turbulence on the meteor's line of sight. The same air would widen the stars by 10 to 12″, but equally in all directions. A lens fault would look the same in both frames, which show the same stars on nearly the same pixels 33 s apart. It does not.</p>
 <p>Two cautions. The moment at which each meteor fell is not known: the sizes agree if A came after the first 2.4 s of the exposure and B before 4.9 s. And the stars give the size of the swing, not its beat. A slow zigzag of 2 to 3 pixels would smear them just as well; the 20 Hz comes from the streak alone. Warm air right at the lens could in principle also smear everything sideways, but it would need differences of 13 to 40 K across the lens, reversing every 26 milliseconds.</p>
 <p>The 24 mm camera was tracking the sky, so its stars do not drift and carry no clock. Its lens blur is larger than the wave, and the stars cannot settle those two frames.</p>
+</details>
 
 <h3>3. Rhythm: the same camera keeps the same beat</h3>
+<p>C crossed the sky {{speed_ratio}} times faster than D and its waves are {{period_ratio}} times longer, so the beat in time is the same, 17 Hz. A and B agree as well, at {{f_1dx}} and {{f_spiral}} Hz. Cameras on tripods ring at such beats. Turbulence has no beat: all four streaks show a pure tone.</p>
+<figure class="wide"><div id="rhythm"></div><figcaption>Left: the waves differ in length. Right: counted in time, each camera keeps one beat. This test alone cannot exclude a cause at the meteor.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
 <p>C crossed the sky {{speed_ratio}} times faster than D. Its waves are {{period_ratio}} times longer, so the beat in time is almost the same, 17 Hz in both. The two 85 mm meteors agree as well, at {{f_1dx}} and {{f_spiral}} Hz. Unrelated waves would match this well in at most about one case in fifty. Half of this test rests on D, the weakest streak: 1 to 8 % of purely random trails look as regular as D.</p>
-<figure class="wide"><div id="rhythm"></div><figcaption>On the left the error bars are smaller than the dots. On the right they include the uncertain height at which each meteor appeared. All four meteors had nearly the same true speed, so an equal beat is also an equal distance flown per wave. This test alone therefore cannot exclude a cause at the meteor.</figcaption></figure>
+<p>On the left the error bars are smaller than the dots. On the right they include the uncertain height at which each meteor appeared. All four meteors had nearly the same true speed, so an equal beat is also an equal distance flown per wave. This test alone therefore cannot exclude a cause at the meteor.</p>
 <p>Cameras on tripods ring at such beats. An SLR rang at 18 to 25 Hz after its mirror flipped, and a mirrorless camera at 26 Hz <a href="#s-nishi">[2]</a>. Another test found swings of 37 to 60″ from peak to peak at 25 Hz with a 135 mm lens <a href="#s-kasson">[3]</a>. The meteors here show {{pp_min}} to {{pp_max}}″ peak to peak. C and D were taken from a tracking mount, and I found no measured beat for such a mount with a 24 mm lens, so for them the comparison is only a hint.</p>
 <p><b>Note from the later study and its review:</b> a first version of the general study said that turbulence near the ground also beats at 10 to 20 Hz. The review withdrew that. Turbulence has no beat: its motion is spread over a factor of 30 or more in frequency, and a value near 15 Hz is only the middle of that band for an 85 mm lens. So a rate of 17 to 20 Hz is nothing unusual for air, but a pure tone at that rate is, and all four streaks show a pure tone.</p>
 <p>One detail does not fit neatly. Along C and D each wave takes about 20 and 30 % less time at the end than at the start, which a perfectly steady vibration would not do. Taken alone, the spacing of the waves inside the four streaks even favours a fixed length on the sky over a fixed beat, by about 70 to 1. In C and D a level pattern at rest in the air would do nearly that. In A and B it would not, because there its waves would bunch up (test 5). The evidence is weak, because real waves wander, and the equal beats within each camera point the other way. It is one reason why the verdicts on C and D stay cautious.</p>
+</details>
 
 <h3>4. Sharpness: air strong enough would smear everything</h3>
-<p>Turbulence that shifts an image also blurs it, and the blur is several times larger than the shift. (The later study shows one exception: a calm layer that rolls up into billows bends light without blurring it, but only close to the horizon.) I simulated the frame of meteor A under three assumptions, with its real star field, and measured each result with the same code as the photograph.</p>
+<p>Turbulence that shifts an image also blurs it, and the blur is several times larger than the shift. The frame of meteor A was simulated under three assumptions, with its real star field, and measured with the same code as the photograph.</p>
 <figure class="wide"><div class="frames">
 <div><img id="fr-real" alt="Part of the photograph of meteor A"><p><b>Photograph</b> of meteor A, turned on its side</p></div>
 <div><img id="fr-shake" alt="Simulation with a swinging camera"><p><b>Simulated:</b> normal air, camera swinging at 20 Hz</p></div>
 <div><img id="fr-calm" alt="Simulation with normal air and a still camera"><p><b>Simulated:</b> normal air (2″), still camera</p></div>
 <div><img id="fr-badair" alt="Simulation with extremely bad air"><p><b>Simulated:</b> air bad enough to bend the streak this much ({{badair}}″)</p></div>
-</div><div id="frtab" class="scroll" style="margin-top:18px"></div><figcaption>The strength of the simulated swing was read from the star images alone; I placed the streak 3.2 s into the exposure. This quick measurement uses only the brighter part of the streak, so the photograph gives {{e_real}}″ here and 15″ above. One ideal star shape was used everywhere, so the simulated stars are narrower than the real ones; the streak columns are the test. Random air also gives an irregular line: none of 7,200 simulated trails for meteors A, B and C was as regular as the real ones (for D, about 1 in 100 in this set). The pictures were chosen because they look wavy, so such odds count for less than they seem. The size argument does not depend on this.</figcaption></figure>
+</div><div id="frtab" class="scroll" style="margin-top:18px"></div><figcaption>Air bad enough to bend the streak this much also more than doubles its thickness and gives an irregular line. The streak columns are the test: the simulated stars use one ideal shape and are narrower than the real ones.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
+<p>Turbulence that shifts an image also blurs it, and the blur is several times larger than the shift. (The later study shows one exception: a calm layer that rolls up into billows bends light without blurring it, but only close to the horizon.) I simulated the frame of meteor A under three assumptions, with its real star field, and measured each result with the same code as the photograph.</p>
+<p>The strength of the simulated swing was read from the star images alone; I placed the streak 3.2 s into the exposure. This quick measurement uses only the brighter part of the streak, so the photograph gives {{e_real}}″ here and 15″ above. One ideal star shape was used everywhere, so the simulated stars are narrower than the real ones; the streak columns are the test. Random air also gives an irregular line: none of 7,200 simulated trails for meteors A, B and C was as regular as the real ones (for D, about 1 in 100 in this set). The pictures were chosen because they look wavy, so such odds count for less than they seem. The size argument does not depend on this.</p>
+</details>
 
 <h3>5. Direction and spacing: no regular air layer made the waves in A and B</h3>
+<p>All four meteors fell almost straight down, so the waves are horizontal, while layers of air bend light mostly up and down. The most favourable layer found gives a sideways swing of 6 to 8″ for A and B; the measured swings are 20 and 28″. A level layer seen towards the horizon would also bunch its waves, by {{shr_a}} % along A and {{shr_b}} % along B. The measured waves keep their length.</p>
+<figure class="wide"><div id="il-layer"></div><figcaption>Left: the view grazes a level layer towards the horizon, so equal ripples in it look shorter and shorter. Middle: the wave such a layer would draw along meteor A, and the wave measured. Right: the share of the measured motion that each idea explains, each allowed to grow or fade. For C and D, higher in the sky, the layer wave does slightly better; there only the size excludes a layer.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
 <p>Could a regular structure do it, such as gravity waves or billows on an inversion? All four meteors fell almost straight down, so the waves are <em>horizontal</em>, while layers bend light mostly up and down. In the most favourable case found, with wave fronts tilted along the line of sight and about to break, the swing to one side reaches 6 to 8″ for A and B and about 2″ for C and D. The measured swings are 20 and 28″, and 21 and 11″: three to nine times more.</p>
 <p>There is also a test that does not depend on how strong the layer is, as long as it is level. Towards the horizon the view grazes a level layer, so an even pattern in it bunches up. Along A its waves would shrink by {{shr_a}} %, along B by {{shr_b}} %. The measured waves keep their length. A steady beat that may grow or fade explains {{bt_a}} % and {{bt_b}} % of the motion in A and B; a level-layer wave with the same freedom explains only {{fl_a}} % and {{fl_b}} %. A layer sloping down away from the camera by about 15° (A) or 30° (B) would pass, but the bending it could then give is 8 and 17 times too small.</p>
 <p>For C and D, higher in the sky, the test leans slightly the other way: a layer wave explains {{fl_c}} % and {{fl_d}} % of the motion, a steady beat {{bt_c}} % and {{bt_d}} %. For those two only the size excludes a layer, although the equal beat in test 3 also speaks against one.</p>
+</details>
 
-<h2>The theory: a streak is a strip-chart recorder</h2>
-<p>A light that crosses the field at speed ω draws whatever moves the image, as a pen draws on moving paper:</p>
-<div class="eq">sideways offset at distance x = air + camera + source, all at time t = x / ω, smoothed by the lens blur</div>
-<p>A motion at <i>f</i> hertz becomes a wave of length ω / <i>f</i> on the sky. The streak can show it only if at least one or two waves fit along it, and if a wave is longer than the blur. That leaves a window of frequencies for every kind of light source.</p>
-<figure class="wide"><div id="window"></div><figcaption>Meteors and low satellites record the range in which tripods and mounts ring. A star on a fixed tripod drifts too slowly to draw a wave; the same swing only makes it wider. This is why the twist seems to belong to the meteor alone.</figcaption></figure>
-<p>What each cause can do:</p>
+<h2>What each cause can do</h2>
 <div class="scroll wide"><table class="cards"><thead><tr><th>Cause</th><th>Size</th><th>Shape</th><th>Verdict for these meteors</th></tr></thead><tbody>
 <tr><td>Turbulence</td><td>{{air_min}} to {{air_max}}″ rms with these lenses. Grows as seeing<sup>5/6</sup> and as the square root of the air mass; hardly depends on the lens</td><td>Irregular, all wavelengths mixed; the blur grows faster than the wave</td><td>A and B: excluded by size, shape and sharpness. C and D: excluded by size</td></tr>
 <tr><td>Waves and layers in the open air</td><td>Swing of up to 8″ sideways near the horizon, about 2″ higher up</td><td>Can be regular; mostly vertical; bunches up towards the horizon</td><td>Too small for all four; a level layer also has the wrong spacing in A and B</td></tr>
@@ -74,13 +110,26 @@
 </tbody></table></div>
 
 <h2>The air on the night</h2>
+<p>Two Beijing balloons bracket the pictures. From their temperature and wind I derived the turbulence with two published recipes. The recipes do not cover the air near the ground, so I varied it from weak to very strong.</p>
+<figure class="wide"><div id="air"></div><figcaption>In standard winter air with 2″ seeing, half of the wiggle that an 85 mm lens could record comes from the lowest {{h50m}} m. Turbulence near 10 km barely matters for a meteor streak.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
 <p>Two Beijing balloons bracket the pictures. The evening one found strong shear between 1.5 and 3 km under a weak inversion, a likely source of turbulence, below an ordinary winter jet of 39 m/s (45 m/s on the morning balloon). From their temperature and wind I derived the turbulence with two published recipes <a href="#s-martin">[10]</a>. Those recipes do not cover the air near the ground, so I varied it from weak to very strong.</p>
-<figure class="wide"><div id="air"></div><figcaption>Turbulence high up, near 10 km, barely matters for a meteor streak: the view sweeps so fast that fine structure there is blurred within a pixel. In standard winter air with 2″ seeing, half of the wiggle that an 85 mm lens could record comes from the lowest {{h50m}} m. The balloons themselves do not resolve that layer.</figcaption></figure>
+<p>Turbulence high up, near 10 km, barely matters for a meteor streak: the view sweeps so fast that fine structure there is blurred within a pixel. In standard winter air with 2″ seeing, half of the wiggle that an 85 mm lens could record comes from the lowest {{h50m}} m. The balloons themselves do not resolve that layer.</p>
 <p>The nearest balloon flew 2.6 hours after meteor A and about 120 km away, and balloons miss thin layers. This is why the comparison uses a wide range of conditions rather than one best guess.</p>
+</details>
 
 <h2>What it takes to record a twist made by air</h2>
+<p>The map shows the wave that turbulence draws on a meteor streak, in pixels. The wander on the sky differs little from lens to lens; how many pixels it covers differs a great deal.</p>
+<figure class="wide"><div id="map"></div><figcaption>Calculated for a Geminid-like speed, a perfectly still camera and 4 to 7 µm pixels. The dots compare the wave with a pixel, not with the streak's own width.</figcaption></figure>
+<ul>
+<li><b>A long lens:</b> from about 200 mm near the horizon, 400 to 600 mm at 30 to 45°.</li>
+<li><b>A low meteor:</b> the wander at 10° is two to three times that at 70°.</li>
+<li><b>A camera still to about 1″.</b> Otherwise its own motion hides the air.</li>
+<li><b>An irregular line.</b> A clean, repeating wave points to vibration, not to seeing.</li>
+</ul>
+<details class="more"><summary>Details and cautions</summary>
 <p>In normal 2″ seeing the wander on the sky is 0.3 to 1.8″. At a given height it differs by only 1.5 to 2.6 times from lens to lens. What changes much more is how many pixels it covers. The map shows the wave that turbulence draws on a meteor streak.</p>
-<figure class="wide"><div id="map"></div><figcaption>Calculated for a Geminid-like speed, a perfectly still camera and 4 to 7 µm pixels. The dots compare the wave with a pixel, not with the streak's own width. The highest seeing values are there to show how far wide lenses are from recording air; no usable night reaches them.</figcaption></figure>
+<p>Calculated for a Geminid-like speed, a perfectly still camera and 4 to 7 µm pixels. The dots compare the wave with a pixel, not with the streak's own width. The highest seeing values are there to show how far wide lenses are from recording air; no usable night reaches them.</p>
 <ul>
 <li><b>Focal length matters most, up to a point.</b> In normal 2″ seeing, air becomes visible from about 200 mm near the horizon, from 400 to 600 mm at 30 to 45°, and only from about 700 mm high in the sky. Beyond that a longer lens enlarges the blur as much as the bend: the wave stays at about a fifth of the streak's width.</li>
 <li><b>Low meteors help.</b> The wander at 10° is two to three times that at 70°.</li>
@@ -88,42 +137,76 @@
 <li><b>The camera must be still to about 1″.</b> Use an electronic shutter or mirror lock-up with a delay, a heavy mount and no wind. Otherwise the camera's own motion hides the air.</li>
 <li><b>Expect an irregular line.</b> A clean, repeating wave points to vibration, not to seeing. Only within about 8° of the horizon can a calm, billowing layer draw one too.</li>
 </ul>
+</details>
 
 <h2>The satellite trails</h2>
+<p>The two trails in the NGC 4151 frame are not from high orbits. They match two Starlinks at about 750 km distance, STARLINK-6278 (T1) and STARLINK-30387 (T2). One pixel is less than a millisecond.</p>
+<figure class="wide"><h4>T1: {{t1}}″ rms</h4><div id="sat-T1"></div><h4 style="margin-top:14px">T2, recorded 198 s earlier: {{t2}}″ rms</h4><div id="sat-T2"></div><figcaption>Same scales. T1 is pushed one way, snaps back, and then rings at 9.3 Hz for a second or two, as a mount does after a knock. None of 8,160 simulated turbulent trails rang like this.</figcaption></figure>
+<figure class="wide"><div id="psd"></div><figcaption>T2 follows the turbulence band up to about 65 Hz. Both trails carry the same weak line at 72 Hz, which a motor or a fan could cause.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
 <p>The two trails in the NGC 4151 frame are not from high orbits. They match two Starlinks, STARLINK-6278 (T1) and STARLINK-30387 (T2), at about 750 km distance. T1 crossed the whole frame in 3.8 s. T2 was already inside when the shutter opened, so only its last 1.9 s are recorded. One pixel is less than a millisecond. The match also shows that the time in the file header marks the <em>end</em> of the exposure, and the header's own air mass agrees.</p>
-<figure class="wide"><h4>T1: {{t1}}″ rms</h4><div id="sat-T1"></div><h4 style="margin-top:14px">T2, recorded 198 s earlier: {{t2}}″ rms</h4><div id="sat-T2"></div><figcaption>Same scales. T1 is pushed one way, snaps back, and then rings at 9.3 Hz for a second or two, as a mount does after a knock. A second jolt 0.35 s later repeats nearly the same motion. Two separate sets of simulated turbulent trails, 8,160 in all, never rang like this. Near its end the trail swings by another 8.8″.</figcaption></figure>
-<figure class="wide"><div id="psd"></div><figcaption>T2 follows the turbulence band up to about 65 Hz; above 100 Hz its line is mostly measuring noise. The fit tests the shape of the spectrum, not the seeing: anything from 1.5 to 4″ is allowed. Both trails carry the same weak line at 72 Hz, along the east–west axis of the mount. A motor or a fan could cause it. The extra T1 peak near 48 Hz appears only during the two jolts.</figcaption></figure>
+<p>Same scales. T1 is pushed one way, snaps back, and then rings at 9.3 Hz for a second or two, as a mount does after a knock. A second jolt 0.35 s later repeats nearly the same motion. Two separate sets of simulated turbulent trails, 8,160 in all, never rang like this. Near its end the trail swings by another 8.8″.</p>
+<p>T2 follows the turbulence band up to about 65 Hz; above 100 Hz its line is mostly measuring noise. The fit tests the shape of the spectrum, not the seeing: anything from 1.5 to 4″ is allowed. Both trails carry the same weak line at 72 Hz, along the east–west axis of the mount. A motor or a fan could cause it. The extra T1 peak near 48 Hz appears only during the two jolts.</p>
+</details>
 <h3>Would real MEO and GEO trails twist?</h3>
-<p>Yes, subtly. They move so slowly that the 9 Hz ringing shrinks to about 0.1″ in a MEO trail and vanishes in a GEO trail. What remains is the slow part of the seeing, about {{meo_px}} px rms with your telescope. Slow mount and guiding motion brings it to about {{meo_both}} px. The simulation gives an irregular wander, not a regular wave. This frame has no such trail to compare with.</p>
+<p>Yes, subtly. They move too slowly to record the 9 Hz ringing. What remains is an irregular wander from the slow part of the seeing, about {{meo_px}} px rms with your telescope, or about {{meo_both}} px with slow mount and guiding motion.</p>
 <figure class="wide"><h4>GNSS satellite (MEO), 32″ per second</h4><div id="sat-MEO"></div><h4 style="margin-top:14px">Geostationary satellite, 15″ per second</h4><div id="sat-GEO"></div></figure>
+<details class="more"><summary>Details and cautions</summary>
+<p>Yes, subtly. They move so slowly that the 9 Hz ringing shrinks to about 0.1″ in a MEO trail and vanishes in a GEO trail. What remains is the slow part of the seeing, about {{meo_px}} px rms with your telescope. Slow mount and guiding motion brings it to about {{meo_both}} px. The simulation gives an irregular wander, not a regular wave. This frame has no such trail to compare with.</p>
+</details>
 
 <h2>What shadow bands add</h2>
-<p>Shadow bands before totality are made by the same turbulence. The thin crescent acts as a filter: it averages out high layers and leaves elongated ripples from low ones. I ran the same air through both problems.</p>
+<p>Shadow bands before totality are made by the same low turbulence, but they show a different quantity. Bands show the <em>curvature</em> of the wavefront as brightness. A streak shows its <em>tilt</em> as displacement.</p>
+<figure class="wide"><div id="il-bands"></div><figcaption>One rippled wavefront, read two ways. Not to scale. Air that makes ordinary shadow bands tilts the view by only about {{sb_tilt}}″, and one band says almost nothing about where the next one lies. Shadow bands therefore speak for small, irregular twists made by air, not for large, regular ones.</figcaption></figure>
 <figure class="wide"><div class="two bands"><div><img id="bands-i" alt="Simulated shadow bands on the ground, 5 by 5 metres"><figcaption>Simulated bands on the ground, 5 × 5 m, 30 s before totality, seen by a 2 cm detector.</figcaption></div><div><h4>Where each effect comes from</h4><div id="bands-h"></div></div></div></figure>
+<details class="more"><summary>Details and cautions</summary>
+<p>Shadow bands before totality are made by the same turbulence. The thin crescent acts as a filter: it averages out high layers and leaves elongated ripples from low ones. I ran the same air through both problems.</p>
 <ul>
 <li><b>Shared physics.</b> Both come mostly from low air, and in both a filter leaves ripples of a limited range of sizes. For the bands I get {{sb_c}} % contrast (rms) in the last minute; observers saw 2 to 4 % between light and dark, close to totality <a href="#s-codona">[4]</a> <a href="#s-strick">[5]</a>.</li>
 <li><b>No true spacing.</b> The simulated bands have no preferred distance. Averaged over a patch of 2 cm they lie {{sb_2}} cm apart, over 5 cm {{sb_5}} cm, over 10 cm {{sb_10}} cm. That covers the 30 to 10 cm that observers report <a href="#s-strick">[5]</a>, but it is not a test. It is a warning: a spacing read from the bands can come from the eye or the detector, not from the air.</li>
 <li><b>Different quantity.</b> Bands show the <em>curvature</em> of the wavefront as brightness. A streak shows its <em>tilt</em> as displacement. Twinkling (scintillation) is a brightness effect too: along a streak it makes brighter and fainter stretches, not a sideways wave.</li>
 <li><b>The lesson for meteors.</b> Air that makes ordinary shadow bands tilts the view by only about {{sb_tilt}}″, and one band says almost nothing about where the next one lies. Shadow bands therefore speak for small, irregular twists made by air, not for large, regular ones.</li>
 </ul>
+</details>
 
 <h2>Try it</h2>
 <p>The same physics, simplified to run in the browser. In four test cases it agrees with the full model within 6 %. When you move the focal length, the f-number and pixel size follow the lenses of the map above.</p>
 <div id="sim" class="wide"></div>
 
 <h2>What earlier reports say</h2>
+<figure class="wide"><div id="il-time" class="xs"></div></figure>
+<p>Vibration is an old suspicion, and others saw a real twist. I found no published case in which two separately mounted cameras recorded the same wavy streak, and no expert source that blames seeing for a wavy meteor.</p>
+<details class="more"><summary>Details and cautions</summary>
 <p>Vibration is an old suspicion. A Harvard manual of 1957 warned that a camera shaken by its rotating shutter can give a meteor trail "a sinuous trajectory" <a href="#s-whipple">[6]</a>, and a 1958 study put the effect of seeing at about one arcsecond <a href="#s-hawkins">[7]</a>. A satellite trail published in 2017 looks like T1: a zigzag after the mirror flips that dies away within a second, then only seeing <a href="#s-lod">[8]</a>.</p>
 <p>Others saw a real twist. NASA's Astronomy Picture of the Day explained a twisted meteor in 2005 by an uneven, rotating body; for another one in 2010 it wrote "No one is sure" <a href="#s-apod">[9]</a>. And not every report fits a shaking camera. The handbook of the International Meteor Organization describes one frame with a straight meteor and, about ten seconds later, a wavy one, and its authors rule out camera vibration there <a href="#s-imo">[11]</a>. In my view a short shake that caught only the second meteor would still explain it. Many other "twisted" pictures show something else, a glowing train bent by high winds over minutes.</p>
 <p>I found no published case in which two separately mounted cameras recorded the same wavy streak, and no expert source that blames seeing for a wavy meteor. For satellite trails some papers do name seeing, without testing other causes <a href="#s-nir">[12]</a>. This section covers only the sources used here. The full literature review is in <code>literature/literature_review.md</code>.</p>
+</details>
 
 <h2>What is still open</h2>
+<ul>
+<li><b>What drove the 85 mm camera.</b> Wind is a candidate, not a finding.</li>
+<li><b>The two 24 mm frames.</b> Vibration is the likeliest cause, not a proven one. Warm air at the lens and glowing gas from a spinning meteoroid remain.</li>
+<li><b>A faint extra tail in meteor B,</b> on the inner side of the wave.</li>
+<li><b>The telescope.</b> I assumed an aperture of 279 mm; please check this against the real instrument.</li>
+</ul>
+<details class="more"><summary>Details and cautions</summary>
 <ul>
 <li><b>What drove the 85 mm camera.</b> The swing grew during frame A, so a mirror flip at the start is unlikely; a flip also shakes a camera mostly up and down, and this swing is purely sideways. Wind is a candidate, not a finding. For that hour the weather model gives a mean wind of only 1.8 m/s with gusts up to 6.7 m/s, but the Great Wall ridge may have been windier.</li>
 <li><b>The two 24 mm frames.</b> Vibration is the likeliest cause, not a proven one, and two rivals remain. Warm air at the lens would need only 2 to 3 W, and the camera itself was about 11 K warmer than the air, even without a lens heater or hand warmer. Or glowing gas thrown off by a spinning meteoroid drew a real spiral, 7 to 15 m in radius. With either rival, the same 17 Hz twice, almost 4 hours apart, would be a coincidence.</li>
 <li><b>A faint extra tail in meteor B</b> lies on the inner side of the wave. Wind drift would put it on the outer side. One analysis reads it as light arriving late while the camera moved. My repeat confirmed the tail but not the timing.</li>
 <li><b>The telescope.</b> The stars are too bright for a telescope smaller than about 190 mm. I assumed 279 mm; please check this against the real instrument.</li>
 </ul>
+</details>
 <h3>How to settle it</h3>
+<figure class="wide"><div id="il-twocam"></div><figcaption>The decisive test: two cameras on separate, unlike tripods, a metre or two apart. A distant cause looks the same to both; a cause at the camera does not. I found no published example.</figcaption></figure>
+<ol>
+<li><b>Two cameras,</b> as above.</li>
+<li><b>Other frames from the same sequence.</b> In every 85 mm frame the stars alone show whether the camera swung.</li>
+<li><b>A phone taped to the camera,</b> to see whether the set-up can ring near 20 Hz (85 mm) or 17 Hz (24 mm).</li>
+<li><b>Cold camera against warm camera,</b> with the 24 mm set-up.</li>
+<li><b>For air:</b> low satellites through a still telescope of 400 to 600 mm focal length.</li>
+</ol>
+<details class="more"><summary>Details and cautions</summary>
 <ol>
 <li><b>Two cameras on separate, unlike tripods, a metre or two apart.</b> The same wave in both pictures means a distant cause: at the same stars it was made at the meteor, shifted it was made by a layer in the air. A wave in one picture only, or a different one in each, means a cause at the camera. (Random turbulence would give each camera its own irregular line.) This is the decisive test between sky and camera, and I found no published example.</li>
 <li><b>Look at other frames from the same sequence.</b> In every 85 mm frame the stars alone show whether the camera swung. The beat needs a fast target: another meteor, or at 85 mm something faster than about 0.4° per second. The two satellites in frame A moved at 0.13 and 0.19° per second, too slowly to show it.</li>
@@ -131,11 +214,15 @@
 <li><b>Cold camera against warm camera,</b> with the 24 mm set-up: once switched on just before the exposure, so that it is as cold as the air, and once with a lens heater on. A wave that comes only with the warmth points to air at the lens; one that stays points to vibration.</li>
 <li><b>For air:</b> film low satellites through a still telescope of 400 to 600 mm focal length, at several heights above the horizon. The wander should grow with the square root of the air mass.</li>
 </ol>
+</details>
 
 <h2>How it was done</h2>
+<p>Two independent methods traced each streak, and straight test streaks inserted into the same pictures set the noise level. Six separate checks then tried to break the conclusions or this page. The main conclusion held; many supporting numbers and statements were corrected.</p>
+<p>Everything is in the project folder; <code>README.md</code> explains the layout and how to rerun it.</p>
+<details class="more"><summary>Details and cautions</summary>
 <p>Two independent methods traced each streak, and straight test streaks inserted into the same pictures set the noise level. The time axis assumes Geminid speed and a first visible point at a height of 97 ± 3 km. The beats are uncertain by 0.6 to 1.2 Hz in total. Two satellites that crossed frame A fixed its clock and confirmed its place on the Great Wall. Six separate checks then tried to break the conclusions or this page. The main conclusion held; many supporting numbers and statements were corrected.</p>
 <p>Two limits remain. For the meteors only JPEGs were available, so their brightness is approximate. And the wind at the cameras is not known.</p>
-<p>Everything is in the project folder; <code>README.md</code> explains the layout and how to rerun it.</p>
+</details>
 <h3>Sources used on this page</h3>
 <ol class="src">
 <li id="s-zhang">Zhang, J.-C., et al. (2015). Astronomical observing conditions at Xinglong Observatory from 2007 to 2014. <i>PASP</i>. <a href="https://arxiv.org/abs/1601.08114">arXiv:1601.08114</a></li>
