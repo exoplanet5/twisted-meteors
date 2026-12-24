@@ -54,3 +54,12 @@ T1 = mount ringing at 9.3 Hz, T2 = turbulence plus a weak 72 Hz line.
   The grid "what each test says" is a summary written by hand from the five test sections: keep it in step with them.
 - The isometric recorder: `node report/recorder/build.mjs` writes `report/recorder.json` (needs the Anatomy kit in `~/.claude/skills/anatomy`);
   `report/recorder_live.js` moves it. `build.py` only reads the JSON, so `./rebuild.sh` does not need node.
+
+## TwistLab page made figure-first, 24 Dec 2026
+- Same treatment as the report page, at the user's request: 18 figures instead of 9, visible text cut by nearly half. No result, number or verdict changed.
+  Every old paragraph and caption is kept word for word in a collapsed "Details and cautions" block; edit both when a result changes.
+- New diagrams are drawn by `lab/page/illus.js`; `lab/page/build.py` passes them the extra data (`tone`, `band`, `passed`, `odds`, `photo4` in `D`).
+  Real data: the two streaks at the top (browser engine, presets shared through `LAB` in `app.js`), the billow fields, the frequency bands,
+  the pass rates, the odds and the two photograph charts. Schematic: the three "signs" frames, the catching scene and the model flow.
+- The "before the review" column of the table in the review section is copied by hand from `notes/REVIEW.md`; the "after" column comes from the results.
+- The page build alone takes about 15 s: `python lab/page/build.py`.

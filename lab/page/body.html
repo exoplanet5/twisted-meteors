@@ -4,43 +4,76 @@
 <p>In principle yes. In practice almost never. Turbulence cannot do it at any strength: it makes a streak jagged and has no beat. A smooth, regular twist needs the opposite, a calm layer of cold air under warm air, sheared until it rolls up into billows.</p>
 <p>Even then it works only close to the horizon, within about {{max_el85}}° for an 85 mm lens, mostly for meteors that move sideways, and it needs a temperature step of at least {{min_dT85}} K across the billowing layer. My estimate is one air-made twist among roughly {{per_all85}} photographed meteors. Wavy streaks are reported about once in 200 to 800, so nearly all of them have another cause.</p>
 </div>
+<figure class="wide"><div id="il-two"></div><figcaption>Both streaks are simulated and drawn on the same scale. Left: ground turbulence at 1,000 W/m², more than nature supplies. Right: billows on a 7.6 K inversion, for a meteor that moves sideways 2.6° above the horizon.</figcaption></figure>
 <figure class="wide"><div class="two"><div><img id="cmp-air" alt="Simulated streak bent by air"><p class="cap"><b>Simulated, bent by air alone.</b> 85 mm lens, {{sc_elev}}° above the horizon, moving sideways, billows on a {{sc_dT}} K inversion {{sc_thick}} m thick, {{sc_zi}} km up. Swing {{tw_amp}}″, {{tw_waves}} waves, regularity {{tw_R2}}.</p></div><div><img id="cmp-photo" alt="Photograph of meteor A"><p class="cap"><b>Photographed, meteor A.</b> 85 mm lens, 9° above the horizon, falling. Swing 20″, regularity 0.81. Billows would need a step of {{needA}} K there.</p></div></div></figure>
 
 <h2>TwistLab</h2>
-<p>Set the air, the meteor and the lens. The billows are not drawn by hand: they come from a flow simulation, and the page traces the light rays through them as you move the sliders. The last line of the readout says how far a star at the meteor's height is drawn out during an 8 s exposure. The page uses straight billows at three stages; the full tool also has the three-dimensional ones.</p>
+<p>Set the air, the meteor and the lens. The billows come from a flow simulation, and the page traces the light rays through them as you move the sliders.</p>
 <div id="lab" class="wide"></div>
+<details class="more"><summary>Details and cautions</summary>
+<p>Set the air, the meteor and the lens. The billows are not drawn by hand: they come from a flow simulation, and the page traces the light rays through them as you move the sliders. The last line of the readout says how far a star at the meteor's height is drawn out during an 8 s exposure. The page uses straight billows at three stages; the full tool also has the three-dimensional ones.</p>
+</details>
 
 <h2>What each layer of air does</h2>
+<p>Most of the wiggle comes from small eddies close to the camera. And turbulence has no beat: its motion is spread over a wide band of frequencies, while the photographs show a pure tone.</p>
+<figure class="wide"><div id="share"></div><figcaption>85 mm lens, meteor 9° up. On a windy night the lowest kilometre makes {{low_windy}} % of the wiggle; beside a warm lake in freezing air the lowest 100 m alone make {{low_lake}} %.</figcaption></figure>
+<figure class="wide"><div id="il-band"></div><figcaption>Frequencies of the sideways motion, for the air near the ground. Bars hold two thirds of the motion, dots mark the middle of the band. A rate of 17 to 20 Hz is nothing unusual for air; a pure tone at that rate is.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
 <p>Three things decide how air bends a streak: the size of the eddies, their distance, and how fast the view crosses them.</p>
 <ul>
 <li><b>Small eddies bend most.</b> For equal turbulence, an eddy ten times larger bends light a third less. The lens averages out everything smaller than itself. So most of the wiggle comes from eddies between a few times the lens and a few metres.</li>
 <li><b>Near and far air behave differently.</b> Within about {{dstar}} m the wind moves the eddies past the lens faster than the meteor sweeps the view. Beyond that the air is frozen, and the streak scans it like a tape.</li>
 <li><b>Turbulence has no beat.</b> Its motion is spread over a wide band: two thirds of it covers a factor of {{spread}} in frequency. For the air near the ground the middle of that band lies at {{hump85}} Hz with an 85 mm lens (set by wind speed and lens width) and at {{hump24}} Hz with 24 mm. A streak records only {{band}} Hz of it, between its own duration and the time its line width takes to pass. So a rate of 17 to 20 Hz is nothing unusual for air. A pure tone at that rate is, and the photographs show a pure tone.</li>
 </ul>
-<figure class="wide"><div id="share"></div><figcaption>85 mm lens, meteor 9° up. On a windy night the lowest kilometre makes {{low_windy}} % of the wiggle; beside a warm lake in freezing air the lowest 100 m alone make {{low_lake}} %. The table under the chart lists sizes, speeds and lifetimes.</figcaption></figure>
+<p>85 mm lens, meteor 9° up. On a windy night the lowest kilometre makes {{low_windy}} % of the wiggle; beside a warm lake in freezing air the lowest 100 m alone make {{low_lake}} %. The table under the chart lists sizes, speeds and lifetimes.</p>
+</details>
 
 <h2>Strong ground turbulence: big, but never regular</h2>
+<p>Turbulence is driven by heat from the ground and by wind, so “strong” has a physical limit: about −50 W/m² on a clear windy night, 250 in steam fog over a warm lake, about 1,000 in extreme cold-air outbreaks.</p>
+<figure class="wide"><div id="gmap"></div><figcaption>Typical sideways wiggle (rms) for a camera 1.6 m above the ground. Values of 10 to 20″, as in the photographs, appear only at 1,000 W/m² and more, and low above the horizon. Even there at most {{maxtw}} % of the random streaks pass the test for a twist, and {{maxtw6}} % with six waves or more.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
 <p>"Strong" has a physical limit, because turbulence is driven by heat from the ground and by wind. A clear windy night gives about −50 W/m². Steam fog over a warm lake reaches about 250, open leads in sea ice 500 and more, and extreme cold-air outbreaks about 1,000. The map goes to 2,000 to show what lies beyond.</p>
-<figure class="wide"><div id="gmap"></div><figcaption>Typical sideways wiggle (rms) for a camera 1.6 m above the ground. Values of 10 to 20″, as in the photographs, appear only at 1,000 W/m² and more, and low above the horizon. Over all settings at most {{maxtw}} % of the random streaks pass the test for a twist that the photographs pass, and {{maxtw6}} % do so with six waves or more, as three of the four photographs have.</figcaption></figure>
+<p>Typical sideways wiggle (rms) for a camera 1.6 m above the ground. Values of 10 to 20″, as in the photographs, appear only at 1,000 W/m² and more, and low above the horizon. Over all settings at most {{maxtw}} % of the random streaks pass the test for a twist that the photographs pass, and {{maxtw6}} % do so with six waves or more, as three of the four photographs have.</p>
 <p>Organised warm plumes do not help. I computed them for 300 W/m² in a flow simulation with 29 cm cells. It resolves only structures larger than about a metre, and those carry about half the temperature contrast that theory expects at their size. They bend a streak by 0.1 to 0.5″; even twice that would not matter. The eddies that do most of the bending are smaller and random.</p>
+</details>
 
 <h2>Calm layers: the real twisting machine</h2>
-<p>When cold air lies under warm air and the wind shears the boundary, it rolls up into evenly spaced billows. For light they act as a row of weak lenses. Their size cancels out of the bending. What counts is the temperature step, the angle at which the view meets the layer, and the direction of view:</p>
+<p>When cold air lies under warm air and the wind shears the boundary, it rolls up into evenly spaced billows. For light they act as a row of weak lenses, and their size cancels out of the bending:</p>
 <div class="eq">swing = 0.21″ × (temperature step in K) × (gain from the geometry)</div>
-<figure class="wide"><div id="need"></div><figcaption>Temperature step needed for a regular 20″ swing in the best viewing direction, nearly along the billow crests. Lines: straight billows. Filled dots: a quiet night computed in three dimensions. Open dots: the same layer started with metre-scale turbulence of 0.25 m/s already in it. That turbulence mixes the sharp step before billows of this size can form, and {{rough_loss}} % of the effect is lost. Calm air is the key ingredient.</figcaption></figure>
+<figure class="wide"><div id="il-billow"></div><figcaption>The billows used on this page, from the flow simulation: cold air below, warm air above, at three stages of their life. The line is a view that meets the layer at 5°, drawn at its true angle: it runs through the billows on a long path.</figcaption></figure>
+<figure class="wide"><div id="need"></div><figcaption>Temperature step needed for a regular 20″ swing in the best viewing direction. Lines: straight billows. Filled dots: a quiet night in three dimensions. Open dots: the same layer with turbulence already in it, which costs {{rough_loss}} % of the effect.</figcaption></figure>
+<ul>
+<li><b>Low is almost everything.</b> A slanting view crosses the layer on a long path.</li>
+<li><b>Sideways beats falling.</b> Layers bend light mostly up and down.</li>
+<li><b>High layers count as much as low ones.</b> The strongest steps in nature are often aloft, 0.5 to 1.3 km up.</li>
+<li><b>Calm air is the key ingredient.</b> The line stays sharp, because billows are much wider than the lens.</li>
+</ul>
+<details class="more"><summary>Details and cautions</summary>
+<p>When cold air lies under warm air and the wind shears the boundary, it rolls up into evenly spaced billows. For light they act as a row of weak lenses. Their size cancels out of the bending. What counts is the temperature step, the angle at which the view meets the layer, and the direction of view:</p>
+<p>Temperature step needed for a regular 20″ swing in the best viewing direction, nearly along the billow crests. Lines: straight billows. Filled dots: a quiet night computed in three dimensions. Open dots: the same layer started with metre-scale turbulence of 0.25 m/s already in it. That turbulence mixes the sharp step before billows of this size can form, and {{rough_loss}} % of the effect is lost. Calm air is the key ingredient.</p>
 <ul>
 <li><b>Low is almost everything.</b> A slanting view crosses the layer on a long path, and small tilts of the layer change the refraction strongly.</li>
 <li><b>Sideways beats falling.</b> Layers bend light mostly up and down. That moves a sideways streak across its path, but mostly shifts a falling one along it.</li>
 <li><b>High layers count as much as low ones.</b> The strongest steps in nature are often aloft: about 10 K in 30 m at the top of low cloud or haze, 0.5 to 1.3 km up <a href="#t8">[8]</a>. Because size cancels, such a layer twists like a thin one near the ground. The round Earth makes the view meet it a little more steeply: a layer 1 km up seen 2° above the horizon is met at 2.2°.</li>
 <li><b>The line stays sharp.</b> Billows are much wider than the lens, so they bend the light without blurring it. Only the colours are drawn apart near the horizon, by about 9″ at 3° and 4″ at 9°, which thickens a sideways streak.</li>
 </ul>
+</details>
 <h3>How long do billows keep their shape?</h3>
+<p>A quiet night followed in three dimensions: the billows roll up, their cores mix, and the edges of the mixed layer keep waving with the same spacing. The twisting stage lasts at least {{life_thin}} for a layer 4 m thick and {{life_thick}} for one 30 m thick, both with a step of 8 K.</p>
+<figure class="wide"><div id="life"></div><figcaption>Gain for a view that meets the layer at 5°. The billows roll up at an age of about {{age_roll}}. Afterwards the gain reaches {{keep}} % of the best straight-billow value and is still about {{keep_old}} % at the end of the run.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
 <p>Straight, two-dimensional billows are an idealisation, so I followed a quiet night in three dimensions until the billows began to break up by themselves.</p>
-<figure class="wide"><div id="life"></div><figcaption>Gain for a view that meets the layer at 5°. The billows roll up at an age of about {{age_roll}}. Their cores then mix, but the edges of the mixed layer keep waving with the same spacing, and the gain reaches {{keep}} % of the best straight-billow value, depending on angle and direction. At the end of the run, age {{age_end}}, {{crest_end}} % of the temperature pattern varies along the crests and the gain is still about {{keep_old}} % (median). In real time the twisting stage, from roll-up to the end of the run, lasts at least {{life_thin}} for a layer 4 m thick and {{life_thick}} for one 30 m thick, both with a step of 8 K.</figcaption></figure>
+<p>Gain for a view that meets the layer at 5°. The billows roll up at an age of about {{age_roll}}. Their cores then mix, but the edges of the mixed layer keep waving with the same spacing, and the gain reaches {{keep}} % of the best straight-billow value, depending on angle and direction. At the end of the run, age {{age_end}}, {{crest_end}} % of the temperature pattern varies along the crests and the gain is still about {{keep_old}} % (median). In real time the twisting stage, from roll-up to the end of the run, lasts at least {{life_thin}} for a layer 4 m thick and {{life_thick}} for one 30 m thick, both with a step of 8 K.</p>
+</details>
 
 <h2>A blind search</h2>
+<p>The ray tracer tried {{nblind}} random nights with a billowing layer somewhere in view, then {{nstrong}} more in the favourable corner: steps of 5 to 15 K, and meteors within 10° of the horizon that move roughly sideways.</p>
+<figure class="wide"><div id="found"></div><figcaption>Every regular wave found, as an 85 mm lens would record it. A twist counts as noticed if it is regular and at least 0.7 pixel from crest to trough, the smallest twist noticed in the photographs.</figcaption></figure>
+<figure class="wide"><div id="il-pass"></div><figcaption>Share of streaks that pass the test for a twist. On the same {{nbase}} nights with the billows taken out, turbulence alone passed {{base}} times.</figcaption></figure>
+<p>With an 85 mm lens the twisted cases had steps of at least {{min_dT85}} K and meteors no higher than {{max_el85}}°. {{side_share}} % of all twisted meteors moved sideways.</p>
+<details class="more"><summary>Details and cautions</summary>
 <p>I let the ray tracer try {{nblind}} random nights with a billowing layer somewhere in view. The ranges follow what has been measured <a href="#t3">[3]</a> <a href="#t5">[5]</a> <a href="#t7">[7]</a> <a href="#t8">[8]</a>: a temperature step of 0.5 to 15 K, a mean gradient of 0.03 to 1 K per metre, and a layer 10 m to 2 km above the camera. The billows are the three-dimensional ones of the quiet night, caught at a random moment of their life, and the meteor is random. Then {{nstrong}} more in the favourable corner: steps of 5 to 15 K, and meteors within 10° of the horizon that move roughly sideways. Ordinary turbulence is added for each lens. {{ncaustic}} cases in which the image solve did not settle, or the layer split the meteor into several images, were set aside.</p>
-<figure class="wide"><div id="found"></div><figcaption>Every regular wave found, as an 85 mm lens would record it. A twist counts as noticed if it is regular (at least three waves, one wave explaining half of the motion; the waves may bunch towards one end) and at least 0.7 pixel from crest to trough, the size of the smallest twist noticed in the photographs. In the favourable corner {{s85}} % of the streaks pass with an 85 mm lens, {{s200}} % with 200 mm and {{s24}} % with 24 mm. On random nights it is {{b85}} %, {{b200}} % and {{b24}} %.</figcaption></figure>
+<p>Every regular wave found, as an 85 mm lens would record it. A twist counts as noticed if it is regular (at least three waves, one wave explaining half of the motion; the waves may bunch towards one end) and at least 0.7 pixel from crest to trough, the size of the smallest twist noticed in the photographs. In the favourable corner {{s85}} % of the streaks pass with an 85 mm lens, {{s200}} % with 200 mm and {{s24}} % with 24 mm. On random nights it is {{b85}} %, {{b200}} % and {{b24}} %.</p>
 <p>With an 85 mm lens the twisted cases had steps of at least {{min_dT85}} K (median {{med_dT}} K) and meteors no higher than {{max_el85}}°. A 200 mm lens caught twists from steps as small as {{min_dT200}} K and as high as {{max_el200}}°, because its pixels are four times finer. {{side_share}} % of all twisted meteors moved sideways, and {{hi_share}} % of the 200 mm cases came from layers more than 300 m up. On the same {{nbase}} nights with the billows taken out, turbulence alone passed the test {{base}} times.</p>
 <p>I also searched the measured geometry of each photograph, with layers up to 3 km high and steps of 3 to 15 K. The last column is half of the full range of the motion, regular or not:</p>
 <div class="scroll wide"><table><thead><tr><th>Photo</th><th>Height</th><th>Measured swing</th><th>Step needed, best case</th><th>Layers tried</th><th>Regular waves found</th><th>Largest regular swing</th><th>Largest motion of any shape</th></tr></thead><tbody>
@@ -49,24 +82,37 @@
 <tr><td>C, 24 mm</td><td>{{elC}}°</td><td>{{swC}}″</td><td>{{needC}} K</td><td>{{nC}}</td><td>{{regC}}</td><td>{{bestC}}″</td><td>{{anyC}}″</td></tr>
 <tr><td>D, 24 mm</td><td>{{elD}}°</td><td>{{swD}}″</td><td>{{needD}} K</td><td>{{nD}}</td><td>{{regD}}</td><td>{{bestD}}″</td><td>{{anyD}}″</td></tr>
 </tbody></table></div>
+</details>
 
 <h2>How often could it happen?</h2>
 <p>Three things must coincide, and each is uncommon.</p>
+<div class="odds wide">
+<div><b>{{low_share}} %</b><span>of the meteors a camera could record lie 2 to 8° above the horizon</span></div><i>×</i>
+<div><b>0.3 to 3 %</b><span>of the night has billows on an inversion in the line of sight</span></div><i>×</i>
+<div><b>{{hit85}} %</b><span>of low meteors then show a noticeable twist with an 85 mm lens</span></div><i>=</i>
+<div class="res"><b>1 in {{per_all85}}</b><span>recorded meteors of any height, with a range from {{per_all85_lo}} to {{per_all85_hi}}</span></div>
+</div>
+<figure class="wide"><div id="il-odds"></div><figcaption>Reported wavy streaks are about {{ratio}} times more common than an air-made twist at 85 mm, so nearly all of them have another cause. No published wavy streak has been shown to come from the air.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
 <ol>
 <li><b>A low meteor that is still bright enough.</b> At 5° above the horizon a meteor is 650 km away behind ten times more air. Its trail is {{loss5}} magnitudes fainter on the sensor than overhead, and {{loss8}} at 8°. (A trail fades with distance, not with its square, because a distant meteor crosses the pixels more slowly.) About {{low_share}} % of the meteors a camera could record lie between 2° and 8° <a href="#t9">[9]</a>.</li>
 <li><b>Billows on an inversion in the line of sight.</b> At a site prone to inversions, organised waves were seen on a third of the nights, for minutes to an hour each <a href="#t4">[4]</a>, and a billow event lasts 15 to 30 minutes <a href="#t3">[3]</a>. I take 0.3 to 3 % of the night.</li>
 <li><b>The right geometry.</b> With billows in view, {{hit85}} % of low meteors show a noticeable twist with an 85 mm lens and {{hit200}} % with 200 mm.</li>
 </ol>
 <p>Together: one air-made twist per {{per_low85}} low meteors with an 85 mm lens ({{per_low200}} with 200 mm), or one per {{per_all85}} recorded meteors of any height, with a range from {{per_all85_lo}} to {{per_all85_hi}}. Reported wavy streaks are about {{ratio}} times more common: 2 of 1,610 and 3 of 603 photographed meteors <a href="#t10">[10]</a>. No published wavy streak has been shown to come from the air, and the best-documented ones came from the camera or its mount.</p>
+</details>
 
 <h2>How long can a twist last?</h2>
 <p>A meteor head passes in milliseconds, but some trains glow for seconds. Then the air has time to move.</p>
 <figure class="wide"><div id="glow"></div><figcaption>Turbulence wipes out its own wiggle within a second. Billows drift slowly and keep their shape. A train that glows for seconds and still shows a clean wave was not bent by turbulence. It was bent by a calm layer, or by the wind at 90 km height.</figcaption></figure>
+<details class="more"><summary>Details and cautions</summary>
 <p>What about regular eddies right at the lens, shed by a post, a wall or a person? They give a very pure beat, but only about 0.3″ per kelvin, whatever their size. A 20″ swing would need air more than 60 K warmer: a flame or an exhaust, not a warm wall.</p>
+</details>
 
 <h2>How to tell air from camera</h2>
-<p>The stars are exposed for seconds while the billows drift past, so a calm layer does not leave them sharp, as an earlier version of this page said. In the example at the top the billows drift at {{drift}} m/s or more and one passes in {{pass_s}} s. During an 8 s exposure a star at the meteor's height is drawn out by {{star8}}″ on average ({{star8px}} pixel); for {{star8share}} % of such stars a step of the wave passes and doubles the image. Once the exposure lasts as long as the passage, every star there is drawn out by {{starfull}}″. What separates air from camera is <em>where</em> in the picture this happens.</p>
-<figure class="wide"><div id="stars"></div><figcaption>How far stars are drawn out when a whole billow passes during the exposure (the range that holds 90 % of the light), for the example at the top. The air acts only near the horizon, unevenly and mostly up and down; 30° up it leaves {{star30}}″. A shaking camera draws out every star in the frame by the same amount in the same direction, and the skyline with them (orange line: a shake as large as the meteor's twist).</figcaption></figure>
+<p>A calm layer does not leave the stars sharp: they are exposed for seconds while the billows drift past. What separates air from camera is <em>where</em> in the picture the stars are drawn out.</p>
+<figure class="wide"><div id="il-signs"></div><figcaption>Three causes, one frame each: stars high and low, the skyline and the streak. The first three rows of the table below are the strongest test, and they need only the picture itself.</figcaption></figure>
+<figure class="wide"><div id="stars"></div><figcaption>How far stars are drawn out when a whole billow passes during the exposure, for the example at the top. The air acts only near the horizon; 30° up it leaves {{star30}}″. A shaking camera draws out every star by the same amount (orange line).</figcaption></figure>
 <div class="scroll wide"><table class="cards"><thead><tr><th>Sign</th><th>Bent by a calm layer</th><th>Bent by turbulence</th><th>Camera moved</th></tr></thead><tbody>
 <tr><td>Stars near the horizon</td><td>Drawn out up and down in exposures of several seconds; only shifted in very short ones</td><td>Slightly blurred in all directions</td><td>Smeared along the swing</td></tr>
 <tr><td>Stars higher than about 20°</td><td>Sharp</td><td>Sharp</td><td>Smeared exactly like the low ones</td></tr>
@@ -76,9 +122,17 @@
 <tr><td>Shape</td><td>Regular, often sharp crests and flat troughs</td><td>Jagged</td><td>Regular, like a pure tone</td></tr>
 <tr><td>Rhythm</td><td>A pattern fixed in the air: its spacing on the sky does not depend on the meteor's speed, and it bunches towards the horizon</td><td>None</td><td>The same beat in time for every meteor with that tripod</td></tr>
 </tbody></table></div>
+<details class="more"><summary>Details and cautions</summary>
+<p>The stars are exposed for seconds while the billows drift past, so a calm layer does not leave them sharp, as an earlier version of this page said. In the example at the top the billows drift at {{drift}} m/s or more and one passes in {{pass_s}} s. During an 8 s exposure a star at the meteor's height is drawn out by {{star8}}″ on average ({{star8px}} pixel); for {{star8share}} % of such stars a step of the wave passes and doubles the image. Once the exposure lasts as long as the passage, every star there is drawn out by {{starfull}}″. What separates air from camera is <em>where</em> in the picture this happens.</p>
+<p>How far stars are drawn out when a whole billow passes during the exposure (the range that holds 90 % of the light), for the example at the top. The air acts only near the horizon, unevenly and mostly up and down; 30° up it leaves {{star30}}″. A shaking camera draws out every star in the frame by the same amount in the same direction, and the skyline with them (orange line: a shake as large as the meteor's twist).</p>
 <p>The first three rows are the strongest test, and they need only the picture itself.</p>
+</details>
 
 <h2>What this means for the photographs</h2>
+<p>The verdict of the case study stays, and it rests on four separate grounds: size, stars and skyline, tone, and height.</p>
+<figure class="wide"><div id="il-photos"></div><figcaption>Left: the temperature step that billows would need in the geometry of each photograph, in the best case. Right: the largest regular wave the search found there, against the swing measured.</figcaption></figure>
+<p>So those four were not twisted by the air. The idea itself is not wrong: it holds for meteors skimming the horizon above a strong, calm inversion. It is rare, and no confirmed example exists yet.</p>
+<details class="more"><summary>Details and cautions</summary>
 <p>The verdict of the case study stays, and it now rests on four separate grounds.</p>
 <ul>
 <li><b>Size.</b> All four meteors fell almost straight down. Billows would need steps of {{needA}} and {{needB}} K for A and B, and {{needC}} and {{needD}} K for C and D. The searches found nothing close (table above). A level layer would also bunch the waves of A and B to about half their length at the low end; the measured waves keep their length (case study, test 5).</li>
@@ -86,9 +140,18 @@
 <li><b>Tone.</b> Each streak is close to a pure tone, with 7 to 13 waves in a row. Turbulence has no tone.</li>
 <li><b>Height.</b> C and D stood 36° and 41° up, where no layer can do it.</li>
 </ul>
-<p>So those four were not twisted by the air. The idea itself is not wrong: it holds for meteors skimming the horizon above a strong, calm inversion. It is rare, and no confirmed example exists yet.</p>
+</details>
 
 <h2>How to catch one</h2>
+<figure class="wide"><div id="il-catch" class="xs"></div></figure>
+<ol>
+<li><b>Night:</b> clear, nearly windless at the ground, with a strong inversion.</li>
+<li><b>Place:</b> the rim of a valley or a plain, with a flat horizon.</li>
+<li><b>Meteors:</b> bright ones that fly sideways near the horizon.</li>
+<li><b>Camera:</b> 85 to 200 mm or longer, aimed 2 to 8° above the horizon, exposures of 1 to 2 s, a heavy mount.</li>
+<li><b>Proof:</b> a second camera on its own tripod a few metres away must show the same wave.</li>
+</ol>
+<details class="more"><summary>Details and cautions</summary>
 <ol>
 <li><b>Night:</b> clear, nearly windless at the ground, with a strong inversion. Look for smoke or mist lying in flat sheets, or a sharp top of haze or low cloud in the distance.</li>
 <li><b>Place:</b> the rim of a valley or a plain, with a flat horizon.</li>
@@ -96,8 +159,12 @@
 <li><b>Camera:</b> 85 to 200 mm or longer, aimed 2 to 8° above the horizon, with short exposures of 1 to 2 s so that the stars stay sharp, on a heavy mount with an electronic shutter.</li>
 <li><b>Proof:</b> a second camera on its own tripod a few metres away must show the same wave. In one frame, compare stars near the horizon with stars higher up and with the skyline. Low satellites and aircraft lights near the horizon should twist in the same way, and there are many more of them.</li>
 </ol>
+</details>
 
 <h2>The model and its limits</h2>
+<figure class="wide"><div id="il-model" class="xs"></div></figure>
+<p>The ray tracer matches theory within 7.2 % in every test, and a second ray integrator that shares no code with it reproduces the twist at the top within 2 % in size. One limit outweighs the others: nobody has measured how far such layers move a star within 10° of the horizon. Until someone does, the central result here is a calculation.</p>
+<details class="more"><summary>Details and cautions</summary>
 <p><b>Ground turbulence</b> follows Monin–Obukhov similarity: heat flux and wind go in, and the strength, size and lifetime of the eddies come out <a href="#t1">[1]</a>. The constants were checked against the literature in the review; published versions differ by up to 20 % in heat flux <a href="#t2">[2]</a>. <b>Rays</b> start at the lens, bend through the layers step by step on a round Earth, and end at the meteor; the image position is repeated until it moves by less than 0.02″ (0.1″ in the searches). Turbulence is added to first order along that path, as the theory of image motion has it. <b>Billows and plumes</b> come from a flow solver.</p>
 <p>Checks: the ray tracer matches theory within 7.2 % in every test and the fast statistics within 4 % on whole streaks. The billows grow within {{growth}} % of linear theory. The plume temperatures scatter 11 to 35 % less than theory predicts, because the grid misses the smallest eddies. The browser version agrees with the full tool within 10 %. A second ray integrator that shares no code with the first reproduces the twist at the top: the size within 2 %, the shape with a correlation of 0.985 (0.999 after a shift of 2 samples in 300).</p>
 <ul>
@@ -109,12 +176,23 @@
 <li>The share of the night with billows in view is taken from two sites <a href="#t3">[3]</a> <a href="#t4">[4]</a>. No climatology exists, so the rate could be wrong by a factor of ten either way.</li>
 <li>Nobody has measured how far such layers move a star within 10° of the horizon. Until someone does, the central result here is a calculation.</li>
 </ul>
+</details>
 
 <h2 id="review">What the review changed</h2>
+<p>A review of the whole study withdrew two statements and changed most of the numbers.</p>
+<div class="scroll wide"><table><thead><tr><th>Result</th><th>Before the review</th><th>After</th></tr></thead><tbody>
+<tr><td>Twisted streaks in the favourable corner, 85 mm / 200 mm</td><td>2.3 % / 15 %</td><td>{{s85}} % / {{s200}} %</td></tr>
+<tr><td>Twisted streaks on random nights with billows, 85 mm / 200 mm</td><td>0 % / 0.7 %</td><td>{{b85}} % / {{b200}} %</td></tr>
+<tr><td>Largest regular wave in the geometry of photographs A / C</td><td>3.7″ / 1.5″</td><td>{{bestA}}″ / {{bestC}}″</td></tr>
+<tr><td>How often an air-made twist is photographed, 85 mm</td><td>not estimated</td><td>about 1 in {{per_all85}} meteors</td></tr>
+</tbody></table></div>
 <ul>
-<li><b>The test for a twist was stricter than the photographs.</b> The search for the best wave used too few trial waves, so photograph A scored 0.47 on regularity instead of 0.81 and would not have counted. The size limit of one pixel also excluded photograph C, whose twist is 0.7 pixel. Both are now set by the photographs. Random turbulence still fails the test.</li>
 <li><b>"Turbulence beats at 10 to 20 Hz" was wrong.</b> It has no beat; the figure was the middle of a wide band. The pure tone in the photographs counts against air again.</li>
 <li><b>"A calm layer leaves the stars sharp" was wrong</b> for exposures of several seconds, because the billows drift. The test is now low stars against high stars and the skyline.</li>
+</ul>
+<details class="more"><summary>Details and cautions</summary>
+<ul>
+<li><b>The test for a twist was stricter than the photographs.</b> The search for the best wave used too few trial waves, so photograph A scored 0.47 on regularity instead of 0.81 and would not have counted. The size limit of one pixel also excluded photograph C, whose twist is 0.7 pixel. Both are now set by the photographs. Random turbulence still fails the test.</li>
 <li><b>High layers were missing.</b> The search stopped at 500 m. Capping inversions up to 2 km are now included, on a round Earth.</li>
 <li><b>The ray solver stopped early.</b> It made two or three passes, which left the swing of the example 3 to 7 % too small. It now runs until the image is still, and it marks the cases where a caustic splits the image.</li>
 <li><b>Straight billows were untested in three dimensions on a quiet night.</b> They are now: the gain holds to the end of the run, {{age_after}} layer-crossing times after roll-up.</li>
@@ -123,6 +201,7 @@
 <li><b>The search now uses the three-dimensional billows,</b> at random moments of their life, in place of straight ones at their best.</li>
 <li><b>There was no estimate of how often it happens,</b> and no written literature review. Both exist now; the review is in <code>literature/literature_review.md</code>.</li>
 </ul>
+</details>
 
 <h3>The older side project</h3>
 <p>The earlier model in <code>twistmeteor</code> reached the same broad conclusion, that ordinary turbulence is too weak. Its grid of 24 m could not contain the eddies that matter, and it had no lens, no wind and no blur. Its smooth "coherent sheet" had the right idea: a layer, not turbulence. It assumed targets of 10 to 40 arcminutes, far larger than the waves measured in the photographs.</p>

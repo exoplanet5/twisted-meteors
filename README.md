@@ -41,7 +41,7 @@ Each page holds both texts: `body.html` (English) and `body.zh.html` (Chinese) i
 `report/zh.json` and `lab/page/zh.json` by `report/i18n.js`. After editing a text, change both files and run `report/check_i18n.py` (same structure and
 placeholders in both); `report/find_untranslated.py` lists chart labels that are still English.
 
-The explanatory diagrams of the case study are drawn by `report/illus.js`. Its strip-chart recorder is built by `node report/recorder/build.mjs`
+The explanatory diagrams are drawn by `report/illus.js` (case study) and `lab/page/illus.js` (TwistLab). Its strip-chart recorder is built by `node report/recorder/build.mjs`
 into `report/recorder.json` (this step needs the Anatomy isometric kit; the page build itself only reads the JSON).
 
 ## Rerun
