@@ -63,3 +63,16 @@ T1 = mount ringing at 9.3 Hz, T2 = turbulence plus a weak 72 Hz line.
   the pass rates, the odds and the two photograph charts. Schematic: the three "signs" frames, the catching scene and the model flow.
 - The "before the review" column of the table in the review section is copied by hand from `notes/REVIEW.md`; the "after" column comes from the results.
 - The page build alone takes about 15 s: `python lab/page/build.py`.
+
+## Report wording aligned with the general study, 24 Dec 2026
+At the user's request the case-study page was reworded where it lagged behind TwistLab. Measurements and verdicts for A, B and the satellites are unchanged.
+- The report now quotes TwistLab's numbers through placeholders `{{lab_...}}`: `report/build.py` reads `lab/page/values.json` with the prefix `lab_`.
+  Rebuild the report after the lab page whenever lab results change.
+- Layers: the swing a billowing layer gives in the photographs' geometry is now TwistLab's (6.1 / 6.7 / 1.1 / 1.0 arcsec), no longer "up to 8, about 2 higher up".
+  The older 6 to 8 arcsec estimate of `analysis/attack_atmosphere.json` is still mentioned in the details of test 5.
+- "Only within about 8 deg of the horizon" became "about 12 deg with 85 mm, about 27 deg with 200 mm, mostly for sideways meteors".
+- "Air" was replaced by "turbulence" where only turbulence is meant; a billowing layer draws out low stars up and down and leaves the skyline sharp.
+- Warm air at the lens for C and D: "not excluded" became "unlikely". Reason: TwistLab finds about 0.3 arcsec per kelvin for regular eddies in front of
+  a 24 mm lens (`lab/results/near.json`), so swings of 21 and 11 arcsec need air about 70 and 35 K warmer, and the camera was about 11 K warmer than the air.
+  These two numbers (70 and 35 K) are typed into the text by hand. The case study's own figure of 2 to 3 W assumed a free path length through the warm air.
+  The verdicts on C and D (moderate, low) were left as they were; the remaining rival is glowing gas from a spinning body.
